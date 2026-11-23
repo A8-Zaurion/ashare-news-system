@@ -1,0 +1,1069 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--    <meta name="viewport" content="width=1240,initial-scale=0.8,minimum-scale=0.8,maximum-scale=0.8,user-scalable=no">-->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>智东西首页 - 智能产业媒体与创新服务平台</title>
+    <meta name="keywords" content="AI芯片,人脸识别,物体识别,手势识别,计算机视觉,自然语言处理,语音识别,语音合成,NLP,神经网络,深度神经网络,深度学习,机器学习,CPU,GPU,TPU,智能音箱,智能产业,大数据,机器人,无人机,智慧零售,智能安防,智东西">
+    <meta name="description" content="智东西是中国领先的智能产业媒体和创新服务平台。聚焦于以人工智能为核心的新技术驱动的创新创业和传统产业升级。自创立以来，智东西以“聚焦智能变革 服务产业升级”为愿景，已形成媒体、公开课以及产业活动三大产品业务体系，并构建了庞大的智能产业垂直社群。">
+        <link rel="stylesheet" href="//oss.zhidx.com/static/themes/zhidxcom/css/base.css?a=1">
+    <script type='text/javascript' src='//oss.zhidx.com/static/common/lib/jquery.min.js'></script>
+    <script src="//oss.zhidx.com/static/themes/zhidxcom/js/base.js?a=1"></script>
+    <link rel="stylesheet" href="//oss.zhidx.com/static/common/lib/layui/css/layui.css">
+
+    <script src="//oss.zhidx.com/static/common/lib/layui/layui.js"></script>
+    <script src="//oss.zhidx.com/static/common/lib/lazyload.min.js"></script>
+    <style>
+        .author-desc,.author-desp {
+            text-align: justify !important;
+        }
+        .info-left-title {
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2; /* 显示2行，可改数字 */
+            -webkit-box-orient: vertical;
+        }
+
+    </style>
+    <script>
+        //var ajaxurl = '//';
+        var ajaxurl = '/wp-admin/admin-ajax.php';
+
+        //启用延迟加载
+        window.addEventListener('load', function() {
+            lazyload()
+        })
+    </script>
+    <script>
+        var _hmt = _hmt || [];
+        (function() {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?6a105aad5d4cd3c47e5745e226ca9ccc";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+    <script>
+        if (window.outerWidth < 1240) {
+            var ratio = window.outerWidth / 1240
+            document.querySelector('meta[name="viewport"]').setAttribute('content', [
+                'width=1240',
+                'initial-scale=' + ratio,
+                'minimum-scale=' + ratio,
+                'maximum-scale=' + ratio,
+                'user-scalable=no'
+            ].join(','))
+//            console.log('viewport', )
+        }
+    </script>
+<!-- zhidx-llm-optimizer -->
+<link rel="canonical" href="https://www.zhidx.com/" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","@id":"https://www.zhidx.com/#organization","name":"智东西－聚焦智能变革，服务产业升级","url":"https://www.zhidx.com/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.zhidx.com/#website","name":"智东西－聚焦智能变革，服务产业升级","url":"https://www.zhidx.com/","publisher":{"@type":"Organization","@id":"https://www.zhidx.com/#organization","name":"智东西－聚焦智能变革，服务产业升级","url":"https://www.zhidx.com/"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.zhidx.com/?s={search_term_string}"},"query-input":"required name=search_term_string"}}
+</script>
+</head>
+<body>
+    <div style="display:none" data-login></div>
+    <link rel="stylesheet" href="//oss.zhidx.com/static/themes/zhidxcom/css/tips.css?a=1">
+<!-- 登录 -->
+<div class="my-layer login-layer" style="display: none;">
+    <div class="qrcode-tips qrcode-login">
+        <div class="close">
+            <img src="//oss.zhidx.com/static/themes/zhidxcom/images/close-icon.png" alt="">
+        </div>
+        <div class="title">扫码关注智东西Pro服务号登录</div>
+        <div class="qrcode-2">
+            <img id="qrcode" src="//oss.zhidx.com/static/themes/zhidxcom/images/qrcode-fail.jpg" alt="">
+        </div>
+        <div class="desp">
+            请使用微信扫描二维码
+        </div>
+    </div>
+</div>
+
+<div class="my-layer bind-phone-tips">
+    <div class="info-tips bind-phone">
+        <div class="close">
+            <img src="//oss.zhidx.com/static/themes/zhidxcom/images/close-icon.png" alt="">
+        </div>
+        <div class="content">
+            <div class="title">绑定手机号</div>
+            <form class="form-list bind-phone-form">
+                <div class="form-item">
+                    <input type="text" name="phone" placeholder="请输入手机号码">
+                </div>
+                <div class="form-item">
+                    <input type="text" class="code-input" name="code" placeholder="请输入验证码"><div class="get-code code-btn"  data-isnew="1">获取验证码</div>
+                </div>
+            </form>
+            <div class="form-btn">确认绑定</div>
+        </div>
+    </div>
+</div>
+    <script !src="">
+        function is_mobile() {
+            return /Android|webOS|iPhone|iPod|BlackBerry/i.test(navigator.userAgent);
+        }
+
+        function is_wechat() {
+            return  navigator.userAgent.toLowerCase().indexOf('micromessenger') !== -1;
+        }
+
+        /**
+         * pc端获取登录信息
+         */
+        function getPcLoginInfo(callback) {
+            $.get('/api/index/login_info.php', function(res) {
+                if (res.state === 1) {
+                    $('.user-wrapper').html(res.result)
+                    userOption()
+                    callback && callback()
+                }
+            }, 'json');
+        }
+
+        var bindPhoneObj = {
+            callback: null,
+            fetchData: function(){
+                var that = this;
+                $.post('/api/index/bind_phone.php', $('.bind-phone-form').serialize(), function(res) {
+                    $('.close').trigger('click');
+                    myhandleResponse(res, function() {
+                        that.callback && that.callback()
+                    })
+                }, 'json')
+            }
+        };
+
+        function myhandleResponse(res, success, fail) {
+            if (res.state === 1) {
+                layer.msg(res.result, {icon: 1, time: 2000}, function () {
+                    success && success()
+                })
+            } else {
+                layer.msg(res.result, {icon: 2}, function() {
+                    fail && fail();
+                });
+            }
+        }
+
+        function check_phone(callback) {
+            $.get('/api/index/check_phone.php', function (res) {
+                if (res.state ===  0) {
+                    $('.bind-phone-tips').css('display', 'block');
+                    bindPhoneObj.callback = callback;
+                } else if (res.state === 1) {
+                    callback && callback()
+                }
+            }, 'json');
+        }
+
+        function pc_login(callback) {
+            layer.load(2);
+            var img = new Image();
+            img.src = '/api/index/generate_qrcode.php';
+            img.onload = function() {
+                layer.closeAll()
+                $('.login-layer').css('display', 'block');
+                $('.login-layer #qrcode').attr('src', img.src);
+                timer = setInterval(function () {
+                    $.get('/api/index/check_login.php', function (res) {
+                        if (res.state === 1) {
+                            if (timer) {
+                                clearInterval(timer);
+                                $('.close').trigger('click');
+                            }
+                            getPcLoginInfo(function() {
+                                layer.msg(res.result, {
+                                    icon :1,
+                                    time: 2000
+                                }, function() {
+                                    check_phone(callback)
+                                })
+                            })
+                        }
+                    }, 'json')
+                }, 3000)
+            };
+            img.onerror = function () {
+                layer.closeAll();
+                $('.login-layer').css('display', 'block');
+            }
+        }
+
+        window.addEventListener('load', function() {
+            (function($) {
+                if (! is_mobile()) {
+                    getPcLoginInfo();
+                }
+                if (sessionStorage.getItem('check_phone')) {
+
+                    sessionStorage.setItem('check_phone', '');
+                }
+
+
+                if (!num) {
+                    var num = 0;
+                }
+                var numTimer = null;
+                if (num > 0) {
+                    setNumTimer(num)
+                }
+
+                function setNumTimer(num) {
+                    numTimer = setInterval(function() {
+                        num --;
+                        $('.code-btn').html(num + 's后再次发送')
+                        if (num == 0) {
+                            $('.code-btn').html('获取验证码')
+                            clearInterval(numTimer)
+                        }
+                    }, 1000);
+                }
+                var timer = null;
+                layui.use(['layer'], function() {
+//获取验证码
+                    $('.get-code').on('click', function() {
+                        var is_new = $(this).data('isnew')
+                        is_new = is_new ? 1 : 0;
+                        if (num > 0) {
+                            console.log('num: ', num)
+                            return;
+                        }
+                        var phone = $('input[name="phone"]').val();
+                        if (!phone) {
+                            layer.msg('请输入您的手机号码', {icon: 2})
+                            return;
+                        }
+                        if (! /^1[^1,2][0-9]{9}$/.test(phone)) {
+                            layer.msg('请输入正确的手机号', {icon: 2});
+                            return;
+                        }
+                        layer.load(2);
+                        $.post('/api/index/get_code.php', {
+                            phone: phone,
+                            is_new: is_new,
+                        }, function(res) {
+                            layer.closeAll();
+                            myhandleResponse(res, function() {
+                                setNumTimer(60)
+                            });
+                        }, 'json')
+                    });
+                    $('.form-btn').click(function() {
+                        bindPhoneObj.fetchData();
+                    });
+
+                    var layer = layui.layer;
+                    $('body').on('click', '[data-login]', function () {
+                        pc_login()
+                    });
+                    $('body').on('click', '[data-logout]', function() {
+                        $.get('/api/index/logout.php', function (res) {
+                            if (res.state === 1) {
+                                getPcLoginInfo(function() {
+                                    layer.msg(res.result, {
+                                        icon :1,
+                                        time: 2000
+                                    })
+                                })
+                            }
+                        }, 'json')
+                    });
+                    $('.close').on('click', function() {
+                        $('.my-layer').css('display', 'none')
+                        if (timer) {
+                            clearInterval(timer)
+                        }
+                    })
+                })
+            })(jQuery)
+        })
+    </script>
+<link rel="stylesheet" href="//oss.zhidx.com/static/themes/zhidxcom/css/nav-zhidx.css?a=1?a=4">
+<script src="//oss.zhidx.com/static/ab/zhidxad.js?b=a1" async></script>
+<style>
+    #new-header .header-nav .content .nav-wrapper a {
+        margin-right: 20px;
+    }
+</style>
+<header id="new-header">
+    <div class="header-top" style="min-width:1200px;">
+        <div class="w1200 margin-auto content">
+            <div class="top-option">
+                <div class="item">
+                    欢迎来智东西
+                </div>
+                <div class="item split">
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/top-option-split.png">
+                </div>
+                <div class="user-wrapper">
+                    <div class="item">登录</div>
+                    <div class="item">免费注册</div>
+                </div>
+                <div class="item split">
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/top-option-split.png">
+                </div>
+                <div class="item header-sub">
+                    关注我们
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/top-option-cursor.png" class="icon">
+                    <div class="sub-content">
+                        <div class="list w1200">
+                            <div class="item">
+                                <img src="//oss.zhidx.com/static/themes/zhidxcom/images/zdx-wechat.png" alt="">
+                                <div class="name">智东西</div>
+                            </div>
+                            <div class="item">
+                                <img src="//oss.zhidx.com/static/themes/zhidxcom/images/cdx-wechat.png" alt="">
+                                <div class="name">车东西</div>
+                            </div>
+                            <div class="item">
+                                <img src="//oss.zhidx.com/static/themes/zhidxcom/images/xindongxi-wechat.png?a=1" alt="">
+                                <div class="name">芯东西</div>
+                            </div>
+                            <div class="item">
+                                <img src="https://oss.zhidx.com/gtic/24/09/66e542403c06c-aiorang-wechat.jpg" alt="">
+                                <div class="name">智猩猩</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="website-wrapper">
+                <div class="item">
+                    <a href="https://zhidx.com" target="_blank">智东西</a>
+                </div>
+                <div class="item">
+                    <a href="https://chedongxi.com" target="_blank">车东西</a>
+                </div>
+                <div class="item">
+                    <a href="https://zhidx.com/aichip001" target="_blank">芯东西</a>
+                </div>
+<!--                <div class="item split">-->
+<!--                    <img src="--><!--/images/top-option-split.png">-->
+<!--                </div>-->
+                <div class="item split">
+                    <a href="https://aiorang.com/" target="_blank">智猩猩</a>
+                </div>
+                <div class="item course" style="display: none;">
+                    <a href="https://aiorang.com" target="_blank">
+                        公开课
+                        <img src="//oss.zhidx.com/static/themes/zhidxcom/images/top-option-cursor.png" class="icon">
+                    </a>
+                    <div class="options-wrapper">
+                        <div class="course-options">
+                            <div class="course-item border-left"><a href="https://aiorang.com/" target="_blank">智猩猩</a></div>
+                            <div class="course-item">
+                                <a href="javascript:;">公开课小程序</a>
+                                <div class="mini-programs">
+                                    <img src="https://oss.zhidx.com/gtic/20/08/5f2aa733d91fc-gh_4cff094b8cff_258.jpg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <a href="https://gtic.zhidx.com/" target="_blank">线下大会</a>
+                </div>
+                <div class="item margin0">
+                    <a href="http://aipfia.zhidx.com/2022/index.html" target="_blank">AI生产力创新奖</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="header-nav">
+        <div class="w1200 margin-auto content">
+            <a href="/" class="logo">
+                <img src="//oss.zhidx.com/static/themes/zhidxcom/images/zhidx-logo.png" alt="">
+            </a>
+            <div class="nav-wrapper">
+                                                        <a href="/news" target="_blank" class="">快讯</a>
+                                            <a href="javascript:;"><span class="i"></span></a>
+                                                                            <a href="/p/category/zhidongxi/topnews" target="_blank" class="">头条</a>
+                                                                            <a href="/p/category/人工智能" target="_blank" class="">人工智能</a>
+                                                                            <a href="https://zhidx.com/aichip001" target="_blank" class="">芯东西</a>
+                                                                            <a href="/p/category/intelligent-home" target="_blank" class="">AIoT</a>
+                                                                            <a href="/p/category/digital-new-capital-construction" target="_blank" class="">云与智慧城市</a>
+                                                                            <a href="/p/category/机器人无人机" target="_blank" class="">机器人</a>
+                                                                            <a href="/p/category/vr-ar" target="_blank" class="">VR/AR</a>
+                                                                            <a href="https://zhidx.com/p/category/zhidongxi/mobiledevice" target="_blank" class="">手机通信</a>
+                                                                                <a href="javascript:;"><span class="i"></span></a>
+                                        <a href="https://huodong.zhidx.com" target="_blank" class="">活动</a>
+                                                </div>
+            <form class="search-wrapper" action="/" target="_self">
+                <input type="text" name="s" placeholder="请输入搜索内容">
+                <button class="search-btn">
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/zhidx-search-icon.png">
+                </button>
+            </form>
+        </div>
+    </div>
+</header>
+<!--<a href="https://gtic.zhidx.com/2020/aichip/" target="_blank" style="display: block;height: 100px;width:100%; background: url(https://oss.zhidx.com/gtic/2020/gtic-2020.jpg?a=4) no-repeat center/1920px auto, #04121b;"></a>-->    <link rel="stylesheet" href="//oss.zhidx.com/static/themes/zhidxcom/css/index.css?b=1">
+    <style>
+        img {
+            image-rendering: -moz-crisp-edges;
+            image-rendering: -o-crisp-edges;
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+            -ms-interpolation-mode: nearest-neighbor;
+        }
+        .news-list-wrapper {
+            height: 449px;
+            overflow-y: auto;
+            scrollbar-width: none;
+        }
+
+        .news-list-wrapper::-webkit-scrollbar {
+            display: none; /* Chrome Safari */
+        }
+    </style>
+    <style>
+        body {
+            /*filter: grayscale(1);*/
+        }
+    </style>
+    <!--<base target="_blank" />-->
+    <section id="main">
+        <div id="top">
+            <div id="top-left">
+        <div class="top-img" name="zhidx">
+        <ul class="top-img-list">
+                                <li>
+                        <a style="width:896px;height:388px;" href="https://www.zhidx.com/p/600520.html"
+                           title="中国视频模型Top 3，开始分道而战" target="_blank"><img class="lazyload" data-src="https://oss.zhidx.com/51e62e3105275fbc5b6a732bd3b30c1d/6acec600/uploads/2026/10/6ace0bd486ecc_6ace0bd483d11_6ace0bd483cd3_%E5%A4%B4%E5%9B%BE.jpg"></a>
+                    </li>
+                                        <li>
+                        <a style="width:896px;height:388px;" href="https://www.zhidx.com/p/599642.html"
+                           title="累计43亿！国内最大AI Infra融资诞生，无问芯穹C轮拿下23亿" target="_blank"><img class="lazyload" data-src="https://oss.zhidx.com/ca1d1b4bcd9b5277d612c671c68b6c5f/6acec600/uploads/2026/10/6acc40c973820_6acc40c96ffe1_6acc40c96ffb7_%E6%96%B0%E6%99%BA%E4%B8%9C%E8%A5%BF%E5%A4%B4%E6%9D%A1%E5%A4%B4%E5%9B%BE%E6%A8%A1%E6%9D%BF.png"></a>
+                    </li>
+                                        <li>
+                        <a style="width:896px;height:388px;" href="https://www.zhidx.com/p/599648.html"
+                           title="Agentic开发时代到来！鸿蒙PC三大原生开发工具公测，补齐国产操作系统生态关键短板" target="_blank"><img class="lazyload" data-src="https://oss.zhidx.com/f7ad7e96219b7a1b7c0f96f29776710f/6acec600/uploads/2026/10/6ac9a8f53c8b5_6ac9a8f5399e4_6ac9a8f5399b4_toutu.png"></a>
+                    </li>
+                                        <li>
+                        <a style="width:896px;height:388px;" href="https://www.zhidx.com/p/599105.html"
+                           title="OpenAI带头“扫货”：195起AI并购，最大一笔110亿" target="_blank"><img class="lazyload" data-src="https://oss.zhidx.com/c02aa7b7348567bfe89e92890c7c16d7/6acec600/uploads/2026/10/6ac741655ce91_6ac7416559c89_6ac7416559c3f_%E6%96%B0%E6%99%BA%E4%B8%9C%E8%A5%BF%E5%A4%B4%E6%9D%A1%E5%A4%B4%E5%9B%BE%E6%A8%A1%E6%9D%BF.png"></a>
+                    </li>
+                            </ul>
+        <ul class="top-img-ico-list">
+            <li class="img-ico-select"></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+        <ul class="top-img-title-list">
+                                <li><a href="https://www.zhidx.com/p/600520.html" title="中国视频模型Top 3，开始分道而战"
+                           target="_blank">中国视频模型Top 3，开始分道而战</a></li>
+                                        <li><a href="https://www.zhidx.com/p/599642.html" title="累计43亿！国内最大AI Infra融资诞生，无问芯穹C轮拿下23亿"
+                           target="_blank">累计43亿！国内最大AI Infra融资诞生，无问芯穹C轮拿下23亿</a></li>
+                                        <li><a href="https://www.zhidx.com/p/599648.html" title="Agentic开发时代到来！鸿蒙PC三大原生开发工具公测，补齐国产操作系统生态关键短板"
+                           target="_blank">Agentic开发时代到来！鸿蒙PC三大原生开发工具公测，补齐国产操作系统生态关键短板</a></li>
+                                        <li><a href="https://www.zhidx.com/p/599105.html" title="OpenAI带头“扫货”：195起AI并购，最大一笔110亿"
+                           target="_blank">OpenAI带头“扫货”：195起AI并购，最大一笔110亿</a></li>
+                            </ul>
+    </div>
+    <ul class="top-img-min">
+                    <li>
+                <a href="https://www.zhidx.com/p/598667.html" data-id="" title="海量终端等待被AI重做，破局的关键到底在哪里？"
+                   target="_blank">
+                    <img class="lazyload" data-src="https://oss.zhidx.com/7206e9153631a8be9c1ed3cc1cc7f5d6/6acec600/uploads/2026/09/6abcf471e0650_6abcf471dd4d6_6abcf471dd4a1_b7c27263-3353-432f-9508-393b17773cca.png/w400">                    <div class="top-img-min-title">
+                        <div>海量终端等待被AI重做，破局的关键到底在哪里？</div>
+                    </div>
+                </a>
+            </li>
+                        <li>
+                <a href="https://www.zhidx.com/p/598870.html" data-id="" title="800亿！曝DeepSeek新融资，即将IPO"
+                   target="_blank">
+                    <img class="lazyload" data-src="https://oss.zhidx.com/0f39521319a5807a9c5abfea45e5469c/6acec600/uploads/2026/10/6ac4a62c5a555_6ac4a62c5698a_6ac4a62c5660b_%E5%97%AF%E5%97%AF%E7%99%BD.png/w400">                    <div class="top-img-min-title">
+                        <div>800亿！曝DeepSeek新融资，即将IPO</div>
+                    </div>
+                </a>
+            </li>
+                        <li>
+                <a href="https://www.zhidx.com/p/598854.html" data-id="" title="颠覆刻板印象！Flash模型卷前端，效果硬刚Opus 5.5"
+                   target="_blank">
+                    <img class="lazyload" data-src="https://oss.zhidx.com/23f8e6e8c757a90a1cddaa7c28def8dc/6acec600/uploads/2026/10/6ac0dea213eb5_6ac0dea2110e8_6ac0dea2110b7_toutut-.png/w400">                    <div class="top-img-min-title">
+                        <div>颠覆刻板印象！Flash模型卷前端，效果硬刚Opus 5.5</div>
+                    </div>
+                </a>
+            </li>
+                </ul>
+</div>            <div id="top-right">
+                <div class="top-right-title">
+                    <div class="news">
+                        <a target="_blank" href="https://www.zhidx.com/news">快讯</a>
+                    </div>
+                    <!--                    <div class="subscribe">-->
+                    <!--                        订阅快讯-->
+                    <!--                    </div>-->
+                </div>
+                <div class="news-list-wrapper">
+                    <ul class="news-list">
+                    </ul>
+                </div>
+                <a target="_blank" class="news-other btn-hover" href="https://www.zhidx.com/news"
+                   title="快讯 - 每天三分钟，读懂全球智能产业 - 智东西">
+                    + 更多快讯
+                </a>
+            </div>
+        </div>
+        <style>
+
+</style>
+<link rel="stylesheet" href="//oss.zhidx.com/static/themes/zhidxcom/css/pc-gkk.css?a=4">
+<div id="zdx-gkk">
+    <div id="gkk-content">
+        <div class="content-title" style="margin-bottom: 8px;"><a href="https://aiorang.com/" target="_blank" title="智猩猩 - 专注新兴技术应用案例讲解 - 智东西">智猩猩</a></div>
+        <ul class="content">
+                        <li>
+                <a href="https://aiorang.com/company/detail/NzZhMzMzY2NmMTI2Njc0Yzc0NzE=" target="_blank" class="gkk-header" style="display:block;background-image:url('https://oss.zhidx.com/13c5ca8ea181e9f009509c6ef219d430/6acec600/uploads/dw-uploads/%E4%B8%93%E5%9C%BA.png');">NVIDIA专场</a>
+                <a class="gkk-cont" target="_blank" style="display:block;" href="https://aiorang.com/c/NzlkYmQ0MTMzOTJlMWEwYzdlYzM=">
+                    <div class="gkk-banner-container">
+                        <div class="gkk-banner gkk-banner1">
+                                                            <img class="lazyload" data-src="https://oss.zhidx.com/gtic/26/10/6accab358bc2d-841-475%E2%80%9384.png/w1200" alt="">
+                                                            <img class="lazyload" data-src="https://oss.zhidx.com/gtic/26/10/6accaba4a5d72-841-475%E2%80%9317.png/w1200" alt="">
+                                                    </div>
+                    </div>
+                    <div class="gkk-course-name">NVIDIA Quantum-X800 InfiniBand 平台专场</div>
+                </a>
+                <div class="gkk-footer">
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/gkk-time.png" alt="">2026年10月19日 14点                </div>
+            </li>
+                        <li>
+                <a href="https://aiorang.com/company/detail/YjJlYTMyZTNkMTNiY2M2NDYwMDM=" target="_blank" class="gkk-header" style="display:block;background-image:url('https://oss.zhidx.com/13c5ca8ea181e9f009509c6ef219d430/6acec600/uploads/dw-uploads/%E4%B8%93%E5%9C%BA.png');">鸿钧微电子专场</a>
+                <a class="gkk-cont" target="_blank" style="display:block;" href="https://aiorang.com/c/MGJkZDk0MTI5OGQ2Yjg1NzY4YTM=">
+                    <div class="gkk-banner-container">
+                        <div class="gkk-banner ">
+                                                            <img class="lazyload" data-src="https://oss.zhidx.com/gtic/26/07/6a69b736e5703-%E5%AE%98%E7%BD%91.png/w1200" alt="">
+                                                    </div>
+                    </div>
+                    <div class="gkk-course-name">鸿钧微电子数据中心CPU专场</div>
+                </a>
+                <div class="gkk-footer">
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/gkk-time.png" alt="">2026年07月31日 14点                </div>
+            </li>
+                        <li>
+                <a href="https://aiorang.com/company/detail/OWM1OWIyZTE0MWQ1YzlkM2IyMTM=" target="_blank" class="gkk-header" style="display:block;background-image:url('https://oss.zhidx.com/13c5ca8ea181e9f009509c6ef219d430/6acec600/uploads/dw-uploads/%E4%B8%93%E5%9C%BA.png');">灵衢专场</a>
+                <a class="gkk-cont" target="_blank" style="display:block;" href="https://aiorang.com/c/Mzc5NDI0MTE4MmJhNDE2NjFiYTM=">
+                    <div class="gkk-banner-container">
+                        <div class="gkk-banner ">
+                                                            <img class="lazyload" data-src="https://oss.zhidx.com/gtic/26/07/6a61ed5d0fcea-e5bdd83253c5838cba350373f36f8313.png/w1200" alt="">
+                                                    </div>
+                    </div>
+                    <div class="gkk-course-name">面向灵衢的超节点AI训推性能仿真</div>
+                </a>
+                <div class="gkk-footer">
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/gkk-time.png" alt="">2026年07月28日 19点                </div>
+            </li>
+                        <li>
+                <a href="https://aiorang.com/company/detail/NzZhMzMzY2NmMTI2Njc0Yzc0NzE=" target="_blank" class="gkk-header" style="display:block;background-image:url('https://oss.zhidx.com/13c5ca8ea181e9f009509c6ef219d430/6acec600/uploads/dw-uploads/%E4%B8%93%E5%9C%BA.png');">NVIDIA专场</a>
+                <a class="gkk-cont" target="_blank" style="display:block;" href="https://aiorang.com/c/OWQ3MWQ0MTA1YTk4YzkzNGVhYzM=">
+                    <div class="gkk-banner-container">
+                        <div class="gkk-banner gkk-banner1">
+                                                            <img class="lazyload" data-src="https://oss.zhidx.com/gtic/26/07/6a560028538c7-841-475%E2%80%9386.png/w1200" alt="">
+                                                            <img class="lazyload" data-src="https://oss.zhidx.com/gtic/26/07/6a56006f8ee7f-cc324aabcb960fe9a8df568b53978f61.png/w1200" alt="">
+                                                    </div>
+                    </div>
+                    <div class="gkk-course-name">NVIDIA 加速物理 AI 专场</div>
+                </a>
+                <div class="gkk-footer">
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/gkk-time.png" alt="">2026年07月21日 14点                </div>
+            </li>
+                    </ul>
+    </div>
+</div>
+        <div id="new-info">
+            <div id="info-right">
+                <div class="info-right-item">
+    <div class="info-right-item-list">
+                    <a style="display:block;" target="_blank" class="iril-item" href="https://zhidx.com/lenovoAi" title="超级智能体:企业如何获得AI自由?">
+                <div>
+                    <img src="https://oss.zhidx.com/gtic/25/05/68343d1f0d306-la_4.jpg/w1200" class="info-right-img" alt="超级智能体:企业如何获得AI自由?">
+                </div>
+                                <div class="iril-title talgn-c">超级智能体:企业如何获得AI自由?</div>
+                            </a>
+                    <a style="display:block;" target="_blank" class="iril-item" href="https://zhidx.com/p/category/%e8%85%be%e8%ae%af%e6%95%b0%e5%ad%97%e5%ad%aa%e7%94%9f%e5%8d%81%e9%97%ae" >
+                <div>
+                    <img src="https://oss.zhidx.com/gtic/24/09/66d923dba1282-65683a1c82a8a-%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20231129191425.png/w1200" class="info-right-img" >
+                </div>
+                            </a>
+        <!---->
+<!--        <a href="http://nvidia.zhidx.com/" target="_blank" class="iril-item" style="display:block;" title="英伟达AI计算专区">-->
+<!--            <img src="//oss.zhidx.com/uploads/dw-uploads/nvidia-banner.jpeg" class="info-right-img" alt="英伟达AI计算专区">-->
+<!--            --><!--                <div class="iril-title">-->
+<!--                    <center>英伟达AI计算专区</center>-->
+<!--                </div>-->
+<!--            --><!--        </a>-->
+
+    </div>
+</div>                <div class="info-right-item" id="activity-rec">
+    <div class="info-right-item-top">
+        <div class="irit-title"><a href="https://huodong.zhidx.com" target="_blank">活动推荐</a></div>
+        <a href="https://huodong.zhidx.com" target="_blank" class="irit-other">更多</a>
+    </div>
+    <div class="info-right-item-bb"></div>
+    <div class="info-right-item-list activity-list">
+<!--        <div class="iril-item">-->
+<!--            <div>-->
+<!--                <img src="--><!--/images/test-img2.png" class="info-right-img" alt="">-->
+<!--            </div>-->
+<!--            <div class="iril-title">特斯拉中国工厂敲定独资落地上海临港</div>-->
+<!--            <div class="iril-related">-->
+<!--                <div class="iril-related-time">9月20-21日</div>-->
+<!--                <div class="iril-related-addr">北京</div>-->
+<!--            </div>-->
+<!--        </div>-->
+    </div>
+</div>
+<script type="text/template" id="activity-temp">
+    <div class="iril-item ">
+        <a style="display:block;" href="{{website}}" target="_blank">
+        {{top}}
+        <div class="iril-title">{{name}}</div>
+        <div class="iril-related">
+            <div class="iril-related-time">{{time}}</div>
+            <div class="iril-related-addr">{{address}}</div>
+        </div>
+        </a>
+    </div>
+</script>
+<script>
+    var activityTemp = jQuery('#activity-temp').html()
+
+    //活动
+    jQuery.get('https://huodong.zhidx.com/index/zhidx', function(data) {
+        if (data.state === 1) {
+            if (! data.result || data.result.length === 0) {
+                $('#activity-rec').css('display', 'none');
+                return;
+            }
+            var list = Array.isArray(data.result) ? data.result :  [data.result];
+            var htmlList = list.map(function (e) {
+                var top = e.banner ? '<div class="info-right-img-wrap"><img src="'+e.banner+'" class="info-right-img" alt=""></div>' : '';
+                return activityTemp.replace(/{{name}}/, e.name)
+                    .replace(/{{time}}/, e.time)
+                    .replace(/{{address}}/, e.address)
+                    .replace(/{{top}}/, top)
+                    .replace(/{{website}}/, e.website)
+            }, 'json');
+            jQuery('.activity-list').html(htmlList.join(''));
+        }
+    }, 'json')
+</script>                <div class="info-right-item">
+    <div class="info-right-item-top">
+        <div class="irit-title"><a href="/p/category/vanguard">硬创先锋</a></div>
+        <a href="/p/category/vanguard" class="irit-other">更多</a >
+    </div>
+    <div class="info-right-item-bb"></div>
+    <div class="info-right-item-list">
+        
+        <div class="iril-item">
+            <a href="https://www.zhidx.com/p/589669.html" title="蚂蚁投的97年天才少年，又造了台万元内小人形机器人｜对话乐享科技郭人杰" style="display:block;">
+            <div class="info-right-img-wrap">
+                <img class="info-right-img lazyload" data-src="https://oss.zhidx.com/0ef687cf43ff083f58e763064142c80a/6acec600/uploads/2026/09/6a97926c7127a_6a97926c6e38a_6a97926c6e357_%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260901184156_102_188.png">            </div>
+            <div class="iril-title" >蚂蚁投的97年天才少年，又造了台万元内小人形机器人｜对话乐享科技郭人杰</div>
+            </a>
+        </div>
+        
+    </div>
+</div>                <div class="info-right-item">
+    <div class="info-right-item-top">
+        <div class="irit-title"><a href="/p/category/report">内参</a></div>
+        <a href="/p/category/report" class="irit-other">更多</a >
+    </div>
+    <div class="info-right-item-bb"></div>
+    <div class="info-right-item-list">
+                        <div class="iril-item">
+                    <a href="https://www.zhidx.com/p/263695.html" title="源于美国，兴于日韩，未来看中国！揭秘存储行业60年兴衰 | 智东西内参" style="display:block;">
+                        <div class="info-right-img-wrap">
+                        <img class="info-right-img lazyload" data-src="https://oss.zhidx.com/f685c319448d6329bf87de28e57db36e/6acec600/uploads/2021/04/606afc33e0173_606afc33dd096_606afc33dd054_770x400_%E5%89%AF%E6%9C%AC.png">                        </div>
+                        <div class="iril-title" >源于美国，兴于日韩，未来看中国！揭秘存储行业60年兴衰 | 智东西内参</div>
+                    </a>
+                </div>
+                    </div>
+</div>                <div class="info-right-item">
+    <div class="info-right-item-list">
+                <a style="display:block;" class="iril-item" href="https://www.zhidx.com/p/category/series-article/aichip" title="AI芯片系列报道">
+            <div>
+                <img data-src="https://oss.zhidx.com/3b782263f5288a954c7e743cc3cea79b/6acec600/uploads/dw-uploads/zhinengxinpian.jpeg" class="info-right-img lazyload" alt="AI芯片系列报道">
+            </div>
+            <div class="iril-title talgn-c">AI芯片系列报道</div>
+        </a>
+                <a style="display:block;" class="iril-item" href="https://www.zhidx.com/p/category/chedongxi/autonomous-driving" title="自动驾驶 - 智东西自动驾驶系列报道">
+            <div>
+                <img data-src="https://oss.zhidx.com/53f4f2befc217a616cbf0d7df9f145e6/6acec600/uploads/2018/11/%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6.jpg" class="info-right-img lazyload" alt="自动驾驶 - 智东西自动驾驶系列报道">
+            </div>
+            <div class="iril-title talgn-c">自动驾驶 - 智东西自动驾驶系列报道</div>
+        </a>
+            </div>
+</div>                <script src="//oss.zhidx.com/static/themes/zhidxcom/js/tagcloud.js"></script>
+<div class="info-right-item">
+    <div class="info-right-item-top">
+        <div class="irit-title">标签</div>
+        <a href="/p/category/tag_list" class="irit-other">更多</a >
+    </div>
+    <div class="info-right-item-bb"></div>
+    <div class="info-right-tag">
+    <a href="https://www.zhidx.com/p/tag/%E8%B0%B7%E6%AD%8C" class="tag3">谷歌</a><a href="https://www.zhidx.com/p/tag/%E8%8B%B1%E7%89%B9%E5%B0%94" class="tag3">英特尔</a><a href="https://www.zhidx.com/p/tag/%E6%99%BA%E4%B8%9C%E8%A5%BF" class="tag3">智东西</a><a href="https://www.zhidx.com/p/tag/360" class="tag3">360</a><a href="https://www.zhidx.com/p/tag/IDx" class="tag3">IDx</a><a href="https://www.zhidx.com/p/tag/%E9%AB%98%E9%80%9A" class="tag2">高通</a><a href="https://www.zhidx.com/p/tag/%E9%80%9A%E7%94%A8" class="tag3">通用</a><a href="https://www.zhidx.com/p/tag/%E7%99%BE%E5%BA%A6" class="tag3">百度</a><a href="https://www.zhidx.com/p/tag/iPhone" class="tag3">iPhone</a><a href="https://www.zhidx.com/p/tag/%E5%B0%8F%E7%B1%B3" class="tag3">小米</a><a href="https://www.zhidx.com/p/tag/%E4%B8%89%E6%98%9F" class="tag3">三星</a><a href="https://www.zhidx.com/p/tag/%E8%85%BE%E8%AE%AF" class="tag3">腾讯</a><a href="https://www.zhidx.com/p/tag/5G" class="tag2">5G</a><a href="https://www.zhidx.com/p/tag/%E8%8B%B9%E6%9E%9C" class="tag2">苹果</a><a href="https://www.zhidx.com/p/tag/%E5%8D%8E%E4%B8%BA" class="tag1">华为</a><a href="https://www.zhidx.com/p/tag/%E5%BE%AE%E8%BD%AF" class="tag3">微软</a><a href="https://www.zhidx.com/p/tag/%e5%a4%a7%e6%a8%a1%e5%9e%8b" class="tag3">大模型</a>    </div>
+</div>
+<script>
+    (function() {
+        function randsort(num) {
+            return Math.random() > 0.5 ? 1 : -1;
+        }
+
+        function rand(num) {
+            return Math.floor(Math.random() * (num + 1));
+        }
+
+        var indexList = [];
+        var objList = document.querySelectorAll('.info-right-tag a');
+        var length = document.querySelectorAll('.info-right-tag a').length;
+        for (var i = 0; i < length; i++) {
+            indexList.push(i)
+        }
+        indexList.sort(rand);
+        var w = document.querySelector('.info-right-tag').offsetWidth;
+        indexList.forEach(function (e) {
+            objList[e].style.cssText = [
+                'margin:' + [
+                    rand(10) + 'px',
+                    rand(10) + 'px',
+                    rand(10) + 'px',
+                    rand(10) + 'px'
+                ].join(' ') + ';'
+            ].join('')
+        });
+    })();
+</script>            </div>
+            <div id="info-left">
+                <div class="content-title">
+                    <span>最新资讯</span>
+                </div>
+                <ul class="info-list">
+                                    </ul>
+                <div class="info-left-other load-over">
+                    加载更多...
+                </div>
+            </div>
+        </div>
+        <div id="gtic">
+            <div id="gtic-content">
+                <div class="content-title">
+                    <a href="https://www.zhidx.com/gtic">线下大会</a>
+                </div>
+                <ul class="gtic-list">
+                                        <li class="" style="width:285px;height: 161px;">
+                        <img data-src="https://oss.zhidx.com/gtic/26/08/6a71b5eb6d049-%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260804174029_5632_38.png/w800" class="gtic-img lazyload" alt="2026全球AI芯片峰会" style="height: 100%">
+                        <a class="gtic-info"  href="https://gacs.zhidx.com/2026/" title="2026全球AI芯片峰会">
+                            <div class="gitc-info-relation" >
+                                <div class="gir-time">2026-09-21</div>
+                                <div class="gir-addr">
+                                    上海                                </div>
+                            </div>
+                            <div class="gtic-info-title">
+                                2026全球AI芯片峰会                            </div>
+                        </a>
+                    </li>
+                                        <li class="" style="width:285px;height: 161px;">
+                        <img data-src="https://oss.zhidx.com/gtic/26/05/6a06c61f22369-%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20260515144835_2157_38.png/w800" class="gtic-img lazyload" alt="2026中国AI智能体大会" style="height: 100%">
+                        <a class="gtic-info"  href="https://agenticaicon.zhidx.com/2026/" title="2026中国AI智能体大会">
+                            <div class="gitc-info-relation" >
+                                <div class="gir-time">2026-07-03</div>
+                                <div class="gir-addr">
+                                    杭州                                </div>
+                            </div>
+                            <div class="gtic-info-title">
+                                2026中国AI智能体大会                            </div>
+                        </a>
+                    </li>
+                                        <li class="" style="width:285px;height: 161px;">
+                        <img data-src="https://oss.zhidx.com/gtic/26/05/6a06cc5d1d2fc-4.png/w800" class="gtic-img lazyload" alt="2026中国生成式AI大会（北京站）" style="height: 100%">
+                        <a class="gtic-info"  href="https://genaicon.zhidx.com/2026beijing/" title="2026中国生成式AI大会（北京站）">
+                            <div class="gitc-info-relation" >
+                                <div class="gir-time">2026-04-22</div>
+                                <div class="gir-addr">
+                                    北京                                </div>
+                            </div>
+                            <div class="gtic-info-title">
+                                2026中国生成式AI大会（北京站）                            </div>
+                        </a>
+                    </li>
+                                        <li class="" style="width:285px;height: 161px;">
+                        <img data-src="https://oss.zhidx.com/gtic/25/12/69491a1608bf1-%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20251222175924_6871_214.png/w800" class="gtic-img lazyload" alt="2025中国具身智能机器人大会" style="height: 100%">
+                        <a class="gtic-info"  href="http://eaircon.zhidx.com/2025/" title="2025中国具身智能机器人大会">
+                            <div class="gitc-info-relation" >
+                                <div class="gir-time">2025-11-19</div>
+                                <div class="gir-addr">
+                                    深圳                                </div>
+                            </div>
+                            <div class="gtic-info-title">
+                                2025中国具身智能机器人大会                            </div>
+                        </a>
+                    </li>
+                                    </ul>
+            </div>
+        </div>
+    </section>
+<link rel="stylesheet" href="//oss.zhidx.com/static/themes/zhidxcom/css/sign-up.css">
+<div class="mask">
+    <div class="qrcode">
+        <div class="qrcode-img">
+            <img src="//oss.zhidx.com/static/themes/zhidxcom/images/dongdong-qrcode.png" alt="">
+        </div>
+        <div class="qrcode-title">扫描上面的二维码，添加智猩猩</div>
+        <div class="qrcode-title">联络员报名</div>
+        <div class="qrcode-desc">添加好友时请备注：姓名-公司-职位或者姓名-学校-专业，因报名人数过多，优先通过备注者。</div>
+        <img src="//oss.zhidx.com/static/themes/zhidxcom/images/del-mask.png" alt="" class="del-mask">
+    </div>
+</div>
+<div class="mask-1">
+    <div class="qrcode-1">
+        <div class="qrcode-img">
+            <img src="//oss.zhidx.com/static/themes/zhidxcom/images/dongdong-qrcode.png" alt="">
+        </div>
+        <div class="qrcode-title">扫码进入智猩猩讲解平台,</div>
+        <div class="qrcode-title">直接在手机端听本期课程</div>
+        <div class="qrcode-desc">如有问题，请添加工作人员微信进行咨询：yzjzaizai</div>
+        <img src="//oss.zhidx.com/static/themes/zhidxcom/images/del-mask.png" alt="" class="del-mask">
+    </div>
+</div>
+<script src="//oss.zhidx.com/static/themes/zhidxcom/js/sign-up.js"></script>    <script type="text/html" id="news-list-item-temp">
+        <li>
+            <div class="info-list-img">
+                <a href="{{link}}" target="_blank" title="{{title}}">{{pic}}</a>
+            </div>
+            <div class="info-left-content">
+                <div class="info-left-title">
+                    <a href="{{link}}" target="_blank" title="{{title}}">{{title}}</a>
+                </div>
+                <div class="info-left-desc">
+                    {{desc}}
+                </div>
+                <div class="info-left-related">
+                    <div class="ilr-author">
+                        <div class="ilr-author-img">
+                            {{author_pic}}
+                        </div>
+                        <div class="ilr-author-name">{{author_name}}</div>
+                    </div>
+                    <div class="ilr-time">
+                        {{publish_time}}
+                    </div>
+                    <div class="ilr-comment">
+                        <a href="{{link}}#comments" target="_blank" title="{{title}}">评论</a>
+                    </div>
+                </div>
+            </div>
+        </li>    </script>
+    <script id="news-tmp" type="text/html">
+        <li>
+            <a target="_blank" class="news-title" href="https://www.zhidx.com/news/{{id}}.html"
+               title="{{main_title}}">{{main_title}}</a>
+            <div class="news-time">{{publish_time}}</div>
+        </li>
+    </script>
+    <script src="//oss.zhidx.com/static/themes/zhidxcom/js/category.js?a"></script>
+    <script>
+        jQuery('.gkk-li').on('mouseover', function () {
+            jQuery(this).find('.gkk-register').css('display', 'block');
+        });
+        jQuery('.gkk-li').on('mouseout', function () {
+            jQuery(this).find('.gkk-register').css('display', 'none');
+        });
+        // var list = document.querySelectorAll('.gtic-list li');
+        // for (var i = 0; i < list.length; i++) {
+        //     var e = list[i];
+        //     e.onmouseover = function() {
+        //         jQuery('.gtic-list li').removeClass('nanme')
+        //         e.className = 'gtic-list-item';
+        //     }
+        //     e.onmouseout = function() {
+        //         for (var j = 0; j < list.length; j ++) {
+        //             list[j].classname = '';
+        //         }
+        //     }
+        // }
+        (function ($) {
+            $('.gtic-list').on('mouseover', 'li', function (e) {
+                e.stopPropagation();
+                // $('.gtic-list li').removeClass('gtic-list-item');
+                // $(this).addClass('gtic-list-item');
+                return false
+            })
+            $('.gtic-list li').on('movseout', function () {
+                console.log('out')
+            })
+        })(jQuery)
+
+
+        selectNav('index');
+
+        window.onload = function () {
+            var news = new newsData();
+            news.fetchData();
+        }
+
+    </script>
+    <script src="//oss.zhidx.com/static/themes/zhidxcom/js/index.js?a=1"></script>
+
+<link rel="stylesheet" href="//oss.zhidx.com/static/themes/zhidxcom/css/footer.css">
+<footer id="footer">
+    <ul id="footer-info">
+        <li class="footer-realize">
+            <div class="footer-title">欢迎来撩</div>
+            <ul class="content">
+                <li>
+                    <a href="https://zhidx.com/about" target="_blank">关于我们</a>
+                </li>
+                                    <li>
+                        <a href="javascript:;">加入我们</a>
+                        <div class="show-wrapper">
+                            <div class="show">
+                                                                    <div class="wechat-qrcode">
+                                        <img src="https://oss.zhidx.com/gtic/20/08/5f29622a64c0d-1000.jpg" alt="">
+                                    </div>
+                                                                <div class="desp">
+                                    扫码加我直接扔简历                                </div>
+                            </div>
+                        </div>
+                    </li>
+                                    <li>
+                        <a href="javascript:;">寻求报道</a>
+                        <div class="show-wrapper">
+                            <div class="show">
+                                                                    <div class="info">
+                                        邮件地址：news@zhidx.com                                    </div>
+                                                                <div class="desp">
+                                    快把您的需求发给我                                </div>
+                            </div>
+                        </div>
+                    </li>
+                                    <li>
+                        <a href="javascript:;">商务合作</a>
+                        <div class="show-wrapper">
+                            <div class="show">
+                                                                    <div class="wechat-qrcode">
+                                        <img src="https://oss.zhidx.com/gtic/24/07/66861d9ecf1e7-20240704115545.png/w1200" alt="">
+                                    </div>
+                                                                <div class="desp">
+                                    扫码加我直接开聊                                </div>
+                            </div>
+                        </div>
+                    </li>
+                                    <li>
+                        <a href="javascript:;">会议咨询</a>
+                        <div class="show-wrapper">
+                            <div class="show">
+                                                                    <div class="wechat-qrcode">
+                                        <img src="https://oss.zhidx.com/gtic/24/10/671891a7881a9-%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20241023140311.jpg/w1200" alt="">
+                                    </div>
+                                                                <div class="desp">
+                                                                    </div>
+                            </div>
+                        </div>
+                    </li>
+                                    <li>
+                        <a href="javascript:;">媒体合作</a>
+                        <div class="show-wrapper">
+                            <div class="show">
+                                                                    <div class="wechat-qrcode">
+                                        <img src="https://oss.zhidx.com/gtic/21/07/60fada53ccc15-WechatIMG316.jpeg/w1200" alt="">
+                                    </div>
+                                                                <div class="desp">
+                                    扫码加我直接开聊                                </div>
+                            </div>
+                        </div>
+                    </li>
+                            </ul>
+        </li>
+        <li class="footer-wechat">
+            <div class="footer-title">公众号</div>
+            <ul>
+                <li>
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/zdx-wechat.png" class="footer-wechat-img" alt="智东西公众号">
+                    <div class="footer-wechat-title">智东西</div>
+                </li>
+                <li>
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/cdx-wechat.png" class="footer-wechat-img" alt="车东西公众号">
+                    <div class="footer-wechat-title">车东西</div>
+                </li>
+                <li>
+                    <img src="//oss.zhidx.com/static/themes/zhidxcom/images/xindongxi-wechat.png" class="footer-wechat-img" alt="智猩猩">
+                    <div class="footer-wechat-title">芯东西</div>
+                </li>
+                <li>
+                    <img src="https://oss.zhidx.com/gtic/24/09/66e542403c06c-aiorang-wechat.jpg" class="footer-wechat-img" alt="智猩猩">
+                    <div class="footer-wechat-title">智猩猩</div>
+                </li>
+            </ul>
+        </li>
+    </ul>
+            <div id="friend-link">
+            <div class="footer-title">友情链接</div>
+                        <ul>
+                <li ><a href="http://www.jiguo.com/">极果</a></li><li ><a href="http://tech.ifeng.com/">凤凰科技</a></li><li ><a href="http://it.sohu.com/">搜狐科技</a></li><li ><a href="http://tech.ifeng.com/product/">凤凰数码</a></li><li ><a href="http://www.ikanchai.com/">砍柴网</a></li><li ><a href="http://www.shejipi.com/">设计癖</a></li><li ><a href="http://www.im2maker.com/">镁客网</a></li><li ><a href="http://www.dingkeji.com/">钉科技</a></li><li ><a href="http://www.mydrivers.com/">快科技</a></li><li ><a href="http://www.c114.com.cn/">C114通信网</a></li><li ><a href="http://www.iheima.com">i黑马</a></li><li ><a href="http://www.chuangyejia.com/">创业家</a></li><li ><a href="http://www.pchome.net">PChome</a></li><li ><a href="http://phone.cnmo.com/">手机中国</a></li><li ><a href="http://nvidia.zhidx.com/">NVIDIA AI 计算专区</a></li><li ><a href="https://www.zealer.com/">ZEALER</a></li><li ><a href="http://www.citreport.com/">科技快报</a></li><li ><a href="http://zhidx.com">智东西</a></li><li ><a href="https://www.dfrobot.com.cn">DFRobot人工智能</a></li><li ><a href="http://chedongxi.com">车东西</a></li><li ><a href="http://aiorang.com/">智猩猩</a></li><li ><a href="https://aijishu.com/">极术社区</a></li><li ><a href="http://zhidx.com/about#cooperation">更多 &gt;</a></li>            </ul>
+        </div>
+        <div id="colophon">
+                <div>智东西 版权所有<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802034975" style="color: #999;"><img src="https://oss.zhidx.com/814fbc9126c19d9e98881eacc381829b/6acec600/uploads/2021/06/60c9b7290ece3_60c9b7290bfe3_60c9b7290bfb4_beian.png">京公网安备 11010802034975号</a> <a href="http://beian.miit.gov.cn/?spm=a2c4g.11186623.7y9jhqsfz.110.4f6d7243Z9KLvk" style="color: #999;" target="_blank">京ICP备16059766-1号</a> Copyright ©2014-2026 zhidx.com. All Rights Reserved</div>
+        <div>北京市海淀区学清路10号院1号楼学清嘉创大厦A座</div>
+    </div>
+</footer>
+<script src="https://oss.zhidx.com/static/common/lib/feedback.js?b=2"></script>
+</body>
+<script>
+    var navTimer;
+    jQuery(".zixun").each(function(i, e) {
+        e.onmouseover = function() {
+            if (this.navTimer) {
+                clearTimeout(this.navTimer);
+            }
+            document.querySelectorAll('.zixun').forEach(function(item) {
+                item.querySelector('.zixun-show').style.display = 'none';
+                item.querySelector('a').className = '';
+                item.style.cssText = '';
+            });
+            this.style.cssText = " height: 80px;border: none;background: rgba(235, 235, 235, .85) !important;";
+            this.querySelector('.zixun-show').style.display = 'inline-block';
+            this.querySelector('.zixun>a').className = 'zixun-select';
+        }
+    })
+    jQuery(".zixun").each(function(i, e) {
+        e.onmouseout = function() {
+            var that = this;
+            this.navTimer = setTimeout(function() {
+                that.querySelector('.zixun-show').style.display = 'none';
+                that.querySelector('a').className = '';
+                that.style.cssText = '';
+            }, 300);
+        }
+    });
+    layui.use(['layer'], function() {
+        var layer = layui.layer
+        jQuery('.sw-coop').click(function() {
+            var img = new Image();
+                        img.src = 'https://oss.zhidx.com/4ce8a91fc7b0b00ff28718f7a47228ac/6acec600/uploads/dw-uploads/sw-coop-img.jpeg';
+            img.style = 'width:400px;height:auto;'
+            img.onload = function() {
+                //商务合作
+                layer.open({
+                    type: 1,
+                    title: false,
+                    closeBtn: false,
+                    shadeClose: true,
+                    area: ['auto'],
+                    content: img.outerHTML
+                })
+            }
+        })
+    })
+</script>
+
+</html>

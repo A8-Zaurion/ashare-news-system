@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"C:/Users/44924/.claude/projects/C--Users-44924-Desktop---/memory/wechat-push-spec.md\" \"C:/Users/44924/.claude/projects/C--Users-44924/memory/wechat-push-spec.md\")"
+    ]
+  }
+}

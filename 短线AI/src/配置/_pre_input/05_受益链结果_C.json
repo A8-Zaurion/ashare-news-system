@@ -1,0 +1,22 @@
+{"date":"2026-10-21","items":[
+{"index":41,"title":"全线拉升！刚刚，DeepSeek重磅宣布！","chain":"推理框架全面开源 → 私有化与公有云部署门槛、推理成本下降 → 推理算力与AI应用需求","sectors":["IT服务Ⅲ","横向通用软件"],"landing":"routine","event_id":1,"event":"DeepSeek开源推理框架"},
+{"index":42,"title":"国务院国资委：组建国家数据集团有限公司","chain":"国家级数据央企组建 → 数据资源开发利用主体确立 → 数据登记/授权运营/交易撮合","sectors":["IT服务Ⅲ","垂直应用软件"],"landing":"first","event_id":2,"event":"国家数据集团组建"},
+{"index":43,"title":"我国自主研制的极地船舶“心脏”下线","chain":"极地破冰吊舱推进器下线 → 船舶核心推进装备自主化 → 船舶动力与电推系统配套","sectors":["航海装备Ⅲ","电机Ⅲ"],"landing":"first","event_id":3,"event":"国产极地破冰吊舱下线"},
+{"index":44,"title":"上海国际船舶估值平台正式发布","chain":"船舶估值平台发布 → 航运交易/融资/保险获估值基础服务 → 航运金融配套","sectors":["航运","金融信息服务"],"landing":"first","event_id":4,"event":"上海国际船舶估值平台"},
+{"index":45,"title":"上海团队发布并开源记忆原生大模型MemT-1.0","chain":"原生记忆架构大模型开源 → 长上下文重复输入开销下降 → 国产模型与推理部署生态","sectors":["横向通用软件","IT服务Ⅲ"],"landing":"first","event_id":5,"event":"MemT-1.0开源"},
+{"index":46,"title":"上海航运交易所打造的上海国际航运绿色燃料交易平台明日上线","chain":"绿色船燃认证+登记+交易闭环平台上线 → 绿色燃料可追溯可核验 → 绿色燃料加注与航运服务","sectors":["航运"],"landing":"preview","event_id":6,"event":"航运绿色燃料交易平台"},
+{"index":47,"title":"国家数据集团有限公司组建成立 位列央企名录第28位","chain":"国家级数据央企组建 → 央企名录确权、战略权重靠前 → 数据资源开发运营","sectors":["IT服务Ⅲ","垂直应用软件"],"landing":"first","event_id":2,"event":"国家数据集团组建"},
+{"index":48,"title":"精智达首个自建生产基地开工","chain":"存储测试设备自建产能开工 → 缓解交付瓶颈 → 半导体测试设备供给","sectors":["半导体设备"],"landing":"first","event_id":7,"event":"精智达自建基地开工"},
+{"index":49,"title":"山东加力推进美丽中国省域先行区建设","chain":"煤炭消费占比降至49.6%、绿电2245.4亿度 → 胶东半岛核电与海上风电基地加快建设 → 核电/风电运营与设备","sectors":["核力发电","风力发电"],"landing":"first","event_id":8,"event":"山东绿色低碳成果"},
+{"index":50,"title":"阳光股份：子公司服务器租赁服务费总价上调74.48%至11.04亿元","chain":"服务器租赁服务费上调74.48%、数量增加 → 算力租赁需求景气 → IDC与服务器供给","sectors":["IT服务Ⅲ","其他计算机设备"],"landing":"first","event_id":9,"event":"阳光股份服务器租赁涨价"},
+{"index":51,"title":"【电报解读】新央企！国资委宣布组建“国家数据集团”","chain":"国家级数据央企组建 → 数据要素制度驱动+AI催化 → 数据资产平台/数据服务","sectors":["IT服务Ⅲ","垂直应用软件"],"landing":"routine","event_id":2,"event":"国家数据集团组建"},
+{"index":52,"title":"国标拟新增自动驾驶系统标志灯要求 L2及以下禁用","chain":"ADS标志灯强制国标征求意见 → L3能力可视化硬门槛 → 车灯模组与智驾域控新增配置","sectors":["汽车电子电气系统","车身附件及饰件"],"landing":"preview","event_id":10,"event":"ADS标志灯国标征求意见"},
+{"index":53,"title":"DeepSeek开源推理框架DeepInfer，V4.1 Flash登顶Agent Arena开源榜","chain":"推理框架与Token编解码组件开源 → 推理成本下降、Agent场景竞争力强化 → 推理算力与AI应用","sectors":["IT服务Ⅲ","横向通用软件"],"landing":"first","event_id":1,"event":"DeepSeek开源推理框架"},
+{"index":54,"title":"DeepSeek宣布将内部推理框架DeepInfer全面开源","chain":"推理框架全面开源 → 单位算力吞吐提升、推理成本与能耗下降 → 私有化部署与算力服务","sectors":["IT服务Ⅲ","横向通用软件"],"landing":"first","event_id":1,"event":"DeepSeek开源推理框架"},
+{"index":55,"title":"小鹏汇天陆地航母飞行器交付阿联酋 将进入沙盒试运行","chain":"eVTOL试验机境外交付 → 阿联酋民航局沙盒试运行 → 低空飞行器适航与整机配套","sectors":["航空装备Ⅲ"],"landing":"first","event_id":11,"event":"小鹏汇天阿联酋交付"},
+{"index":56,"title":"伊朗革命卫队：两艘“违规”油轮在霍尔木兹海峡触雷","chain":"霍尔木兹海峡油轮触雷停航 → 原油海运供给与通航风险溢价 → 油价与油运运价","sectors":["航运","油气开采Ⅲ"],"landing":"first","event_id":12,"event":"霍尔木兹油轮触雷"},
+{"index":57,"title":"高通拟统一区域V2X标准 推进全球车联网解决方案","chain":"V2X区域标准拟统一 → 车企多区域适配成本下降 → V2X芯片模组与路侧设备渗透","sectors":["汽车电子电气系统","通信网络设备及器件"],"landing":"preview","event_id":13,"event":"高通统一V2X标准"},
+{"index":58,"title":"智元全尺寸人形机器人智慧零售仓落地武汉江滩","chain":"全尺寸双足人形机器人零售仓落地运营 → 导购/零售服务闭环验证 → 人形机器人整机与核心部件","sectors":["机器人"],"landing":"first","event_id":14,"event":"智元人形机器人零售仓"},
+{"index":59,"title":"财联社10月20日电，巴西周一确认，圣卡塔琳娜州Nova Itaberaba一家商业火鸡养殖场发现新城疫。","chain":"巴西商业火鸡场新城疫、关场停运 → 巴西禽肉出口资质受扰 → 国内禽肉禽苗替代预期","sectors":["肉鸡养殖"],"landing":"first","event_id":15,"event":"巴西火鸡场新城疫"},
+{"index":60,"title":"Optimus量产准备就绪 人形机器人产业链迎机遇","chain":"Optimus已做好大规模量产准备 → 执行器/减速器/传感器单机价值量释放 → 人形机器人零部件","sectors":["机器人","其他通用设备"],"landing":"preview","event_id":16,"event":"Optimus量产准备就绪"}
+]}

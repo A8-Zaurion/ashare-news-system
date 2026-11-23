@@ -1,0 +1,86 @@
+# ══════════════════════════════════════════════════════════════
+# 短线AI 项目 .gitignore（2026-10-21 建立）
+#
+# 原则：**git 管代码和文档，不管运行时数据。**
+#   代码/配置/文档 → 进 git，改动能追溯、能回滚
+#   数据库/日志/回测原始数据/每日快照 → 不进 git（体积大、变化快、进 git 只会制造噪音）
+# ══════════════════════════════════════════════════════════════
+
+# ── 1. 大数据集（28G，绝对不能进 git）──
+回测资料/
+短线AI/回测/
+
+# ── 2. 数据库（712M）──
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# ── 3. 日志（61M，每天增长）──
+短线AI/日志/
+*.log
+*.log.*
+
+# ── 4. Python 缓存 ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# ── 5. 运行时生成的快照/水位线（每次运行都变，进 git 等于天天冲突）──
+#   ⚠️ 只排除「点开头的运行时 json」，配置类（sources.yaml / 选股策略.yaml /
+#      初筛提示词*.txt / AI思考步骤和人格 / 交易风格…）一律**保留** —— 那是资产，不是数据。
+短线AI/src/配置/.*.json
+短线AI/src/配置/.*.json.*
+短线AI/src/配置/.catchup
+短线AI/src/配置/ths_*.json
+短线AI/src/配置/stock_names.json
+短线AI/src/配置/stock_business.json
+短线AI/src/配置/trading_calendar.json
+短线AI/src/配置/自动生成的历史战绩（只读）/
+短线AI/src/配置/自选股列表/
+短线AI/模拟盘/账户状态.json
+短线AI/模拟盘/成交记录.json
+短线AI/模拟盘/每日净值.json
+
+# ── 6. 系统/编辑器 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── 8. 临时文件 ──
+_tmp/
+*.tmp
+*.temp
+
+# ── 9. 大体积数据库备份（599M，留磁盘不进 git）──
+*.db.bak
+*.db.bak-*
+
+# ── 10. 密钥（绝不入库，2026-11-23 开源前加固）──
+#   真实密钥放在 secrets.env，仓库只保留 secrets.env.example
+短线AI/src/配置/secrets.env
+*.env
+!*.env.example
+_secrets_backup_*/
+
+# ── 11. 旧代码备份（含历史密钥，不参与开源）──
+短线AI/备份/
+
+# ── 12. 运行时行情缓存（每次跑都变）──
+短线AI/模拟盘/.ohlc_cache/
+
+# ── 13. AI 工作记忆（私人工作记录，不对外）──
+.workbuddy/
+
+# ── 14. 备份文件（.bak / .bak-xxx 等各种变体，一律不入库）──
+*.bak
+*.bak-*
+*.old

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>中国民用航空局</title>
+<script type="text/javascript">
+var Terminal={
+        platform:function(){
+                var u=navigator.userAgent,app=navigator.appVersion;
+                return{
+                        android: u.indexOf('Android')>-1,
+                        iPhone: u.indexOf('iPhone')>-1,
+                        iPad: u.indexOf('iPad')>-1,
+                        weChat: u.indexOf('MicroMessenger')>-1
+                };
+        }(),
+        language : ( navigator.browserLanguage || navigator.language ).toLowerCase()
+};
+
+if(Terminal.platform.android){
+        location.href="PHONE/index.html";
+}else if(Terminal.platform.iPhone||Terminal.platform.iPad){
+        location.href="PHONE/index.html";
+}else{
+        location.href="index.html";
+}
+</script>
+</head>
+<body>
+</body>
+</html>
+

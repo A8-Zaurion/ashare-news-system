@@ -1,0 +1,2686 @@
+<!DOCTYPE html>
+<html>
+
+    <head lang="en">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta http-equiv="Expires" content="0">
+        <meta http-equiv="Pragma" content="no-cache">
+        <meta http-equiv="Cache-control" content="no-cache">
+        <meta http-equiv="Cache" content="no-cache">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+        <meta name="renderer" content="webkit"/>
+        <meta name="Keywords"
+              content="长江有色网,长江有色金属网,长江有色金属,长江有色金属价格,有色金属,有色金属价格,金属价格,有色金属价格行情,上海有色金属,全球金属网,中国有色金属网,广东南储,铜价格,铜价格走势图,铝价格,铝锭价格,铝锭价格走势图,锌价,镍价,铅价,锡价,贵金属价格,金价,白银价格,炉料价格,LME,上海期货,废旧金属,铁合金价格,不锈钢,有色金属采购,批发,电子商务">
+        <meta name="Description"
+              content="长江有色网原长江有色金属网提供今日铜,铝,铅,锌,锡,镍,黄金,白银,小金属,贵金属,废旧金属,炉料,不锈钢,铁合金,稀土等有色金属最新价格行情，包括lme,上海期货,长江现货,长江有色金属,广东南储等市场期货现货交易价格和历史金属价格走势图；有色金属企业品牌宣传、发布和获取商机的重要途径，有色金属企业采购批发首选网站">
+        <title>长江有色网_长江有色金属网-有色金属采购批发平台</title>
+        <link rel="stylesheet" type="text/css" href="https://static.ccmn.cn/css/??Reset.css,home.css,font-awesome.min.css,home_head.css,ft-carousel.css?v=2026090301">
+        <script defer type="text/javascript" src="https://static.ccmn.cn/js/jquery-1.11.1.min.js"></script>
+        <script defer type="text/javascript" src="https://static.ccmn.cn/js/??main.js,jquery.hover3d.min.js,jquery.validate.js,home.js,indexDataCount.js"></script>
+        <script defer src="https://static.ccmn.cn/js/crypto-js-3.0.min.js"></script>
+        <script defer src="https://static.ccmn.cn/js/ccmn-index.js?v=20260827"></script>
+        <style>
+            .oppor-text td.area-name {
+                white-space: normal;
+                overflow: hidden;
+                height: 50px;
+            }
+
+            .container {
+                width: 700px;
+                height: 400px;
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                margin-top: -200px;
+                margin-left: -350px;
+                background: #fff;
+                border: 1px solid #ccc;
+                z-index: 99999;
+            }
+
+            .con_top {
+                text-align: center;
+                width: 100%;
+                line-height: 75px;
+                font-size: 25px;
+            }
+
+            .con_mid {
+                font-size: 18px;
+                text-align: center;
+                line-height: 30px;
+            }
+
+            .con_mid label {
+                font-size: 16px;
+            }
+
+            .con_mid img {
+                width: 25px;
+                height: auto;
+                vertical-align: text-bottom;
+            }
+
+            .con_foot {
+                margin-top: 50px;
+            }
+
+            .con_foot img {
+                width: 80px;
+                height: 80px;
+                vertical-align: top;
+            }
+
+            .con_foot ul {
+                margin: 0 auto;
+            }
+
+            .con_foot li {
+                width: 33.33%;
+                float: left;
+                text-align: center;
+            }
+
+            .hlist p {
+                font-size: 14px;
+                margin: 10px 0;
+                color: #000;
+            }
+
+            .browser {
+                height: 118px;
+            }
+
+            .browser, .qrcode {
+                width: 150px;
+                text-align: center;
+                display: block;
+                margin: 0 auto;
+            }
+
+            .btn {
+                display: inline-block;
+                padding: 7px 10px;
+                background: #ff3141;
+                font-size: 14px;
+                color: #fff;
+            }
+
+            .close {
+                position: absolute;
+                right: 10px;
+                top: 10px;
+                cursor: pointer;
+            }
+
+            .close img {
+                width: 20px;
+                height: 20px;
+
+            }
+
+            .activity img {
+                width: 100%;
+            }
+            .other_detial img {
+                white: auto!important;
+            }
+
+            .lazy-img {
+                opacity: 0;
+                transition: opacity 0.3s ease-in;
+            }
+
+            .lazy-img.loaded {
+                opacity: 1;
+            }
+
+            /* 占位符样式 */
+            .img-placeholder {
+                background-color: #f0f0f0;
+                background-image: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+                background-size: 200% 100%;
+                animation: loading 1.5s infinite;
+            }
+
+            @keyframes loading {
+                0% { background-position: 200% 0; }
+                100% { background-position: -200% 0; }
+            }
+            .oppor-text td.area-name {
+                white-space: normal;
+                overflow: hidden;
+                height: 50px;
+            }
+
+            /* 表格样式 */
+            #quoPrice_menu {
+                display: flex;
+                width: 100%;
+                height: 40px;
+                justify-content: space-between;
+                align-items: center;
+                box-sizing: border-box;
+            }
+
+            .quoPrice_menu_left li,
+            .quoPrice_menu_right li {
+                display: inline-block;
+            }
+
+            .quoPrice_menu_left a{
+                color: #000;
+            }
+
+            .quoPrice_menu_left {
+                width: 45%;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            .quoPrice_menu_left li{
+                font-size: 17px;
+                font-weight: bold;
+            }
+
+            .quoPrice_menu_right {
+                width: 45%;
+                font-size: 13px;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            .quoPrice_menu_right li{
+                padding-top:7px;
+            }
+
+            .ahover1 {
+                color: #FF7300 !important;
+                border-bottom: 2px solid #FF7300;
+                padding-bottom: 7px;
+            }
+
+            .price_quo1 tbody{
+                display: block;
+                width: 550px;
+                height: 255px;
+                overflow: hidden;
+                /* padding-right: 20px; */
+            }
+
+            .price_quo1 tbody:hover{
+                overflow-y: auto;
+            }
+
+            .price_quo1 tbody td:last-child{
+                padding-right: 18px;
+            }
+
+            .price_quo1 thead, tbody tr{
+                display: table;
+                width: 570px;
+                table-layout: fixed;
+            }
+
+            .price_quo1 thead {
+                width: calc(100% - 1.5em)
+            }
+
+            .price_quo1 thead th{
+                background:#EDEDED;
+            }
+
+            .price_quo1 thead th:nth-of-type(n+3),
+            .price_quo1 tbody td:nth-of-type(n+3){
+                width: 66px;
+                height: 36px;
+                text-align: center;
+                font-size: 13px;
+            }
+
+            .price_quo1 thead th:nth-of-type(1),
+            .price_quo1 tbody td:nth-of-type(1){
+                width: 98px;
+                height: 36px;
+                text-align: center;
+                font-size: 13px;
+                padding-left: 5px;
+            }
+
+            .price_quo1 thead th:nth-of-type(2),
+            .price_quo1 tbody td:nth-of-type(2){
+                height: 36px;
+                text-align: center;
+                font-size: 13px;
+            }
+
+            .price_quo1{
+                position: relative;
+            }
+            .price_quo1 tbody tr {
+                background-color: rgba(255, 255, 255, 0.1);
+                position: relative;
+            }
+            .price_quo1 tbody::before {
+                content: '';
+                position: absolute;
+                width: 94%;
+                height: 88%;
+                top: 18px;
+                background-image: url('https://static.ccmn.cn/icon/shuiyin2.png');
+                background-repeat: repeat;
+                background-attachment: local;
+                pointer-events: none;
+            }
+        </style>
+        <!--[if IE]>
+        <style>
+            .menu li {
+                padding: 0 18px !important;
+            }
+        </style>
+        <![endif]-->
+        <style>
+            /* IE10 和 IE11 专用 */
+            @media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+                .menu li {
+                    padding: 0 18px !important;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+    <div class="activity">
+    </div>
+    <div class="headerBar">
+        <div id="page_head"></div>
+        <div id="page_right"></div>
+        <div class="logoBar">
+            <div class="comWidth clearfloat">
+
+                <div class="logoLeft left">
+                    <div class="logoLeft_box left">
+                        <h1>
+                            <a href="/">长江有色金属网</a>
+                        </h1>
+                    </div>
+
+
+                    <div class="logo-mall right">
+                                        <a href="//ad.ccmn.cn/ad?url=https://mp.weixin.qq.com/s/g8rhk7ZN0tYf9ceb7AS7Rw&adInfoId=81d949a920d04d739ebc172a23d24bf3" target="_blank">
+                                            <img class="lazy-img img-placeholder"
+                                                 data-src="https://img.cjys.cn/UPLOAD/BACKGROUND/ad/3c835148eb314e289d1d8f5455c2c309/2026-09-03/20260903154008_230-45长江价格官方平台JPG.jpg.webp"
+                                                 width="230"
+                                                 height="45"
+                                                 style="margin-right: 2px;margin-bottom: 10px">
+                                        </a>
+                    </div>
+
+                </div>
+                <div class="logoRight right">
+                    <div class="logoRight_box">
+                        <div class="logoRight_input left">
+                            <select class="logoRight_select">
+                                <option value="provide">供应</option>
+                                <option value="provide">供应</option>
+                                <option value="provide">供应</option>
+                            </select>
+                            <input class="logoRight_text" type="text" name="logoRight_text"/>
+                            <input class="logoRight_search" type="button" name="logoRight_search" value="搜索"/>
+                        </div>
+                        <div style="float: left;" id="_buyerInquiry">
+                            <a href="https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?page=buyerInquiry">
+                                <input class="logoRight_release right" type="button" name="logoRight_release"
+                                       value="发布询价单"/>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menuBar" style="border-bottom: 2px solid #B7810D" ;>
+            <div class="comWidth">
+                <div class="menu">
+                    <li class="current">
+                        <a href="/">首页</a>
+                    </li>
+                    <li>
+                        <a href="//mall.ccmn.cn" target="_blank">商城</a>
+                    </li>
+                    <li>
+                        <a href="/priceinfo/" target="_blank">行情</a>
+                    </li>
+                    <li>
+                        <a href="//www.ccmn.cn/news/" target="_blank">资讯</a>
+                    </li>
+                    <li>
+                        <a href="/data/" target="_blank">数据</a>
+                    </li>
+                    <li>
+                        <a href="/historyprice/" target="_blank">历史</a>
+                    </li>
+                    <li>
+                        <a href="/metalquote/" target="_blank">走势</a>
+                    </li>
+                    <li>
+                        <a href="https://mall.ccmn.cn/mallpurchas/" target="_blank">采购大厅</a>
+                    </li>
+                    <li>
+                        <a href="https://www.ccmn.cn/cjsd/" target="_blank">长江视点</a>
+                    </li>
+                    <li>
+                        <a href="https://huodong.ccmn.cn/" target="_blank">活动</a>
+                    </li>
+                    <li>
+                        <a href="//futures.ccmn.cn" target="_blank">期货</a>
+                    </li>
+                    <li>
+                        <a href="/park" target="_blank">有色园区</a>
+                    </li>
+                    <li>
+                        <a href="https://www.ccmn.cn/download/" target="_blank">下载</a>
+                    </li>
+
+                </div>
+            </div>
+        </div>
+        <div class="inforBar">
+            <div class="comWidth">
+                <div class="inforcon clearfloat" style="padding-left: 2px;">
+                    <ul class="copper">
+                        <li><a href="https://copper.ccmn.cn/" target="_blank" style="color: #FF7300;">铜</a>
+                            <a href="https://copper.ccmn.cn/copperprice/" target="_blank"
+                               style="padding-left: 2px;">铜价</a>
+                            <a href="https://copper.ccmn.cn/feitong/" target="_blank" style="padding-left: 2px;">废铜</a>
+                        </li>
+                        <li><a href="https://copper.ccmn.cn/tongjiagong/" target="_blank">铜加工</a>
+                            <a href="https://mall.ccmn.cn/mallstocks/" target="_blank">铜买卖</a>
+                        </li>
+                    </ul>
+                    <div class="spite"></div>
+                    <ul class="alu">
+                        <li><a href="https://alu.ccmn.cn/" target="_blank" style="color: #FF7300;">铝</a>
+                            <a href="https://alu.ccmn.cn/aluprice/" target="_blank" style="padding-left: 2px;">铝价</a>
+                            <a href="https://alu.ccmn.cn/feilv/" style="padding-left: 2px;">废铝</a>
+                        </li>
+                        <li><a href="https://alu.ccmn.cn/lvhejin/" target="_blank">铝材</a>
+                            <a href="https://mall.ccmn.cn/mallstocks/" target="_blank">铝买卖</a>
+                        </li>
+                    </ul>
+                    <div class="spite"></div>
+                    <ul class="zn">
+                        <li><a href="https://zn.ccmn.cn/" target="_blank" style="color: #FF7300;">锌</a>
+                            <a href="https://zn.ccmn.cn/znprice/" target="_blank" style="padding-left: 2px;">锌价</a>
+                            <a href="https://zn.ccmn.cn/feixin/" target="_blank" style="padding-left: 2px;">废锌</a>
+                        </li>
+                        <li><a href="https://zn.ccmn.cn/" target="_blank">锌合金</a>
+                            <a href="https://mall.ccmn.cn/mallstocks/" target="_blank">锌买卖</a>
+                        </li>
+                    </ul>
+                    <div class="spite"></div>
+                    <ul class="pb">
+                        <li style="padding-left: 2px;"><a href="https://pb.ccmn.cn/" target="_blank"
+                                                          style="color: #FF7300;">铅</a>
+                            <a href="https://pb.ccmn.cn/pbprice/" target="_blank" style="padding-left: 2px;">铅价</a>
+                            <a href="https://pb.ccmn.cn/feiqian/" target="_blank">废铅</a>
+                        </li>
+                        <li><a href="https://pb.ccmn.cn/" target="_blank">还原铅</a>
+                            <a href="https://mall.ccmn.cn/mallstocks/" target="_blank">铅买卖</a>
+                        </li>
+                    </ul>
+                    <div class="spite"></div>
+                    <ul class="sn">
+                        <li><a href="https://sn.ccmn.cn/" target="_blank" style="color: #FF7300;">锡</a>
+                            <a href="https://sn.ccmn.cn/snprice/" target="_blank" style="padding-left: 2px;">锡价</a>
+                            <a href="https://sn.ccmn.cn/feixi/" target="_blank" style="padding-left: 2px;">废锡</a>
+                        </li>
+                        <li><a href="https://sn.ccmn.cn/" target="_blank">锡加工</a>
+                            <a href="https://mall.ccmn.cn/mallstocks/" target="_blank">锡买卖</a>
+                        </li>
+                    </ul>
+                    <div class="spite"></div>
+                    <ul class="ni">
+                        <li><a href="https://ni.ccmn.cn/" target="_blank" style="color: #FF7300;">镍</a>
+                            <a href="https://ni.ccmn.cn/niprice/" target="_blank" style="padding-left: 2px;">镍价</a>
+                            <a href="https://ni.ccmn.cn/feinie/" target="_blank" style="padding-left: 2px;">废镍</a>
+                        </li>
+                        <li><a href="https://ni.ccmn.cn/" target="_blank">镍合金</a>
+                            <a href="https://mall.ccmn.cn/mallstocks/" target="_blank">镍买卖</a>
+                        </li>
+                    </ul>
+
+                    <div class="spite"></div>
+                    <ul class="gsj">
+                        <li>
+                            <a href="/bxg/" target="_blank" style="color: #FF7300;">不锈钢</a>
+                            <a href="/bxg/201/" target="_blank">201</a>
+                        </li>
+                        <li>
+                            <a href="/bxg/202/" target="_blank">202</a>
+                            <a href="/bxg/304/" target="_blank">304</a>
+                            <a href="/bxg/316/" target="_blank">316</a>
+                        </li>
+                    </ul>
+
+
+                    <div class="spite"></div>
+                    <ul class="xjs">
+                        <li><a href="/xiaojinshu/" target="_blank" style="color: #FF7300;">小金属</a>
+                            <a href="/xiaojinshu/cobalt/" target="_blank">钴 </a>
+                            <a href="/xiaojinshu/magnesium/" target="_blank">镁 </a>
+                        </li>
+                        <li><a href="/xiaojinshu/antimony/" target="_blank">锑 </a>
+                            <!--<a href="#">锰 </a>-->
+                            <a href="/xiaojinshu/silicon/" target="_blank">硅 </a>
+                            <a href="/xiaojinshu/chromium/" target="_blank"
+                               style="padding-left: 4px;">铬 </a>
+                            <a href="/xiaojinshu/manganese/" target="_blank">锰 </a>
+                        </li>
+                    </ul>
+                    <div class="spite"></div>
+                    <ul class="others">
+                        <li>
+                            <a href="/luliao/" target="_blank">炉料</a>
+                            <a href="/tiehejin/" target="_blank">铁合金</a>
+                        </li>
+                        <li>
+                            <a href="/jskc/">矿产</a>
+                            <a href="/xny/">新能源</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="contentBar"
+         style="background-color: #f2f2f2;box-shadow: inset 0 2px 8px 0 rgba(0,0,0,.06);padding: 30px 0 20px;">
+        <div class="comWidth">
+            <div class="content1" style="overflow: hidden;width:  1200px;margin:  auto;">
+                <div class="headline left" style="margin-right: 16px;width: 385px;margin-bottom:  10px;height:330px">
+                    <div class="more">
+                        <p class="left">有色头条</p>
+                        <a class="right" href="https://www.ccmn.cn/news/" target="_blank"
+                           style="width: 284px;border-bottom: 1px solid #b5b5b6;padding-right: 10px;">更多</a>
+                    </div>
+                    <div class="line">
+                        <p class="linetitle1 cut">
+                                <a href="https://www.ccmn.cn/news/ZX003/202610/cfc935fe7df04eaea97a355990a708b1.html"
+                                   title="矿端扰动&quot;狼来了&quot;，铜价为何稳如磐石？"
+                                   target="_blank">矿端扰动&quot;狼来了&quot;，铜价为何稳如磐石？</a>
+                        </p>
+                        <p class="linetitle2 cut">
+                                <a href="https://www.ccmn.cn/news/ZX003/202610/14f9f212acb9499b95a0c0e0f249f151.html"
+                                   title="碳酸锂持续回调逼近冶炼成本线，低位震荡行情何时迎来拐点？"
+                                   target="_blank">【碳酸锂持续回调逼近冶炼成本线，低位震荡行情何时迎来拐点？】</a>
+                        </p>
+                        <ul class="linecontent ">
+                                    <li>
+                                            <a target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/d1def6db55a2423db81b893da2565dcf.html"
+                                               title="● 大宗商品复盘｜美CPI数据公布在即       市场看点是什么？">
+                                                ● 大宗商品复盘｜美CPI数据公布在即       市场看点是什么？</a>
+                                    </li>
+                                    <li>
+                                            <a target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/7f72ad55d8974002842713e79a4f95ae.html"
+                                               title="● 日跌 2500 元！六氟磷酸锂持续回落，供给释放叠加下游采购转保守">
+                                                ● 日跌 2500 元！六氟磷酸锂持续回落，供给释放叠加下游采购转保守</a>
+                                    </li>
+                                    <li>
+                                            <a target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/41f213c432bd4eb39fc1749dd20f38f6.html"
+                                               title="● 贵金属全线回落！沪银大跌 2.72% 创月内新低，沪金同步回调回吐前一日涨幅">
+                                                ● 贵金属全线回落！沪银大跌 2.72% 创月内新低，沪金同步回调回吐前一日涨幅</a>
+                                    </li>
+                                    <li>
+                                            <a target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/bf27dbde40d144e2b632246918924efe.html"
+                                               title="● 高纯镍、镍基合金：新能源及高端制造双赛道，过剩背景下镍价反弹空间几何？">
+                                                ● 高纯镍、镍基合金：新能源及高端制造双赛道，过剩背景下镍价反弹空间几何？</a>
+                                    </li>
+                                    <li>
+                                            <a target="_blank" href="https://www.ccmn.cn/news/ZX018/202610/ef53ff14c5de46e5a208e1e41398caba.html"
+                                               title="● 越南17种关键矿产&ldquo;深加工出口&rdquo;：短期情绪大于实质，中期重塑供应链分工">
+                                                ● 越南17种关键矿产&ldquo;深加工出口&rdquo;：短期情绪大于实质，中期重塑供应链分工</a>
+                                    </li>
+                                    <li>
+                                            <a target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/5cd912211efd4708877f79f13a88d531.html"
+                                               title="● 锑价跌至 96000 元！贸易货源释放叠加需求偏弱，短期承压，长期缺口逻辑还在吗？">
+                                                ● 锑价跌至 96000 元！贸易货源释放叠加需求偏弱，短期承压，长期缺口逻辑还在吗？</a>
+                                    </li>
+                                    <li>
+                                            <a target="_blank" href="https://www.ccmn.cn/news/ZX017/202610/dc136571315f4c4a8369ea2cb29f2d95.html"
+                                               title="● 特朗普中东与资源版图再出牌：选举周期下的能源、地缘与资本风向">
+                                                ● 特朗普中东与资源版图再出牌：选举周期下的能源、地缘与资本风向</a>
+                                    </li>
+                        </ul>
+                    </div>
+                </div>
+                <div id="quoPrice">
+                    <div class="quoPrice left" style="background: #fff;box-shadow: 0 2px 6px 0 #a1a1a1;height:330px">
+                        <div class="quoPrice_content">
+                            <ul class="quoPrice_menu" id="quoPrice_menu">
+                                <div class="quoPrice_menu_left" id="quoPrice_menu_left">
+                                	<li>
+                                		<a href="/cjxh.shtml" target="_blank" class="ahover1" data-type="cjxh">长江现货</a>
+                                	</li>
+                                	<li>
+                                		<a href="/cjysw.shtml" target="_blank" class="" data-type="cjysw">长江综合</a>
+                                	</li>
+                                </div>
+                                <div class="quoPrice_menu_right">
+                                    <li style="font-weight: normal">
+                                        <a href="https://www.ccmn.cn/service/joinprices.html" target="_blank">加入采标</a>
+                                    </li>
+                                    <li>
+                                        <a href="/helpCenter/open_platform.html" target="_blank">接口申请</a>
+                                    </li>
+                                    <li>
+                                        <a href="/helpCenter/long_river_price.html" target="_blank">关于报价</a>
+                                    </li>
+                                </div>
+                            </ul>
+                            <div class="quoPrice_box" id="quoPrice_box">
+                                <div class="price-table-wrap" id="quoPrice_table_cjxh" style="display: block;">
+                                    <div class="loading"></div>
+                                </div>
+                                <div class="price-table-wrap" id="quoPrice_table_cjysw" style="display: none;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right right-small"
+                     style="width: 234px;background: white;box-shadow: 0 2px 6px 0 #a1a1a1;height:330px">
+                    <div class="clearfloat right-small-button">
+
+                        <a target="_blank" href="https://vip.ccmn.cn/a/login/" title="登录"><img src="https://static.ccmn.cn/icon/key.png"/>登录</a>
+                        <a target="_blank" href="//reg.ccmn.cn/join/" title="注册"><img src="https://static.ccmn.cn/icon/pen.png"/>注册</a>
+
+                    </div>
+                    <div style="border: 1px solid #CCCCCC;border-bottom: none;height: 292px;">
+                        <div class="more_rule">
+                            <ul class="more_menu">
+                                <li id="rule-btn1" class="more_active">买家入门</li>
+                                <li id="rule-btn2">卖家入门</li>
+                            </ul>
+                            <div class="more_menu-content1">
+                                <a target="_blank" href="/data/">
+                                    <div class="more_content-div">
+                                        查看数据
+                                    </div>
+                                </a>
+                                <a  href="javascript:void(0);"
+                                   onclick="isBuyAuthority('https://mall.ccmn.cn/authority/isBuyAuthority','https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?page=buyerInquiry')">
+                                    <div class="more_content-div">
+                                        发询价单
+                                    </div>
+                                </a>
+                                <a href="javascript:void(0);"
+                                   onclick="isBuyAuthority('https://mall.ccmn.cn/authority/isBuyAuthority','https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?page=buyerInquiry')">
+                                    <div class="more_content-div">
+                                        发意向单
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="more_menu-content2" style="display: none;">
+                                <a href="javascript:void(0);"
+                                   onclick="isBuyAuthority('https://mall.ccmn.cn/authority/isSellAuthority','https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?type=seller&page=sellerStore')">
+                                    <div class="more_content-div">
+                                        店铺管理
+                                    </div>
+                                </a>
+                                <a href="javascript:void(0);"
+                                   onclick="isBuyAuthority('https://mall.ccmn.cn/authority/isSellAuthority','https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?type=seller&page=sellerInsale')">
+                                    <div class="more_content-div">
+                                        商品管理
+                                    </div>
+                                </a>
+                                <a href="javascript:void(0);"
+                                   onclick="isBuyAuthority('https://mall.ccmn.cn/authority/isSellAuthority','https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?type=seller&page=sellerMyorder')">
+                                    <div class="more_content-div">
+                                        订单管理
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="other_release clearfloat">
+                            <ul class="clearfloat" style="margin-top: 3px;">
+                                <a href="/data/" target="_blank">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw fa-calendar"></i></dt>
+                                            <dd class="other_release-href">查数据</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+
+                                <a href="/metalquote/" target="_blank">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw fa-line-chart"></i></dt>
+                                            <dd class="other_release-href">查走势</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+
+                                <a href="https://www.ccmn.cn/service/service_generalize.html" target="_blank">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw fa-globe"></i></dt>
+                                            <dd class="other_release-href">做推广</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+
+                                <a href="https://www.ccmn.cn/service/service_colorvip.html" target="_blank">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw fa-university"></i></dt>
+                                            <dd class="other_release-href">建旺铺</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+
+                                <a href="/opport/" target="_blank">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw fa-pencil-square-o"></i></dt>
+                                            <dd class="other_release-href">发商机</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+
+                                <a href="javascript:void(0);" onclick="isLogin('https://mall.ccmn.cn/authority/isSellAuthority','https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?type=sellerRecruitHome')">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw  fa-user-plus"></i></dt>
+                                            <dd class="other_release-href">发招聘</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+
+                                <a href="javascript:void(0);">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw fa-comments-o"></i></dt>
+                                            <dd class="other_release-href">进社区</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+
+                                <a href="https://vip.ccmn.cn/back/centerWeb/personal/personalCenter?type=account" target="_blank">
+                                    <li>
+                                        <dl>
+                                            <dt><i class="fa fa-fw fa-handshake-o"></i></dt>
+                                            <dd class="other_release-href">做买卖</dd>
+                                        </dl>
+                                    </li>
+                                </a>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contentBar">
+        <div class="comWidth">
+            <div class="content1" style="overflow: hidden;padding-top:10px">
+                <div class="ads">
+                            <a target="_blank" href="//ad.ccmn.cn/ad?url=https://jxjnty.ccmn.cn&adInfoId=26399caac75e41c48f72f932d4e77793">
+                                <div class="adbar1">
+                                    <div class="ad1"></div>
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/BACKGROUND/ad/3c835148eb314e289d1d8f5455c2c309/2023-08-29/20230829125613_jinna299-119.gif.webp"
+                                         width="299"
+                                         height="119"
+                                         alt="广告图片">
+                                </div>
+                            </a>
+                            <a target="_blank" href="//ad.ccmn.cn/ad?url=http://www.longalloy.com&adInfoId=83a9baf187c84623a42718931c4cd3ad">
+                                <div class="adbar1">
+                                    <div class="ad1"></div>
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/BACKGROUND/ad/3c835148eb314e289d1d8f5455c2c309/2026-08-03/20260803152402_longxing299-119-2026.gif.webp"
+                                         width="299"
+                                         height="119"
+                                         alt="广告图片">
+                                </div>
+                            </a>
+                            <a target="_blank" href="//ad.ccmn.cn/ad?url=http://www.dgjinshengfa.net&adInfoId=b0cfa5f893b94f9291a55ea330b6d2a0">
+                                <div class="adbar1">
+                                    <div class="ad1"></div>
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/BACKGROUND/ad/3c835148eb314e289d1d8f5455c2c309/2025-03-24/20250324085903_jinshenfa2025.png.webp"
+                                         width="299"
+                                         height="119"
+                                         alt="广告图片">
+                                </div>
+                            </a>
+                            <a target="_blank" href="//ad.ccmn.cn/ad?url=https://www.lanxunxun.com/?comingType=1&adInfoId=17fa0820ca59477a8b803b27beb29686">
+                                <div class="adbar1">
+                                    <div class="ad1"></div>
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/BACKGROUND/ad/3c835148eb314e289d1d8f5455c2c309/2026-10-09/20261009085455_电缆报价平台299-119首页广告.png.webp"
+                                         width="299"
+                                         height="119"
+                                         alt="广告图片">
+                                </div>
+                            </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="urgent comWidth">
+        <p class="urgent_title"><label>商城推荐</label>
+            <span class="tjdt">Mall recommendation</span>
+        </p>
+        <div class="products clearfloat">
+            <ul class="left">
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/84a24c728dd74161af6957d4d470fe38.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2026/05/ShiyanTC/images/SellerPubadd2/b00897036f744ed2aa65920dea867d1b.png.webp"
+                                         width="199"
+                                         height="199"
+                                         alt="供应优质黄铜棒/六角棒/黄铜方板" /></div>
+                                <p style="width: 199px"
+                                   title="供应优质黄铜棒/六角棒/黄铜方板">供应优质黄铜棒/六角棒/黄铜方板</p>
+                                <label>
+                                        <span> 网上协商价格</span>
+                                </label>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/7250424082ca4dfaa66703956e2b1e58.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2018/12/lianrongtongye/images/SellerPubadd2/5921480702543107341_1544501858(1).png"
+                                         width="199"
+                                         height="199"
+                                         alt="磷铜丝 磷铜棒管QSn6.5-0.1 7-0.2 8-0.3" /></div>
+                                <p style="width: 199px"
+                                   title="磷铜丝 磷铜棒管QSn6.5-0.1 7-0.2 8-0.3">磷铜丝 磷铜棒管QSn6.5-0.1 7-0.2 8-0.3</p>
+                                <label>
+                                        <span> 网上协商价格</span>
+                                </label>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/f0b8cc0cd4944bcc80777a258179147c.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2018/11/jnhdly/images/SellerPubadd2/6412878140728812140_弘达280-280产品.jpg"
+                                         width="199"
+                                         height="199"
+                                         alt="铝及铝合金卷材" /></div>
+                                <p style="width: 199px"
+                                   title="铝及铝合金卷材">铝及铝合金卷材</p>
+                                <label>
+                                        <span> 网上协商价格</span>
+                                </label>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/180ab128e4864fce8131f173efa213ad.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2025/12/nbdchg/images/SellerPubadd2/5cb7efe5214840c8a2e795d176eddab3.jpg.webp"
+                                         width="199"
+                                         height="199"
+                                         alt="铜钛 铜钛合金 铜钛中间合金" /></div>
+                                <p style="width: 199px"
+                                   title="铜钛 铜钛合金 铜钛中间合金">铜钛 铜钛合金 铜钛中间合金</p>
+                                <label>
+                                        <span> 网上协商价格</span>
+                                </label>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/00303159acee43539fce72686539be8e.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2020/11/jxjnty/images/SellerPubadd2/3bc5f526d8134c26bf70e43436ec7f2c.jpg.webp"
+                                         width="199"
+                                         height="199"
+                                         alt="金拉  电缆铜带  0.05-0.8MM" /></div>
+                                <p style="width: 199px"
+                                   title="金拉  电缆铜带  0.05-0.8MM">金拉  电缆铜带  0.05-0.8MM</p>
+                                <label>
+                                        <span> 网上协商价格</span>
+                                </label>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/95c28ca165784b8787b96f0cfa52a89c.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2026/06/gxjd2005/images/SellerPubadd2/b8d9b45c042f4918be29707ed24cba8f.png.webp"
+                                         width="199"
+                                         height="199"
+                                         alt="供应各类紫铜异型材" /></div>
+                                <p style="width: 199px"
+                                   title="供应各类紫铜异型材">供应各类紫铜异型材</p>
+                                <label>
+                                        <span> 网上协商价格</span>
+                                </label>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/877de04b18fb4979b98a380026aa42ad.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2019/03/dongjinshengfa/images/SellerPubadd2/883020734608101639_黄铜棒5.jpg"
+                                         width="199"
+                                         height="199"
+                                         alt="H62黄铜棒 六角棒 现货供应" /></div>
+                                <p style="width: 199px"
+                                   title="H62黄铜棒 六角棒 现货供应">H62黄铜棒 六角棒 现货供应</p>
+                                <label>
+                                        <i>¥</i>
+                                        <span>50</span>
+                                        <i>元/公斤</i>
+                                </label>
+                            </a>
+                        </li>
+                        <li>
+                            <a target="_blank" href="https://mall.ccmn.cn/products/54c94c8775c649cb8a68428197c97754.html">
+                                <div class="products_item">
+                                    <img class="lazy-img img-placeholder"
+                                         data-src="https://img.cjys.cn/UPLOAD/seller/2019/09/longalloy/images/SellerPubadd2/1567672636382906077.png"
+                                         width="199"
+                                         height="199"
+                                         alt="锡青铜自润滑轴承" /></div>
+                                <p style="width: 199px"
+                                   title="锡青铜自润滑轴承">锡青铜自润滑轴承</p>
+                                <label>
+                                        <span> 网上协商价格</span>
+                                </label>
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+        <div class="companys clearfloat right">
+            <div class="companys_item left">
+                        <a target="_blank" href="//nbdchg.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2025/10/nbdchg/companyLogo/5462b5c695c541f79393c398f6c4906a.png.webp"
+                                     width="140"
+                                     height="115"
+                                     alt="有色金属" />
+                                <p class="other_p1">有色金属</p>
+                                <p class="other_p1_p2">稀土合金</p>
+                            </div>
+                        </a>
+                        <a target="_blank" href="//lianrongtongye.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2019/12/lianrongtongye/companyLogo/1576642016043830868.PNG"
+                                     width="140"
+                                     height="115"
+                                     alt="磷铜丝" />
+                                <p class="other_p1">磷铜丝</p>
+                                <p class="other_p1_p2">铜棒</p>
+                            </div>
+                        </a>
+                        <a target="_blank" href="//gxjd2005.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2020/12/gxjd2005/companyLogo/954d35b5731040a2811462048ed4af79.jpg.webp"
+                                     width="140"
+                                     height="115"
+                                     alt="紫铜异型材" />
+                                <p class="other_p1">紫铜异型材</p>
+                                <p class="other_p1_p2">铝青铜</p>
+                            </div>
+                        </a>
+                        <a target="_blank" href="//hengyangys.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2019/02/HENGYANGYS/companyLogo/6485924014318488651_logo.png"
+                                     width="140"
+                                     height="115"
+                                     alt="电解镍" />
+                                <p class="other_p1">电解镍</p>
+                                <p class="other_p1_p2">锡锭</p>
+                            </div>
+                        </a>
+                        <a target="_blank" href="//ShiyanTC.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2025/12/ShiyanTC/companyLogo/082827de68884318aae67cc6a4b7336c.jpg.webp"
+                                     width="140"
+                                     height="115"
+                                     alt="配油盘" />
+                                <p class="other_p1">配油盘</p>
+                                <p class="other_p1_p2">拨块</p>
+                            </div>
+                        </a>
+                        <a target="_blank" href="//jxjnty.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2020/12/jxjnty/companyLogo/e4e7fe55a058415e8237e157cb21511f.jpg.webp"
+                                     width="140"
+                                     height="115"
+                                     alt="软连接铜带" />
+                                <p class="other_p1">软连接铜带</p>
+                                <p class="other_p1_p2">冲压铜带</p>
+                            </div>
+                        </a>
+                        <a target="_blank" href="//longalloy.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2019/09/longalloy/companyLogo/1567499842014230877.png"
+                                     width="140"
+                                     height="115"
+                                     alt="锌基耐磨合金" />
+                                <p class="other_p1">锌基耐磨合金</p>
+                                <p class="other_p1_p2">自润滑轴承</p>
+                            </div>
+                        </a>
+                        <a target="_blank" href="//dongjinshengfa.ccmn.cn">
+                            <div class="other_detial left">
+                                <img class="lazy-img img-placeholder"
+                                     data-src="//img.cjys.cn/UPLOAD/seller/2020/12/dongjinshengfa/companyLogo/565a25101129492e9c906d8f0e26e626.png.webp"
+                                     width="140"
+                                     height="115"
+                                     alt="铜板" />
+                                <p class="other_p1">铜板</p>
+                                <p class="other_p1_p2">铜线</p>
+                            </div>
+                        </a>
+            </div>
+        </div>
+
+    </div>
+    <!--我要卖-->
+    <div class="indexcon" style="margin-top: 1px;background-color:#f0f2f5;">
+        <div class="comWidth">
+            <div class="index_initial">
+                <p class="indexcon_left clearfloat"><label>我要卖</label>
+                    <span>Selling</span>
+                    <a target="_blank" class="right b_more" href="https://mall.ccmn.cn/mallstocks/">更多</a>
+                </p>
+            </div>
+
+            <div class="content-oppor">
+                <table style="width: 100%;">
+                    <tbody>
+                        <tr class="oppor-title clearfloat">
+                            <th class="title-name left">产品标题</th>
+                            <th class="title-gui left">规格</th>
+                            <th class="title-chai left">材质</th>
+                            <th class="title-di left">所在地</th>
+                            <th class="title-zui left">最小起订量</th>
+                            <th class="title-kcunl left">库存量</th>
+                            <th class="title-gong left">供应商</th>
+                            <th class="title-price left">价格</th>
+                            <th class="title-cao right">操作</th>
+                        </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/4a5a37f6d4ab42c8b5e0fe04b6946372.html"
+                                               title="QSn6.5-0.1C5440QSn4-3锡磷青铜">
+                                                    <span class="word-hot">荐</span>
+                                                QSn6.5-0.1C5440QSn4-3锡磷青铜
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">7*2500</td>
+                                        <td class="text-chai left">锡青铜磷青铜铸造青铜白铜</td>
+                                        <td title="江西  东莞 上海"
+                                            class="text-di left area-name">江西  东莞 上海</td>
+                                        <td class="text-zui left">1千克
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">5,000千克</td>
+                                        <td class="text-gong left">
+                                            <a href="//lianrongtongye.ccmn.cn" target="_blank"
+                                               title="江西联荣铜业有限公司">江西联荣铜业有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                网上协商价格
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('4a5a37f6d4ab42c8b5e0fe04b6946372')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/5dce118ebd75471889e802074851095b.html"
+                                               title="铝青铜QAL9-4-4-2铜管铜棒铜套">
+                                                    <span class="word-hot">荐</span>
+                                                铝青铜QAL9-4-4-2铜管铜棒铜套
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">100*30</td>
+                                        <td class="text-chai left">QAL9-4-4-2</td>
+                                        <td title="江西省贵溪市工业园区"
+                                            class="text-di left area-name">江西省贵溪市工业园区</td>
+                                        <td class="text-zui left">1千克
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">100,000千克</td>
+                                        <td class="text-gong left">
+                                            <a href="//gxjd2005.ccmn.cn" target="_blank"
+                                               title="贵溪骏达特种铜材有限公司">贵溪骏达特种铜材有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                网上协商价格
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('5dce118ebd75471889e802074851095b')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/48ef4c5498ba4356938e3c140788a9b8.html"
+                                               title="锡青铜棒批发、厂家供货">
+                                                    <span class="word-hot">荐</span>
+                                                锡青铜棒批发、厂家供货
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">50-2000</td>
+                                        <td class="text-chai left">ZCuSn5Zn5Pb5</td>
+                                        <td title="安徽省芜湖市三山开发区荷形路"
+                                            class="text-di left area-name">安徽省芜湖市三山开发区荷形路</td>
+                                        <td class="text-zui left">5吨
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">100吨</td>
+                                        <td class="text-gong left">
+                                            <a href="//longalloy.ccmn.cn" target="_blank"
+                                               title="芜湖龙兴合金股份有限公司">芜湖龙兴合金股份有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                网上协商价格
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('48ef4c5498ba4356938e3c140788a9b8')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/08a8e1dcd8fc4baf9c5ea7605bc8e7e2.html"
+                                               title="出售1#电解铜，好铜，平水铜">
+                                                出售1#电解铜，好铜，平水铜
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">1020*1020*2500</td>
+                                        <td class="text-chai left">1#</td>
+                                        <td title="上海，常州"
+                                            class="text-di left area-name">上海，常州</td>
+                                        <td class="text-zui left">1吨
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">1,000吨</td>
+                                        <td class="text-gong left">
+                                            <a href="//hengyangys.ccmn.cn" target="_blank"
+                                               title="江苏恒洋物产集团有限公司">江苏恒洋物产集团有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                111,600元/吨
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('08a8e1dcd8fc4baf9c5ea7605bc8e7e2')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/27f3b502c2bb4c6b89b42e9f35a52022.html"
+                                               title="供应锌锭（金属镓.铟锭、锗锭）">
+                                                供应锌锭（金属镓.铟锭、锗锭）
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">490*200*50</td>
+                                        <td class="text-chai left">Zn99.995</td>
+                                        <td title="内蒙古包头"
+                                            class="text-di left area-name">内蒙古包头</td>
+                                        <td class="text-zui left">5吨
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">100吨</td>
+                                        <td class="text-gong left">
+                                            <a href="//m18547202999.ccmn.cn" target="_blank"
+                                               title="包头市洪德鑫贸易有限公司">包头市洪德鑫贸易有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                网上协商价格
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('27f3b502c2bb4c6b89b42e9f35a52022')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/067b724ef07546df907e52a3ee284cea.html"
+                                               title="QAL9-4铝青铜 C18150铬锆铜棒铜管铜板">
+                                                QAL9-4铝青铜 C18150铬锆铜棒铜管铜板
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">17370171211</td>
+                                        <td class="text-chai left">铝青铜 铬锆铜  镍白铜</td>
+                                        <td title="江西鹰潭市贵溪市铜产业循环经济基地"
+                                            class="text-di left area-name">江西鹰潭市贵溪市铜产业循环经济基地</td>
+                                        <td class="text-zui left">1千克
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">500千克</td>
+                                        <td class="text-gong left">
+                                            <a href="//2151002260.ccmn.cn" target="_blank"
+                                               title="江西金达铜业有限公司">江西金达铜业有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                103元/千克
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('067b724ef07546df907e52a3ee284cea')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/acc50feba47647a4840abc036728c7f0.html"
+                                               title="现货供应 0#锑锭  1#锑锭  2# 锑锭">
+                                                现货供应 0#锑锭  1#锑锭  2# 锑锭
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">99.65</td>
+                                        <td class="text-chai left"></td>
+                                        <td title="广东东莞大朗"
+                                            class="text-di left area-name">广东东莞大朗</td>
+                                        <td class="text-zui left">1吨
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">20吨</td>
+                                        <td class="text-gong left">
+                                            <a href="//Antimonygz.ccmn.cn" target="_blank"
+                                               title="贵州省五金矿产进出口有限公司">贵州省五金矿产进出口有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                网上协商价格
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('acc50feba47647a4840abc036728c7f0')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <tr class="oppor-text clearfloat">
+                                        <td class="text-name left area-name">
+                                            <a target="_blank" href="https://mall.ccmn.cn/products/00ecbd89a1694966a847b85ededd893f.html"
+                                               title="供应纯铝板}合金铝板">
+                                                供应纯铝板}合金铝板
+                                            </a>
+                                        </td>
+                                        <td class="text-gui left">0.7*1500*2500</td>
+                                        <td class="text-chai left">1060,1100,3003,3004,3105,5052,50</td>
+                                        <td title="山东省济南市平阴县"
+                                            class="text-di left area-name">山东省济南市平阴县</td>
+                                        <td class="text-zui left">12吨
+                                            起
+                                        </td>
+                                        <td class="text-kcunl left">100吨</td>
+                                        <td class="text-gong left">
+                                            <a href="//jnhdly.ccmn.cn" target="_blank"
+                                               title="济南弘达铝业有限公司">济南弘达铝业有限公司</a>
+                                        </td>
+                                        <td class="text-price left">
+                                                16,500元/吨
+                                        </td>
+                                        <td class="text-cao right">
+                                            <a href="javascript:void(0);">
+                                            <button onclick="lijixunjia('00ecbd89a1694966a847b85ededd893f')">立即询价</button>
+                                            </a>
+                                        </td>
+                                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="contentBar" style="background: #f0f2f5;padding-bottom: 20px;">
+        <div class="content2 comWidth clearfloat">
+            <div>
+                <!--我要买-->
+                <div class="indexcon">
+                    <div class="index_initial">
+                        <p class="indexcon_left left"><label>我要买</label>
+                            <span>Buying</span>
+                            <a class="right b_more" href="https://mall.ccmn.cn/mallpurchas/">更多></a>
+                        </p>
+                    </div>
+
+                    <div class="content-oppor">
+                        <table style="width: 100%;">
+                            <tbody>
+                                <tr class="oppor-title clearfloat">
+                                    <th class="title-name2 left">产品标题</th>
+                                    <th class="title-gui2 left">规格</th>
+                                    <th class="title-chai2 left">材质</th>
+                                    <th class="title-di2 left">所在地</th>
+                                    <th class="title-cai2 left">采购量</th>
+                                    <th class="title-zhuang2 left">状态</th>
+                                    <th class="title-bao2 left">报价截止</th>
+                                    <th class="title-jhq2 left">交货期</th>
+                                    <th class="title-cao2 right">操作</th>
+                                </tr>
+                                        <tr class="oppor-text clearfloat">
+                                            <td class="text-name2 left">
+                                                <a href="javascript:void(0);"
+                                                   title="采购1#铜">
+                                                    采购1#铜
+                                                </a>
+                                            </td>
+                                            <td class="text-gui2 left"
+                                                title="1000*1000*10mm">1000*1000*10mm</td>
+                                            <td class="text-chai2 left"
+                                                title="纯紫铜">纯紫铜</td>
+                                            <td class="text-di2 left">湖南省</td>
+                                            <td class="text-cai2 left">5</td>
+                                            <td class="text-zhuang2 left">半硬Y2</td>
+                                            <td class="text-bao2 left">2026-10-31</td>
+                                            <td class="text-jhq2 left">3天</td>
+                                            <td class="text-cao2 right">
+                                                <a  target="_blank" href="https://mall.ccmn.cn/inquiry/4521adcd685c4dec8dea45f923d53747.html">
+                                                <button>立即报价</button>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                        <tr class="oppor-text clearfloat">
+                                            <td class="text-name2 left">
+                                                <a href="javascript:void(0);"
+                                                   title="T2">
+                                                    T2
+                                                </a>
+                                            </td>
+                                            <td class="text-gui2 left"
+                                                title="20×15×30×60.">20×15×30×60.</td>
+                                            <td class="text-chai2 left"
+                                                title="T2">T2</td>
+                                            <td class="text-di2 left">广东省</td>
+                                            <td class="text-cai2 left">12</td>
+                                            <td class="text-zhuang2 left">-</td>
+                                            <td class="text-bao2 left">2049-01-01</td>
+                                            <td class="text-jhq2 left">7天</td>
+                                            <td class="text-cao2 right">
+                                                <a  target="_blank" href="https://mall.ccmn.cn/inquiry/89cc6bace328418da04ac83fe47ee6be.html">
+                                                <button>立即报价</button>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                        <tr class="oppor-text clearfloat">
+                                            <td class="text-name2 left">
+                                                <a href="javascript:void(0);"
+                                                   title="铝板">
+                                                    铝板
+                                                </a>
+                                            </td>
+                                            <td class="text-gui2 left"
+                                                title="6*1500*3000">6*1500*3000</td>
+                                            <td class="text-chai2 left"
+                                                title="5052铝板">5052铝板</td>
+                                            <td class="text-di2 left">江苏省</td>
+                                            <td class="text-cai2 left">1</td>
+                                            <td class="text-zhuang2 left">-</td>
+                                            <td class="text-bao2 left">2049-01-01</td>
+                                            <td class="text-jhq2 left">7天</td>
+                                            <td class="text-cao2 right">
+                                                <a  target="_blank" href="https://mall.ccmn.cn/inquiry/e7e9364d316440309c81b4ff6034bcc2.html">
+                                                <button>立即报价</button>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                        <tr class="oppor-text clearfloat">
+                                            <td class="text-name2 left">
+                                                <a href="javascript:void(0);"
+                                                   title="采购0.2mm钨丝电离丝">
+                                                    采购0.2mm钨丝电离丝
+                                                </a>
+                                            </td>
+                                            <td class="text-gui2 left"
+                                                title="0.2mm">0.2mm</td>
+                                            <td class="text-chai2 left"
+                                                title="钨丝">钨丝</td>
+                                            <td class="text-di2 left">山东省</td>
+                                            <td class="text-cai2 left">30,000</td>
+                                            <td class="text-zhuang2 left">白丝</td>
+                                            <td class="text-bao2 left">2049-01-01</td>
+                                            <td class="text-jhq2 left">25天</td>
+                                            <td class="text-cao2 right">
+                                                <a  target="_blank" href="https://mall.ccmn.cn/inquiry/ce0f776f028141478ecc8d154d80efcd.html">
+                                                <button>立即报价</button>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                        <tr class="oppor-text clearfloat">
+                                            <td class="text-name2 left">
+                                                <a href="javascript:void(0);"
+                                                   title="铝板">
+                                                    铝板
+                                                </a>
+                                            </td>
+                                            <td class="text-gui2 left"
+                                                title="300mm厚">300mm厚</td>
+                                            <td class="text-chai2 left"
+                                                title="AL6061">AL6061</td>
+                                            <td class="text-di2 left">河北省</td>
+                                            <td class="text-cai2 left">1</td>
+                                            <td class="text-zhuang2 left">-</td>
+                                            <td class="text-bao2 left">2049-01-01</td>
+                                            <td class="text-jhq2 left">7天</td>
+                                            <td class="text-cao2 right">
+                                                <a  target="_blank" href="https://mall.ccmn.cn/inquiry/9ddf8fb5ff3b4dcc8986a11742fc4cc3.html">
+                                                <button>立即报价</button>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                        <tr class="oppor-text clearfloat">
+                                            <td class="text-name2 left">
+                                                <a href="javascript:void(0);"
+                                                   title="采购铝型材,">
+                                                    采购铝型材,
+                                                </a>
+                                            </td>
+                                            <td class="text-gui2 left"
+                                                title="6063，80系列气密窗窗料。壁厚1.4粉末喷涂">6063，80系列气密窗窗料。壁厚1.4粉末喷涂</td>
+                                            <td class="text-chai2 left"
+                                                title="做窗户料">做窗户料</td>
+                                            <td class="text-di2 left">甘肃省</td>
+                                            <td class="text-cai2 left">500</td>
+                                            <td class="text-zhuang2 left">T5</td>
+                                            <td class="text-bao2 left">2027-10-06</td>
+                                            <td class="text-jhq2 left">7天</td>
+                                            <td class="text-cao2 right">
+                                                <a  target="_blank" href="https://mall.ccmn.cn/inquiry/a6bd949ce9854b5897350d6e4c0b45ef.html">
+                                                <button>立即报价</button>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                        <tr class="oppor-text clearfloat">
+                                            <td class="text-name2 left">
+                                                <a href="javascript:void(0);"
+                                                   title="H85铜加工材，135吨">
+                                                    H85铜加工材，135吨
+                                                </a>
+                                            </td>
+                                            <td class="text-gui2 left"
+                                                title="φ89.4m，厚度8mm">φ89.4m，厚度8mm</td>
+                                            <td class="text-chai2 left"
+                                                title="H85铜">H85铜</td>
+                                            <td class="text-di2 left">广东省</td>
+                                            <td class="text-cai2 left">135</td>
+                                            <td class="text-zhuang2 left">-</td>
+                                            <td class="text-bao2 left">2026-10-15</td>
+                                            <td class="text-jhq2 left">30天</td>
+                                            <td class="text-cao2 right">
+                                                <a  target="_blank" href="https://mall.ccmn.cn/inquiry/8a9875d7f4ad4a168c3b727356053b53.html">
+                                                <button>立即报价</button>
+                                                </a>
+                                            </td>
+                                        </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div style="width: 100%;height: 40px;background-color: #f0f2f5;" class="content-ad">
+        <div class="fluctuat_title comWidth clearfloat" style="background: #F7F7F7;width: 1200px;">
+            <!--<label>今日长江有色网涨跌</label>-->
+            <label>实时：</label>
+            <span class="time-now">00:00</span>
+            <div class="fluctuat_broadcast">
+                <ul>
+                    <li>
+                                <p>
+                                    <a target="_blank" href="https://www.ccmn.cn/zbkx/"
+                                       style="text-decoration:none;">欧股开盘涨跌不一，德国DAX指数跌0.07%，英国富时100指数跌0.06%，法国CAC40指数跌0.07%，欧洲斯托克50指数跌0.55%，意大利富时MIB指数涨0.04%。</a>
+                                    <span>欧股开盘涨跌不一，德国DAX指数跌0.07%，英国富时100指数跌0.06%，法国CAC40指数跌0.07%，欧洲斯托克50指数跌0.55%，意大利富时MIB指数涨0.04%。 </span>
+                                </p>
+                                <p>
+                                    <a target="_blank" href="https://www.ccmn.cn/zbkx/"
+                                       style="text-decoration:none;">欧洲天然气结束连续六日上涨行情，期货进入超买区间后交易商选择获利了结。基准期货周三最大跌幅达2.1%，此前六个交易日累计上涨近20%。中东冲突及其引发的液化天然气出口扰动，预示冬季供应将趋紧张，欧洲将与亚洲争夺现货液化天然气船货。</a>
+                                    <span>欧洲天然气结束连续六日上涨行情，期货进入超买区间后交易商选择获利了结。基准期货周三最大跌幅达2.1%，此前六个交易日累计上涨近20%。中东冲突及其引发的液化天然气出口扰动，预示冬季供应将趋紧张，欧洲将与亚洲争夺现货液化天然气船货。 </span>
+                                </p>
+                    </li>
+
+                    <li>
+                                <p>
+                                    <a href="https://www.ccmn.cn/zbkx/" target="_blank"
+                                       style="text-decoration:none;">近日，重工业具身智能机器人企业帝尔博格（DareRobot）完成亿元级Pre-A+轮融资，本轮投资方包括复星锐正、清石资管、正熙资本、西高投、博众精工、苏创投等机构。融资资金将主要用于重工通用具身核心技术研发、机器人产品迭代及市场拓展。</a>
+                                    <span>近日，重工业具身智能机器人企业帝尔博格（DareRobot）完成亿元级Pre-A+轮融资，本轮投资方包括复星锐正、清石资管、正熙资本、西高投、博众精工、苏创投等机构。融资资金将主要用于重工通用具身核心技术研发、机器人产品迭代及市场拓展。 </span>
+                                </p>
+                                <p>
+                                    <a href="https://www.ccmn.cn/zbkx/" target="_blank"
+                                       style="text-decoration:none;">英国央行：在伊朗冲击之前，英国潜在通胀从未下降到足够低的水平。</a>
+                                    <span>英国央行：在伊朗冲击之前，英国潜在通胀从未下降到足够低的水平。 </span>
+                                </p>
+                    </li>
+                </ul>
+
+            </div>
+            <a href="#" style="float: right;"><span>>></span></a>
+        </div>
+    </div>
+    <style>
+        .infoNewsContent {
+            font-size: 14px;
+            color: #696969;
+            margin-bottom: 18px;
+            line-height: 24px;
+            height: 48px;
+            overflow: hidden;
+            white-space: normal;
+        }
+        .tttt li{
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+        .tttt li div {
+            display: flex;
+             flex-wrap: wrap;
+             align-items: center;
+        }
+
+        .tttt li div span {
+            margin-left:3px;
+            padding-left: 5px;
+            padding-right: 5px;
+            height: 17px;
+            background: rgb(255, 235, 229);
+
+            color: rgb(105, 105, 105);
+            font-family: Source Han Serif CN;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 17px;
+            text-align: center;
+        }
+        .yyyyy{
+            width: 197px;
+            height: 2px;
+            background: #ff7700;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            z-index: 1;
+        }
+        .vip-tag{
+            width: 54px!important;
+            height: 18px!important;
+        }
+    </style>
+    <!--第三部分-->
+    <div class="content3 clearfloat">
+        <div class="comWidth">
+            <div style="width: 584px;background: white;margin-top: 10px;border-radius: 5px;box-shadow:0 2px 4px 0 rgb(0 0 0 / 10%); padding-right: 5px;" class="left content3-left">
+                <div class="clearfloat title" style="border-bottom: 1px solid #CCC;padding: 0px 0;position:relative;">
+                    <div class="yyyyy"></div>
+                    <label style="font-weight: 600">最新文章</label>
+                    <span class="Latest news">latest articles</span>
+                    <span class="right" style="padding-right:10px;color:#1B55A9;"><a
+                                href="https://www.ccmn.cn/news/">更多</a></span></div>
+
+                <ul class="linecontent tttt">
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/7f72ad55d8974002842713e79a4f95ae.html" title="● 日跌 2500 元！六氟磷酸锂持续回落，供给释放叠加下游采购转保守">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 日跌 2500 元！六氟磷酸锂持续回落，供给释放叠加下游采购转保守</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_六氟磷酸锂.html">六氟磷酸锂</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/161f670bee374954ad9035f5e60200eb.html" title="● 工业硅盘面偏强现货不动！枯水期减产预期，能否推动硅价上行？">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 工业硅盘面偏强现货不动！枯水期减产预期，能否推动硅价上行？</span>
+                                            <img src="https://static.ccmn.cn/icon/vip_in.png" class="vip-tag">
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_工业硅.html">工业硅</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/41f213c432bd4eb39fc1749dd20f38f6.html" title="● 贵金属全线回落！沪银大跌 2.72% 创月内新低，沪金同步回调回吐前一日涨幅">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 贵金属全线回落！沪银大跌 2.72% 创月内新低，沪金同步回调回吐前一日涨幅</span>
+                                            <img src="https://static.ccmn.cn/icon/vip_in.png" class="vip-tag">
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_贵金属.html">贵金属</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/cfc935fe7df04eaea97a355990a708b1.html" title="● 矿端扰动&quot;狼来了&quot;，铜价为何稳如磐石？">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 矿端扰动&quot;狼来了&quot;，铜价为何稳如磐石？</span>
+                                            <img src="https://static.ccmn.cn/icon/vip_in.png" class="vip-tag">
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_铜评论.html">铜评论</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_铜价.html">铜价</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/14f9f212acb9499b95a0c0e0f249f151.html" title="● 碳酸锂持续回调逼近冶炼成本线，低位震荡行情何时迎来拐点？">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 碳酸锂持续回调逼近冶炼成本线，低位震荡行情何时迎来拐点？</span>
+                                            <img src="https://static.ccmn.cn/icon/vip_in.png" class="vip-tag">
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_碳酸锂.html">碳酸锂</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/5cd912211efd4708877f79f13a88d531.html" title="● 锑价跌至 96000 元！贸易货源释放叠加需求偏弱，短期承压，长期缺口逻辑还在吗？">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 锑价跌至 96000 元！贸易货源释放叠加需求偏弱，短期承压，长期缺口逻辑还在吗？</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_锑.html">锑</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_锑价.html">锑价</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/6d2ed584f78f48d2b91d6de019c1e7db.html" title="● 【&ldquo;钒&rdquo; 风浩荡储能兴】全钒液流储能产业化提速，钒基合金材料市场空间分析">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【&ldquo;钒&rdquo; 风浩荡储能兴】全钒液流储能产业化提速，钒基合金材料市场空间分析</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_钒.html">钒</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/9841551d28af495f81f2b33a346b8fdb.html" title="● 长江有色：14日锡价大跌            看跌氛围浓厚现货交投谨慎">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 长江有色：14日锡价大跌            看跌氛围浓厚现货交投谨慎</span>
+                                            <img src="https://static.ccmn.cn/icon/vip_in.png" class="vip-tag">
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_锡价.html">锡价</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/494352e2a34e40669d9df3a5cc8d3daf.html" title="● 长江有色：14日铅价或小涨         观望情绪浓厚成交偏淡">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 长江有色：14日铅价或小涨         观望情绪浓厚成交偏淡</span>
+                                            <img src="https://static.ccmn.cn/icon/vip_in.png" class="vip-tag">
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_铅价.html">铅价</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/1881960343794415998788598bf595dd.html" title="● 【黄金日报】现货黄金小幅回落，金店报价下调">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【黄金日报】现货黄金小幅回落，金店报价下调</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_黄金.html">黄金</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货下调.html">现货下调</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/3d46c3165bc04427a6fbf0643473f87e.html" title="● 【锰铁日报】现货报价持稳，高碳锰铁报5450元！">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【锰铁日报】现货报价持稳，高碳锰铁报5450元！</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_锰铁.html">锰铁</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货持稳.html">现货持稳</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/47b15bcbbe5b40389dc6984988130363.html" title="● 【硅铁日报】75#硅铁小幅下调，贸易商拿货谨慎">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【硅铁日报】75#硅铁小幅下调，贸易商拿货谨慎</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_硅铁.html">硅铁</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货下调.html">现货下调</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/a23d48d644b5427a988818706ce95034.html" title="● 【多晶硅日报】现货报价持稳，硅片采购偏淡">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【多晶硅日报】现货报价持稳，硅片采购偏淡</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_多晶硅.html">多晶硅</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货持稳.html">现货持稳</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/c56d6981ec164f22b4bd05ee54c49075.html" title="● 【白银日报】外盘银价回调拖累，长江现货白银跌230元">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【白银日报】外盘银价回调拖累，长江现货白银跌230元</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_白银.html">白银</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货回落.html">现货回落</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/c951767b23da4258b5a015fe96825f8a.html" title="● 【不锈钢日报】无锡304冷轧稳中有跌，下游以刚需拿货">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【不锈钢日报】无锡304冷轧稳中有跌，下游以刚需拿货</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_不锈钢.html">不锈钢</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货持稳.html">现货持稳</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/f5359bde67b44357b2f425c6577d1a1f.html" title="● 【工业硅日报】工业硅现货持稳，市场交投平淡">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【工业硅日报】工业硅现货持稳，市场交投平淡</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_工业硅.html">工业硅</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货持稳.html">现货持稳</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/c5174fde522a4d308152d635d62611ed.html" title="● 【碳酸锂日报】碳酸锂期现同步走弱，下游压价采购意愿强">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【碳酸锂日报】碳酸锂期现同步走弱，下游压价采购意愿强</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_碳酸锂.html">碳酸锂</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货下调.html">现货下调</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/1a1da20bafe6467c891cfb64ddf689eb.html" title="● 【铝日报】升水坚挺与成交偏淡并存，长江现货A00铝均价小跌">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【铝日报】升水坚挺与成交偏淡并存，长江现货A00铝均价小跌</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_铝.html">铝</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货升水走阔.html">现货升水走阔</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/4048ee602efe4b25ba26eaa70f31fc8a.html" title="● 【铸造铝合金日报】ADC12现货持稳，成交偏淡">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【铸造铝合金日报】ADC12现货持稳，成交偏淡</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_铸造铝合金.html">铸造铝合金</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货持稳.html">现货持稳</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/4faad8c59beb4cb7832fa878a10a0763.html" title="● 【锌日报】库存上升压制价格 现货0#锌均价回落">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【锌日报】库存上升压制价格 现货0#锌均价回落</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_锌.html">锌</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货回落.html">现货回落</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/760bc13b965c4b3cb37d9565858919a8.html" title="● 【锡日报】市场成交氛围平淡 长江现货锡价重挫">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【锡日报】市场成交氛围平淡 长江现货锡价重挫</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_锡.html">锡</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货重挫.html">现货重挫</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/880dace743c34717823b766e87960442.html" title="● 【铅日报】库存去化对支撑铅价 长江现货1#铅上涨">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【铅日报】库存去化对支撑铅价 长江现货1#铅上涨</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_铅.html">铅</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货上调.html">现货上调</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/bd2fd9155b9a4f118afebf9b27722803.html" title="● 【氧化铝日报】下游电解铝厂按需采购 华东现货小跌">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【氧化铝日报】下游电解铝厂按需采购 华东现货小跌</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_氧化铝.html">氧化铝</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货小跌.html">现货小跌</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/c0c97eeda45c4f799a3533391e4d4782.html" title="● 【镍日报】成本支撑限制下方空间 现货镍价持稳">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【镍日报】成本支撑限制下方空间 现货镍价持稳</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_镍.html">镍</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货上调.html">现货上调</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                    <a style="
+                                        display: flex;
+                                        align-items: center;
+                                        font-weight: bold;
+                                        width: 65%;
+                                        text-decoration: none;
+                                        color: inherit;
+                                    " target="_blank" href="https://www.ccmn.cn/news/ZX003/202610/4849e9594e7c4cc0887bc7cf5237eb14.html" title="● 【铜日报】现货升水收窄，长江现货1#铜小幅上涨">
+                                        <span style="
+                                            white-space: nowrap;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                            flex: 1;
+                                        ">● 【铜日报】现货升水收窄，长江现货1#铜小幅上涨</span>
+                                    </a>
+                                <div>
+                                            <span ><a href="https://www.ccmn.cn/news_铜.html">铜</a></span>
+                                            <span ><a href="https://www.ccmn.cn/news_现货升水收窄.html">现货升水收窄</a></span>
+                                </div>
+                            </li>
+                </ul>
+
+            </div>
+            <div style="width: 595px;" class="right clearfloat">
+                <!--1-->
+                <div class="news_wrap right" style="margin-top: 10px;">
+                    <div class="news-title clearfloat">
+                        <span><a href="javascript:void(0);">稀有金属</a></span>
+                        <span><a target="_blank" href="//www.ccmn.cn/xiaojinshu/">小金属</a></span>
+                    </div>
+                    <div class="tagContent" id="tagContent">
+                        <div class="news_box">
+                            <ul class="news_content">
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/f68ea1f9c5114a19bbe1a5640bb68098.html"
+                                               title="10月14日长江441#硅价格行情参考">10月14日长江441#硅价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/a46ef7b1e2ec444aab0b0d21dcca56ba.html"
+                                               title="10月14日长江1#电解锰(99.7%袋装)价格行情参考">10月14日长江1#电解锰(99.7%袋装)价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/7bd168207f8544fa9b6bd1ebd2b31e4f.html"
+                                               title="10月14日长江2#锑价格行情参考">10月14日长江2#锑价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/eb1a0dc445af4d97a92d2b9bafc37467.html"
+                                               title="10月14日长江1#铬价格行情参考">10月14日长江1#铬价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/8bfd3a0156364a75bc1fb2ea6a49aff5.html"
+                                               title="10月14日长江553#硅价格行情参考">10月14日长江553#硅价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/177b2d54876f4ac9a3c9089009bbd6d7.html"
+                                               title="10月14日长江1#锑价格行情参考">10月14日长江1#锑价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/426815731bd143efafccc186489a8be1.html"
+                                               title="10月14日长江1#镁价格行情参考">10月14日长江1#镁价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank"
+                                               href="//www.ccmn.cn/xiaojinshu/xiaojinshuprice/2026-10-14/59b02a5c74da468eacdf82dc6a66bfdb.html"
+                                               title="10月14日长江金属硅3303#-2202#价格行情参考">10月14日长江金属硅3303#-2202#价格行情参考</a>
+                                            <small class="right">11:42</small>
+                                        </li>
+                            </ul>
+                        </div>
+
+
+                    </div>
+                </div>
+                <!--2-->
+                <div class="news_wrap left" style="margin-top: 10px;">
+                    <div class="news-title clearfloat">
+                        <span><a href="javascript:void(0);">有色金属</a></span>
+                        <span><a target="_blank" href="//copper.ccmn.cn/copperprice/">铜</a></span>
+                        <span><a target="_blank" href="//alu.ccmn.cn/aluprice/">铝</a></span>
+                        <span><a target="_blank" href="//zn.ccmn.cn/znprice/">锌</a></span>
+                        <span><a target="_blank" href="//pb.ccmn.cn/pbprice/">铅</a></span>
+                        <span><a target="_blank" href="//sn.ccmn.cn/snprice/">锡</a></span>
+                        <span><a target="_blank" href="//ni.ccmn.cn/niprice/">镍</a></span>
+                    </div>
+                    <div class="tagContent" id="tagContent1">
+
+                        <div class="news_box">
+                            <ul class="news_content">
+                                    <li>
+                                        <a target="_blank" href="//sn.ccmn.cn/snprice/2026-10-14/54b096a77051493e8d243b07f48cda43.html"
+                                           title="10月14日湖北有色锡价格行情参考">10月14日湖北有色锡价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//copper.ccmn.cn/copperprice/2026-10-14/67f5d16a3e824692a0b5b55976ddd840.html"
+                                           title="10月14日湖北有色铜价格行情参考">10月14日湖北有色铜价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//alu.ccmn.cn/aluprice/2026-10-14/4fd8dd0062a142759d05a61ad1fccfc0.html"
+                                           title="10月14日湖北有色铝锭价格行情参考">10月14日湖北有色铝锭价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//ni.ccmn.cn/niprice/2026-10-14/6972df43c5b84bd19113cdb38050ee14.html"
+                                           title="10月14日浙江有色镍价格行情参考">10月14日浙江有色镍价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//zn.ccmn.cn/znprice/2026-10-14/b42523c04a644e9f8a9f5a9be56d5144.html"
+                                           title="10月14日浙江有色锌价格行情参考">10月14日浙江有色锌价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//alu.ccmn.cn/aluprice/2026-10-14/4b4e5e2579e14499984b3d672e598433.html"
+                                           title="10月14日浙江有色铝锭价格行情参考">10月14日浙江有色铝锭价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//zn.ccmn.cn/znprice/2026-10-14/02621b614eb64da8a5e73388a2d9110d.html"
+                                           title="10月14日山东有色锌价格行情参考">10月14日山东有色锌价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//sn.ccmn.cn/snprice/2026-10-14/9728f40b77e2470296fe6e4f681a1c2c.html"
+                                           title="10月14日山东有色锡价格行情参考">10月14日山东有色锡价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--3-->
+                <div class="news_wrap right" style="margin-left:5px;">
+                    <div class="news-title clearfloat">
+                        <span><a target="_blank" href="/priceinfo/jskc">金属矿产</a></span>
+                    </div>
+                    <div class="tagContent" id="tagContent2">
+                        <div class="news_box">
+                            <ul class="news_content">
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/a291da6600274ad18a14de483e276567.html"
+                                               title="10月14日湖北有色铜精矿(20%)价格行情参考">10月14日湖北有色铜精矿(20%)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/bf8e8c818ef84f82ae98a4f7048b5d62.html"
+                                               title="10月14日山东有色铜精矿(20%)价格行情参考">10月14日山东有色铜精矿(20%)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/da9256b9e38541ed84112238df36f6c2.html"
+                                               title="10月14日山东有色镍铁(FeNi1.5-1.8)价格行情参考">10月14日山东有色镍铁(FeNi1.5-1.8)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/cc5a40cb1d4440afac2e5905bbe79cc9.html"
+                                               title="10月14日山东有色镍铁(FeNi8-12)价格行情参考">10月14日山东有色镍铁(FeNi8-12)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/4fe19689fbc74a1691f9c10fbd1fa6f4.html"
+                                               title="10月14日山东有色镍生铁(8-12%)价格行情参考">10月14日山东有色镍生铁(8-12%)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/e9992b0143594c5dbf6853e7488fbe41.html"
+                                               title="10月14日广东有色铜精矿(20%)价格行情参考">10月14日广东有色铜精矿(20%)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/bae3c046f3584a72bd3f99ad6df41eae.html"
+                                               title="10月14日辽宁有色锌精矿(50%)价格行情参考">10月14日辽宁有色锌精矿(50%)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                                        <li>
+                                            <a target="_blank" href="//www.ccmn.cn/jskc/jskcprice/2026-10-14/0d35b7384a014cc5a7a9afeec30ba096.html"
+                                               title="10月14日辽宁有色镍生铁(8-12%)价格行情参考">10月14日辽宁有色镍生铁(8-12%)价格行情参考</a>
+                                            <small class="right">13:46</small>
+                                        </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--4-->
+                <div class="news_wrap left">
+                    <div class="news-title clearfloat">
+                        <span><a target="_blank" href="https://www.ccmn.cn/priceinfo/fjjs">废旧金属</a></span>
+                        <span><a target="_blank" href="//copper.ccmn.cn/feitong/">废铜</a></span>
+                        <span><a target="_blank" href="//alu.ccmn.cn/feilv/">废铝</a></span>
+                        <span><a target="_blank" href="//zn.ccmn.cn/feixin/">废锌</a></span>
+                        <span><a target="_blank" href="//pb.ccmn.cn/feiqian/">废铅</a></span>
+                        <span><a target="_blank" href="//sn.ccmn.cn/feixi/">废锡</a></span>
+                        <span><a target="_blank" href="//ni.ccmn.cn/feinie/">废镍</a></span>
+                    </div>
+                    <div class="tagContent" id="tagContent3">
+
+                        <div class="news_box">
+                            <ul class="news_content">
+
+                                    <li>
+                                        <a target="_blank" href="/2026-10-14/5bf9c97f7237493a911fef2d50a947c0.html"
+                                           title="10月14日山东废铁价格行情参考">10月14日山东废铁价格行情参考</a>
+                                        <small class="right">10:59</small>
+                                    </li>
+
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/bxg/feibxg/2026-10-14/246e8d8cd8c4452e9c6e715649e0ee0d.html"
+                                           title="10月14日山东废不锈钢价格行情参考">10月14日山东废不锈钢价格行情参考</a>
+                                        <small class="right">10:59</small>
+                                    </li>
+
+                                    <li>
+                                        <a target="_blank" href="//sn.ccmn.cn/feixi/2026-10-14/8900bbd6d5364f2c909f34c2b3739ba3.html"
+                                           title="10月14日山东废锡价格行情参考">10月14日山东废锡价格行情参考</a>
+                                        <small class="right">10:59</small>
+                                    </li>
+
+                                    <li>
+                                        <a target="_blank" href="//pb.ccmn.cn/feiqian/2026-10-14/1a7e025a5da440b4a72e763f2f7e973d.html"
+                                           title="10月14日山东废铅价格行情参考">10月14日山东废铅价格行情参考</a>
+                                        <small class="right">10:59</small>
+                                    </li>
+
+                                    <li>
+                                        <a target="_blank" href="//alu.ccmn.cn/feilv/2026-10-14/13d2bb9126424325b42effaf8bede6f9.html"
+                                           title="10月14日山东废铝价格行情参考">10月14日山东废铝价格行情参考</a>
+                                        <small class="right">10:59</small>
+                                    </li>
+
+                                    <li>
+                                        <a target="_blank" href="//zn.ccmn.cn/feixin/2026-10-14/fd9026694ede49bf98342c926c00ee5a.html"
+                                           title="10月14日山东废锌价格行情参考">10月14日山东废锌价格行情参考</a>
+                                        <small class="right">10:59</small>
+                                    </li>
+
+                                    <li>
+                                        <a target="_blank" href="//copper.ccmn.cn/feitong/2026-10-14/9beeaf8e2ef845ddb2b077d64d09844d.html"
+                                           title="10月14日山东废铜价格行情参考">10月14日山东废铜价格行情参考</a>
+                                        <small class="right">10:59</small>
+                                    </li>
+
+                                    <li>
+                                        <a target="_blank" href="//alu.ccmn.cn/feilv/2026-10-14/00edca55dd4241f580cf18ab78e5d387.html"
+                                           title="10月14日湖北废铝价格行情参考">10月14日湖北废铝价格行情参考</a>
+                                        <small class="right">10:58</small>
+                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--5-->
+                <div class="news_wrap right" style="margin-left:5px;">
+                    <div class="news-title clearfloat">
+                        <span><a target="_blank" href="/priceinfo/jshhw/">金属化合物</a></span>
+                        <span><a target="_blank" href="https://www.ccmn.cn/priceinfo/jsfm">金属粉末</a></span>
+                    </div>
+                    <div class="tagContent" id="tagContent4">
+                        <div class="news_box">
+                            <ul class="news_content">
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/16d41066b957475b9968c2ac1fd4dbf8.html"
+                                           title="10月14日山东有色磷铜合金(P14)价格行情参考">10月14日山东有色磷铜合金(P14)价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/b9b1b6d1ec2b42998f4f9c1bc4f0c691.html"
+                                           title="10月14日山东有色铅钙合金价格行情参考">10月14日山东有色铅钙合金价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/5750fc9991a44d2b850bbe715c1a0e5d.html"
+                                           title="10月14日山东有色金属化合物价格行情参考">10月14日山东有色金属化合物价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/bc3c6420108c46459056da6f45c9954c.html"
+                                           title="10月14日山东有色铅锑合金(含Sb2%)价格行情参考">10月14日山东有色铅锑合金(含Sb2%)价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/5cce0f8d176f481fbb90816d77cc89db.html"
+                                           title="10月14日山东有色氧化锌(99.7%)价格行情参考">10月14日山东有色氧化锌(99.7%)价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/fd5a096a15d84e5da21a20fbfc847441.html"
+                                           title="10月14日广东有色磷铜合金(P14)价格行情参考">10月14日广东有色磷铜合金(P14)价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/93e6b994792a41a0ac19422282296d73.html"
+                                           title="10月14日广东有色铅锑合金(含Sb2%)价格行情参考">10月14日广东有色铅锑合金(含Sb2%)价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank" href="//www.ccmn.cn/jshhw/jshhwprice/2026-10-14/882e6e25fb464dcaa29b371e50238138.html"
+                                           title="10月14日广东有色氧化锌(99.7%)价格行情参考">10月14日广东有色氧化锌(99.7%)价格行情参考</a>
+                                        <small class="right">13:46</small>
+                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--6-->
+                <div class="news_wrap left">
+                    <div class="news-title clearfloat">
+                        <span><a target="_blank" href="/tiehejin/">铁合金</a></span>
+                        <span><a target="_blank" href="/bxg/">不锈钢</a></span>
+                        <span><a target="_blank" href="/luliao/">炉料</a></span>
+                    </div>
+                    <div class="tagContent" id="tagContent5">
+                        <div class="news_box">
+                            <ul class="news_content">
+                                    <li>
+                                        <a target="_blank"
+                                           href="/tiehejin/tiehejinprice/2026-10-14/f586bff60dbb4ed3a2e746db3a0dcb05.html"
+                                           title="10月14日无锡铁合金铬铁价格行情参考">10月14日无锡铁合金铬铁价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank"
+                                           href="/tiehejin/tiehejinprice/2026-10-14/ca5e4890842d4743815364e52918af98.html"
+                                           title="10月14日无锡铁合金钼铁价格行情参考">10月14日无锡铁合金钼铁价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank"
+                                           href="/tiehejin/tiehejinprice/2026-10-14/b3ab054d16534ccfa7aa41d2a50e0860.html"
+                                           title="10月14日太原铁合金钛铁价格行情参考">10月14日太原铁合金钛铁价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank"
+                                           href="/tiehejin/tiehejinprice/2026-10-14/50f37f1eaf44492780267cd8c3df801f.html"
+                                           title="10月14日无锡铁合金硅锰合金价格行情参考">10月14日无锡铁合金硅锰合金价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank"
+                                           href="/bxg/bxgprice/2026-10-14/f736dcf1ca0f46508f19b3f42db552ca.html"
+                                           title="10月14日无锡联众不锈钢202/2B平板价格行情参考">10月14日无锡联众不锈钢202/2B平板价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank"
+                                           href="/bxg/bxgprice/2026-10-14/ef5d3d72898140db98181f5331ccf6b0.html"
+                                           title="10月14日无锡太钢不锈钢304J1/2B平板价格行情参考">10月14日无锡太钢不锈钢304J1/2B平板价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank"
+                                           href="/bxg/bxgprice/2026-10-14/e97110748ab34ccc92c50dd3552b86b7.html"
+                                           title="10月14日无锡联众不锈钢316L/2B平板价格行情参考">10月14日无锡联众不锈钢316L/2B平板价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                                    <li>
+                                        <a target="_blank"
+                                           href="/bxg/bxgprice/2026-10-14/e949d7947e4d4c87a58d8488a316fbc7.html"
+                                           title="10月14日佛山联众不锈钢202/NO1卷板价格行情参考">10月14日佛山联众不锈钢202/NO1卷板价格行情参考</a>
+                                        <small class="right">13:40</small>
+                                    </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="content4">
+        <div class="comWidth" style="position: relative;">
+        </div>
+    </div>
+    <div class="content5">
+        <div class="comWidth">
+
+            <div class="content5-foot">
+                <label>各地行情</label>
+                <div>
+                    <div class="content5-foot-map" style="border-top: 2px solid #e5e5e5;">
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/"
+                           style="border-right: none;font-weight: bold;">今日铜价格：</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/cjxh/">长江铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/gdxh/">广东铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/fsxh/">佛山铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/kmxh/">昆明铜价格 </a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/syxh/">沈阳铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/cqxh/">重庆铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/xnxh/">西安铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/whxh/">武汉铜价格 </a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/tjxh/" style="border-right: none;">天津铜价格</a>
+                    </div>
+                    <div class="content5-foot-map go-out">
+                        <a></a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/wxxh/">无锡铜价格 </a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/bjxh/">北京铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/cjysw/">长江有色网铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/shdc/">上海地区铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/gzxh/">广州铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/jnxh/">济南铜价格 </a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/gjsc/">国际铜价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/copperprice/jcgs/">金川铜价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://copper.ccmn.cn/tongjiagong/shdc/">上海加工材价格</a>
+                    </div>
+                    <div class="content5-foot-map go-out">
+                        <a></a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/tjxh/">天津加工材价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/cjxh/">长江铜材价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/fsxh/">佛山铜材价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/hebfl/">河北铜材价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/shfl/">上海铜材价格 </a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/tzfl/">台州铜材价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/whxh/">武汉铜材价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/tjfl/">天津铜材价格 </a>
+                        <a target="_blank" style="border-right: none;" href="https://copper.ccmn.cn/tongjiagong/jnxh/">济南铜材价格 </a>
+                    </div>
+                    <div class="content5-foot-map">
+                        <a></a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjiagong/syxh/">沈阳铜材价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjingkuang/shdc/">上海铜精矿价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjingkuang/gdkc/">各地矿产铜精矿价格</a>
+                        <a target="_blank" href="https://copper.ccmn.cn/tongjingkuang/xnxh/">西安铜精矿价格</a>
+                        <a style="border-right: none;color:#ff7700;" class="go-out-btn">展示全部>></a></div>
+                </div>
+
+                <div>
+                    <div class="content5-foot-map" style="border-top: 2px solid #e5e5e5;">
+                        <a target="_blank" style="border-right: none;font-weight: bold;"
+                           href="https://alu.ccmn.cn/aluprice/">今日铝价格：</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/cjxh/">长江铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/zlgs/">中铝铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/fsxh/">佛山铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/gdxh/">广东铝锭价格</a>
+                        <a target="_blank" href="/data/">广州铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/shdc/">上海地区铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/tjxh/">天津铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/syxh/">沈阳铝锭价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://alu.ccmn.cn/aluprice/cjysw/">长江有色网铝锭价格</a>
+                    </div>
+                    <div class="content5-foot-map go-out">
+                        <a></a>
+                    </div>
+                    <div class="content5-foot-map" style="border-bottom: 1px solid #e5e5e5;">
+                        <a></a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/cqxh/">重庆铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/xnxh/">西安铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/bjxh/">北京铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/jnxh/">济南铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/aluprice/wxxh/">无锡铝锭价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/lvhejin/cjxh/">长江铝锭合金价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/lvhejin/fsxh/">佛山铝锭合金价格</a>
+                        <a target="_blank" href="https://alu.ccmn.cn/lvhejin/tzfl/">台州铝锭合金价格</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="content5-foot-map" style="border-top: 2px solid #e5e5e5;">
+                        <a style="border-right: none;font-weight: bold;" href="/data/">今日锌价格：</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/cjxh/">长江锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/fsxh/">佛山锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/gdxh/">广东锌价格</a>
+                        <a target="_blank" href="/data/">广州锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/shdc/">上海地区锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/tjxh/">天津锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/syxh/">沈阳锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/cqxh/">重庆锌价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://zn.ccmn.cn/znprice/cjysw/">长江有色网锌价格</a>
+                    </div>
+                    <div class="content5-foot-map">
+                        <a></a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/xnxh/">西安锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/bjxh/">北京锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/whxh/">武汉锌价格</a>
+                        <a target="_blank" href="https://zn.ccmn.cn/znprice/jnxh/">济南锌价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://zn.ccmn.cn/znprice/wxxh/">无锡锌价格</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="content5-foot-map" style="border-top: 2px solid #e5e5e5;">
+                        <a target="_blank" style="border-right: none;font-weight: bold;" href="https://pb.ccmn.cn/pbprice/">今日铅价格：</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/cjxh/">长江铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/fsxh/">佛山铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/gdxh/">广东铅价格</a>
+                        <a target="_blank" href="/data/">广州铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/shdc/">上海地区铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/tjxh/">天津铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/syxh/">沈阳铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/cqxh/">重庆铅价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://pb.ccmn.cn/pbprice/cjysw/">长江有色网铅价格</a>
+                    </div>
+                    <div class="content5-foot-map">
+                        <a></a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/xnxh/">西安铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/bjxh/">北京铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/whxh/">武汉铅价格</a>
+                        <a target="_blank" href="https://pb.ccmn.cn/pbprice/jnxh/">济南铅价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://pb.ccmn.cn/pbprice/wxxh/">无锡铅价格</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="content5-foot-map" style="border-top: 2px solid #e5e5e5;">
+                        <a target="_blank" style="border-right: none;font-weight: bold;" href="https://sn.ccmn.cn/snprice/">今日锡价格：</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/cjxh/">长江锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/mlxa/">马来西亚锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/gdxh/">广东锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/shdc/">上海地区锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/tjxh/">天津锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/syxh/">沈阳锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/bjxh/">北京锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/whxh/">武汉锡价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://sn.ccmn.cn/snprice/cjysw/">长江有色网锡价格</a>
+                    </div>
+                    <div class="content5-foot-map">
+                        <a></a>
+                        <a target="_blank" style="border-right: none;" href="https://sn.ccmn.cn/snprice/wxxh/">无锡锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/gzxh/">广州锡价格</a>
+                        <a target="_blank" href="https://sn.ccmn.cn/snprice/jnxh/">济南锡价格</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="content5-foot-map" style="border-top: 2px solid #e5e5e5;">
+                        <a target="_blank" style="border-right: none;font-weight: bold;" href="https://ni.ccmn.cn/niprice/">今日镍价格：</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/cjxh/">长江镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/jcgs/">金川镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/gdxh/">广东镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/gzxh/">广州镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/shdc/">上海地区镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/tjxh/">天津镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/syxh/">沈阳镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/cwxh/">重庆镍价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://ni.ccmn.cn/niprice/cjysw/">长江有色网镍价格</a>
+                    </div>
+                    <div class="content5-foot-map">
+                        <a></a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/xnxh/">西安镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/bjxh/">北京镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/whxh/">武汉镍价格</a>
+                        <a target="_blank" href="https://ni.ccmn.cn/niprice/jnxh/">济南镍价格</a>
+                        <a target="_blank" style="border-right: none;" href="https://ni.ccmn.cn/niprice/wxxh/">无锡镍价格</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br/>
+    <div class="bottomBar">
+        <div id="page_foot"></div>
+    </div>
+    <div class="bottom_ad">
+        <div class="fluctuat_title1 comWidth clearfloat">
+            <label>友情链接：</label>
+            <div class="fluctuat_broadcast1">
+                <ul>
+                            <li style="margin-top: 0px;">
+                                    <a href="https://finance.sina.com.cn/futuremarket/" target="_blank"
+                                       order-index="6">新浪期货</a>
+                                    <a href="http://www.zhijinwang.com/" target="_blank"
+                                       order-index="6">中国纸金网</a>
+                                    <a href="https://alu.ccmn.cn" target="_blank"
+                                       order-index="6">铝锭价格</a>
+                                    <a href="https://www.shmet.com/" target="_blank"
+                                       order-index="5">上海金属网</a>
+                                    <a href="http://www.jc001.cn/" target="_blank"
+                                       order-index="5">九正建材网</a>
+                                    <a href="https://www.ccmn.cn" target="_blank"
+                                       order-index="4">中国有色网</a>
+                                    <a href="https://www.fx678.com/" target="_blank"
+                                       order-index="2">汇通网</a>
+                                    <a href="http://copper.ccmn.cn" target="_blank"
+                                       order-index="-">今日铜价</a>
+                            </li>
+                </ul>
+            </div>
+            <a class="right more_link" href="/helpCenter/friend_link.html" target="_blank">更多>></a>
+        </div>
+    </div>
+    <div class="container" id="contain" style="display: none;">
+        <div class="con_top">
+            <p>你使用的浏览器版本过低</p>
+        </div>
+        <div class="con_mid">
+            <p>为保障你的浏览体验，建议你立即升级你的浏览器！</p>
+            <label><img src="//static.ccmn.cn/images/warn.png">微软已经停止对IE6~8的安全更新，你的浏览器可能存在安全危险</label>
+        </div>
+        <div class="con_foot">
+            <ul class="hlist">
+                <li>
+                    <a href="https://www.google.cn/intl/zh-CN/chrome/" title="谷歌浏览器" class="browser">
+                        <img src="//static.ccmn.cn/images/geogle.jpg" alt="chrome">
+                        <p>Google Chrome</p>
+                    </a>
+                    <a href="https://www.google.cn/intl/zh-CN/chrome/" title="下载" class="btn">下载更新</a>
+                </li>
+                <li>
+                    <a href="https://www.firefox.com.cn/" title="火狐浏览器" class="browser" o2tag="34">
+                        <img src="//static.ccmn.cn/images/huohu.png" alt="火狐浏览器">
+                        <p>火狐浏览器</p>
+                    </a>
+                    <a href="https://www.firefox.com.cn/" title="下载" class="btn btn-primary" o2tag="35">下载更新</a>
+                </li>
+                <li>
+                    <a href="https://browser.360.cn/ee/" title="360极速浏览器" class="browser" o2tag="36">
+                        <img src="//static.ccmn.cn/images/360.jpg" alt="ie">
+                        <p>360极速浏览器</p>
+                    </a>
+                    <a href="https://browser.360.cn/ee/" title="下载" class="btn btn-primary" o2tag="37">下载更新</a>
+                </li>
+            </ul>
+        </div>
+        <div class="close" id="close">
+            <img src="//static.ccmn.cn/images/close.png">
+        </div>
+    </div>
+    </body>
+</html>

@@ -1,0 +1,2704 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<title>数据统计</title>
+	<link rel="stylesheet" href="http://www.caam.org.cn/css/base.css" />
+	<link rel="stylesheet" href="http://www.caam.org.cn/css/record.css" />
+	<link rel="stylesheet" href="http://www.caam.org.cn/css/gzdt.css" />
+	<script src="https://cdn.bootcss.com/jquery/1.8.2/jquery.min.js"></script> 
+         <script src="https://cdn.bootcss.com/echarts/3.8.5/echarts.common.min.js"></script>
+    <script src="http://www.caam.org.cn/js/zzsc.js" type="text/javascript"></script>
+    <script src="http://www.caam.org.cn/js/universal.js" type="text/javascript"></script>
+    
+    <script type=text/javascript>
+     $(function(){ 
+  
+     /*产销*/
+	// $("#productionMarketingId").find("ul li").mousemove(function(){
+	// $(this).addClass("on").siblings().removeClass("on"); 
+	//	 var index=$(this).index();
+	//	 $(".productionMarketings > div").eq(index).show().siblings().hide(); 
+	// });
+	 
+	 /*进出口*/
+
+	// $("#outInId").find("ul li").mousemove(function(){
+	//	 $(this).addClass("on").siblings().removeClass("on"); 
+	//	 var index=$(this).index();
+	//	 $(".outIns > div").eq(index).show().siblings().hide(); 
+	// });
+
+	 /*数据分析*/
+	 //$("#dataAnalysisId").find("ul li").mousemove(function(){
+	//	 $(this).addClass("check").siblings().removeClass("check"); 
+	//	 var index=$(this).index();
+	//	 $(".dataAnalysisPic > div").eq(index).show().siblings().hide(); 
+	//	 $(".dataAnalysisList > div").eq(index).show().siblings().hide();
+	// });
+	 
+	 /*亚洲*/
+	 $("#asiaId").find("ul li").mousemove(function(){
+		 $(this).addClass("on").siblings().removeClass("on"); 
+		 var index=$(this).index();
+		 $(".asia > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	  /*欧洲*/
+	 $("#europeId").find("ul li").mousemove(function(){
+		 $(this).addClass("on").siblings().removeClass("on"); 
+		 var index=$(this).index();
+		 $(".europe > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+     /*北美洲*/
+	 $("#northAmericaId").find("ul li").mousemove(function(){
+		 $(this).addClass("on").siblings().removeClass("on"); 
+		 var index=$(this).index();
+		 $(".northAmerica > div").eq(index).show().siblings().hide(); 
+	 });
+    
+    /*南美洲*/
+	 $("#southAmericaId").find("ul li").mousemove(function(){
+		 $(this).addClass("on").siblings().removeClass("on"); 
+		 var index=$(this).index();
+		 $(".southAmerica > div").eq(index).show().siblings().hide(); 
+	 });
+	 
+	 /*大洋洲*/
+	 $("#oceaniaId").find("ul li").mousemove(function(){
+		 $(this).addClass("check").siblings().removeClass("check"); 
+		 var index=$(this).index();
+		 $(".oceaniaPic > div").eq(index).show().siblings().hide(); 
+		 $(".oceaniaList > div").eq(index).show().siblings().hide();
+	 });
+	 
+	 
+    });
+    
+    </script>
+</head>
+<body>
+	<!-- top -->
+	<div class="top">
+		<div class="header">
+			<!-- 面包屑 -->
+			<div class="bar">
+
+<ul>
+<li><a href="javascript:void(0);" onclick="openLogin();"><span class="mailIcon"></span>[邮箱登录]</a></li>
+<li style="display:none;"><a href="http://old.caam.org.cn"  target="_blank"> | 旧版网站</a></li>
+<li><a href="http://en.caam.org.cn/"  target="_blank"> | English</a></li>
+</ul>
+<form id= "win" style="display:none;position:absolute;top:30px;" name="form_wm" action="https://exmail.qq.com/cgi-bin/login" target="_blank" method="post" onsubmit="return checkInput()">
+        <input name="firstlogin" value="false" type="hidden">
+        <input name="errtemplate" value="dm_loginpage" type="hidden">
+        <input name="aliastype" value="other" type="hidden">
+        <input name="dmtype" value="bizmail" type="hidden">
+        <input name="p" value="" type="hidden">
+        <input name="domain" value="caam.org.cn" type="hidden">
+    <ul style="list-style:none;padding:0;display:flex;flex-direction:column;width:305px;height:130px;justify-content:center;align-items:center;background:#ffffff;opacity:1;position:absolute;right:-1000px">
+        <div  style="width:100%;height:30px;line-height:30px;padding-left:40px;position:absolute;top:0px">
+            <div>邮箱登陆</div>
+        </div>
+        <div  style="width:100%;height:1px;position:absolute;top:30px;background:#ddd"></div>
+        
+    
+        <li style="float:left;width:250px;height:25px;border:1px solid #65abe1;margin-bottom:5px;margin-top:30px">
+            <img src="http://www.caam.org.cn/images/username.png" alt="" style="float:left;vertical-align:top;margin-top:4px;margin-left:5px;width:16px;height:16px">
+            <input name="uin" class="input80" type="text" style="background:transparent;float:left;margin:0;padding:0 ;outline:none;border:none;width:90px;padding-left:4px;height:100%;color:#65abe1;"  placeholder=请输入邮箱地址>
+<div  style="width:100px;height:25px;float:right;color:#999">
+<div>@caam.org.cn</div></div>
+        </li>
+       
+        <li style="float:left;width:250px;height:25px;border:1px solid #65abe1;margin-bottom:5px">
+           <img src="http://www.caam.org.cn/images/passWord.png" alt="" style="float:left;vertical-align:top;margin-top:4px;margin-left:5px;width:16px;height:16px">
+            <input name="pwd" class="input80" type="password" style="background:transparent;float:left;margin:0;padding:0 ;outline:none;border:none;width:90px;padding-left:4px;height:100%;color:#65abe1;"   placeholder=请输入密码>
+        </li>
+        <li style="float:left;width:120px;height:20px;border:1px solid #ddd;background:#0988e5;text-align:center">
+            <input class="button_login" id="" value="登 录" name="" type="submit" style="vertical-align:top;margin:0;padding:0 ;outline:none;border:none;background:#0988e5;font:10px/20px '微软雅黑';width:100%;height:100%;color:#fff">
+        </li>
+    </ul>
+    </form>			</div>
+			<!-- 导航 -->
+		    <div class="menu">
+		    	<ul class="menu-list w980">
+<li  ><a href="http://www.caam.org.cn/index.html" target="_blank">首页</a></li>
+				    <li>
+				    	<a href="http://www.caam.org.cn/xhgk"  target="_blank">协会概况</a>
+				    </li>
+				  <li ><a href="http://www.caam.org.cn/gzdt" target="_blank">协会工作</a></li>
+<li class="menusOnlink"><a href="http://www.caam.org.cn/tjsj" target="_blank">统计数据</a></li>
+<li><a href="http://www.caam.org.cn/hyzq" target="_blank">会员专区</a></li>
+<li><a href="http://www.caam.org.cn/hyzc" target="_blank">行业政策</a></li>
+<li><a href="http://www.caam.org.cn/bzfg" target="_blank">标准法规</a></li>
+   <li><a href="http://www.caam.org.cn/ddzn" target="_blank">电动·智能</a></li>
+<li><a href="http://www.caam.org.cn/hyzx" target="_blank">行业动态</a></li>
+ <li><a href="http://www.caam.org.cn/djzl" target="_blank">党建专栏</a></li>
+<li ><a href="http://www.caam.org.cn/shzr" target="_blank">社会责任</a></li>			    </ul>
+		    </div>
+		</div>
+	</div>
+	<!-- mian -->
+	<div class="mian pt30">
+		<div class="w980">
+			<div class="clear">
+				<!-- left -->
+				<div class="w690 fl">
+					<div class="newBg clear">
+						<div class="">
+							<!-- 轮播 -->
+							<div class="box-zzsc">
+								<div class="scroll-wrap">
+									<div class="scroll_box_content" rel="scroll_box_content" style="width: 1950px; left: 0px;">
+ 
+
+         <div class="content_list">
+		<div class="newScroll fl">
+			<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237226.html"  target="_blank"><img src="http://file.caam.org.cn//2026/07/55311f28d2de40418401852113fc7211.png" alt=""
+onerror="this.src='http://www.caam.org.cn/images/default.png'"  ></a>
+			<div class="textHd">2026年5月中国汽车工业协会信息发布会</div>
+			<div class="opacity"></div>
+		</div>
+		<!-- 右侧内容 -->
+		<div class="newRight fl">
+			<div class="title">
+<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237226.html"  target="_blank">
+				<h2>2026年5月中国汽车工业协会信息发布会</h2>
+				<p>2026年06月09日  10:06</p>
+			</div>
+	         	<div class="it">
+				
+			</div>
+</a>
+			<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237226.html"  target="_blank" class="detils">【详细】</a>
+		</div>
+	</div>
+
+
+
+         <div class="content_list">
+		<div class="newScroll fl">
+			<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237227.html"  target="_blank"><img src="http://file.caam.org.cn//2026/07/e6360a18640b444582499596d08716d8.png" alt=""
+onerror="this.src='http://www.caam.org.cn/images/default.png'"  ></a>
+			<div class="textHd">2026年4月中国汽车工业协会信息发布会</div>
+			<div class="opacity"></div>
+		</div>
+		<!-- 右侧内容 -->
+		<div class="newRight fl">
+			<div class="title">
+<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237227.html"  target="_blank">
+				<h2>2026年4月中国汽车工业协会信息发布会</h2>
+				<p>2026年05月08日  10:18</p>
+			</div>
+	         	<div class="it">
+				
+			</div>
+</a>
+			<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237227.html"  target="_blank" class="detils">【详细】</a>
+		</div>
+	</div>
+
+
+
+         <div class="content_list">
+		<div class="newScroll fl">
+			<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237228.html"  target="_blank"><img src="http://file.caam.org.cn//2026/07/c11ff532866c48cd8825dbbe0f646d70.png" alt=""
+onerror="this.src='http://www.caam.org.cn/images/default.png'"  ></a>
+			<div class="textHd">2026年3月中国汽车工业协会信息发布会</div>
+			<div class="opacity"></div>
+		</div>
+		<!-- 右侧内容 -->
+		<div class="newRight fl">
+			<div class="title">
+<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237228.html"  target="_blank">
+				<h2>2026年3月中国汽车工业协会信息发布会</h2>
+				<p>2026年04月09日  10:02</p>
+			</div>
+	         	<div class="it">
+				
+			</div>
+</a>
+			<a href="http://www.caam.org.cn/chn/4/cate_154/con_5237228.html"  target="_blank" class="detils">【详细】</a>
+		</div>
+	</div>
+
+									</div>
+								</div>
+								<div class="number clear ctrl-panel">
+							 		<a class="m-page focus" href="javascript:;" rel="js_btn_list">1</a>
+									<a class="m-page" href="javascript:;" rel="js_btn_list">2</a>
+									<a class="m-page" href="javascript:;" rel="js_btn_list">3</a>
+							 	</div>
+						 	</div>
+						</div>
+						
+					</div>
+					<!-- 产销 进出口 -->
+					<div class="box clear">
+						<!-- 产销 -->
+						<div class="w335 fl">
+							<div class="titleHead">
+								<h2><i></i>产销</h2>
+								<a href="http://www.caam.org.cn/chn/4/cate_30/list_1.html" target="_blank" class="more">更多&gt;&gt;</a>
+							</div>
+							<div class="tiem">
+								<div class="tabs clear" id = "productionMarketingId" style="display:none;">
+									<ul>
+								    	<li class="on"><a href ="http://www.caam.org.cn/chn/4/cate_31/list_1.html" target="_blank">汽车</a> </li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_32/list_1.html" target="_blank">摩托车</a></li>
+										<li style="display:none;"><a href ="http://www.caam.org.cn/chn/4/cate_33/list_1.html" target="_blank">零部件</a></li>
+									</ul>
+								</div>
+								<!-- 数据图 -->
+								<div class="productionMarketings">
+							     	<div style="display:block;">
+<div class="clear record">
+	<div class="record fl" id = "gnqiczz"></div>
+	<script type="text/javascript">
+
+var myChart = echarts.init(document.getElementById('gnqiczz'), 'light', {renderer: 'svg'});
+
+var option = {
+	title: {
+        text: '汽车月度销量',
+        subtext: '单位：万辆',
+		itemGap:4,//主副标题之间的间距
+		textStyle:{
+			fontSize:12//字体大小
+		},
+		subtextStyle:{
+			fontSize:8//字体大小
+		}
+	},
+ 	color:["#e7c062","#c23531"],
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['5%', '5%'],
+        axisPointer: {
+            type: 'shadow'// 默认为直线，可选为：line | shadow
+        }
+    },
+	//legend: {
+    //    data:['2018年','2019年']
+    //},
+	grid: {
+		x: '5%',
+		y: '35%',
+		x2: '5%',
+		y2: '5%',
+		width : '90%',
+		height : '90%',
+        //left: '3%',
+        //right: '4%',
+        //bottom: '3%',
+        containLabel: true
+    },
+	//aria: {
+    //    show: true
+    //},
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6 // 让字体变大
+            },
+           interval:0,//横轴信息全部显示
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    yAxis: {
+        type: 'value',
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:8 // 让字体变大
+            },
+        },
+		boundaryGap: [0, 0.01]
+    },
+    series: [
+		{
+            name:'2022年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[253.1,173.7,223.4,118.1,186.2,250.2,242.0,238.3,261.0,250.5,232.8,255.6]
+        },
+        {
+            name:'2023年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[164.9,197.6,245.1,215.9,238.2,]
+
+        }
+	]
+};
+
+myChart.setOption(option);
+
+</script>
+
+
+
+</div> 
+<div class="productionMarketings"></div>
+<div class="box-1">
+<ul>
+      
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5237333.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2026年8月汽车出口情况简析</span></a> </li>
+
+      
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5237332.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2026年8月商用车产销情况简析</span></a> </li>
+
+      
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5237331.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2026年8月乘用车产销情况简析</span></a> </li>
+
+      
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5237330.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2026年8月汽车工业产销情况简析</span></a> </li>
+
+      
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5237224.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2026年5月新能源汽车产销情况简析</span></a> </li>
+
+      
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5237223.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2026年5月商用车产销情况简析</span></a> </li>
+
+      
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5237222.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2026年5月汽车工业产销情况简析</span></a> </li>
+
+</ul>
+</div>								    </div>
+								    <div style="display:none;">
+<div class="clear record">
+
+<div class="record fl" id = "gnmtczz"></div>
+
+<script type="text/javascript">
+
+var myChart = echarts.init(document.getElementById('gnmtczz'), 'light', {renderer: 'svg'});
+
+var option = {
+	 title: {
+       text: '摩托车月度销量',
+        subtext: '单位：万辆',
+		itemGap:4,//主副标题之间的间距
+		textStyle:{
+			fontSize:12//字体大小
+		},
+		subtextStyle:{
+			fontSize:8//字体大小
+		}
+   },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['5%', '5%'],
+        axisPointer: {
+            type: 'shadow'// 默认为直线，可选为：line | shadow
+        }
+    },
+	color:["#e7c062","#c23531"],
+	//legend: {
+    //    data:['2018年','2019年']
+    //},
+	grid: {
+		x: '5%',
+		y: '35%',
+		x2: '5%',
+		y2: '5%',
+		width : '90%',
+		height : '90%',
+        //left: '3%',
+        //right: '4%',
+        //bottom: '3%',
+        containLabel: true
+    },
+	//aria: {
+    //    show: true
+    //},
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6 // 让字体变大
+            },
+           interval:0,//横轴信息全部显示
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    yAxis: {
+        type: 'value',
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:8 // 让字体变大
+            },
+        },
+		boundaryGap: [0, 0.01]
+    },
+    series: [
+		{
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[147.6,96.1,143.6,135.0,142.5,137.2,130.3,122.7,128.1,115.9,120.9,133.2 ]
+        },
+        {
+            name:'2019年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[117.2,83.1,142.8,135.2,141.1,147.2,151.6,151.3,165.9,146.0,159.8,161.0]
+        }
+	]
+};
+
+myChart.setOption(option);
+
+</script>
+
+
+</div> 
+<div class="productionMarketings"></div>
+<div class="box-1">
+<ul>
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5228430.html"  target="_blank"> 
+                <span class="point">·</span>
+		<span class="cont">2019年前十家摩托车生产企业销量排名</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5228372.html"  target="_blank"> 
+                <span class="point">·</span>
+		<span class="cont">2019年1-11月摩托车生产企业经济效益简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5228368.html"  target="_blank"> 
+                <span class="point">·</span>
+		<span class="cont">2019年摩托车工业产销形势简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5228320.html"  target="_blank"> 
+                <span class="point">·</span>
+		<span class="cont">2019年11月份日本摩托车出口量</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5228319.html"  target="_blank"> 
+                <span class="point">·</span>
+		<span class="cont">2019年10月份日本摩托车产量</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_32/con_5227936.html"  target="_blank"> 
+                <span class="point">·</span>
+		<span class="cont">2019年1-11月前十家摩托车生产企业销量排名</span></a> </li>
+
+</ul>
+</div>								    </div>
+								     <div style="display:none;">
+<UL><div class="clear record">
+
+<div class="record fl" id = "gnlbjzz"></div>
+
+<script type="text/javascript">
+
+var myChart = echarts.init(document.getElementById('gnlbjzz'), 'light', {renderer: 'svg'});
+
+var option = {
+	// title: {
+    //    text: '零部件月度销量',
+    //    subtext: '单位：万辆'
+  // },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['5%', '5%'],
+        axisPointer: {
+            type: 'shadow'// 默认为直线，可选为：line | shadow
+        }
+    },
+	color:["#e7c062","#c23531"],
+	//legend: {
+    //    data:['2017年','2018年']
+    //},
+	grid: {
+		x: '5%',
+		y: '5%',
+		x2: '5%',
+		y2: '5%',
+		width : '90%',
+		height : '90%',
+        //left: '3%',
+        //right: '4%',
+        //bottom: '3%',
+        containLabel: true
+    },
+	//aria: {
+    //    show: true
+    //},
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6 // 让字体变大
+            },
+           interval:0,//横轴信息全部显示
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    yAxis: {
+        type: 'value',
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:8 // 让字体变大
+            },
+        },
+		boundaryGap: [0, 0.01]
+    },
+    series: [
+		{
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[247.6,148.4,225.2,213.5,206.8,195.3,184.2,179.0,204.8,197.1,205.8,200.3 ]
+        },
+        {
+            name:'2019年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[196.4,121.3,214.3,173.9,,,,,,,,]
+        }
+	]
+};
+
+myChart.setOption(option);
+
+</script>
+
+</div> 
+<div class="productionMarketings"></div>
+<div class="box-1">
+<ul>
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_33/con_5236151.html"  target="_blank"
+>
+                <span class="point">·</span>
+		<span class="cont">2023年8月汽车工业产销情况</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_33/con_5236097.html"  target="_blank"
+>
+                <span class="point">·</span>
+		<span class="cont">2023年7月汽车工业产销情况</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_33/con_5235761.html"  target="_blank"
+>
+                <span class="point">·</span>
+		<span class="cont">2023年3月汽车工业产销情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_33/con_5234192.html"  target="_blank"
+>
+                <span class="point">·</span>
+		<span class="cont">2021年6月汽车工业经济运行情况</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_33/con_5229820.html"  target="_blank"
+>
+                <span class="point">·</span>
+		<span class="cont">2019年中国汽车铝车轮出口情况综述</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_33/con_5225301.html"  target="_blank"
+>
+                <span class="point">·</span>
+		<span class="cont">2019上半年中国铝合金车轮出口情况简析</span></a> </li>
+
+</ul>
+</div></UL>								    </div>
+								</div>
+							</div>	
+						</div>
+						<!-- 进出口 -->
+						<div class="w335 fr ">
+							<div class="titleHead">
+								<h2><i></i>进出口</h2>
+								<a href="http://www.caam.org.cn/chn/4/cate_34/list_1.html" target="_blank" class="more">更多&gt;&gt;</a>
+							</div>
+							<div class="tiem">
+								<div class="tabs clear" id = "outInId" style="display:none;">
+									<ul>
+								    	<li><a href ="http://www.caam.org.cn/chn/4/cate_35/list_1.html" target="_blank">汽车</a></li>
+										<li class="on"><a href ="http://www.caam.org.cn/chn/4/cate_36/list_1.html" target="_blank">摩托车</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_37/list_1.html" target="_blank">零部件</a></li>
+									</ul>
+								</div>
+								<!-- 数据图 -->
+								<div class="outIns">
+								    <div style="display:none;">
+<div class="clear record">
+
+
+<div class="record fl" id = "ckqiczz"></div>
+
+<script type="text/javascript">
+
+var myChart = echarts.init(document.getElementById('ckqiczz'), 'light', {renderer: 'svg'});
+
+var option = {
+	// title: {
+    //    text: '汽车月度销量',
+    //    subtext: '单位：万辆'
+  // },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['5%', '5%'],
+        axisPointer: {
+            type: 'shadow'// 默认为直线，可选为：line | shadow
+        }
+    },
+	color:["#e7c062","#c23531"],
+	//legend: {
+    //    data:['2017年','2018年']
+    //},
+	grid: {
+		x: '5%',
+		y: '5%',
+		x2: '5%',
+		y2: '5%',
+		width : '90%',
+		height : '90%',
+        //left: '3%',
+        //right: '4%',
+        //bottom: '3%',
+        containLabel: true
+    },
+	//aria: {
+    //    show: true
+    //},
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6 // 让字体变大
+            },
+           interval:0,//横轴信息全部显示
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    yAxis: {
+        type: 'value',
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:8 // 让字体变大
+            },
+        },
+		boundaryGap: [0, 0.01]
+    },
+    series: [
+		{
+            name:'2019年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[8.3,5.7,9.0,8.3,7.8,9.6,8.1,8.9,9.0,8.7,8.3,10.7]
+        },
+        {
+            name:'2020年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[6.9,4.5,9.1,7.0,,,,,,,,]
+        }
+	]
+};
+
+myChart.setOption(option);
+
+</script>
+
+
+</div> 
+<div class="productionMarketings"></div>
+<div class="box-1">
+<ul>
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_35/con_5236928.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年9月海关进出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_35/con_5236907.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年9月汽车出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_35/con_5236876.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年7月汽车出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_35/con_5236842.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年6月汽车出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_35/con_5236786.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年4月汽车出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_35/con_5236774.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年5月汽车出口情况简析</span></a> </li>
+
+</ul>
+</div>								    </div>
+								    <div style="display:none;">
+<div class="clear record">
+
+<div class="record fl" id = "ckmtczz"></div>
+
+<script type="text/javascript">
+
+var myChart = echarts.init(document.getElementById('ckmtczz'), 'light', {renderer: 'svg'});
+
+var option = {
+	// title: {
+    //    text: '摩托车月度出口量',
+    //    subtext: '单位：万辆'
+  // },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['5%', '5%'],
+        axisPointer: {
+            type: 'shadow'// 默认为直线，可选为：line | shadow
+        }
+    },
+	color:["#e7c062","#c23531"],
+	//legend: {
+    //    data:['2017年','2018年']
+    //},
+	grid: {
+		x: '5%',
+		y: '5%',
+		x2: '5%',
+		y2: '5%',
+		width : '90%',
+		height : '90%',
+        //left: '3%',
+        //right: '4%',
+        //bottom: '3%',
+        containLabel: true
+    },
+	//aria: {
+    //    show: true
+    //},
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6 // 让字体变大
+            },
+           interval:0,//横轴信息全部显示
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    yAxis: {
+        type: 'value',
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:8 // 让字体变大
+            },
+        },
+		boundaryGap: [0, 0.01]
+    },
+    series: [
+		{
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[72.7,48.6,63.5,63.0 ,67.8,67.4,62.2,57.1,59.6,50.0,55.7,63.0]
+        },
+        {
+            name:'2019年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[64.4,39.4,62.3,56.8,,,,,,,,]
+        }
+	]
+};
+
+myChart.setOption(option);
+
+</script>
+
+</div> 
+<div class="productionMarketings"></div>
+<div class="box-1">
+<ul>
+   
+          <li><a href="http://www.caam.org.cn/chn/4/cate_36/con_5228899.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2019年12月份日本摩托车出口量</span></a> </li>
+
+   
+          <li><a href="http://www.caam.org.cn/chn/4/cate_36/con_5228898.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2019年11月份日本摩托车产量</span></a> </li>
+
+   
+          <li><a href="http://www.caam.org.cn/chn/4/cate_36/con_5228371.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2019年摩托车生产企业出口情况简析</span></a> </li>
+
+   
+          <li><a href="http://www.caam.org.cn/chn/4/cate_36/con_5228370.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2019年前十家摩托车生产企业产品出口金额排名</span></a> </li>
+
+   
+          <li><a href="http://www.caam.org.cn/chn/4/cate_36/con_5228369.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2019年前十家摩托车生产企业出口量排名</span></a> </li>
+
+   
+          <li><a href="http://www.caam.org.cn/chn/4/cate_36/con_5227942.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2019年1-11月摩托车五大系列品种出口量排名</span></a> </li>
+
+</ul>
+</div>								    </div>
+								    <div style="display:block;">
+<div class="clear record">
+
+
+<div class="record fl" id = "ckqiqqz"></div>
+
+<script type="text/javascript">
+
+var myChart = echarts.init(document.getElementById('ckqiqqz'), 'light', {renderer: 'svg'});
+
+var option = {
+	 title: {
+        text: '汽车月度出口量',
+        subtext: '单位：万辆',
+		itemGap:4,//主副标题之间的间距
+		textStyle:{
+			fontSize:12//字体大小
+		},
+		subtextStyle:{
+			fontSize:8//字体大小
+		}
+   },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['5%', '5%'],
+        axisPointer: {
+            type: 'shadow'// 默认为直线，可选为：line | shadow
+        }
+    },
+	color:["#e7c062","#c23531"],
+	//legend: {
+    //    data:['2017年','2018年']
+    //},
+	grid: {
+		x: '5%',
+		y: '35%',
+		x2: '5%',
+		y2: '5%',
+		width : '90%',
+		height : '90%',
+        //left: '3%',
+        //right: '4%',
+        //bottom: '3%',
+        containLabel: true
+    },
+	//aria: {
+    //    show: true
+    //},
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6 // 让字体变大
+            },
+           interval:0,//横轴信息全部显示
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    yAxis: {
+        type: 'value',
+		axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:8 // 让字体变大
+            },
+        },
+		boundaryGap: [0, 0.01]
+    },
+    series: [
+		{
+             name:'2021年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[11.9,10.5,13.2,15.1,15.1,10.7,17.1,20,17.4,22,21.7,22.3]
+        },
+        {
+            name:'2022年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[23.2,18.0,17.0,,]
+        },
+	]
+};
+
+myChart.setOption(option);
+
+</script>
+
+
+</div> 
+<div class="productionMarketings"></div>
+<div class="box-1">
+<ul>
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_34/con_5237010.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年12月汽车出口情况简析
+
+</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_34/con_5236963.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年10月海关进出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_34/con_5236928.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年9月海关进出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_34/con_5236907.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年9月汽车出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_34/con_5236876.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年7月汽车出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_34/con_5236842.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年6月汽车出口情况简析</span></a> </li>
+
+
+          <li><a href="http://www.caam.org.cn/chn/4/cate_34/con_5236822.html"  target="_blank">
+                <span class="point">·</span>
+		<span class="cont">2025年6月海关进出口情况简析</span></a> </li>
+
+</ul>
+</div>
+
+
+
+
+								    </div>
+								</div>
+								</div>
+						</div>
+					</div>
+					<!-- 广告 -->
+					<div class="add"><a href=""><a href="http://www.hkautoexpo.com/" target="_blank">
+<img src="http://file.caam.org.cn//2026/03/1773109563234089172.jpg" title="" alt=""/>
+</a></div>
+					<!-- 亚洲 -->
+					<div class="box">
+						<div class="topHd">
+							<div class="titleHead">
+								<h2><i></i>亚洲</h2>
+								<a href="http://www.caam.org.cn/chn/4/cate_41/list_1.html" target="_blank" class="more">更多&gt;&gt;</a>
+							</div>
+						</div>
+						<div class="tradeNew">
+							<div class="tabs clear" id = "asiaId">
+								<ul>
+									<li class="on"><a href ="http://www.caam.org.cn/chn/4/cate_42/list_1.html" target="_blank">日本</a></li>
+									<li><a href ="http://www.caam.org.cn/chn/4/cate_43/list_1.html" target="_blank">泰国</a></li>
+									<li style="display:none;"><a href ="http://www.caam.org.cn/chn/4/cate_44/list_1.html" target="_blank">印度</a></li>
+									<li><a href ="http://www.caam.org.cn/chn/4/cate_45/list_1.html" target="_blank">印尼</a></li>
+									<li><a href ="http://www.caam.org.cn/chn/4/cate_46/list_1.html" target="_blank">韩国</a></li>
+									<li><a href ="http://www.caam.org.cn/chn/4/cate_47/list_1.html" target="_blank">巴基斯坦</a></li>
+									<li><a href ="http://www.caam.org.cn/chn/4/cate_48/list_1.html" target="_blank">其他</a></li>
+								</ul>
+							</div>
+							<div class = "asia">
+							<div class="data clear">
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+ <ul>     
+ 
+<li>
+<a href="http://www.caam.org.cn/chn/4/cate_42/con_5235960.html"  target="_blank"><span class="cont">2023年2月份日本汽车（分车型）出口量</span>
+<span class="time">[06.13]</span></a>
+ </li>
+
+ 
+<li>
+<a href="http://www.caam.org.cn/chn/4/cate_42/con_5235959.html"  target="_blank"><span class="cont">2023年2月份汽车（分车型）销量</span>
+<span class="time">[06.13]</span></a>
+ </li>
+
+ 
+<li>
+<a href="http://www.caam.org.cn/chn/4/cate_42/con_5235958.html"  target="_blank"><span class="cont">2023年1月份日本汽车（分车型）产量</span>
+<span class="time">[06.13]</span></a>
+ </li>
+
+ 
+<li>
+<a href="http://www.caam.org.cn/chn/4/cate_42/con_5235575.html"  target="_blank"><span class="cont">2021年12月份日本汽车(分车型和洲别)出口量</span>
+<span class="time">[03.21]</span></a>
+ </li>
+
+ 
+<li>
+<a href="http://www.caam.org.cn/chn/4/cate_42/con_5235574.html"  target="_blank"><span class="cont">2021年12月份日本客车(分制造商)销量</span>
+<span class="time">[03.21]</span></a>
+ </li>
+
+ 
+<li>
+<a href="http://www.caam.org.cn/chn/4/cate_42/con_5235573.html"  target="_blank"><span class="cont">2021年12月份日本货车(分制造商)销量</span>
+<span class="time">[03.21]</span></a>
+ </li>
+
+ </ul>
+ </div>							</div>
+							<div class="data clear">
+<UL><div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:665px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_43/con_5231695.html"  target="_blank">
+				<span class="cont">2020年5月份泰国商用车(分品牌)销量</span>
+				<span class="time">[08.25]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_43/con_5231693.html"  target="_blank">
+				<span class="cont">2020年5月份泰国乘用车(分品牌)销量</span>
+				<span class="time">[08.25]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_43/con_5231207.html"  target="_blank">
+				<span class="cont">2020年4月份泰国商用车(分品牌)销量</span>
+				<span class="time">[07.24]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_43/con_5231206.html"  target="_blank">
+				<span class="cont">2020年4月份泰国乘用车(分品牌)销量</span>
+				<span class="time">[07.24]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_43/con_5231205.html"  target="_blank">
+				<span class="cont">2020年3月份泰国商用车(分品牌)销量</span>
+				<span class="time">[06.24]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_43/con_5231204.html"  target="_blank">
+				<span class="cont">2020年3月份泰国乘用车(分品牌)销量</span>
+				<span class="time">[06.24]</span></a>
+		</li>
+	</ul>
+</div></UL>							</div>
+							<div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_44/con_5213579.html"  target="_blank">
+				<span class="cont">2017年10月份印度汽车(分车型)销量</span>
+				<span class="time">[11.30]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_44/con_5213578.html"  target="_blank">
+				<span class="cont">2017年10月份印度汽车(分制造商)销量</span>
+				<span class="time">[11.30]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_44/con_5212736.html"  target="_blank">
+				<span class="cont">2017年9月份印度汽车(分车型)销量</span>
+				<span class="time">[10.26]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_44/con_5212735.html"  target="_blank">
+				<span class="cont">2017年9月份印度汽车(分制造商)销量</span>
+				<span class="time">[10.26]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_44/con_5212119.html"  target="_blank">
+				<span class="cont">2017年8月份印度汽车(分车型)销量</span>
+				<span class="time">[10.09]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_44/con_5212118.html"  target="_blank">
+				<span class="cont">2017年8月份印度汽车(分制造商)销量</span>
+				<span class="time">[10.09]</span></a>
+		</li>
+	</ul>
+</div>							</div>
+							<div class="data clear">
+<UL><div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_45/con_5231886.html"  target="_blank">
+				<span class="cont">2020年7月份印度尼西亚汽车(分品牌)销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_45/con_5231637.html"  target="_blank">
+				<span class="cont">2020年6月份印度尼西亚汽车(分品牌)销量</span>
+				<span class="time">[08.28]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_45/con_5231238.html"  target="_blank">
+				<span class="cont">2020年5月份印度尼西亚汽车(分品牌)销量</span>
+				<span class="time">[07.28]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_45/con_5230639.html"  target="_blank">
+				<span class="cont">2020年4月份印度尼西亚汽车(分品牌)销量</span>
+				<span class="time">[06.05]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_45/con_5230363.html"  target="_blank">
+				<span class="cont">2020年3月份印度尼西亚汽车(分品牌)销量</span>
+				<span class="time">[05.20]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_45/con_5230362.html"  target="_blank">
+				<span class="cont">2020年2月份印度尼西亚汽车(分品牌)销量</span>
+				<span class="time">[05.20]</span></a>
+		</li>
+	</ul>
+</div></UL>							</div>
+							<div class="data clear">
+<UL><div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_46/con_5235962.html"  target="_blank">
+				<span class="cont">2023年2月份韩国汽车（分车型）销量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_46/con_5235961.html"  target="_blank">
+				<span class="cont">2023年2月份韩国汽车（分车型）产量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_46/con_5235555.html"  target="_blank">
+				<span class="cont">2021年12月份韩国汽车（分车型）出口量</span>
+				<span class="time">[03.21]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_46/con_5235554.html"  target="_blank">
+				<span class="cont">2021年12月份韩国汽车（分车型）销量</span>
+				<span class="time">[03.21]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_46/con_5235553.html"  target="_blank">
+				<span class="cont">2021年12月份韩国汽车（分车型）产量</span>
+				<span class="time">[03.21]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_46/con_5235471.html"  target="_blank">
+				<span class="cont">2021年11月份韩国汽车（分车型）出口量</span>
+				<span class="time">[02.28]</span></a>
+		</li>
+	</ul>
+</div></UL>							</div>
+							<div class="data clear">
+<UL><div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_47/con_5231891.html"  target="_blank">
+				<span class="cont">2020年7月份巴基斯坦客车(制造商/品牌)销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_47/con_5231890.html"  target="_blank">
+				<span class="cont">2020年7月份巴基斯坦卡车(制造商/品牌)销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_47/con_5231889.html"  target="_blank">
+				<span class="cont">2020年7月份巴基斯坦轻型车(制造商/品牌)销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_47/con_5231888.html"  target="_blank">
+				<span class="cont">2020年7月份巴基斯坦乘用车(制造商/品牌)销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_47/con_5231887.html"  target="_blank">
+				<span class="cont">2020年7月份巴基斯坦汽车(分车型)销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_47/con_5231636.html"  target="_blank">
+				<span class="cont">2020年6月份巴基斯坦客车(制造商/品牌)销量</span>
+				<span class="time">[08.28]</span></a>
+		</li>
+	</ul>
+</div></UL>							</div>
+							<div class="data clear">
+<UL><div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_48/con_5231895.html"  target="_blank">
+				<span class="cont">2020年7月份土耳其汽车(分车型)销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_48/con_5231894.html"  target="_blank">
+				<span class="cont">2020年7月份土耳其汽车产销量</span>
+				<span class="time">[09.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_48/con_5231629.html"  target="_blank">
+				<span class="cont">2020年6月份土耳其汽车(分车型)销量</span>
+				<span class="time">[08.28]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_48/con_5231628.html"  target="_blank">
+				<span class="cont">2020年6月份土耳其汽车产销量</span>
+				<span class="time">[08.28]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_48/con_5231698.html"  target="_blank">
+				<span class="cont">2020年5月份马来西亚汽车(分车型)销量</span>
+				<span class="time">[08.27]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_48/con_5231697.html"  target="_blank">
+				<span class="cont">2020年5月份马来西亚汽车(分车型)产量</span>
+				<span class="time">[08.27]</span></a>
+		</li>
+	</ul>
+</div></UL>							</div>
+							</div>
+						</div>
+					</div>
+					<!-- 欧洲 -->
+					<div class="box">
+						<div class="titleHead">
+							<h2><i></i>欧洲</h2>
+							<a href="http://www.caam.org.cn/chn/4/cate_49/list_1.html" target="_blank" class="more">更多&gt;&gt;</a>
+						</div>
+						<div class="tradeNew">
+							<div class="topHd">
+								<div class="tabs clear" id="europeId">
+									<ul>
+										<li class="on"><a href ="http://www.caam.org.cn/chn/4/cate_50/list_1.html" target="_blank">总汇</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_51/list_1.html" target="_blank">德国</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_52/list_1.html" target="_blank">英国</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_53/list_1.html" target="_blank">法国</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_54/list_1.html" target="_blank">意大利</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_55/list_1.html" target="_blank">西班牙</a></li>
+									</ul>
+								</div>
+								<div class="addBtn"><span></span></div>
+							</div>
+							<div class="europe">
+							   <div class="data clear">
+<UL><div class="dataImg fl" style="display:none;">
+
+<div class="dataImg fl" id = "ouzhouee"></div>
+ <script type="text/javascript">
+// 基于准备好的dom，初始化echarts实例
+ 
+ var myChart = echarts.init(document.getElementById('ouzhouee'),'light', {renderer: 'svg'});
+
+option = {
+    title: {
+        text: '机动车(分车型)注册量',
+        subtext: '单位：万辆'
+   },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['10%', '10%'],
+        axisPointer: {
+            type: 'shadow'
+        }
+    },
+    //legend: {
+    //    data: ['2017年','2018年']
+   // },
+    grid: {
+        left: '3%',
+        right: '4%',
+        bottom: '3%',
+        containLabel: true
+    },
+    yAxis: {
+        type: 'value',
+        boundaryGap: [0, 0.01]
+    },
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+         axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6// 让字体变大
+            },
+           interval:0,//横轴信息全部显示  
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    series: [
+       {
+            name:'2017年',
+            type:'bar',
+            //color: 'blue',
+            //stack: '搜索引擎',
+            data:[204.7, 189.4, 215.4, 115.2, 133.2, 145.6, 138.9, 106.8, 171.3, 144.6, 149.6, 137.1]
+        },
+        {
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[136.9, 130.8, 205.0, 152.2, 162.4,,,,,,,]
+        }
+    ]
+};
+
+// 使用刚指定的配置项和数据显示图表。
+        myChart.setOption(option);
+    </script>
+
+</div>
+
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_50/con_5235975.html"  target="_blank">
+				<span class="cont">2023年3月份欧洲乘用车(分制造商)注册量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_50/con_5235974.html"  target="_blank">
+				<span class="cont">2023年3月份欧洲乘用车(分国别)注册量	</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_50/con_5235973.html"  target="_blank">
+				<span class="cont">2023年3月份欧洲乘用车(分燃料)注册量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_50/con_5235700.html"  target="_blank">
+				<span class="cont">2022年2月份欧洲重型商用车(分国别)(16t以上)注册量</span>
+				<span class="time">[04.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_50/con_5235699.html"  target="_blank">
+				<span class="cont">2022年2月份欧洲中重型客车(分国别)(3.5t以上)注册量</span>
+				<span class="time">[04.18]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_50/con_5235698.html"  target="_blank">
+				<span class="cont">2022年2月份欧洲中重型商用车(分国别)(3.5t以上)注册量</span>
+				<span class="time">[04.18]</span></a>
+		</li>
+	</ul>
+</div></UL>							   </div>
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_51/con_5235969.html"  target="_blank">
+				<span class="cont">2023年3月份德国乘用车产量和出口量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_51/con_5235968.html"  target="_blank">
+				<span class="cont">2023年3月份德国汽车(分车型)注册量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_51/con_5235670.html"  target="_blank">
+				<span class="cont">2022年2月份德国乘用车产量和出口量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_51/con_5235669.html"  target="_blank">
+				<span class="cont">2022年2月份德国汽车(分车型)注册量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_51/con_5235539.html"  target="_blank">
+				<span class="cont">2022年1月份德国乘用车产量和出口量</span>
+				<span class="time">[03.17]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_51/con_5235538.html"  target="_blank">
+				<span class="cont">2022年1月份德国汽车(分车型)注册量</span>
+				<span class="time">[03.17]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_52/con_5235976.html"  target="_blank">
+				<span class="cont">2023年3月份英国乘用车(分品牌)注册量	</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_52/con_5235666.html"  target="_blank">
+				<span class="cont">2022年2月份英国轻卡(分品牌)(3.5t～6t)注册量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_52/con_5235665.html"  target="_blank">
+				<span class="cont">2022年2月份英国厢式货车(分品牌)(＜3.5t)注册量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_52/con_5235664.html"  target="_blank">
+				<span class="cont">2022年2月份英国乘用车(分品牌)注册量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_52/con_5235531.html"  target="_blank">
+				<span class="cont">2022年1月份英国轻卡(分品牌)(3.5t～6t)注册量</span>
+				<span class="time">[03.17]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_52/con_5235530.html"  target="_blank">
+				<span class="cont">2022年1月份英国厢式货车(分品牌)(＜3.5t)注册量</span>
+				<span class="time">[03.17]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_53/con_5235972.html"  target="_blank">
+				<span class="cont">2023年3月份份法国乘用车(分制造商)注册量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_53/con_5235971.html"  target="_blank">
+				<span class="cont">2023年3月份份法国汽车(分车型)注册量	</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_53/con_5235970.html"  target="_blank">
+				<span class="cont">2023年3月份份法国客车(分制造商)注册量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_53/con_5235663.html"  target="_blank">
+				<span class="cont">2022年2月份法国客车(分制造商)注册量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_53/con_5235662.html"  target="_blank">
+				<span class="cont">2022年2月份法国中大型商用车(分制造商)(5t以上)注册量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_53/con_5235661.html"  target="_blank">
+				<span class="cont">2022年2月份法国小型商用车(分制造商)(5t以下)注册量</span>
+				<span class="time">[04.15]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_54/con_5228885.html"  target="_blank">
+				<span class="cont">2019年12月份意大利乘用车(分品牌)注册量</span>
+				<span class="time">[02.28]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_54/con_5228045.html"  target="_blank">
+				<span class="cont">2019年11月份意大利乘用车(分品牌)注册量</span>
+				<span class="time">[12.19]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_54/con_5227136.html"  target="_blank">
+				<span class="cont">2019年10月份意大利乘用车(分品牌)注册量</span>
+				<span class="time">[11.07]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_54/con_5226649.html"  target="_blank">
+				<span class="cont">2019年9月份意大利乘用车(分品牌)注册量</span>
+				<span class="time">[10.14]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_54/con_5226514.html"  target="_blank">
+				<span class="cont">2019年8月份意大利乘用车(分品牌)注册量</span>
+				<span class="time">[10.08]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_54/con_5225718.html"  target="_blank">
+				<span class="cont">2019年7月份意大利乘用车(分品牌)注册量</span>
+				<span class="time">[08.13]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_55/con_5231857.html"  target="_blank">
+				<span class="cont">2020年7月份西班牙乘用车(分品牌)注册量</span>
+				<span class="time">[09.16]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_55/con_5231351.html"  target="_blank">
+				<span class="cont">2020年6月份西班牙乘用车(分品牌)注册量</span>
+				<span class="time">[08.06]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_55/con_5231167.html"  target="_blank">
+				<span class="cont">2020年5月份西班牙乘用车(分品牌)注册量</span>
+				<span class="time">[07.21]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_55/con_5230583.html"  target="_blank">
+				<span class="cont">2020年4月份西班牙乘用车(分品牌)注册量</span>
+				<span class="time">[06.03]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_55/con_5230220.html"  target="_blank">
+				<span class="cont">2020年3月份西班牙乘用车(分品牌)注册量</span>
+				<span class="time">[05.14]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_55/con_5229682.html"  target="_blank">
+				<span class="cont">2020年2月份西班牙乘用车(分品牌)注册量</span>
+				<span class="time">[04.08]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							</div>
+						</div>
+					</div>
+					<!-- 北美洲 -->
+					<div class="box" style="display:none;">
+						<div class="titleHead">
+							<h2><i></i>北美洲</h2>
+							<a href="http://www.caam.org.cn/chn/4/cate_59/list_1.html" target="_blank" class="more">更多&gt;&gt;</a>
+						</div>
+						<div class="tradeNew">
+							<div class="topHd">
+								<div class="tabs clear" id="northAmericaId">
+									<ul>
+										<li class="on"><a href ="http://www.caam.org.cn/chn/4/cate_60/list_1.html" target="_blank">总汇</a></li>
+										<li style="display:none;"><a href ="http://www.caam.org.cn/chn/4/cate_61/list_1.html" target="_blank">美国</a></li>
+									</ul>
+								</div>
+								<div class="addBtn"><span></span></div>
+							</div>
+							<div class="northAmerica">
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+
+<div class="dataImg fl" id = "beimeizhou"></div>
+ <script type="text/javascript">
+// 基于准备好的dom，初始化echarts实例
+ 
+ var myChart = echarts.init(document.getElementById('beimeizhou'),'light', {renderer: 'svg'});
+
+option = {
+    title: {
+        text: '汽车（分车型）销量',
+        subtext: '单位：万辆'
+   },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['10%', '10%'],
+        axisPointer: {
+            type: 'shadow'
+        }
+    },
+    //legend: {
+    //    data: ['2017年','2018年']
+   // },
+    grid: {
+        left: '3%',
+        right: '4%',
+        bottom: '3%',
+        containLabel: true
+    },
+    yAxis: {
+        type: 'value',
+        boundaryGap: [0, 0.01]
+    },
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+         axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6// 让字体变大
+            },
+           interval:0,//横轴信息全部显示  
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    series: [
+       {
+            name:'2017年',
+            type:'bar',
+            //color: 'blue',
+            //stack: '搜索引擎',
+            data:[40.1650, 48.4725, 69.1374, 35.4750, 37.2586, 47.7470, 42.7549, 35.5308, 49.5189, 36.2470, 40.6860, 39.4254]
+        },
+        {
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[39.9540, 47.3878, 66.7275, 36.6155, 37.1867,,,,,,,]
+        }
+    ]
+};
+
+// 使用刚指定的配置项和数据显示图表。
+        myChart.setOption(option);
+    </script>
+
+
+</div>
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5214931.html"  target="_blank">
+				<span class="cont">2017年12月份北美洲汽车(分车型)产量</span>
+				<span class="time">[01.23]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5214428.html"  target="_blank">
+				<span class="cont">2017年11月份北美洲汽车(分车型)产量</span>
+				<span class="time">[01.03]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5213389.html"  target="_blank">
+				<span class="cont">2017年10月份北美洲汽车(分车型)产量</span>
+				<span class="time">[11.22]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5212700.html"  target="_blank">
+				<span class="cont">2017年9月份北美洲汽车(分车型)产量</span>
+				<span class="time">[10.25]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5211943.html"  target="_blank">
+				<span class="cont">2017年8月份北美洲汽车(分车型)产量</span>
+				<span class="time">[09.26]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5211273.html"  target="_blank">
+				<span class="cont">2017年7月份北美洲汽车(分车型)产量</span>
+				<span class="time">[09.04]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:665px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_61/con_5214930.html"  target="_blank">
+				<span class="cont">2017年12月份美国汽车(分车型)产量</span>
+				<span class="time">[01.23]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_61/con_5214929.html"  target="_blank">
+				<span class="cont">2017年12月份美国轻型车(分制造商)销量</span>
+				<span class="time">[01.23]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_61/con_5214928.html"  target="_blank">
+				<span class="cont">2017年12月份美国轻型车(分车型)销量</span>
+				<span class="time">[01.23]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_61/con_5214927.html"  target="_blank">
+				<span class="cont">2017年12月份美国轻型卡车十大畅销车型</span>
+				<span class="time">[01.23]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_61/con_5214926.html"  target="_blank">
+				<span class="cont">2017年12月份美国轿车十大畅销车型</span>
+				<span class="time">[01.23]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_61/con_5214426.html"  target="_blank">
+				<span class="cont">2017年11月份美国汽车(分车型)产量</span>
+				<span class="time">[01.03]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							</div>
+						</div>
+					</div>
+					<!-- 南美洲 -->
+					<div class="box">
+						<div class="titleHead">
+							<h2><i></i>美洲</h2>
+							<a href="http://www.caam.org.cn/chn/4/cate_62/list_1.html" target="_blank" class="more">更多&gt;&gt;</a>
+						</div>
+						<div class="tradeNew">
+							<div class="topHd">
+								<div class="tabs clear" id="southAmericaId">
+									<ul>
+										<li class="on"><a href ="http://www.caam.org.cn/chn/4/cate_64/list_1.html" target="_blank">巴西</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_63/list_1.html" target="_blank">阿根廷</a></li>
+										<li><a href ="http://www.caam.org.cn/chn/4/cate_60/list_1.html" target="_blank">北美洲</a></li>
+										<li style="display:none;"><a href ="http://www.caam.org.cn/chn/4/cate_65/list_1.html" target="_blank">其他</a></li>
+									</ul>
+								</div>
+							</div>
+							<div class="southAmerica">
+							    <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_64/con_5235967.html"  target="_blank">
+				<span class="cont">2023年3月份巴西汽车(分车型)出口量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_64/con_5235966.html"  target="_blank">
+				<span class="cont">2023年3月份巴西汽车(分车型)产量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_64/con_5235965.html"  target="_blank">
+				<span class="cont">2023年3月份巴西汽车(分车型)注册量</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_64/con_5235528.html"  target="_blank">
+				<span class="cont">2022年1月份巴西客车(分制造商)注册量</span>
+				<span class="time">[03.17]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_64/con_5235527.html"  target="_blank">
+				<span class="cont">2022年1月份巴西货车(分制造商)注册量</span>
+				<span class="time">[03.17]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_64/con_5235526.html"  target="_blank">
+				<span class="cont">2022年1月份巴西轻型商用车(分制造商)注册量</span>
+				<span class="time">[03.17]</span></a>
+		</li>
+	</ul>
+</div>							    </div>
+							    <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+
+<div class="dataImg fl" id = "agtcc"></div>
+ <script type="text/javascript">
+// 基于准备好的dom，初始化echarts实例
+ 
+ var myChart = echarts.init(document.getElementById('agtcc'),'light', {renderer: 'svg'});
+
+option = {
+    title: {
+        text: '乘用车(分车型)销量',
+        subtext: '单位：万辆'
+   },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['10%', '10%'],
+        axisPointer: {
+            type: 'shadow'
+        }
+    },
+    //legend: {
+    //    data: ['2017年','2018年']
+   // },
+    grid: {
+        left: '3%',
+        right: '4%',
+        bottom: '3%',
+        containLabel: true
+    },
+    yAxis: {
+        type: 'value',
+        boundaryGap: [0, 0.01]
+    },
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+         axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6// 让字体变大
+            },
+           interval:0,//横轴信息全部显示  
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    series: [
+       {
+            name:'2017年',
+            type:'bar',
+            //color: 'blue',
+            //stack: '搜索引擎',
+            data:[5.3, 6.5, 6.9, 6.8, 8.0, 8.0, 7.2, 7.7, 7.6, 7.4, 7.9, 9.0]
+        },
+        {
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[6.4, 7.4, 8.0, 7.3, 7.6,,,,,,,]
+        }
+    ]
+};
+
+// 使用刚指定的配置项和数据显示图表。
+        myChart.setOption(option);
+    </script>
+
+
+</div>
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_63/con_5223672.html"  target="_blank">
+				<span class="cont">2019年4月份阿根廷乘用车(分车型)产量</span>
+				<span class="time">[05.30]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_63/con_5223671.html"  target="_blank">
+				<span class="cont">2019年4月份阿根廷乘用车(分车型)销量</span>
+				<span class="time">[05.30]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_63/con_5223670.html"  target="_blank">
+				<span class="cont">2019年4月份阿根廷乘用车(分车型)出口量</span>
+				<span class="time">[05.30]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_63/con_5223729.html"  target="_blank">
+				<span class="cont">2019年3月份阿根廷乘用车(分车型)产量</span>
+				<span class="time">[04.25]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_63/con_5223728.html"  target="_blank">
+				<span class="cont">2019年3月份阿根廷乘用车(分车型)销量</span>
+				<span class="time">[04.25]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_63/con_5223727.html"  target="_blank">
+				<span class="cont">2019年3月份阿根廷乘用车(分车型)出口量</span>
+				<span class="time">[04.25]</span></a>
+		</li>
+	</ul>
+</div>							    </div>
+							   <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+
+<div class="dataImg fl" id = "beimeizhou"></div>
+ <script type="text/javascript">
+// 基于准备好的dom，初始化echarts实例
+ 
+ var myChart = echarts.init(document.getElementById('beimeizhou'),'light', {renderer: 'svg'});
+
+option = {
+    title: {
+        text: '汽车（分车型）销量',
+        subtext: '单位：万辆'
+   },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['10%', '10%'],
+        axisPointer: {
+            type: 'shadow'
+        }
+    },
+    //legend: {
+    //    data: ['2017年','2018年']
+   // },
+    grid: {
+        left: '3%',
+        right: '4%',
+        bottom: '3%',
+        containLabel: true
+    },
+    yAxis: {
+        type: 'value',
+        boundaryGap: [0, 0.01]
+    },
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+         axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6// 让字体变大
+            },
+           interval:0,//横轴信息全部显示  
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    series: [
+       {
+            name:'2017年',
+            type:'bar',
+            //color: 'blue',
+            //stack: '搜索引擎',
+            data:[40.1650, 48.4725, 69.1374, 35.4750, 37.2586, 47.7470, 42.7549, 35.5308, 49.5189, 36.2470, 40.6860, 39.4254]
+        },
+        {
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[39.9540, 47.3878, 66.7275, 36.6155, 37.1867,,,,,,,]
+        }
+    ]
+};
+
+// 使用刚指定的配置项和数据显示图表。
+        myChart.setOption(option);
+    </script>
+
+
+</div>
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:655px;padding-left:10px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5214931.html"  target="_blank">
+				<span class="cont">2017年12月份北美洲汽车(分车型)产量</span>
+				<span class="time">[01.23]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5214428.html"  target="_blank">
+				<span class="cont">2017年11月份北美洲汽车(分车型)产量</span>
+				<span class="time">[01.03]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5213389.html"  target="_blank">
+				<span class="cont">2017年10月份北美洲汽车(分车型)产量</span>
+				<span class="time">[11.22]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5212700.html"  target="_blank">
+				<span class="cont">2017年9月份北美洲汽车(分车型)产量</span>
+				<span class="time">[10.25]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5211943.html"  target="_blank">
+				<span class="cont">2017年8月份北美洲汽车(分车型)产量</span>
+				<span class="time">[09.26]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_60/con_5211273.html"  target="_blank">
+				<span class="cont">2017年7月份北美洲汽车(分车型)产量</span>
+				<span class="time">[09.04]</span></a>
+		</li>
+	</ul>
+</div>							   </div>
+							    <div class="data clear">
+<div class="dataImg fl" style="display:none;">
+	<img src="http://www.caam.org.cn/images/s-03.png" alt=""  onerror="this.src='http://www.caam.org.cn/images/default.png'" />
+</div>
+<div class="box-4 fl" style="width:665px;">
+	<ul>     
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_65/con_5145437.html"  target="_blank">
+				<span class="cont">2014年委内瑞拉汽车产量下降72%</span>
+				<span class="time">[01.21]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_65/con_5135416.html"  target="_blank">
+				<span class="cont">2014年9月份秘鲁汽车销量微弱增长</span>
+				<span class="time">[10.24]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_65/con_5130999.html"  target="_blank">
+				<span class="cont">2014年1-8月份委内瑞拉汽车销售量下降84.5%</span>
+				<span class="time">[09.10]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_65/con_5128165.html"  target="_blank">
+				<span class="cont">2014年上半年厄汽车销量略微下滑</span>
+				<span class="time">[08.14]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_65/con_5122434.html"  target="_blank">
+				<span class="cont">2014年1-5月份委内瑞拉汽车销售下降85.6%</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+		<li>
+			<a href="http://www.caam.org.cn/chn/4/cate_65/con_5122433.html"  target="_blank">
+				<span class="cont">2014年1-5月份委内瑞拉汽车生产下降85%</span>
+				<span class="time">[06.13]</span></a>
+		</li>
+	</ul>
+</div>							    </div>
+							</div>
+						</div>
+					</div>
+				</div>	
+				<!-- right -->
+				<div class="w270 fr">
+					<!-- 快速导航 -->
+					<div class="fast">
+						<div class="fastHd">
+							<span>快速导航</span>
+						</div>
+						<div class="fastNav clear">
+							<ul>
+								<li><a href="http://www.caam.org.cn/chn/4/cate_35/list_1.html" target="_blank">汽车进出口</a></li>
+								<li><a href="http://www.caam.org.cn/chn/4/cate_31/list_1.html" target="_blank">汽车产销</a></li>
+								<li><a href="http://www.caam.org.cn/chn/4/cate_36/list_1.html" target="_blank">摩托车进出口</a></li>
+								<li><a href="http://www.caam.org.cn/chn/4/cate_32/list_1.html" target="_blank">摩托车产销</a></li>
+								<li><a href="http://www.caam.org.cn/chn/4/cate_34/list_1.html" target="_blank">零部件进出口</a></li>
+								<li><a href="http://www.caam.org.cn/chn/4/cate_33/list_1.html" target="_blank">零部件产销</a></li>
+								<li><a href="http://www.caam.org.cn/chn/4/cate_40/list_1.html" target="_blank">国外汽车数据</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="addPic"><a href="https://www.icce.cn/"><img src="http://file.caam.org.cn//2023/04/1681976995293035734.jpg" alt="" /></a></div>
+					
+					<!-- 国内数据 -->
+					<div class="fast pt30">
+						<div class="fastHd">
+							<span>国内数据</span>
+							<a href="http://www.caam.org.cn/chn/4/cate_39/list_1.html" target="_blank" class="moreBox">更多&gt;&gt;</a>
+						</div>
+						<div class="body-b">
+							<div class="body-b-top">
+							    <div class="dataImg">
+<div class="dataImg fl" id = "guoneitu"></div>
+ <script type="text/javascript">
+// 基于准备好的dom，初始化echarts实例
+ 
+var myChart = echarts.init(document.getElementById('guoneitu'), 'light', {renderer: 'svg'});
+
+var option = {
+	aria: {
+        show: true
+    },
+	//title: {
+       // text: '月度汽车企业销量',
+       // subtext: '单位：万辆',
+       // left: 'center'
+   // },
+    tooltip : {
+        trigger: 'item',
+       position:['3%', '3%'],
+        formatter: "{a} <br/>{b} : {c} ({d}%)"
+    },
+    series : [
+        {
+            name: '3月企业（按集团）销量',
+            type: 'pie',
+            radius: '65%',
+            data:[
+
+{value:22.45,name:'中国一汽'},
+{value:43.51,name:'上汽集团'},
+{value:26.60,name:'东风公司'},
+{value:23.61,name:'长安汽车'},
+{value:22.75,name:'广汽集团'},
+{value:13.87,name:'北汽集团'},
+{value:10.12,name:'吉利控股'},
+{value:10.09,name:'长城汽车'},
+{value:8.15,name:'奇瑞汽车'},
+{value:10.49,name:'比亚迪股份'},
+{value:31.74,name:'其它'}
+            ]
+        }
+    ]
+};
+
+myChart.setOption(option);
+    </script>
+</div>
+							</div>
+							<div class="box-4">
+<UL>
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236845.html"  target="_blank">
+<span class="cont">2025年6月新能源汽车产销情况简析</span>
+</a></LI>
+
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236359.html"  target="_blank">
+<span class="cont">2024年2月中国汽车工业协会发布会</span>
+</a></LI>
+
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236270.html"  target="_blank">
+<span class="cont">2023年10月汽车工业产销情况</span>
+</a></LI>
+
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236269.html"  target="_blank">
+<span class="cont">2023年9月汽车工业产销情况</span>
+</a></LI>
+
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236151.html"  target="_blank">
+<span class="cont">2023年8月汽车工业产销情况</span>
+</a></LI>
+
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236133.html"  target="_blank">
+<span class="cont">2023年7月新能源汽车产销情况简析</span>
+</a></LI>
+
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236132.html"  target="_blank">
+<span class="cont">2023年7月汽车工业产销情况简析</span>
+</a></LI>
+
+  
+<LI><a href="http://www.caam.org.cn/chn/4/cate_39/con_5236097.html"  target="_blank">
+<span class="cont">2023年7月汽车工业产销情况</span>
+</a></LI>
+
+
+
+</UL>						    </div>
+						</div>
+					</div>
+						<!-- 国外数据 -->
+					<div class="fast pt30">
+						<div class="fastHd">
+							<span>国外数据</span>
+							<a href="http://www.caam.org.cn/chn/4/cate_40/list_1.html" target="_blank" class="moreBox">更多&gt;&gt;</a>
+						</div>
+						<div class="body-b">
+                                                         
+							<div class="box-4">
+<UL>
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_40/con_5235507.html"  target="_blank">
+<span class="cont">2022年1月汽车生产企业出口情况简析</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_40/con_5235020.html"  target="_blank">
+<span class="cont">2021年10月汽车商品进出口情况简析</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_40/con_5233326.html"  target="_blank">
+<span class="cont">2021年2月乘用车分国别销售情况简析</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_40/con_5232743.html"  target="_blank">
+<span class="cont">2020年11月汽车商品进出口情况简析</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_40/con_5232436.html"  target="_blank">
+<span class="cont">2020年10月汽车商品进出口情况简析</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_40/con_5231562.html"  target="_blank">
+<span class="cont">2020年1-7月国内六大地区客车销售情况简析</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_40/con_5231559.html"  target="_blank">
+<span class="cont">2020年1-7月乘用车分国别销售情况简析</span>
+</a></LI>
+
+</UL>						    </div>
+						</div>
+					</div>
+					<!-- 广告 -->
+					<div class="img-b">
+<a href="http://www.evcipa.org.cn/"><img src="http://www.caam.org.cn/images/addImg-06.png" alt="" /></a>					</div>
+					<!-- 大洋洲 -->
+					<div class="fast pt30">
+						<div class="fastHd">
+							<span>大洋洲</span>
+							<a href="http://www.caam.org.cn/chn/4/cate_56/list_1.html" target="_blank" class="moreBox">更多&gt;&gt;</a>
+						</div>
+						<div class="body-b">
+							<div class="body-b-top">
+								<div class="data clear" id="oceaniaId">
+									<ul>
+										<li class="check"><a href="http://www.caam.org.cn/chn/4/cate_57/list_1.html" target="_blank">澳大利亚</a></li>
+										<li><a href="http://www.caam.org.cn/chn/4/cate_58/list_1.html" target="_blank">新西兰</a></li>
+									</ul>
+								</div>
+								<div class="oceaniaPic" style="display:none;">
+									<div class="rdImg"><div class="rdImg" id = "xxlcc"></div>
+ <script type="text/javascript">
+// 基于准备好的dom，初始化echarts实例
+ 
+ var myChart = echarts.init(document.getElementById('xxlcc'),'light', {renderer: 'svg'});
+
+option = {
+    title: {
+        text: '汽车(分车型)销量',
+        subtext: '单位：万辆'
+   },
+    tooltip: {
+        trigger: 'axis',
+       //confine:false,
+        position:['10%', '10%'],
+        axisPointer: {
+            type: 'shadow'
+        }
+    },
+    //legend: {
+    //    data: ['2017年','2018年']
+   // },
+    grid: {
+        left: '3%',
+        right: '4%',
+        bottom: '3%',
+        containLabel: true
+    },
+    yAxis: {
+        type: 'value',
+        boundaryGap: [0, 0.01]
+    },
+    xAxis: {
+        type: 'category',
+        data: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+         axisLabel:{ //调整x轴的lable  
+            textStyle:{
+                fontSize:6// 让字体变大
+            },
+           interval:0,//横轴信息全部显示  
+           rotate:-40,//-30度角倾斜显示 
+        }
+    },
+    series: [
+       {
+            name:'2017年',
+            type:'bar',
+            //color: 'blue',
+            //stack: '搜索引擎',
+            data:[8.5, 8.9, 10.5, 8.3, 10.3, 13.4, 9.3, 9.7, 10.0, 9.6, 10.1, 10.3]
+        },
+        {
+            name:'2018年',
+            type:'bar',
+            //stack: '搜索引擎',
+            data:[8.9, 9.6, 10.7, 8.3, 10.1,13.0,,,,,,]
+        }
+    ]
+};
+
+// 使用刚指定的配置项和数据显示图表。
+        myChart.setOption(option);
+    </script>
+</div>
+									<div class="rdImg"><img src="http://www.caam.org.cn/images/s-07.png" alt=""  >
+</div>
+								</div>
+							</div>
+							<div class="box-4">
+								<div class="oceaniaList">
+									<div><UL>
+
+<LI>
+<a href="http://www.caam.org.cn/chn/4/cate_57/con_5231897.html"  target="_blank">
+<span class="cont">2020年7月份澳大利亚汽车(分品牌)销量</span>
+</a>
+</LI>
+
+
+
+<LI>
+<a href="http://www.caam.org.cn/chn/4/cate_57/con_5231896.html"  target="_blank">
+<span class="cont">2020年7月份澳大利亚汽车(分车型)销量</span>
+</a>
+</LI>
+
+
+
+<LI>
+<a href="http://www.caam.org.cn/chn/4/cate_57/con_5231332.html"  target="_blank">
+<span class="cont">2020年6月份澳大利亚汽车(分品牌)销量</span>
+</a>
+</LI>
+
+
+
+<LI>
+<a href="http://www.caam.org.cn/chn/4/cate_57/con_5231331.html"  target="_blank">
+<span class="cont">2020年6月份澳大利亚汽车(分车型)销量</span>
+</a>
+</LI>
+
+
+
+<LI>
+<a href="http://www.caam.org.cn/chn/4/cate_57/con_5231165.html"  target="_blank">
+<span class="cont">2020年5月份澳大利亚汽车(分品牌)销量</span>
+</a>
+</LI>
+
+
+
+<LI>
+<a href="http://www.caam.org.cn/chn/4/cate_57/con_5231164.html"  target="_blank">
+<span class="cont">2020年5月份澳大利亚汽车(分车型)销量</span>
+</a>
+</LI>
+
+</UL></div>
+									<div><UL>
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_58/con_5231893.html" target="_blank"
+>
+<span class="cont">2020年7月份新西兰商用车(分品牌)销量</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_58/con_5231892.html" target="_blank"
+>
+<span class="cont">2020年7月份新西兰乘用车(分品牌)销量</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_58/con_5231631.html" target="_blank"
+>
+<span class="cont">2020年6月份新西兰商用车(分品牌)销量</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_58/con_5231630.html" target="_blank"
+>
+<span class="cont">2020年6月份新西兰乘用车(分品牌)销量</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_58/con_5231240.html" target="_blank"
+>
+<span class="cont">2020年5月份新西兰商用车(分品牌)销量</span>
+</a></LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_58/con_5231239.html" target="_blank"
+>
+<span class="cont">2020年5月份新西兰乘用车(分品牌)销量</span>
+</a></LI>
+
+</UL></div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- 非洲 -->
+					<div class="fast pt30">
+						<div class="fastHd">
+							<span>非洲</span>
+							<a href="http://www.caam.org.cn/chn/4/cate_66/list_1.html" target="_blank"  class="moreBox">更多&gt;&gt;</a>
+						</div>
+						<div class="body-g">
+							<div class="box-4">
+<UL>
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231370.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非客车(分制造商)(8.5t以上)销量</span>
+</a>
+</LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231369.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非超重型商用车(分制造商)销量</span>
+</a>
+</LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231368.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非重型商用车(分制造商)销量</span>
+</a>
+</LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231367.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非中型商用车(分制造商)销量</span>
+</a>
+</LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231366.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非轻型商用车(分制造商)销量</span>
+</a>
+</LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231365.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非乘用车(分制造商)销量</span>
+</a>
+</LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231364.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非汽车(分制造商)销量</span>
+</a>
+</LI>
+
+
+
+<LI><a href="http://www.caam.org.cn/chn/4/cate_66/con_5231363.html" target="_blank">
+<span class="point"></span>
+<span class="cont">2020年6月份南非汽车(分车型)销量</span>
+</a>
+</LI>
+
+</UL>						    </div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+		</div>
+	</div>
+	<!-- 友情链接 -->
+	<div class="friendlink">
+		<div class="w980">
+			<div class="conont">
+				<div class="contb">友情链接</div>
+<!--
+<div class="contc" >
+	<div class="treeHd" onclick="showhidediv('friendlink1');" >---- 协会分支机构 ----<span class="downArr" ></span></div>
+	<div class="tree" style="display:none;" id="friendlink1"  onmouseout="showhidediv('friendlink1');">
+		<div class="treeList">
+			<span class="uparrow"></span>
+			<ul style = height:220px;overflow:auto;>
+				<li><a href="http://www.caam.org.cn/fdj"  target="_blank">车用发动机分会</a></li>
+				<li><a href="http://www.caam.org.cn/djdq"  target="_blank">车用电机电器分会</a></li>
+				<li><a href="http://fz.chinaautoforum.cn/cylqq/"  target="_blank">车用滤清器分会</a></li>
+				<li><a href="http://www.caam.org.cn/csfj"  target="_blank">车身附件分会</a></li>
+				<li><a href="http://www.caam.org.cn/cq"  target="_blank">车桥分会</a></li>
+                                <li><a href="http://fz.chinaautoforum.cn/ycyb/"  target="_blank">车用仪表分会</a></li>
+				<li><a href="http://www.m-gt.com/"  target="_blank">排气消声系统分会</a></li>
+				<li><a href="http://www.caam.org.cn/ss"  target="_blank">上市公司分会</a></li>
+				<li><a href="http://www.caam.org.cn/jzq"  target="_blank">减振器分会</a></li>
+				<li><a href="http://www.caam.org.cn/cl"  target="_blank">车轮分会</a></li>
+				<li><a href="http://www.caam.org.cn/cd"  target="_blank">车用灯具分会</a></li>
+				<li><a href="http://www.cnspv.cn/"  target="_blank">专用车分会</a></li>
+				<li><a href="http://www.caam.org.cn/fc"  target="_blank">房车分会</a></li>
+				<li><a href="http://www.caamzxfh.com/"  target="_blank">转向器分会</a></li>
+				<li><a href="http://www.remanchina.org/"  target="_blank">汽车零部件再制造分会</a></li>
+				<li><a href="http://caam.servision.com.cn/" target="_blank">后市场分会</a></li>
+				<li><a href="http://www.caam.org.cn/zdq"  target="_blank">制动器分会</a></li>
+				<li><a href="http://www.caam.org.cn/kt"  target="_blank">汽车空调分会</a></li>
+                                <li><a href="http://fz.chinaautoforum.cn/xxfw/"  target="_blank">信息服务分会</a></li>
+                                <li><a href="http://fz.chinaautoforum.cn/rqqc/"  target="_blank">燃气分会</a></li>
+				</ul>
+			</div>
+		</div>
+</div>
+-->
+<div class="contc">
+	<div class="treeHd" onclick="showhidediv('friendlink2');">---- 合作协会 ----<span class="downArr" ></span></div>
+		<div class="tree" style="display:none;" id="friendlink2"  onmouseout="showhidediv('friendlink2');">
+			<div class="treeList">
+				<span class="uparrow"></span>
+				<ul style = height:220px;overflow:auto;>
+                                       <li><a href="http://www.jama.or.jp/"  target="_blank">日本自动车工业会</a></li>
+					<li><a href="http://www.acea.be/"  target="_blank">欧洲汽车工业协会</a></li>
+				       <li><a href="http://www.aiag.org/"  target="_blank">美国汽车行动集团</a></li>
+				        <li><a href="www.vda.de"  target="_blank">德国汽车工业协会</a></li>
+					<li><a href="http://www.thaiautoparts.or.th/"  target="_blank">泰国汽车零部件协会</a></li>
+					<li><a href="http://www.acmainfo.com/"  target="_blank">印度汽车零部件协会</a></li>
+					<li><a href="http://www.siamindia.com/"  target="_blank">印度汽车工业协会</a></li>
+					<li><a href="http://www.apma.ca/"  target="_blank">加拿大汽车零部件协会</a></li>
+					<li><a href="http://www.kama.or.kr/MainController"  target="_blank">韩国汽车工业协会</a></li>
+					<li><a href="http://www.japia.or.jp/"  target="_blank">日本自动车部品工业会</a></li>
+				<li><a href="http://www.jamabj.cn/"  target="_blank">日本自动车工业会北京代表处</a></li>
+				<li><a href="http://www.ttvma.org.tw/"  target="_blank">台湾区车辆工业同业工会</a></li>
+			</ul>
+			</div>
+		</div>
+	</div>
+<div class="contc">
+		<div class="treeHd" onclick="showhidediv('friendlink3');">---- 相关链接 ----<span class="downArr" ></span></div>
+		<div class="tree" style="display:none;" id="friendlink3"  onmouseout="showhidediv('friendlink3');">
+			<div class="treeList">
+			<span class="uparrow"></span>
+				<ul style = height:220px;overflow:auto;>
+				<li><a href="http://www.gov.cn/" target="_blank">中央人民政府</a></li>
+				<li><a href="http://www.miit.gov.cn/"  target="_blank">工业和信息化部</a></li>
+				<li><a href="http://www.mca.gov.cn/"  target="_blank">民政部</a></li>
+				<li><a href="http://cmif.mei.net.cn/"  target="_blank">中国机械工业联合会</a></li>
+				<li><a href="http://www.cnca.gov.cn/"  target="_blank">国家认证认可监督管理委员会</a></li>
+				<li><a href="http://www.mps.gov.cn/"  target="_blank">公安部</a></li>
+				<li><a href="http://www.sac.gov.cn/"  target="_blank">国家标准化管理委员会</a></li>
+				<li><a href="http://www.mofcom.gov.cn/" target="_blank">商务部</a></li>
+				<li><a href="http://www.sdpc.gov.cn/" target="_blank">国家发展和改革委员会</a></li>
+				<li><a href="http://www.aqsiq.gov.cn/" target="_blank">国家质量监督检验检疫总局</a></li>
+				<li><a href="http://www.sasac.gov.cn/" target="_blank">国务院国有资产监督管理委员会</a></li>
+				<li><a href="http://www.customs.gov.cn/publish/portal0/"  target="_blank">海关总署</a></li>
+				<li><a href="http://www.most.gov.cn/"  target="_blank">科学技术部</a></li>
+			<li><a href="http://www.mof.gov.cn/index.htm"  target="_blank">财政部</a></li>
+			<li><a href="http://www.moc.gov.cn/"  target="_blank">交通运输部</a></li>
+			<li><a href="http://www.mee.gov.cn/"  target="_blank">生态环境部</a></li>
+		        <li><a href="http://www.stats.gov.cn/"  target="_blank">国家统计局</a></li>
+			<li><a href="http://www.drc.gov.cn/"  target="_blank" >国务院发展研究中心</a></li>
+			<li><a href="http://www.saic.gov.cn/"  target="_blank">国家市场监督管理总局</a></li>
+			<li><a href="http://www.nea.gov.cn/"  target="_blank">国家能源局</a></li>
+			<li><a href="http://www.csrc.gov.cn/pub/newsite/"  target="_blank">中国证券监督管理委员会</a></li>
+			<li><a href="http://www.circ.gov.cn/web/site0/"  target="_blank">中国保险监督管理委员会</a></li>
+			<li><a href="http://www.sipo.gov.cn/"  target="_blank">国家知识产权局</a></li>
+			<li><a href="http://www.chinatax.gov.cn/"  target="_blank">国家税务总局</a></li>
+			<li><a href="https://www.ciie.org/zbh/index.html"  target="_blank">中国国际进口博览会</a></li>
+		</ul>
+		</div>
+	</div>
+</div>
+<div class="contc">
+	<div class="treeHd" onclick="showhidediv('friendlink4');">---- 合作媒体 ----<span class="downArr" ></span></div>
+		<div class="tree" style="display:none;" id="friendlink4"  onmouseout="showhidediv('friendlink4');">
+			<div class="treeList">
+			<span class="uparrow"></span>
+			<ul style = height:220px;overflow:auto;>
+                          
+				
+			</ul>
+	</div>
+	</div>
+</div>			</div>
+		</div>
+	</div>
+	<!-- 页脚 -->
+	<div class="footer">
+<div class="w980">
+		<div class="article-a f65abe1">
+			<span>关于我们</span> | <span>联系方式</span> | <span>服务内容</span> | <span>广告刊例</span> | <span>网站地图</span>
+		</div>
+		<div class="article-a">
+				<span>Copyright&copy;
+<a href="http://www.caam.org.cn/" target="_blank">
+中国汽车工业协会
+</a>
+</span> | 
+<span class="f65abe1">
+<a href="https://beian.miit.gov.cn/" target="_blank">
+京ICP备05030302-7
+</a>
+</span> | 
+<span class="f65abe1">
+<a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010602104120">
+京公网安备 11010602104120号
+</a>
+</span>
+		</div>
+		<div class="article-a">
+			<span>地址：北京市丰台区汽车博物馆东路诺德中心11号楼33层</span> | <span>邮编：100160</span> | <span>E-mail:caam@caam.org.cn</span>
+		</div>
+		<div class="article-a">
+			<span style="display:none;" class="ffff">电话：010-63979900</span>
+			<span>电话：010-63979900</span>
+		</div>
+</div>	</div>
+</body>
+</html>

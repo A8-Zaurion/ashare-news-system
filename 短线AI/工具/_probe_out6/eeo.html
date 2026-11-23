@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang=zh-CN>
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="HandheldFriendly" content="True" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<meta name="renderer" content="webkit" />
+  <title>经济观察网-首页</title>
+  <meta name="keywords" content="经济观察网，经济观察报，电子报纸,电子杂志,财经媒体,观察家,eeo" />
+  <meta name="description" content="经济观察网是赋能中国商业全球决策的财经资讯平台。20余年来，经济观察网以“理性、建设性”为基本价值观，服务于中国主流商业人群，目前是中国最具影响力的财经商业信息提供者和资讯平台之一。见证着中国企业和企业家的持续成长，也见证着中国经济的蓬勃发展。" />
+
+  <meta name="URL" content="http://www.eeo.com.cn" />
+  <meta name="title" content="专业财经新闻网站" />
+
+  <meta name="baidu_union_verify" content="408775e14748f2475adb9911f2990a33">
+  <meta name="verify-v1" content="sOT5jBB7T1adQvvYvFvIAJjqInu6Fpl4IrxQY8xmP24=" />
+  <meta name="verify-v1" content="lbQxqJs+JxJUrmb7XAyfA+xUenItwC4DR5OqyhpVXd4=" />
+
+  <script src="https://img.eeo.com.cn/2023/js/jquery-1.11.3.min.js" type="text/javascript"></script>
+  <!-- 轮播图 -->   
+  <script src="https://img.eeo.com.cn/2023/js/swiper_8.4.7/swiper-bundle.min.js" type="text/javascript"></script>
+  <link href="https://img.eeo.com.cn/2023/js/swiper_8.4.7/swiper-bundle.min.css" rel="stylesheet" />
+  <!-- 瀑布流 -->
+  <script src="https://img.eeo.com.cn/2023/js/masonry.pkgd.min.js" type="text/javascript"></script>
+  <!-- 滚动 -->
+  <script src="https://img.eeo.com.cn/2023/js/jquery.SuperSlide.2.1.1.js" type="text/javascript" charset="utf-8"></script>
+  <link href="https://img.eeo.com.cn/2023/css/style.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://img.eeo.com.cn/pc/css/style.css" />
+
+  <script type="text/javascript">
+    //判断是否为移动端，跳转移动端页面;
+    function IsPC(){  
+       var userAgentInfo = navigator.userAgent;  
+       var Agents = new Array("Android", "iPhone", "SymbianOS", "Windows Phone", "iPad", "iPod", "Harmony");  
+       var flag = true;  
+       for (var v = 0; v < Agents.length; v++) {  
+         if (userAgentInfo.indexOf(Agents[v]) > 0) { flag = false; break; }  
+       }  
+       return flag;  
+    }  
+    if(!IsPC()){
+      window.location.href="https://m.eeo.com.cn";
+    }
+  </script>    
+</head>
+  <body class="index">
+    <!-- <div class="ad_w">
+      <a href="#" target="_blank">
+        <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/jpg/96F82066F30D536AAEA3C9A155CB4184.jpg" />
+      </a>
+    </div> -->
+    
+    <div class="ad_1000">
+      <div class="swiper topAd">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+                      <a href="https://www.eeo.com.cn/2026/1010/1059940.shtml" target="_blank">
+                          <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/56EAAA8007B0ED5D0CCB66325E98CD2B.jpg">
+                      </a>
+                    </div>
+
+                  </div>
+      </div>
+    </div>
+        <!-- head开始 -->
+    <div class="head">
+  <div class="head_main">
+    <div class="logo">
+      <img src="https://img.eeo.com.cn/2024/images/logo.jpg" />
+    </div>
+    <div class="user">
+      <p>
+        
+        <a class="fg_logo" href="https://app.eeo.com.cn/?app=member&controller=panel&action=profile" id="nickname"></a>
+        <a class="tc_logo_dl fg_logo">退出</a>
+
+        <a href="https://app.eeo.com.cn/?app=member&controller=index&action=card" target="_blank">激活卡</a>
+        <a href="https://www.eeo.com.cn/epaper/eeocover/1.shtml" target="_blank">电子版</a>
+        <a href="javascript:void(0);" id="card"><img src="https://img.eeo.com.cn/2024/images/card.png" style="width: 16px; height: 16px; margin-bottom: 3px;"> 购物车</a>
+        <a href="https://app.eeo.com.cn/?app=member&controller=index&action=register" target="_blank" class="xd-logo-l">注册</a>
+        <a href="javascript:void(0);" class="login_dl xd-logo-l">登录</a></p>
+      <img src="https://img.eeo.com.cn/2024/images/top_qrcode.png" />
+    </div>
+    <div class="nav_btn">
+      <img src="https://img.eeo.com.cn/2023/images/menu-button.png" />
+    </div>
+  </div>      
+</div>
+<script type="text/javascript">
+  $('#card').click(function(){
+    var localStorageUrl = 'https://jg-mvvm.eeo.com.cn/cart';
+    if ($.cookie(COOKIE_PRE+'auth')) {
+      window.location.href = localStorageUrl;
+    } else {
+      $(".overlay").show();
+      $(".modal").show();
+      $("#login_css").addClass("zoomInDown");
+      localStorage.setItem("localStorageUrl", localStorageUrl);
+    }
+  })
+</script>
+    <!-- head结束 -->
+    <div id="login_css" class="modal pop_login animated" style="top: 135px; left:50%; margin-left: -210px; display: none; ">
+	<div class="p_b_bd ">
+		<div class="img_logo_wp">
+			<img src="https://img.eeo.com.cn/pc/images/logo.png" alt="">
+		</div>
+		<div class="tb_wpb">
+			<div class="hd">
+				<h3>
+					<p class="ts_p"><span class="login_active one">用户名登录</span>/<span class="two">手机号登录</span></p>
+					<p  class="pay_b_logo" style="">还没有账号？<a  href="https://app.eeo.com.cn/?app=member&controller=index&action=register" title="" class="text_cite">免费注册</a></p>
+				</h3>
+			</div>
+			<div class="bd bd_bg fs login_showz">
+    				<p id="al_warn" class="in_box_cite color_red" style="display: none;"></p>
+    				<div class="in_box">
+    					<label  for="username" style="" ></label>
+    					<input  class="in_txt" id="username" type="text" name="username" required="required"  placeholder="用户名："/>
+    				</div>
+    				<div class="in_box">
+    					<label for="password" ></label>
+    					<input name="password" value="" class="in_txt" id="password"  required="required" type="password" placeholder="密码" >
+    				</div>
+    				<div class="in_box in_boxa" style="display:block;">
+    				</div>
+    				<div class="pay_btn">
+    					<input class="login_dl_pd" type="submit" value="登 录" />
+    				</div>
+				<a href="http://app.eeo.com.cn/?app=member&controller=index&action=wxqrlogin" style="color: white">
+					<div style="color: #f6f6f6;background: #1dad17;position: relative;display: flex;padding: 12px 20px;font-size: 18px;justify-content: center;border-radius: 3px;" class="wechat-login qxjg">
+						<img style="display: block;margin-right: 0.4rem;height: 20px;" src="https://img.eeo.com.cn/pc/images/wx_login_icon.png" alt="">
+						微信注册或登录
+					</div>
+				</a>
+    				<p class="pay_a_logo"><a href="https://app.eeo.com.cn/?app=member&controller=index&action=resetpwd" title="忘记密码？" target="_blank" class="text_cite">忘记密码？</a></p>
+    				
+						<div style="height: 20px; width: 100%; clear: both;"></div>
+			</div>
+			<div class="bd bd_bg ft" id="login_phone">
+				<p id="al_warn2" class="in_box_cite color_red" style="display: none;"></p>
+				<div class="in_box">
+					<label  for="username2" style="" ></label>
+					<input  class="in_txt" id="username2" type="text" name="username2" required="required"  placeholder="手机号："/>
+				</div>
+				<div class="in_box" style="overflow: hidden;">
+                    <label  for="register_seccode" style="" ></label>
+                    <input  class="in_txt" id="register_seccode" type="text" name="seccode" required="required"  placeholder="随机验证码：" style="height:6px;width: 200px;float: left;" />
+                    <img src="" id="seccodeimg2" onclick="this.src='http://app.eeo.com.cn/?app=system&controller=seccode&action=image&id='+Math.random()*5;" style="cursor:pointer;padding:0;margin-top:0;border:none; height: 40px;width: 100px;float: right;"/>
+                </div>
+				<div class="in_box" style="overflow: hidden;">
+					<label for="password" ></label>
+					<input name="password2" value="" class="in_txt" id="password2"  style="height:6px;width: 200px;float: left;" required="required" type="text" placeholder="验证码" >
+					<input id="mobile_send1" value="发送短信码" style="padding:0;margin-top:0;border:none; height: 40px;color: #fff;   background-color: #bbbbbb;width: 100px;float: right;" disable="disable"  class="fl-r submit disable button1" type="button">
+
+				</div>
+				<div class="in_box in_boxa" style="display:block;">
+					<p class="pay_a_logo"><a href="https://app.eeo.com.cn/?app=member&controller=index&action=resetpwd" title="忘记密码？" target="_blank" class="text_cite">忘记密码？</a></p>
+				</div>
+				<div class="pay_btn">
+					<div class="code_tj"   style="   background: #e31e27 none repeat scroll 0 0;border-radius: 3px;color: #fff;display: inline-block;font: 18px/45px 微软雅黑;height: 45px;position: relative;text-align: center;width: 100%;border: 0;">登 录</div>
+				</div>
+				<a href="https://app.eeo.com.cn/?app=member&controller=index&action=wxqrlogin" style="color: white">
+					<div style="color: #f6f6f6;background: #1dad17;position: relative;display: flex;padding: 12px 20px;font-size: 18px;justify-content: center;border-radius: 3px;" class="wechat-login qxjg">
+						<img style="display: block;margin-right: 0.4rem;height: 20px;" src="https://img.eeo.com.cn/pc/images/wx_login_icon.png" alt="">
+						微信注册或登录
+					</div>
+				</a>
+			</div>
+		</div>
+		<a id="log_close" class="p_b_close" title="关闭" href="javascript:void(0);">关闭</a>
+	</div>
+</div>
+<div class="overlay" style=" display: none;"></div>	
+<script src="https://img.eeo.com.cn/2023/js/login.js" type="text/javascript" charset="utf-8"></script><!--引用判断 以及效果-->
+<script type="text/javascript" src="https://img.eeo.com.cn/js/config.js"></script><!--定义url-->
+<script type="text/javascript" src="https://img.eeo.com.cn/js/lib/jquery.cookie.js"></script> <!--定义cookie.js-->
+<script type="text/javascript">
+	var http_protocol = document.location.protocol;
+
+    $("#login_css .ts_p .one").click(function () {
+        $(this).addClass("login_active").siblings("span").removeClass("login_active");
+        $("#login_css .fs").addClass("login_showz").siblings(".ft").removeClass("login_showz");
+    })
+    $("#login_css .ts_p .two").click(function () {
+        $(this).addClass("login_active").siblings("span").removeClass("login_active");
+        $("#login_css .ft").addClass("login_showz").siblings(".fs").removeClass("login_showz");
+        $("#seccodeimg2").attr('src', 'http://app.eeo.com.cn/?app=system&controller=seccode&action=image&id='+Math.random()*5);
+    })
+
+    $('#login_phone .code_tj').click(function(){
+        var username2= $("input[name=username2]").val();
+        var password2 = $("input[name=password2]").val();
+        if (!username2) {
+            $('#al_warn2').text('*请输入手机号');
+            $("#al_warn2").show();
+            return false;
+        }
+        if (!password2) {
+            $('#al_warn2').text('*请输入验证码');
+            $('#al_warn2').show();
+            return false;
+        }
+
+        $.ajax({
+            dataType:'jsonp',
+            type:'get',
+            data:{'username2' : username2,'password2':password2,jsonp_callback1:'jsonp_callback1'},
+            url:http_protocol+'//app.eeo.com.cn/?app=member&controller=index&action=codelogin',
+            success:function(res){
+
+            }
+        })
+
+
+    })
+    var getRequest = true; // 是否请求验证码
+    $('#mobile_send1').click(function(){
+        if ($(this).attr('disable') == 'disable' && !getRequest) {
+            return false;
+        }
+        var mobileNum = $('#username2').val();
+        if (!mobileNum) {
+            $('#username2').parent().addClass('border-red');
+            $('#al_warn2').text('*请输入手机号');
+            $("#al_warn2").show();
+            return false;
+        }else{
+            $("#al_warn2").hide();
+        }
+
+
+        if (getRequest) {
+            $.ajax({
+                dataType:'jsonp',
+                type:'get',
+                data:{'mobilenumber' : parseInt($('#username2').val()),'seccode':$('#register_seccode').val(),jsonp_callback:'jsonp_callback'},
+                url:http_protocol+'//app.eeo.com.cn/?app=member&controller=index&action=sendmessages',
+                success:function(res){
+
+                }
+            })
+        }
+    });
+
+    function jsonp_callback(res){
+        if (res.state) {
+			//$('#seccodeimg2').click();
+            var waitTime = 60;
+            var timer = setInterval(function(){
+                $('#mobile_send1').addClass('disable').attr('disable', 'disable');
+
+                $('#mobile_send1').val(--waitTime +'重新获取');
+                if (waitTime == 0) {
+                    clearInterval(timer);
+                    $('#mobile_send1').removeClass('disable').css('cursor','pointer').attr('disable', '').val('重新获取');
+                    getRequest = true;
+                }
+            }, 1000);
+            getRequest = false;
+            alert(res.message);
+        } else {
+            alert(res.error);
+        }
+	}
+
+    function jsonp_callback1(res){
+        if (res.state==true) {
+            window.location.href =http_protocol+'//app.eeo.com.cn/?app=memberpay&controller=index&action=eeoepaper';
+            return false;
+        } else {
+            alert(res.error);
+            window.location.reload();
+            return false;
+        }
+    }
+
+</script>
+    <!-- 导航开始 -->
+    <div class="nav"><div class="nav_main"><ul><li class="text" data-id="b048c7211db949eeb7443cd5b9b3bfe3"><a href="https://www.eeo.com.cn">推荐</a><div class="sub_nav">
+                <dl><dd><a href="https://www.eeo.com.cn/jg/tuijian/jingjiguanchabao/">经济观察报</a></dd><dd><a href="https://www.eeo.com.cn/jg/tuijian/zhengcejiedu/">政策解读</a></dd><dd><a href="https://www.eeo.com.cn/jg/tuijian/shangshigongsi/">上市公司</a></dd><dd><a href="https://www.eeo.com.cn/jg/tuijian/xiandaiguanggao/">现代广告</a></dd><dd><a href="https://www.eeo.com.cn/jg/tuijian/luntanhuodong/">论坛活动</a></dd><dd><a href="https://www.eeo.com.cn/jg/tuijian/wenhuayishu/">文化艺术</a></dd><dd><a href="https://www.eeo.com.cn/jg/tuijian/xinliguancha/">心理观察</a></dd></dl></div></li><li>|</li><li class="text" data-id="13fc583f24f64b248fe42ebc71cdec87"><a href="https://www.eeo.com.cn/jg/kuaixun/">快讯</a><div class="sub_nav">
+        <dl><dd><a href="https://www.eeo.com.cn/jg/kuaixun/">全部</a></dd><dd><a href="https://www.eeo.com.cn/jg/kuaixun/shizheng/">时政</a></dd><dd><a href="https://www.eeo.com.cn/jg/kuaixun/gongsi/">公司</a></dd><dd><a href="https://www.eeo.com.cn/jg/kuaixun/agu/">A股</a></dd><dd><a href="https://www.eeo.com.cn/jg/kuaixun/ganggu/">港股</a></dd><dd><a href="https://www.eeo.com.cn/jg/kuaixun/meigu/">美股</a></dd><dd><a href="https://www.eeo.com.cn/jg/kuaixun/jijin/">基金</a></dd><dd><a href="https://www.eeo.com.cn/jg/kuaixun/shangpin/">商品</a></dd></dl></div></li><li>|</li><li class="text" data-id="6d25131016de4200bf28724e31924406"><a href="https://www.eeo.com.cn/jg/keji/">科技+</a></li><li>|</li><li class="text" data-id="9cdd41e11a114e5d8cbb8be12474aadd"><a href="https://www.eeo.com.cn/jg/jinrong/">金融</a><div class="sub_nav">
+        <dl><dd><a href="https://www.eeo.com.cn/jg/jinrong/licai/">理财</a></dd><dd><a href="https://www.eeo.com.cn/jg/jinrong/yinxing/">银行</a></dd><dd><a href="https://www.eeo.com.cn/jg/jinrong/baoxian/">保险</a></dd><dd><a href="https://www.eeo.com.cn/jg/jinrong/jijin/">基金</a></dd><dd><a href="https://www.eeo.com.cn/jg/jinrong/zhengquan/">证券</a></dd><dd><a href="https://www.eeo.com.cn/jg/jinrong/xintuo/">信托</a></dd></dl></div></li><li>|</li><li class="text" data-id="317476ab2e7b4c34918b73f7d04e2e52"><a href="https://www.eeo.com.cn/jg/chanye/">产业</a><div class="sub_nav">
+        <dl><dd><a href="https://www.eeo.com.cn/jg/chanye/qiche/">汽车</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/nengyuan/">能源</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/jiaotong/">交通</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/tmt/">TMT</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/zhijia/">智家</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/dikong/">低空</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/nongye/">农业</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/chengshi/">城市</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/wenlv/">文旅</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/dayi/">大医</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/jiaoyu/">教育</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/xiaofei/">消费</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/shishang/">时尚</a></dd><dd><a href="https://www.eeo.com.cn/jg/chanye/wenti/">文体</a></dd></dl></div></li><li>|</li><li class="text" data-id="e71afa970ed44f3d9ded2bdccaf9ba78"><a href="https://www.eeo.com.cn/jg/guanchajia/">观察家</a></li><li>|</li><li class="text" data-id="eeca2a456f074ab7a2267abc354a9f61"><a href="https://www.eeo.com.cn/jg/esg/">ESG</a><div class="sub_nav">
+        <dl><dd><a href="https://www.eeo.com.cn/jg/esg/esgxinwen/">ESG新闻</a></dd><dd><a href="https://www.eeo.com.cn/jg/esg/tanxinwen/">碳新闻</a></dd><dd><a href="https://www.eeo.com.cn/jg/esg/yuqingredian/">舆情热点</a></dd><dd><a href="https://www.eeo.com.cn/jg/esg/xingyeyanjiu/">行业研究</a></dd><dd><a href="https://www.eeo.com.cn/eeo/esg/esg_grade.html">上市公司</a></dd></dl></div></li><li>|</li><li class="text" data-id="c6e61ee8fb9f41d9ba0d6a2f241b54e6"><a href="https://www.eeo.com.cn/jg/chuhai/">出海</a></li><li>|</li><li class="text" data-id="4c338867fc73493cb4bbb9280d015526"><a href="https://www.eeo.com.cn/jg/shuping/">书评</a></li><li>|</li><li class="text" data-id="d8fea1b87ded46229173a28e5afb76bc"><a href="https://www.eeo.com.cn/jg/zhuanti/">专题</a></li><li>|</li><li class="text" data-id="8a56e07a43384fa08b068bef27ed7ea3"><a href="https://www.eeo.com.cn/jg/lishidili/">历史地理</a></li><li>|</li><li class="text" data-id="785c6c06c6734d0e90f4849087fb47b7"><a href="https://www.eeo.com.cn/jg/quanqiupinpai/">全球品牌</a><div class="sub_nav">
+        <dl><dd><a href="https://www.eeo.com.cn/jg/quanqiupinpai/mingpinmingqi/">名品名企</a></dd></dl></div></li><li>|</li><li class="text" data-id="6ddadc1706c9a27ded710e361614bafc"><a href="https://www.eeo.com.cn/shipin/">视频</a></li><li>|</li><li class="text" data-id="e7bfdd082927fb1ef803eb333cc789aa"><a href="https://www.eeo.com.cn/jg/zhibo/">直播</a></li><li>|</li><li class="text" data-id="a2a973e0a00e8f3e5d7e3334bfdf9a43"><a href="https://www.eeo.com.cn/jg/tupian/">图片社</a></li></ul>
+            <div class="search">
+            <a href="https://www.eeo.com.cn/search/index.shtml" target="_blank">
+                <img src="https://img.eeo.com.cn/2023/images/search_icon.jpg">
+            </a>
+            </div>
+        </div></div>
+    <script>$('div.nav_main>ul>li:eq(0)').addClass('active');</script>
+    <!-- 导航结束 -->
+
+    <!-- 主体 -->
+    <div class="main">
+
+      <div class="main_flex">
+
+        <!-- 左边栏目 -->
+        <div class="box_L">
+          
+          <!-- 轮播图 -->
+          <div class="swiper focus">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide">
+                      <a href="http://www.eeo.com.cn/2026/1014/1064473.shtml" target="_blank">
+                        <div class="focus_img">
+                          <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/AF4BF1CF98A921B9399CEBE6516DF0C5.jpg">
+                        </div>
+                        <div class="focus_text">
+                          <h5>2%香不香 中小银行调高大额存单发行利率</h5>
+                          <p>中小银行调高大额存单发行利率，还有一个深层次原因——中小银行在拓展企业工资代发、资金结算业务方面遇阻，导致存款结构优化与低息活期存款占比提升步伐缓慢，便选择发行高息存款产品稳住负债端资金。</p>
+                        </div>
+                      </a>
+                    </div>
+<div class="swiper-slide">
+                      <a href="http://www.eeo.com.cn/2026/1013/1062984.shtml" target="_blank">
+                        <div class="focus_img">
+                          <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/B818EF86369E2DC294656D632BB317C1.jpg">
+                        </div>
+                        <div class="focus_text">
+                          <h5>制造业的应届生招聘逻辑变了</h5>
+                          <p>制造业企业的校招需求，与新订单数量高度相关。海外客户砍单、关税加征、汇率大幅波动等因素，都会让企业在几个月内从“扩招”转向“冻结”。</p>
+                        </div>
+                      </a>
+                    </div>
+<div class="swiper-slide">
+                      <a href="http://www.eeo.com.cn/2026/1014/1064490.shtml" target="_blank">
+                        <div class="focus_img">
+                          <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/2/jpg/27AF1259597C875D896B53418C47A1DB.jpg">
+                        </div>
+                        <div class="focus_text">
+                          <h5>合盈脑机基金张宇涛：什么样的城市不适合发展脑机接口</h5>
+                          <p>如果只是为了招引公司落地，用钱换项目，这种单维度打法无法长效。此外，脑机接口基金通常7年—10年，对地方政府的产业政策定力是长期考验，需要科技局、工信局等部门协同形成政策生态。</p>
+                        </div>
+                      </a>
+                    </div>
+
+  </div>
+  <div class="swiper-pagination"></div>
+</div>
+
+          <!-- 广告图 -->
+          <!-- <div class="adfocus ad1">
+            <a href="#" target="_blank"><img src="http://www.eeo.com.cn/appDownload/images/banner.jpg"></a>
+          </div> -->
+          <div class="adfocus ad2">
+            <a href="https://www.eeo.com.cn/eeo/zgsxdh/" target="_blank"><img src="https://img.eeo.com.cn/2023/images/ad_01.png"></a>
+            <!-- <a href="#" target="_blank"><img src="https://img.eeo.com.cn/2023/images/ad_02.png"></a> -->
+            <a href="https://www.eeo.com.cn/huodong/" target="_blank"><img src="https://img.eeo.com.cn/2023/images/ad_03.jpg"></a>
+          </div>
+
+          <!-- 文章列表 -->
+          <div class="article article1">
+            <img src="https://img.eeo.com.cn/2023/images/list_icon_1.jpg">
+            <ul>
+              
+            </ul>
+          </div>
+
+          <div class="swiper focus2">
+            <div class="swiper-wrapper"><div class="swiper-slide">
+                      <a href="https://jg-mvvm.eeo.com.cn/subject/info?id=2e677268dc0f416eb47c165962b05959" target="_blank">
+                        <div class="focus_img">
+                          <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/27C3A1512D35DA15484AFCB48BEFAFFF_800_450_.jpg">
+                        </div>
+                        <div class="focus_text">
+                          <h5>每日股讯</h5>
+                        </div>
+                      </a>
+                    </div>
+<div class="swiper-slide">
+                      <a href="https://jg-mvvm.eeo.com.cn/active/info?id=33e347416f414c69abcecdf800911692" target="_blank">
+                        <div class="focus_img">
+                          <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/AEB52DD26154106567FC6618D6E6E63C.jpg">
+                        </div>
+                        <div class="focus_text">
+                          <h5>中国文化，世界品牌——第24届杰出品牌营销年会</h5>
+                        </div>
+                      </a>
+                    </div>
+<div class="swiper-slide">
+                      <a href="https://www.eeo.com.cn/2024/0104/624195.shtml" target="_blank">
+                        <div class="focus_img">
+                          <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/jpg/005D12BCF5756188272D41F71845AB36.jpg">
+                        </div>
+                        <div class="focus_text">
+                          <h5>站在未来看现在 | 中国式现代化的重大启示</h5>
+                        </div>
+                      </a>
+                    </div>
+</div>
+            <div class="swiper-pagination"></div>
+          </div>
+
+          <div class="article pubu">
+            <ul></ul>
+            <div class="more" onclick="loadNews2()">点击加载更多</div>
+          </div>
+
+        </div>
+        
+        <!-- 右边栏目 -->
+        <div class="box_R">
+
+  <!-- 快讯 -->
+  <div class="box_R_item line kx">
+    <h1><a href="https://www.eeo.com.cn/jg/kuaixun/" target="_blank">快讯</a></h1>
+    <div class="marquee">
+      <ul>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064556.shtml" target="_blank">2026武网头号种子萨巴伦卡爆冷出局</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064555.shtml" target="_blank">富国银行（WFC.US）10月13日发布Q3财报 盈利超预期营收不及预期</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064554.shtml" target="_blank">Power Solutions International Inc.(PSIX)将于11月5日披露三季度财报</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064553.shtml" target="_blank">中国农业发展银行2000亿元信贷资金专项用于秋粮收购</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064547.shtml" target="_blank">美股AI算力租赁概念股盘中大跌</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064544.shtml" target="_blank">美股光通信股开盘普跌</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064543.shtml" target="_blank">美股开盘：CPI加速上涨 美股三大指数集体低开</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064542.shtml" target="_blank">谷歌-C（GOOG）推出AI游戏创作平台，被指对Roblox形成直接竞争</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064536.shtml" target="_blank">卡地纳健康(CAH)将于11月5日披露2027财年第一季度财报</a></li>
+              <li><a href="http://www.eeo.com.cn/2026/1014/1064531.shtml" target="_blank">期市夜盘开盘，国内期货主力合约多数下跌，沪银跌超2%</a></li>
+            </ul>
+    </div>
+  </div>
+
+   <!-- 图片 -->
+   <div class="box_R_item img">
+    <div class="">
+      <ul>
+        <li>
+          <a href="https://www.eeo.com.cn/2024/0729/675947.shtml" target="_blank">
+            <img src="https://img.eeo.com.cn/2024/images/dsz2024_620.jpg" />
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 新闻特辑 -->
+  <div class="box_R_item line img">
+    <h1><a href="https://www.eeo.com.cn/zhuanti/xwtj/" target="_blank">新闻特辑</a></h1>
+    <div class="marquee">
+      <ul>
+                <li>
+          <a href="https://www.eeo.com.cn/2026/1012/1061491.shtml" target="_blank"><img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/70C61D4D4A273091839690FC1E68A716.jpg"></a>
+        </li>
+                <li>
+          <a href="https://www.eeo.com.cn/2026/1010/1059940.shtml" target="_blank"><img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/11755C8DC37B0FFD4BC9B0FA22FF0501.jpg"></a>
+        </li>
+                <li>
+          <a href="https://www.eeo.com.cn/2026/1002/1055049.shtml" target="_blank"><img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/511E0D7C3EE020817B1217991418C5CE.jpg"></a>
+        </li>
+              </ul>
+    </div>
+  </div>
+
+  <!-- 图片 二维码 -->
+  <div class="box_R_item line img">
+    <h1>阅读精彩微信内容，请扫码关注：</h1>
+    <div class="">
+      <ul>
+        <li>
+            <img src="https://img.eeo.com.cn/pc/images/pc-ewmsy.jpg" />
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 图片 -->
+  <div class="box_R_item line img">
+    <h1>经济观察报订阅</h1>
+    <div class="">
+      <ul>
+        <li>
+            <img src="https://img.eeo.com.cn/pc/images/bzdy.png" />
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 每日/每周新闻 -->
+  <div class="box_R_item line news">
+    <ul class="tabs_click">
+      <li class="on">每日热新闻</li>
+      <li>每周热新闻</li>
+    </ul>
+    <div class="tab_contents">
+      <ul class="tab_content">
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061711.shtml" target="_blank" title="2026年诺贝尔经济学奖揭晓！">2026年诺贝尔经济学奖揭晓！ </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061706.shtml" target="_blank" title="2026年诺贝尔经济学奖｜霍尔与伍德福德：为什么稳定经济，要先理解人？">2026年诺贝尔经济学奖｜霍尔与伍德福德：为 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061791.shtml" target="_blank" title="万字长文深度解读2026年诺贝尔经济学奖：政府想拯救经济，为什么必须先理解每一个人？">万字长文深度解读2026年诺贝尔经济学奖：政 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1013/1062984.shtml" target="_blank" title="制造业的应届生招聘逻辑变了">制造业的应届生招聘逻辑变了 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061482.shtml" target="_blank" title="车市前三季度考：仅一家车企销量目标完成率达标">车市前三季度考：仅一家车企销量目标完成率 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061696.shtml" target="_blank" title="2026金融街论坛年会将于10月19日开幕">2026金融街论坛年会将于10月19日开幕 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061588.shtml" target="_blank" title="【首席观察】汇率的新锚">【首席观察】汇率的新锚 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061311.shtml" target="_blank" title="银行理财0费率潮下，普通人需要警惕些什么">银行理财0费率潮下，普通人需要警惕些什么 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061653.shtml" target="_blank" title="三价流感疫苗获批后，金迪克股价反而跌停">三价流感疫苗获批后，金迪克股价反而跌停 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1013/1063033.shtml" target="_blank" title="继美国运通、万事达后 Visa中国获批筹备银行卡清算机构">继美国运通、万事达后 Visa中国获批筹备银 </a>
+        </li>
+              </ul>
+      <ul class="tab_content">
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061711.shtml" target="_blank" title="2026年诺贝尔经济学奖揭晓！">2026年诺贝尔经济学奖揭晓！ </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1006/1056598.shtml" target="_blank" title="金价高位震荡，普通人该怎么买黄金？">金价高位震荡，普通人该怎么买黄金？ </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1006/1056646.shtml" target="_blank" title="在北京“开”一架飞机，不必请假去远方">在北京“开”一架飞机，不必请假去远方 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061706.shtml" target="_blank" title="2026年诺贝尔经济学奖｜霍尔与伍德福德：为什么稳定经济，要先理解人？">2026年诺贝尔经济学奖｜霍尔与伍德福德：为 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1005/1056260.shtml" target="_blank" title="人在东北澡堂没有AI的一天｜耍起">人在东北澡堂没有AI的一天｜耍起 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1008/1057332.shtml" target="_blank" title="寻找资金安全避风港：存款“1%时代”下的选择">寻找资金安全避风港：存款“1%时代”下的选 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1006/1056648.shtml" target="_blank" title="在保定，一碗牛肉罩饼要先对上“暗号”｜耍起">在保定，一碗牛肉罩饼要先对上“暗号”｜耍 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1011/1060861.shtml" target="_blank" title="汽车越卖越多，“福特时刻”为何没有发生在中国｜蔚言大义">汽车越卖越多，“福特时刻”为何没有发生在 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1005/1056425.shtml" target="_blank" title="机器人厂商的文旅生意｜耍起">机器人厂商的文旅生意｜耍起 </a>
+        </li>
+                <li>
+          <a href="http://www.eeo.com.cn/2026/1012/1061791.shtml" target="_blank" title="万字长文深度解读2026年诺贝尔经济学奖：政府想拯救经济，为什么必须先理解每一个人？">万字长文深度解读2026年诺贝尔经济学奖：政 </a>
+        </li>
+              
+      </ul>
+    </div>
+  </div>
+
+  <!-- 网络安全 -->
+  <div class="box_R_item aq">
+    <div class="swiper">
+      <ul class="swiper-wrapper">
+        <li class="swiper-slide">
+          <a href="http://www.eeo.com.cn/zt/2017/wlaqf/" target="_blank">
+            <img src="http://www.eeo.com.cn/zt/2017/wlaqf/bannerx.jpg" />
+          </a>
+        </li>
+        <li class="swiper-slide">
+          <a href="http://www.12377.cn/" target="_blank">
+            <img src="https://img.eeo.com.cn/pc/images/banner_wfjb.jpg" />
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- eeo视频 -->
+  <div class="box_R_item eeoVideo">
+    <h2>
+      <a hrel="/bosss/Bossshuo/">
+        <span class="boss_bta">经观视频</span>
+        <span class="boss_btb">THE LATEST 最新视频</span>
+      </a>
+    </h2>
+    <div class="eeo_v_content">
+      <div class="level level_1"><a href="http://www.eeo.com.cn/eeo/shipin/rrb/" target="_blank"><div class="img"><img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/8A21532179E7D28158593E4E472F543A.jpg" alt="继美国运通、万事达后 Visa中国获批筹备银行卡清算机构"></div><p>继美国运通、万事达后 Visa中国获批筹备银行卡清算机构</p></a></div><div class="level level_2"><a href="http://www.eeo.com.cn/shipin/" target="_blank"><div class="img"><img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/5850D3B9E5DA1B63E4EAEEFC1B98FF57.jpg" alt="郑钦文夺冠，品牌借势哪家夯？"></div><p>郑钦文夺冠，品牌借势哪家夯？</p></a><a href="http://www.eeo.com.cn/eeo/shipin/wwgc/" target="_blank"><div class="img"><img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/573929F35AA3EB2BDF89C3CA351B04B8.jpg" alt="台海观澜｜赖清德的座上宾"></div><p>台海观澜｜赖清德的座上宾</p></a></div>
+    </div>
+  </div>
+
+  <!-- 观察家 -->
+  <div class="box_R_item line gcj">
+    <h1><a href="https://www.eeo.com.cn/eeo/pinglun/sixiang/guanchajia/" target="_blank">观察家</a></h1>
+    <div class="marquee">
+      <ul>
+        <li>
+          <a href="http://www.eeo.com.cn/2025/0506/725011.shtml" target="_blank" title="AI智能体时代的商业逻辑变革">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2019/0916/thumb_70_70_1568639966676.jpg" alt="AI智能体时代的商业逻辑变革"></div>
+            <div class="article_text">
+              <h5>AI智能体时代的商业逻辑变革</h5>
+              <p>随着AI智能体的兴起，整个商业环境正迎来一场深刻的变革。对应地，我们也必须及时转变观察视角，将关注的重心转移到AI智能体及其网络关系之上。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/gcj/2025/0506/725014.shtml" target="_blank" title="“相对论”的世界">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2022/0106/thumb_70_70_1641461339747.jpeg" alt="“相对论”的世界"></div>
+            <div class="article_text">
+              <h5>“相对论”的世界</h5>
+              <p>长期主义要求我们在众多目标中找到并坚持体现普通老百姓最有获得感的价值目标；务实主义则强调善于调动资源、敢于采用新技术，最终将事情办成。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/2025/0505/722187.shtml" target="_blank" title="艾丽丝·门罗：一个有许多房间的小说家">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2019/0823/thumb_70_70_1566558676548.jpg" alt="艾丽丝·门罗：一个有许多房间的小说家"></div>
+            <div class="article_text">
+              <h5>艾丽丝·门罗：一个有许多房间的小说家</h5>
+              <p>在当下，阅读门罗，需要一种双重视角：既直面那些残酷的伤口，也努力理解修复的可能形态。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/gcj/2025/0514/726521.shtml" target="_blank" title="火器与白银：经济全球化舞台上明清中国的角色">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2020/0914/thumb_70_70_1600075394350.jpeg" alt="火器与白银：经济全球化舞台上明清中国的角色"></div>
+            <div class="article_text">
+              <h5>火器与白银：经济全球化舞台上明清中国的角色</h5>
+              <p>香港科技大学讲座教授、清华大学教授、著名经济史学家李伯重在《火枪与账簿：早期全球化时代的中国与东亚世界》一书中探讨了15世纪末至17世纪经济全球化大潮中中国和东亚的地位和作用。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/gcj/2025/0509/725589.shtml" target="_blank" title="Cos委托：一种新型的“孤独经济”悄然出现">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2021/0305/thumb_70_70_1614955130405.jpg" alt="Cos委托：一种新型的“孤独经济”悄然出现"></div>
+            <div class="article_text">
+              <h5>Cos委托：一种新型的“孤独经济”悄然出现</h5>
+              <p>Cos委托，这种小众服务，正越来越常见地成为一些年轻女性为浪漫付费的新形式：她们聘请专业的Coser，以现实的姿态扮演“二次元”虚拟世界中的完美恋人，展开一次次精心设计的“角色扮演约会”。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/gcj/2025/0504/721443.shtml" target="_blank" title="一个文化精英的自我进化">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2019/0823/thumb_70_70_1566558676548.jpg" alt="一个文化精英的自我进化"></div>
+            <div class="article_text">
+              <h5>一个文化精英的自我进化</h5>
+              <p>尽管我们生活在侈谈也是耻谈“文化精英”的氛围里，很多人不再愿意顶着这个头衔，但是那些追求永远完善自己、超越自己的文化人，确实谈得上是文化精英。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/gcj/2025/0503/722196.shtml" target="_blank" title="《文学之冬》：当命运之斧即将坠落">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2022/0305/thumb_70_70_1646445544129.jpeg" alt="《文学之冬》：当命运之斧即将坠落"></div>
+            <div class="article_text">
+              <h5>《文学之冬》：当命运之斧即将坠落</h5>
+              <p>《文学之冬》中记录的作家和艺术家，在遭受苦难的同时，也呈现了许多性格缺陷、人性弱点与智识上的短板。</p>
+            </div>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+
+  <!-- 商业观察 -->
+  <div class="box_R_item line ">
+    <h1><a href="https://www.eeo.com.cn/eeo/yanjiuyuan/glycxalyjy/" target="_blank">商业观察</a></h1>
+    <div class="sygc">
+      <ul>
+        <li>
+          <a href="http://www.eeo.com.cn/2025/0523/728365.shtml" target="_blank" title="购物节“脉冲式”营销不可继续">
+            <div class="article_text">
+              <h5>购物节“脉冲式”营销不可继续</h5>
+              <p>很多品牌方都深刻感觉到，这样的生意结构非常不健康。大促销时间越拉越长，在商品的正常标价上很难卖出商品，这意味着绝大部分销售额都是打折产生的。频繁的大促销折扣导致消费者将品牌与低价绑定，削弱了品牌的高端定位和溢价能力，甚至产品质量都遭到消费者质疑。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/2025/0522/728015.shtml" target="_blank" title="再牵手孟羽童，董明珠缺的不是流量">
+            <div class="article_text">
+              <h5>再牵手孟羽童，董明珠缺的不是流量</h5>
+              <p>再度牵手孟羽童，或许能为格力带来短暂的话题热度，但格力的根本问题在于战略模糊与创新乏力，而不是缺乏流量。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/2025/0520/727674.shtml" target="_blank" title="全球AI芯片行业，正走到新的十字路口">
+            <div class="article_text">
+              <h5>全球AI芯片行业，正走到新的十字路口</h5>
+              <p>任何试图通过封锁来维持技术优势的策略，最终都会催生出更强大的替代力量。改变这一切的唯一道路，需要重新回到波普尔提出的“开放社会及其敌人”的哲学思辨当中——我们应当相信开放的力量，相信开放生态终究会是人工智能技术创新迸发的源泉。</p>
+            </div>
+          </a>
+        </li>
+<li>
+          <a href="http://www.eeo.com.cn/2025/0506/725049.shtml" target="_blank" title="五一假期消费，只有电影不给力？">
+            <div class="article_text">
+              <h5>五一假期消费，只有电影不给力？</h5>
+              <p>今年五一档的情况，再次暴露出电影行业在产品规划、作品创作、档期供给等方面存在的难题，这些难题或多或少都有解决的方案，难就难在具体的执行。</p>
+            </div>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+
+  <!-- 书评 -->
+  <div class="box_R_item line ">
+    <h1><a href="https://www.eeo.com.cn/eeo/pinglun/sixiang/shuping/" target="_blank">书评</a></h1>
+    <div class="sp">
+      <ul>
+        <li>
+          <a href="http://www.eeo.com.cn/2026/0326/818831.shtml" target="_blank" title="“科技右翼”的兴起与撕裂的美国 | 年度好书">
+            <div class="article_img">
+              <img src="https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/89E3587C4E83F8896EF8DBF22FDE9F8E.jpg" alt="“科技右翼”的兴起与撕裂的美国 | 年度好书">
+            </div>
+            <div class="article_text">
+              <h5>“科技右翼”的兴起与撕裂的美国 | 年度好书</h5>
+              <p>硅谷部分精英逐渐转向右翼，并非出于简单的政党偏好，而是“平台资本主义”向“军事—情报复合体”的形态跃迁。硅谷极端右翼表现出明显的“技术波拿巴主义”特征：蔑视平庸的议会民主，渴望通过技术威权来解决文明的迟滞。这不仅是美国内部的撕裂，更是西方自由主义内部关于“民主是否还能驾驭技术”的深刻的自我怀疑。</p>
+            </div>
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+
+  <!-- 记者/专栏作家 -->
+  <div class="box_R_item line jz">
+    <ul class="tabs_hover">
+      <li class="on"><a href="/space/author.shtml" target="_blank">专栏作者</a></li>
+    </ul>
+    <div class="tab_contents">
+      <ul class="tab_content">
+                <li>
+          <a href="http://space.eeo.com.cn/liuxiaonuo" target="_blank" title="刘晓诺">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2025/0715/thumb_150_150_1752570037342.jpg" alt="刘晓诺">
+              <!-- <img src="http://upload.eeo.com.cn/2025/0715/1752570037342.jpg" alt="刘晓诺"> -->
+            </div>
+            <div class="article_text">
+              <h5>刘晓诺</h5>
+              <p>大健康新闻部记者<br>
+一个想成为观察家的倾听者。<br>
+关注医药、健康领域的公司、人和事。请联系liuxiaonuo@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/chenzhi" target="_blank" title="陈植">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2025/0526/thumb_150_150_1748250293434.jpg" alt="陈植">
+              <!-- <img src="http://upload.eeo.com.cn/2025/0526/1748250293434.jpg" alt="陈植"> -->
+            </div>
+            <div class="article_text">
+              <h5>陈植</h5>
+              <p>高级记者。长期关注银行、保险、外汇、黄金、企业出海、科技金融、产融结合等领域报道，敏锐深入洞察全球经济趋势与中国经济前景。</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/fengyuchen" target="_blank" title="冯雨晨">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2025/0526/thumb_150_150_1748250024653.jpg" alt="冯雨晨">
+              <!-- <img src="http://upload.eeo.com.cn/2025/0526/1748250024653.jpg" alt="冯雨晨"> -->
+            </div>
+            <div class="article_text">
+              <h5>冯雨晨</h5>
+              <p>关注芯片、云计算、半导体及硬科技领域
+<br>
+邮箱（fengyuchen@eeo.com.cn）或微信（Narrenschiff97）找到我</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/zhengmingzhu" target="_blank" title="郑明珠">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2025/0224/thumb_150_150_1740377441216.jpg" alt="郑明珠">
+              <!-- <img src="http://upload.eeo.com.cn/2025/0224/1740377441216.jpg" alt="郑明珠"> -->
+            </div>
+            <div class="article_text">
+              <h5>郑明珠</h5>
+              <p>大消费新闻部记者 长期关注零售消费，探索并记录产业背后的“人”和“事”。新闻线索可联系zhengmingzhu@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/luowenli" target="_blank" title="罗文利">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0826/thumb_150_150_1724653773180.jpg" alt="罗文利">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0826/1724653773180.jpg" alt="罗文利"> -->
+            </div>
+            <div class="article_text">
+              <h5>罗文利</h5>
+              <p>大消费新闻部记者 长期关注文娱行业、零售消费，专注探索产业和公司背后的人物和故事。新闻线索可联系luowenli@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/liuying" target="_blank" title="刘颖">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0814/thumb_150_150_9a686bcbb8b658c02174fe5c91e71cd0.jpg" alt="刘颖">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0814/9a686bcbb8b658c02174fe5c91e71cd0.jpg" alt="刘颖"> -->
+            </div>
+            <div class="article_text">
+              <h5>刘颖</h5>
+              <p>经济观察报金融市场新闻中心记者，关注银行、消费金融、平台金融、AMC、融资租赁、担保等领域。</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/guorong" target="_blank" title="郭蓉">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0823/thumb_150_150_1724416809646.jpg" alt="郭蓉">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0823/1724416809646.jpg" alt="郭蓉"> -->
+            </div>
+            <div class="article_text">
+              <h5>郭蓉</h5>
+              <p>政策与产业新闻中心国际财经记者，长期关注中国企业全球化、海外市场以及产业出海趋势，新闻线索请联系guorong@eeo.com.cn或微信号guorong72</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/zhouxin" target="_blank" title="周信">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0626/thumb_150_150_1719393094791.jpg" alt="周信">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0626/1719393094791.jpg" alt="周信"> -->
+            </div>
+            <div class="article_text">
+              <h5>周信</h5>
+              <p>行业与产业报道部记者 关注智驾、底盘等汽车智能化产业，对机器人、具身智能、飞行汽车等新兴产业感兴趣。线索请发zhouxin@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/xumengyi" target="_blank" title="许梦旖">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0826/thumb_150_150_1724653625893.jpg" alt="许梦旖">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0826/1724653625893.jpg" alt="许梦旖"> -->
+            </div>
+            <div class="article_text">
+              <h5>许梦旖</h5>
+              <p>深圳采访部记者 重点关注华南区域上市公司及产业政策领域报道</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/liuhuiying" target="_blank" title="刘慧莹">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0614/thumb_150_150_1718344117516.jpg" alt="刘慧莹">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0614/1718344117516.jpg" alt="刘慧莹"> -->
+            </div>
+            <div class="article_text">
+              <h5>刘慧莹</h5>
+              <p>华东新闻中心记者 关注科技与新能源行业发展动态，传递有温度的信息。重点新闻线索可联系邮箱：liuhuiying@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/lixiang" target="_blank" title="李想">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0528/thumb_150_150_1716890378715.jpg" alt="李想">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0528/1716890378715.jpg" alt="李想"> -->
+            </div>
+            <div class="article_text">
+              <h5>李想</h5>
+              <p>经济观察报华南新闻中心记者，关注金融市场，金融机构。</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/wanan" target="_blank" title="宛安">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0518/thumb_150_150_1715997606522.jpg" alt="宛安">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0518/1715997606522.jpg" alt="宛安"> -->
+            </div>
+            <div class="article_text">
+              <h5>宛安</h5>
+              <p>关注国际新闻 邮箱wanan @eeo.com.cn </p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/xingqixin" target="_blank" title="邢祺欣">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0508/thumb_150_150_1715143258518.jpg" alt="邢祺欣">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0508/1715143258518.jpg" alt="邢祺欣"> -->
+            </div>
+            <div class="article_text">
+              <h5>邢祺欣</h5>
+              <p>产业与政策中心记者 关注能源工业行业变化 邮箱联系xingqixin@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/wanghui" target="_blank" title="王惠">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0711/thumb_150_150_f3ccdd27d2000e3f9255a7e3e2c48800.jpg" alt="王惠">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0711/f3ccdd27d2000e3f9255a7e3e2c48800.jpg" alt="王惠"> -->
+            </div>
+            <div class="article_text">
+              <h5>王惠</h5>
+              <p>记者<br>
+重点关注山东地区上市企业、资本市场，擅长企业分析、深度报道等。<br>
+邮箱：wanghui@eeo.com.cn<br>
+微信：whwhwh123-（添加请注明来意）</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/niuyu" target="_blank" title="牛钰">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0321/thumb_150_150_1710991438857.jpg" alt="牛钰">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0321/1710991438857.jpg" alt="牛钰"> -->
+            </div>
+            <div class="article_text">
+              <h5>牛钰</h5>
+              <p>资本市场部记者 主要关注券商、多行业上市公司与资本市场动态 新闻线索请联系邮箱niuyu@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/liuxu" target="_blank" title="刘旭">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2024/0221/thumb_150_150_1708503343313.jpg" alt="刘旭">
+              <!-- <img src="http://upload.eeo.com.cn/2024/0221/1708503343313.jpg" alt="刘旭"> -->
+            </div>
+            <div class="article_text">
+              <h5>刘旭</h5>
+              <p>大科创新闻部记者 关注各国驻华动态和国际财经大事件；跟踪商务部政策及产业发展动态；专注人物专访及企业故事。涉及领域：进出口、跨境贸易、一带一路、数字经济、企业出海等。邮箱：liuxu@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/chenqijie" target="_blank" title="陈奇杰">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2023/0925/thumb_150_150_1695621202297.jpg" alt="陈奇杰">
+              <!-- <img src="http://upload.eeo.com.cn/2023/0925/1695621202297.jpg" alt="陈奇杰"> -->
+            </div>
+            <div class="article_text">
+              <h5>陈奇杰</h5>
+              <p>TMT新闻部记者 长期关注并报道TMT（科技、游戏等）领域重大事件，擅长人物专访、行业分析报道。 邮箱：chenqijie@eeo.com.cn 微信号：Q1191278317</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/panjuntian" target="_blank" title="潘俊田">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2023/0921/thumb_150_150_1695285790642.jpg" alt="潘俊田">
+              <!-- <img src="http://upload.eeo.com.cn/2023/0921/1695285790642.jpg" alt="潘俊田"> -->
+            </div>
+            <div class="article_text">
+              <h5>潘俊田</h5>
+              <p>产业与政策中心记者 关注能源与制造 欢迎联系panjuntian@eeo.com.cn，微信z13463578996 </p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/zhangling" target="_blank" title="张铃">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2023/0922/thumb_150_150_1695351521985.jpg" alt="张铃">
+              <!-- <img src="http://upload.eeo.com.cn/2023/0922/1695351521985.jpg" alt="张铃"> -->
+            </div>
+            <div class="article_text">
+              <h5>张铃</h5>
+              <p>大健康新闻部记者 关注健康领域大公司、大医生、重要事件、人物。邮箱：zhangling@eeo.com.cn</p>
+            </div>
+          </a>
+        </li>  
+                <li>
+          <a href="http://space.eeo.com.cn/zhengchenye" target="_blank" title="郑晨烨">
+            <div class="article_img">
+              <img src="http://upload.eeo.com.cn/2022/0822/thumb_150_150_1661140049777.jpg" alt="郑晨烨">
+              <!-- <img src="http://upload.eeo.com.cn/2022/0822/1661140049777.jpg" alt="郑晨烨"> -->
+            </div>
+            <div class="article_text">
+              <h5>郑晨烨</h5>
+              <p>资深记者。关注新能源、半导体、智能汽车等新产业领域，有线索欢迎联系：zhengchenye@eeo.com.cn，微信：zcy096x。</p>
+            </div>
+          </a>
+        </li>  
+              </ul>
+    </div>
+  </div>
+
+  <!-- 电子刊物 -->
+  <div class="box_R_item epaper">
+    <h1>电子刊物</h1>
+    <div class="">
+      <ul>
+                <li>
+          <a href="https://www.eeo.com.cn/epaper/eeocover/1.shtml" target="_blank">
+            <img src="https://upload.eeo.com.cn/2026/1009/4501ba47fb382033ea9a262b8163c4c4.jpg" />
+            <!-- <img src="http://upload.eeo.com.cn/https://upload.eeo.com.cn/2026/1009/4501ba47fb382033ea9a262b8163c4c4.jpg" /> -->
+          </a>
+        </li>
+              </ul>
+    </div>
+  </div>
+
+  <!-- 资讯 -->
+  <div class="box_R_item zx">
+    <h1><a href="https://www.eeo.com.cn/zixun/" target="_blank">资讯</a></h1>
+    <div class="marquee">
+      <ul>
+        <li><p><a href="http://www.eeo.com.cn/2026/1014/1064412.shtml" target="_blank" title="聚焦时代发展趋势，“以人为本，推动健康险高质量发展”主题活动即将启幕">聚焦时代发展趋势，“以人为本，推动健康险高质量发展”主题活动即将启幕</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1014/1064411.shtml" target="_blank" title="磅策医疗与韩国MetaLabs签署合作，AI植发机器人加速落地韩国市场">磅策医疗与韩国MetaLabs签署合作，AI植发机器人加速落地韩国市场</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1014/1064373.shtml" target="_blank" title="《添富阅览室》第一期">《添富阅览室》第一期</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1014/1063849.shtml" target="_blank" title="美团与首旅集团签署战略合作协议，深化“吃住行游购娱”全场景合作">美团与首旅集团签署战略合作协议，深化“吃住行游购娱”全场景合作</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1014/1061081.shtml" target="_blank" title="对话DHL集团CEO麦韬远：合资四十载，继续与中国市场共同成长">对话DHL集团CEO麦韬远：合资四十载，继续与中国市场共同成长</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1013/1063093.shtml" target="_blank" title="岁月桑榆暖 人间晚晴好——华夏银行做实养老金融大文章">岁月桑榆暖 人间晚晴好——华夏银行做实养老金融大文章</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1013/1063089.shtml" target="_blank" title="平安西安高科产业园REIT将于10月14日起正式发售">平安西安高科产业园REIT将于10月14日起正式发售</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1013/1062891.shtml" target="_blank" title="从发现新机会到入职前查清 天眼查给出找工作新思路">从发现新机会到入职前查清 天眼查给出找工作新思路</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1013/1053674.shtml" target="_blank" title="金融活水润科创 成都银行入选“年度卓越科创金融银行”优秀案例">金融活水润科创 成都银行入选“年度卓越科创金融银行”优秀案例</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1013/1062379.shtml" target="_blank" title="同花顺旗下快查、法智MCP接入百度搭子，专业数据进入AI工作流">同花顺旗下快查、法智MCP接入百度搭子，专业数据进入AI工作流</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1013/1061568.shtml" target="_blank" title="跨境金融“多点开花”，中信银行全力服务高水平对外开放">跨境金融“多点开花”，中信银行全力服务高水平对外开放</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1013/1061798.shtml" target="_blank" title="多元资产协同作战 华安盈盛多资产6个月持有期FOF10月12日发行">多元资产协同作战 华安盈盛多资产6个月持有期FOF10月12日发行</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1012/1061731.shtml" target="_blank" title="当中网女单决赛落幕，谁能接住中国网球热？">当中网女单决赛落幕，谁能接住中国网球热？</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1012/1061544.shtml" target="_blank" title="告别简单“债券+股票”，博时基金“固收+”：一场多资产配置的体系化实践">告别简单“债券+股票”，博时基金“固收+”：一场多资产配置的体系化实践</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1012/1061541.shtml" target="_blank" title="郑钦文中网夺冠刷屏！冠军背后，还有一场“看不见的比赛”">郑钦文中网夺冠刷屏！冠军背后，还有一场“看不见的比赛”</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1012/1061508.shtml" target="_blank" title="工建中三大行同日封王，银行股4年长牛还能走多远？">工建中三大行同日封王，银行股4年长牛还能走多远？</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1012/1061391.shtml" target="_blank" title="以AI重塑投研基因，这家基金公司从“工具赋能”迈向“价值创造”深水区">以AI重塑投研基因，这家基金公司从“工具赋能”迈向“价值创造”深水区</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1011/1061124.shtml" target="_blank" title="城市传媒启动董事会换届 治理结构更精干高效">城市传媒启动董事会换届 治理结构更精干高效</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1060205.shtml" target="_blank" title="读懂“轻资产”背后的分量：新网银行助力科创企业拔节生长">读懂“轻资产”背后的分量：新网银行助力科创企业拔节生长</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1060036.shtml" target="_blank" title="3小时获赔6500元！国寿“骑手保”跑出理赔加速度">3小时获赔6500元！国寿“骑手保”跑出理赔加速度</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1060028.shtml" target="_blank" title="多措并举 精准服务 太平养老助力企业年金扩面提质">多措并举 精准服务 太平养老助力企业年金扩面提质</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1060026.shtml" target="_blank" title="畅通促消费新思路 银联融活长假经济">畅通促消费新思路 银联融活长假经济</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1060025.shtml" target="_blank" title="本地特色菜成假期文旅金名片，万家餐饮店通过美团提供“地道外卖”全城美食服务">本地特色菜成假期文旅金名片，万家餐饮店通过美团提供“地道外卖”全城美食服务</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1059725.shtml" target="_blank" title="锚定高质量发展主线  上半年兰州银行营收、净利润双双稳健增长">锚定高质量发展主线  上半年兰州银行营收、净利润双双稳健增长</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1059502.shtml" target="_blank" title="北交所投资工具上新  嘉实北交所3个月持有期混合基金10月12日起发售">北交所投资工具上新  嘉实北交所3个月持有期混合基金10月12日起发售</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1059488.shtml" target="_blank" title="分众收购新潮获反垄断审查通过：价格承诺与开放合作为市场注入确定性">分众收购新潮获反垄断审查通过：价格承诺与开放合作为市场注入确定性</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1059416.shtml" target="_blank" title="海外分析师：阿福、阿宝等成为蚂蚁新增长点，有望推动盈利增长">海外分析师：阿福、阿宝等成为蚂蚁新增长点，有望推动盈利增长</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1010/1059406.shtml" target="_blank" title="长假观察：住宿业再难普涨，增量从哪来？">长假观察：住宿业再难普涨，增量从哪来？</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1009/1058967.shtml" target="_blank" title="稳中求进 行稳致远 —— 湖北银行的经营底色">稳中求进 行稳致远 —— 湖北银行的经营底色</a></p></li>
+<li><p><a href="http://www.eeo.com.cn/2026/1009/1058071.shtml" target="_blank" title="银行角色正重塑：一家科技企业发布会背后的国有大行">银行角色正重塑：一家科技企业发布会背后的国有大行</a></p></li>
+
+      </ul>
+    </div>
+  </div>
+  
+
+</div>
+      </div>
+
+    </div>    
+
+    <script src="https://img.eeo.com.cn/2023/js/index_news.js?v=1791987116" type="text/javascript"></script>
+    <script>
+      // Initialize Swiper
+      var swiper = new Swiper(".focus", {        
+        autoplay:true,
+        // effect:'fade',
+        loop:true,
+        pagination: {
+          el: ".focus .swiper-pagination",
+          clickable: true,
+          renderBullet: function (index, className) {
+            return '<span class="' + className + '">' + (index + 1) + "</span>";
+          },
+        },
+      });
+      var swiper2 = new Swiper(".aq .swiper",{
+        autoplay:true,
+        effect:'fade',
+        loop:true,
+      })
+
+      var swiper3Length = $('.focus2 .swiper-wrapper .swiper-slide').length;
+      if (swiper3Length > 1) {
+        var swiper3 = new Swiper(".focus2", {        
+          autoplay:true,
+          loop:true,
+          pagination: {
+            el: ".focus2 .swiper-pagination",
+            clickable: true,
+          },
+        });
+      }
+
+      var swiperTopLength = $('.topAd .swiper-wrapper .swiper-slide').length;
+      if (swiperTopLength == 0) {
+        $('.topAd').hide();
+      }
+      if (swiperTopLength > 1) {
+        var topAd = new Swiper(".topAd", {        
+          autoplay:{delay:5000},
+          loop:true,
+        });
+      }
+      
+      var pageNum = 0;
+      var pageSize = 30;
+      var pageTotal = 120/pageSize;
+
+      var banenr2Html = $('.focus2 .swiper-wrapper').html();
+      if (banenr2Html == '') {
+        $('.focus2').hide();
+        $('.focus2').css('margin-top', 0);
+        $('.focus2').css('height', 0);
+        $('.article1 ul').css('border', 'none');
+      }
+
+      var prevUuid = '';
+      var prevPublishDate = '';
+      function loadNews2() {
+          $.getJSON('https://app.eeo.com.cn/?app=article&controller=synPage&action=index_news&page='+pageNum+'&size='+pageSize+'&prevUuid='+prevUuid+'&prevPublishDate='+prevPublishDate, function(data){
+            var news_data = data.data;
+            loadNews(news_data);
+        })
+      }
+
+      //判断图片加载完成后
+      var t_img; // 定时器
+      var isLoad = true; // 控制变量
+        
+      function loadNews(data)
+      {
+        // var dataLength = pageNum * pageSize;
+        // var start = (pageNum-1)*pageSize;
+        if (data) {
+          news_data = data;
+        }
+        var dataLength = news_data.length;
+        var start = 0;
+
+
+        for(var i=start;i<dataLength;i++){
+            var $items= ''
+
+            if (banenr2Html != '' && pageNum == 0 && i <= 3) {
+              $items= '<li>'+
+            '<a href="'+ news_data[i].url +'" target="_blank" title="'+news_data[i].title+'">';
+
+            if (news_data[i].thumb) {
+              $items += '<div class="article_img"><img src="'+news_data[i].thumb+'" alt="'+news_data[i].title+'" /></div>';
+            }
+              $items += '<div class="article_text">'+
+                '<h5>'+news_data[i].title+'</h5>'+
+                '<span class="tag">'+news_data[i].catname+'</span>'+
+              '</div>'+
+            '</a>'+
+          '</li>';
+              $(".article1 ul").append($items);
+              
+            } else {
+              $items= '<li class="newLi">'+
+            '<a href="'+ news_data[i].url +'" target="_blank" title="'+news_data[i].title+'">';
+
+            if (news_data[i].thumb) {
+              $items += '<div class="article_img"><img src="'+news_data[i].thumb+'" alt="'+news_data[i].title+'" /></div>';
+            }
+              $items += '<div class="article_text">'+
+                '<h5>'+news_data[i].title+'</h5>'+
+                '<p>'+news_data[i].description+'</p>'+
+                '<span class="tag">'+news_data[i].catname+'</span>'+
+              '</div>'+
+            '</a>'+
+          '</li>';
+              $(".pubu ul").append($items)
+            }
+            prevUuid = news_data[i].uuid;
+            prevPublishDate = news_data[i].publishedDate;
+
+        }
+        
+        var $grid=$(".pubu ul").masonry({
+            itemSelector : 'li.newLi',
+            columnWidth : 325,
+            gutterWidth:0,
+          });
+        if(pageNum>0){
+          $grid.append($(".newLi")).masonry('appended',$(".newLi"));
+        }
+        $(".pubu ul li.newLi").removeClass("newLi");
+
+        // 判断图片加载状况，加载完成后回调
+        isImgLoad(function () {
+            // 加载完成
+          
+            $grid.masonry('layout');
+            
+        });
+
+        // if (pageNum >= pageTotal) {
+        //   $('.more').hide();
+        // }
+        pageNum++;        
+         
+      }
+
+      // 判断图片加载的函数
+      function isImgLoad(callback) {
+          // 注意我的图片类名都是cover，因为我只需要处理cover。其它图片可以不管。
+          // 查找所有封面图，迭代处理
+          $('.pubu img').each(function () {
+              // 找到为0就将isLoad设为false，并退出each
+              if (this.height === 0) {
+                  isLoad = false;
+                  return false;
+              }
+
+          });
+          $('.pubu ul li img').css({"height":"150px","object":"cover"});
+          // 为true，没有发现为0的。加载完毕
+          if (isLoad) {
+              clearTimeout(t_img); // 清除定时器
+              // 回调函数
+              callback();
+              // 为false，因为找到了没有加载完成的图，将调用定时器递归
+          } else {
+              isLoad = true;
+              t_img = setTimeout(function () {
+                  isImgLoad(callback); // 递归扫描
+              }, 500); // 我这里设置的是500毫秒就扫描一次，可以自己调整
+          }
+      }
+
+      setTimeout(() => {
+        if($(window).width()>0){
+          // 文章瀑布流
+          $(".pubu ul").masonry({
+            // options
+            itemSelector : 'li',
+            columnWidth : 325,
+            gutterWidth:0,
+          });
+          //快讯滚动
+          jQuery(".box_R .kx").slide({
+            mainCell: ".marquee ul",
+            autoPage: true,
+            effect: "topLoop",
+            autoPlay: true,
+            vis: 5,
+            scroll: 1,
+            delayTime: 500
+          });
+          //经观品牌、新闻特辑
+          jQuery(".box_R .img").slide({
+            mainCell: ".marquee ul",
+            autoPage: true,
+            effect: "topLoop",
+            autoPlay: true,
+            vis: 1,
+            scroll: 1,
+            delayTime: 500
+          });
+          //观察家
+          jQuery(".gcj").slide({
+            mainCell: ".marquee ul",
+            autoPage: true,
+            effect: "topLoop",
+            autoPlay: true,
+            vis: 3,
+            scroll: 1,
+            delayTime: 500
+          });
+          //记者
+          jQuery(".jz").slide({
+            mainCell: ".tab_contents ul.tab_content:eq(0)",
+            autoPage: true,
+            effect: "topLoop",
+            autoPlay: true,
+            vis: 3,
+            scroll: 1,
+            delayTime: 500
+          });
+          //专栏作家
+          jQuery(".jz").slide({
+            mainCell: ".tab_contents ul.tab_content:eq(1)",
+            autoPage: true,
+            effect: "topLoop",
+            autoPlay: true,
+            vis: 3,
+            scroll: 1,
+            delayTime: 500
+          });
+          //资讯滚动
+          jQuery(".box_R .zx").slide({
+            mainCell: ".marquee ul",
+            autoPage: true,
+            effect: "topLoop",
+            autoPlay: true,
+            vis: 15,
+            scroll: 1,
+            delayTime: 500
+          });
+        }else{
+          jQuery(".box_L .kx").slide({
+            mainCell: ".marquee ul",
+            autoPage: true,
+            effect: "topLoop",
+            autoPlay: true,
+            vis: 2,
+            scroll: 1,
+            delayTime: 500
+          });
+        }
+      }, 500);
+      loadNews();
+      
+      $(".tabs_hover li").hover(function () {
+        var index=$(this).index()
+        $(this).siblings("li").removeClass("on");
+        $(this).addClass("on");
+        $(this).closest(".tabs_hover").siblings(".tab_contents").find(".tempWrap").hide();
+        $(this).closest(".tabs_hover").siblings(".tab_contents").find(".tempWrap").eq(index).show()
+      })
+    </script>
+    <!-- 浮动二维码 -->
+    <div class="float_qrcode">
+      <img src="https://img.eeo.com.cn/2023/images/jg_qrcode.jpg" />
+      <p>以原创为特色的财经资讯聚合平台</p>
+      <a href="javascript:void(0)" onclick="$('.float_qrcode').hide()">×</a>
+    </div>
+
+    <div class="mask_bg" onclick="closeNav()"></div>
+
+    <div class="mask_bg" onclick="closeNav()"></div>
+    <!-- 底部 -->
+    <div class="foot">
+      <div class="foot_main">
+        <div class="foot_logo">
+          <img src="https://img.eeo.com.cn/pc/images/xd-logo-a.png" alt="">
+        </div>
+        <ul>
+          <li>地址：北京市朝阳区小关北里217号越界锦荟园B座西侧501</li>
+          <li>邮编：100029 电话：010-50953088 <!-- 传真：86-10-88510872 --></li>
+          <!-- <li>违法和不良信息举报电话：010-60910566</li> -->
+          <li>举报邮箱：jubao@eeo.com.cn &nbsp;&nbsp;&nbsp;&nbsp;<a href="/jubao.html" target="_blank">举报受理处置规则</a></li>
+          <li id="copyrightYear">Copyright @ 经济观察网 2001-<span id="thisYear">2024</span></li>
+          <li>
+            <a target="_blank" href="https://beian.miit.gov.cn/#/Integrated/index">京ICP备18019893号</a>
+            <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802028547">
+              <img src="http://img.eeo.com.cn/pc/images/gadh.png" />
+              <span>京公网安备 11010802028547号</span>
+            </a>
+          </li>
+          <li>广播电视节目制作经营许可证 (京)字第12950号</li>
+          <li>增值电信业务经营许可证 B2-20214402</li>
+          <li>京网文[2024]1990-097号</li>
+          <li><a target="_blank" href="https://xyt.xcc.cn/getpcInfo?sn=1557666160340566016&language=CN&certType=8&url=*.eeo.com.cn"><img src="https://xyt.xcc.cn/img/icon/icon8.png" id="img_smv_tem_25_12" style="width: 105px; height: 35px;">
+        </a></li>
+        </ul>
+        <ul style="height: 120px;">
+          <li><a href="https://www.eeo.com.cn/aboutus/banquan.html">版权声明 Copyright</a></li>
+          <li><a href="https://www.eeo.com.cn/aboutus/lianxi.html">联系我们 Contact Us</a></li>
+          <li><a href="https://www.eeo.com.cn/aboutus/aboutus.html">关于我们 About Us</a></li>
+          <li><a href="https://www.eeo.com.cn/friendlink/">友情链接 Links</a></li>
+        </ul>
+        <ul style="border: 0;height: 120px;">
+          <li><a href="https://www.eeo.com.cn/aboutus/job.html">经观招聘 EEO Jobs</a></li>
+          <li><a href="https://www.eeo.com.cn/epaper/eeocover/1.shtml">订购中心 Subscribe</a></li>
+          <!-- <li><a href="https://www.eeo.com.cn/aboutus/published.html">广告刊例 Advertising</a></li> -->
+        </ul>
+      </div>
+    </div>
+
+  </body>
+<script src="https://img.eeo.com.cn/2023/js/main.js" type="text/javascript"></script>
+</html>

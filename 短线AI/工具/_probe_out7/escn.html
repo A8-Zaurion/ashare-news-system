@@ -1,0 +1,1190 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>中国储能网-www.escn.com.cn致力于推进储能产业数字化智能化高质量发展！储能网以“坚持正确舆论引导，推动储能产业可持续发展”，综合性的储能行业门户网站目标迈进。</title>
+    <meta name="keywords" content="中国储能网 www.escn.com.cn 储能网 储能  数字储能 锂电池 液流电池 储能电站 微电网 分布式能源" />
+    <meta name="description" content="中国储能网www.escn.com.cn致力于推进储能产业数字化智能化高质量发展！储能网以“坚持正确舆论引导，推动储能产业可持续发展”，综合性的储能行业门户网站目标迈进。" />
+    <link rel="stylesheet" type="text/css" href="/css/pagination.css" />
+    <link rel="stylesheet" type="text/css" href="/templates/ESCN20260910/css/style.css?20260203422" />
+    <script type="text/javascript" charset="utf-8" src="/scripts/jquery/jquery-1.11.2.min.js"></script>
+    <script type="text/javascript" charset="utf-8" src="/scripts/jquery/jquery.lazyload.min.js"></script>
+    <script type="text/javascript" charset="utf-8" src="/templates/ESCN20260910/js/jquery.flexslider-min.js"></script>
+    <script type="text/javascript" charset="utf-8" src="/templates/ESCN20260910/js/common.js?20181009"></script>
+    <script type="text/javascript" src="/templates/ESCN20260910/js/Marquee.js?202501"></script>
+    <script>
+        $(function () {
+            //图片延迟加载
+            $("img.pic").lazyload();
+            $("img.pic1").lazyload();
+            $("img.pic2").lazyload();
+
+            $(".c-changebox").each(function () {
+                $(this).find(".c-bigbox").width($(this).find(".c-bigbox").children().length * (45 + $(".c-gunbox").width()));
+            });
+
+
+
+            //左右滑动
+            $(".c-changebox .btn-left").click(function () {
+                var i = $(this).parent().attr("index");
+
+                if (i == undefined) {
+                    i = 0;
+                }
+                var num = $(this).parent().find(".c-gunbox").size();
+                if (num % 4 > 0) {
+                    num = (num / 4) + 1;
+                } else {
+                    num = num / 4;
+                }
+                i--;
+
+                if (i < 0) {
+                    i = num - 1;
+                }
+                $(this).parent().find(".c-gunbox").hide();
+
+                for (let l = 0; l < 4; l++) {
+                    $(this).parent().find(".c-gunbox").eq(i * 4 + l).fadeIn()
+                }
+
+                $(this).parent().attr("index", i);
+                $(window).triggerHandler("scroll")
+
+            });
+            $(".c-changebox .btn-right").click(function () {
+                var i = $(this).parent().attr("index");
+
+                if (i == undefined) {
+                    i = 0;
+                }
+                var num = $(this).parent().find(".c-gunbox").size();
+                if (num % 4 > 0) {
+                    num = (num / 4) + 1;
+                } else {
+                    num = num / 4;
+                }
+                i++;
+                if (i >= num) {
+                    i = 0;
+                }
+                $(this).parent().find(".c-gunbox").hide();
+
+                for (let l = 0; l < 4; l++) {
+                    $(this).parent().find(".c-gunbox").eq(i * 4 + l).fadeIn()
+                }
+
+                $(this).parent().attr("index", i);
+                $(window).triggerHandler("scroll")
+            });
+
+            $(".mlink-box .btn-left").click(function () {
+                var i = $(this).parent().attr("index");
+
+                if (i == undefined) {
+                    i = 0;
+                }
+                var num = $(this).parent().find(".c-max-box a").size();
+                if (num % 4 > 0) {
+                    num = (num / 4) + 1;
+                } else {
+                    num = num / 4;
+                }
+                i--;
+
+                if (i < 0) {
+                    i = num - 1;
+                }
+                $(this).parent().find(".c-max-box a").hide();
+
+                for (let l = 0; l < 4; l++) {
+                    $(this).parent().find(".c-max-box a").eq(i * 4 + l).fadeIn()
+                }
+
+                $(this).parent().attr("index", i);
+                $(window).triggerHandler("scroll")
+
+            });
+            $(".mlink-box .btn-right").click(function () {
+                var i = $(this).parent().attr("index");
+
+                if (i == undefined) {
+                    i = 0;
+                }
+                var num = $(this).parent().find(".c-max-box a").size();
+                if (num % 4 > 0) {
+                    num = (num / 4) + 1;
+                } else {
+                    num = num / 4;
+                }
+                i++;
+                if (i >= num) {
+                    i = 0;
+                }
+                $(this).parent().find(".c-max-box a").hide();
+
+                for (let l = 0; l < 4; l++) {
+                    $(this).parent().find(".c-max-box a").eq(i * 4 + l).fadeIn()
+                }
+
+                $(this).parent().attr("index", i);
+                $(window).triggerHandler("scroll")
+            });
+
+            $("#focus-box").flexslider({
+                directionNav: false,
+                pauseOnAction: false
+            });
+            $("#focus-box-t").flexslider({
+                directionNav: false,
+                pauseOnAction: false
+            });
+            $("#focus-box-r").flexslider({
+                directionNav: false,
+                pauseOnAction: false
+            });
+
+
+
+
+            $(".c-max-box").width($(".c-max-box a").length * ($(".c-max-box a").width() + 10));
+
+            $("#zhuban").kxbdMarquee({
+                direction: 'left',
+                eventA: 'mouseenter',
+                eventB: 'mouseleave'
+            });
+            var selli = 0;
+            $(".index_sBox_t .s_con > ul >li").mouseover(function () {
+                if (!$(this).hasClass("sel")) {
+                    $(".index_sBox_t .s_con > ul >li").removeClass("sel");
+                    $(this).addClass("sel")
+                }
+                var index = $(".index_sBox_t .s_con > ul >li").index($(this));
+                $(".index_sBox_t .s_left .sm_class").removeClass("sel");
+                $(".index_sBox_t .s_left .sm_class").eq(index).addClass("sel");
+                selli = index;
+            });
+            var seldiv = 0;
+            $(".sm_class_menu a").mouseover(function () {
+                var index = $(this).parent().find("a").index($(this));
+                $(this).parent().find("a").removeClass("sel");
+                $(this).addClass("sel");
+                $(this).parent().parent().find(".top_sm_con").removeClass("sel");
+                $(this).parent().parent().find(".top_sm_con").eq(index).addClass("sel");
+                seldiv = index;
+            });
+            $("#topBanner").mouseleave(function () {
+                $(".index_sBox_t .s_left .sm_class").removeClass("sel");
+                $(".index_sBox_t .s_con > ul >li").eq(selli).removeClass("sel");
+            });
+        });
+    </script>
+        <script>
+(function () {
+    var ua = navigator.userAgent.toLowerCase();
+    var isMobile = /mobile|android|iphone|ipad|ipod|harmonyos|openharmony/.test(ua);
+    var host = window.location.hostname.toLowerCase();
+    var path = window.location.pathname + window.location.search;
+
+    // 移动端访问了 www → 跳 m
+    if (isMobile && (host === 'www.escn.com.cn' || host === 'escn.com.cn')) {
+        window.location.replace('http://m.escn.com.cn' + path);
+        return;
+    }
+
+    // PC 端访问了 m → 跳 www
+    if (!isMobile && host === 'm.escn.com.cn') {
+        window.location.replace('https://www.escn.com.cn' + path);
+        return;
+    }
+})();
+</script>
+    <style>
+        .right-260 {
+            display: inline-block;
+            float: none;
+            vertical-align: top;
+        }
+
+        .left-auto {
+            display: inline-block;
+            width: 925px;
+            margin: 0px;
+            vertical-align: top;
+        }
+
+        .dmore {
+            border-color: #6485D2;
+            color: #6485D2;
+        }
+
+        .top-anniu {
+            text-align: center;
+            padding: 10px;
+        }
+
+            .top-anniu a {
+                display: inline-block;
+                margin: 10px;
+                border-radius: 15px;
+                border: 1px solid #ccc;
+                padding: 5px 20px;
+                font-size: 16px;
+            }
+
+                .top-anniu a:hover, .top-anniu a.sel {
+                    border: 1px solid #16347A;
+                }
+    </style>
+</head>
+
+<body id="news">
+
+    <!--页面头部-->
+    <div class="head-top">
+    <div class="head-topnav">
+        <div class="htleft">中国储能网欢迎您！</div>
+        <div class="htright"><a href="https://www.desn.com.cn/" target="_blank">数字储能网</a> | <a href="http://www.cies.net.cn/" target="_blank">中国国际储能大会</a> </div>
+    </div>
+</div>
+<div class="header">
+    <div class="head-nav">
+        <div class="section">
+            <div class="logo">
+                <a href="/index.html"><img src="/templates/ESCN20260910/images/logo2026.png" /></a>
+            </div>
+
+            <div class="search-b">
+                <div class="search-b1">
+                    <div class="search-box">
+                        <div class="input-box">
+                            <input id="keywords" name="keywords" type="text" onkeydown="if(event.keyCode==13){SiteSearch('/search.html', '#keywords');return false};" placeholder="请输入搜索内容" x-webkit-speech="" />
+                        </div>
+                    </div>
+                    <a href="javascript:;" onclick="SiteSearch('/search.html', '#keywords');">搜索</a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-box main-nav">
+            <ul>
+                <li class="indexsel"><a href="/index.html">首页</a></li>
+                <li>
+                    <a href="/news/829.html">政策标准</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/830.html">国家政策</a>
+                        <a href="/news/831.html">地方政策</a>
+                        <a href="/news/832.html">国际标准</a>
+                        <a href="/news/833.html">国家标准</a>
+                        <a href="/news/834.html">行业标准</a>
+                        <a href="/news/835.html">团体标准</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="/news/836.html">产业资讯</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/837.html">国内动态</a>
+                        <a href="/news/838.html">国际动态</a>
+                        <a href="/news/839.html">招投标</a>
+                        <a href="/news/840.html">产业观察</a>
+                        <a href="/news/841.html">电网动态</a>
+                        <a href="/news/842.html">发电动态</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="/news/795.html">物理储能</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/773.html">抽水储能</a>
+                        <a href="/news/598.html">压缩空气储能</a>
+                        <a href="/news/596.html">飞轮储能</a>
+                        <a href="/news/595.html">重力储能</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="/news/599.html">电化学储能</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/700.html">锂离子电池</a>
+                        <a href="/news/602.html">钠离子电池</a>
+                        <a href="/news/604.html">液流电池</a>
+                        <a href="/news/601.html">全固态电池</a>
+                        <a href="/news/603.html">铅碳电池</a>
+                        <a href="/news/843.html">钠盐电池</a>
+                        <a href="/news/783.html">新型电池</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="/news/797.html">电磁储能</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/682.html">超级电容器</a>
+                        <a href="/news/803.html">超导储能</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="/news/798.html">热储能</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/620.html">熔盐储热</a>
+                        <a href="/news/804.html">冰蓄冷</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="/news/616.html">氢储能</a>
+                </li>
+                <li>
+                    <a href="/news/799.html">社会责任</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/765.html">科技创新</a>
+                        <a href="/news/547.html">ESG</a>
+                        <a href="/news/801.html">零碳工厂</a>
+                        <a href="/news/569.html">回收与再利用</a>
+                        <a href="/news/802.html">社会公益</a>
+                    </div>
+                </li>
+                <li>
+                    <a href="/news/751.html">产业资本</a>
+                    <div class="dropdown cols-3">
+                        <a href="/news/821.html">REITs</a>
+                        <a href="/news/822.html">融资租赁</a>
+                        <a href="/news/753.html">产业基金</a>
+                        <a href="/news/752.html">绿色信贷</a>
+                        <a href="/news/792.html">绿色债卷</a>
+                    </div>
+                </li>
+                <li><a href="/news/617.html">主要活动</a></li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+    <!--/页面头部-->
+    <div class="section">
+        <a id="xinwen"></a>
+        <!--头条320-->
+        <div class="toutiaoMsg">
+            
+            <div class="topMsg">
+                <a>头条新闻</a>
+                <a href="/news/show-2332253.html">42.4GWh！9月海外储能项目全景复盘</a>
+            </div>            
+            
+              <div class="touTiaoLeft"> <img src="/images/escn2026/sound.png"  />最新动态<em></em></div>
+             <div class="touTiaoCenter">
+                 <div class="touTiaoF" id="zhuban">  
+    <ul style="width:10000px;">
+        
+        <li><a href="/news/show-2331744.html"><span style="color: #CA0004;font-size:10px;">●</span> 售电公司集体求救背后的储能新变局</a></li>
+        
+        <li><a href="/news/show-2331473.html"><span style="color: #CA0004;font-size:10px;">●</span> 9月储能政策：“十五五”新型电池产业规划落地 清单制管理与算电协同成主线</a></li>
+        
+        <li><a href="/news/show-2330968.html"><span style="color: #CA0004;font-size:10px;">●</span> 阿里押注“AI超级电网”，储能迎来新客户！</a></li>
+        
+        <li><a href="/news/show-2330789.html"><span style="color: #CA0004;font-size:10px;">●</span> 亿纬206GWh长约背后：AIDC储能究竟能带来多少增量？</a></li>
+        
+    </ul>
+</div>
+             </div>            
+             <div  class="touTiaoRight"><a class="topic-more" href="/news/584.html">更多>></a></div>
+        </div>
+
+
+    </div>
+
+    <!--头部菜单Begin--> 
+        <div class="section">
+        <div class="top-main" id="topBanner">
+            <div class="top_news_l">
+                <div id="focus-box-t" class="focus-box focus-box-line">
+                    <ul class="slides">
+                        
+                        <li>
+                            <a title="今日招中标动态｜半固态电池首次规模化应用 电网侧800MWh储能EPC落地兴安盟" href="/news/show-2332503.html
+                                ">
+                                <span class="note-bg"></span>
+                                <span class="note-txt">今日招中标动态｜半固态电池首次规模化应用 电网侧800MWh储能EPC落地兴安盟</span>
+                                <img src="/upload2026/202610/14/202610140931459538.jpg" />
+                            </a>
+                        </li>
+                        
+                        <li>
+                            <a title="今日行业动态｜上海：到2030年新型储能装机规模达到300万千瓦" href="/news/show-2332499.html
+                                ">
+                                <span class="note-bg"></span>
+                                <span class="note-txt">今日行业动态｜上海：到2030年新型储能装机规模达到300万千瓦</span>
+                                <img src="/upload2026/202610/14/202610140928496942.jpg" />
+                            </a>
+                        </li>
+                        
+                        <li>
+                            <a title="200MW/400MWh！梅州兴宁产业园区新型共享电站项目成功并网" href="/news/show-2332396.html
+                                ">
+                                <span class="note-bg"></span>
+                                <span class="note-txt">200MW/400MWh！梅州兴宁产业园区新型共享电站项目成功并网</span>
+                                <img src="/upload2026/202610/13/202610131455369672.png" />
+                            </a>
+                        </li>
+                        
+                        <li>
+                            <a title="新赛道扩容、全球化突围！储能产业开启双向共生新格局" href="/news/show-2332349.html
+                                ">
+                                <span class="note-bg"></span>
+                                <span class="note-txt">新赛道扩容、全球化突围！储能产业开启双向共生新格局</span>
+                                <img src="/upload2026/202610/13/202610131300572596.png" />
+                            </a>
+                        </li>
+                        
+                        <li>
+                            <a title="多元技术路线筑牢新型储能产业创新底座" href="/news/show-2332343.html
+                                ">
+                                <span class="note-bg"></span>
+                                <span class="note-txt">多元技术路线筑牢新型储能产业创新底座</span>
+                                <img src="/upload2026/202610/13/202610131257317984.png" />
+                            </a>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+            <div class="top_news_r">
+          <div class="duan-list">
+          <div class="nav-box">
+            <a class="s_t s_t_sel" href="/news/589.html">国内新闻</a>
+            <a class="s_t" style="margin: 0px 10px;" href="/news/592.html">国际新闻</a>
+            <a class="s_t" href="/news/828.html">企业动态</a>           
+            </div>
+                  
+                  <ul class="news-list">
+                    
+                    <li>
+                      <div class="nl-date">
+                        <em>14</em>
+                        <span>2026-10</span>
+                      </div>
+                      <div class="nl-title">
+                        <a href="/news/show-2332603.html">海博思创产品成功入选北京市节能技术产品推荐目录</a>
+                      </div>
+                    </li>
+                    
+                    <li>
+                      <div class="nl-date">
+                        <em>14</em>
+                        <span>2026-10</span>
+                      </div>
+                      <div class="nl-title">
+                        <a href="/news/show-2332596.html">国内首个构网型新能源机组现场测试成套装置完成标志性应用</a>
+                      </div>
+                    </li>
+                    
+                    <li>
+                      <div class="nl-date">
+                        <em>14</em>
+                        <span>2026-10</span>
+                      </div>
+                      <div class="nl-title">
+                        <a href="/news/show-2332591.html">AI赋能工商业光储管理，东方日升金盾3.0 EMS全面升级</a>
+                      </div>
+                    </li>
+                    
+                    <li>
+                      <div class="nl-date">
+                        <em>14</em>
+                        <span>2026-10</span>
+                      </div>
+                      <div class="nl-title">
+                        <a href="/news/show-2332584.html">中创新航领跑GBA电池护照运营试验，两大公开数据面板全球首发</a>
+                      </div>
+                    </li>
+                    
+                    <li>
+                      <div class="nl-date">
+                        <em>14</em>
+                        <span>2026-10</span>
+                      </div>
+                      <div class="nl-title">
+                        <a href="/news/show-2332580.html">“算电协同”国家战略落地路径浅析</a>
+                      </div>
+                    </li>
+                    
+                  </ul>
+               <a class="s_t_more" href="/news/589.html">更多>></a>
+               </div>
+            </div>
+        </div>
+
+        <div class="clear"></div>
+    </div>
+        <!--头部菜单End--> 
+    
+    <!--专题专栏Begin--> 
+    <div class="section clearfix bigConBox topic-section " style="margin-top: 20px;">
+  <h3 class="center-title">专题专栏</h3>
+  <div class="topic-grid">
+    <div class="topic-card card4 tc-1">
+      <a class="card-link" href="/news/555.html">
+        <img src="/images/escn2026/shuangtanmubiao.png" alt="双碳目标" />
+      </a>
+      <a class="topic-more" href="/news/555.html">更多>></a>
+    </div>
+
+    <div class="topic-card card4 tc-2">
+      <a class="card-link" href="/news/571.html">
+        <img src="/images/escn2026/yingyongchangjing.png" alt="应用场景" />
+      </a>
+      <a class="topic-more" href="/news/571.html">更多>></a>
+    </div>
+
+    <div class="topic-card card4 tc-3">
+      <a class="card-link" href="/news/703.html">
+        <img src="/images/escn2026/xiangmuguanli.png" alt="项目管理" />
+      </a>
+      <a class="topic-more" href="/news/703.html">更多>></a>
+    </div>
+
+    <div class="topic-card card4 tc-4">
+      <a class="card-link" href="/news/546.html">
+        <img src="/images/escn2026/dianlishichang.png" alt="电力市场" />
+      </a>
+      <a class="topic-more" href="/news/546.html">更多>></a>
+    </div>
+  </div>
+</div>
+    <!--专题专栏End--> 
+    <!--产业观察1Begin-->
+<div class="section clearfix bigConBox">
+ <div class="two-col">
+    <div class="left-list">
+          <div class="s_title_right tab-nav">
+  <a class="s_t s_t_sel" href="/news/750.html">税收政策</a>
+  <a class="s_t" href="/news/605.html">关键材料与价格</a>
+  <a class="s_t" href="/news/814.html">典型项目与收益</a>
+  <a class="s_t" href="/news/780.html">电价与交易</a>
+ <a class="s_t" href="/news/789.html">源网荷储</a>
+  <a class="s_t" style="float: right;color: #2370b8;margin-top: -10px;" href="/news/750.html">更多>></a>
+</div>
+      
+      <ul class="news-list">
+        
+        <li>
+          <div class="nl-date">
+            <em>12</em>
+            <span>2026-10</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2331945.html">美国储能企业获融资并推合规服务，FEOC与MACR成焦点</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>18</em>
+            <span>2026-09</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2271882.html">恢复征收消费税，锂电池告别“免税红利”</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>08</em>
+            <span>2026-09</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2269248.html">减免最高达40%！澳大利亚新南威尔士州大幅下调工商业和家庭储能部署成本</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>08</em>
+            <span>2026-09</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2269166.html">3.6亿欧元资助！西班牙力推农业光伏配储项目</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>28</em>
+            <span>2026-08</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2268035.html">重庆铜梁支持新型储能发展扶持项目申报</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>28</em>
+            <span>2026-08</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2267982.html">电池消费税政策明确：储能系统不需要缴纳消费税</a>
+          </div>
+        </li>
+        
+      </ul>
+    </div>
+
+  <div class="right-card">
+  
+  <div class="card">
+    <h4>独家报道</h4>
+    <a class="card-img" href="/news/show-2332508.html">
+      <img src="/upload2026/202610/14/202610140931459538.jpg" alt="今日招中标动态｜半固态电池首次规模化应用 电网侧800MWh储能EPC落地兴安盟" />
+    </a>
+    <p class="card-ttl"><a href="/news/show-2332508.html">今日招中标动态｜半固态电池首次规模化应用 电网侧800MWh储能EPC落地兴安盟</a></p>
+    <ul class="card-brief">
+  
+      <li><a href="/news/show-2332502.html">今日行业动态｜上海：到2030年新型储能装机规模达到300万千瓦</a></li>
+    
+      <li><a href="/news/show-2332264.html">42.4GWh！9月海外储能项目全景复盘</a></li>
+    
+    </ul>
+    <a class="card-more" href="/news/746.html">更多>></a>
+  </div>
+</div>
+  </div>
+</div>
+
+
+<!--产业观察1End-->
+    <div class="section clearfix" style="padding-top:20px;">
+        <script type="text/javascript" src="/plugins/advert/advert_js.ashx?id=56"></script>
+    </div>
+    
+     <!--储能应用市场Begin-->  
+    
+    <!--储能应用市场End--> 
+
+    <!--国内储能市场Begin-->   
+<div class="section clearfix bigConBox">
+        <div class="con_meun">
+            <div class="s_title_left">
+                <a href="###">国内储能市场</a>
+            </div>
+            <div class="s_title_right">
+                <a class="s_t  s_t_sel" href="/news/672.html">华东市场 </a>
+                <a class="s_t" href="/news/671.html">华南市场 </a>
+                <a class="s_t" href="/news/670.html">华中市场 </a>
+                <a class="s_t" href="/news/669.html">华北市场 </a>
+                <a class="s_t" href="/news/668.html">东北市场 </a>
+                <a class="s_t" href="/news/667.html">西北市场 </a>
+                <a class="s_t" href="/news/666.html">西南市场</a>
+                  <a class="s_t" href="/news/672.html"><img src="/images/more_icon.png" />
+      </a>
+            </div>
+        </div>
+       <div class="xinwenConBox guoneibox">
+    
+    <div class="xwleftCon">
+    
+         <a style="width:180px;margin-right:10px;" href="/news/show-2332579.html"><img style="width: 180px;height: 107px;" src="/upload2026/202610/14/202610141049011765.jpg" /><em>国庆期间长三角省市间电力互济交易活跃有效促进新能源跨省消纳</em></a>
+    
+         <a style="width:180px;margin-right:10px;" href="/news/show-2332567.html"><img style="width: 180px;height: 107px;" src="/upload2026/202610/14/202610141043405502.jpg" /><em>上海：到2030年，新型储能装机规模达到300万千瓦</em></a>
+    
+        <a href="/news/show-2332543.html">浙江电网侧储能正式进入现货市场</a>
+    
+        <a href="/news/show-2332536.html">菏泽鲁西新区储能产业集群加速成势</a>
+    
+  </div>
+    <div class="xwrightCon">
+        
+                <a href="/news/show-2332464.html">一次送电成功！全球最大盐穴储能项目刷新进度条</a>
+                
+                <a href="/news/show-2332442.html">江苏首个市场化“整村光伏”项目在徐州并网投运</a>
+                
+                <a href="/news/show-2332415.html">浙江磐安抽蓄电站4号机组座环蜗壳精准吊装就位</a>
+                
+                <a href="/news/show-2332395.html">江西永新抽蓄电站筹建期项目开工</a>
+                
+                <a href="/news/show-2332305.html">26个项目，3.38GWh！浙江省印发2026年新型储能项目建设计划的通知</a>
+                
+                <a href="/news/show-2332298.html">13.8MW/27.6MWh！京能国际浙江嘉兴嘉善县兰钧用户侧储能项目成功并网</a>
+                
+                <a  href="/news/show-2332238.html"><img src="/upload2026/202610/13/202610130911473303.png" /><em>江西省新型电网重点工程建成投运</em></a>
+                
+        </div>
+</div>
+    </div>
+    <!--国内储能市场End--> 
+
+     <!--国际储能市场Begin-->  
+<div class="section clearfix bigConBox">
+        <div class="con_meun">
+            <div class="s_title_left">
+                <a href="###">国际储能市场</a>
+            </div>
+            <div class="s_title_right">
+                <a class="s_t s_t_sel" href="/news/681.html">北美市场 </a><a class="s_t" href="/news/733.html">南美市场 </a>
+                <a class="s_t" href="/news/680.html">欧洲市场 </a>
+                <a class="s_t" href="/news/679.html">中东市场 </a>
+                <a class="s_t" href="/news/678.html">东南亚市场 </a>
+                <a class="s_t" href="/news/677.html">非洲市场 </a>
+                <a class="s_t" href="/news/676.html">韩日澳市场 </a>
+                <a class="s_t" href="/news/675.html">中亚市场 </a>
+                <a class="s_t" href="/news/674.html">国际贸易壁垒与风险</a>
+                 <a class="s_t" href="/news/681.html"><img src="/images/more_icon.png" /></a>
+            </div>
+        </div>
+        <div class="imgConBox">
+            
+              <a href="/news/show-2332265.html"><img style="width:100%;height:100%;" src="/upload2026/202610/13/202610130949440436.jpg" />
+             <span>42.4GWh！9月海外储能项目全景复盘</span>
+            </a>
+              
+            <a href="/news/show-2331957.html"><img src="/upload2026/202610/12/202610121441554011.png" />
+                <span>研究表明2018至2025年期间全球电池储能系统故障率下降了99%</span>
+            </a>
+            
+            <a href="/news/show-2331948.html"><img src="/upload2026/202610/12/202610121335565283.png" />
+                <span>美国储能企业获融资并推合规服务，FEOC与MACR成焦点</span>
+            </a>
+            
+            <a href="/news/show-2331881.html"><img src="/upload2026/202610/12/202610121121538177.jpg" />
+                <span>一至八月贵州锂电池出口同比增长超百分之一百五十</span>
+            </a>
+            
+        </div>
+        <div class="txtConBox">
+            
+            <a href="/news/show-2331876.html">纽约试点家庭储能计划：居民借电池运行空调获补贴</a>
+            
+            <a href="/news/show-2331465.html">星恒磷酸锰铁锂合成技术获美国专利授权</a>
+            
+            <a href="/news/show-2330299.html">单月20.73GWh！储能海外服务正在写进合同</a>
+            
+            <a href="/news/show-2269854.html">Bedrock Energy公司计划在加拿大部署的压缩空气储能项目遭否决</a>
+            
+            <a href="/news/show-2269846.html">美国马萨诸塞州发布招标书  计划部署1GW电池储能系统</a>
+            
+            <a href="/news/show-2269840.html">150MW/600MWh！Spearmint Energy公司将在明尼苏达州部署电池储能项目</a>
+            
+        </div>
+    </div>
+     <!--国际储能市场End-->  
+
+       
+<!--专题栏目Begin-->  
+<div class="section clearfix bigConBox topic-section " style="padding-top: 20px;">
+  <h3 class="center-title">专题专栏</h3>
+  <div class="topic-grid">
+    <div class="topic-card card3 tc-1">
+      <a class="card-link" href="/news/818.html">
+        <img src="/images/escn2026/shujutongji.png" alt="数据统计" />
+      </a>
+      <a class="topic-more" href="/news/818.html">更多>></a>
+    </div>
+
+    <div class="topic-card card3 tc-2">
+      <a class="card-link" href="/news/563.html">
+        <img src="/images/escn2026/xitongjicheng.png" alt="系统集成" />
+      </a>
+      <a class="topic-more" href="/news/563.html">更多>></a>
+    </div>
+
+    <div class="topic-card card3 tc-3">
+      <a class="card-link" href="/news/720.html">
+        <img src="/images/escn2026/qiyedongtai.png" alt="企业动态" />
+      </a>
+      <a class="topic-more" href="/news/720.html">更多>></a>
+    </div>
+   </div>
+</div>
+<!--专题栏目End--> 
+<!--产业观察2Begin-->
+<div class="section clearfix bigConBox">
+ <div class="two-col">
+    <div class="left-list">
+          <div class="s_title_right tab-nav">
+  <a class="s_t s_t_sel" href="/news/815.html">物流与保险</a>
+  <a class="s_t" href="/news/686.html">产权与专利</a>
+                <a class="s_t" href="/news/653.html">产投与调控</a>
+  <a class="s_t" href="/news/781.html">海外投资</a>
+  <a class="s_t" style="float: right;color: #2370b8;margin-top: -10px;" href="/news/815.html">更多>></a>
+</div>
+      
+      <ul class="news-list">
+        
+        <li>
+          <div class="nl-date">
+            <em>12</em>
+            <span>2026-10</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2332017.html">江苏省首单储能产业综合保险在扬州落地</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>07</em>
+            <span>2025-06</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2270659.html">为什么CSA C800-2025标准对政府部门和保险公司很重要？</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>20</em>
+            <span>2025-06</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2270658.html">鼎和保险打造储能保险领域“新样本”</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>23</em>
+            <span>2025-06</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2270657.html">15小时极限燃烧测试背后！储能企业与保险界的双重突围</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>06</em>
+            <span>2025-07</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2270656.html">英大财险在京发布国内首个“认证+保险+监测”电化学储能安全质量风险解决方案</a>
+          </div>
+        </li>
+        
+        <li>
+          <div class="nl-date">
+            <em>26</em>
+            <span>2025-10</span>
+          </div>
+          <div class="nl-title">
+            <a href="/news/show-2270655.html">新能源就近消纳：大电网“保险”成本显性化</a>
+          </div>
+        </li>
+        
+      </ul>
+    </div>
+
+<div class="right-card">
+  
+  <div class="card">
+    <h4>长时储能</h4>
+    <a class="card-img" href="/news/show-2332535.html">
+      <img src="/upload2026/202610/14/202610140950411210.jpg" alt="菏泽鲁西新区储能产业集群加速成势" />
+    </a>
+    <p class="card-ttl"><a href="/news/show-2332535.html">菏泽鲁西新区储能产业集群加速成势</a></p>
+    <ul class="card-brief">
+  
+      <li><a href="/news/show-2332519.html">楚雄州加快打造全国规模最大全钒液流储能产业集群</a></li>
+    
+      <li><a href="/news/show-2332390.html">绿氢规模化发展五大瓶颈与五招破局</a></li>
+    
+    </ul>
+    <a class="card-more" href="/news/619.html">更多>></a>
+  </div>
+</div>
+  </div>
+</div>
+<!--产业观察2End-->
+
+    <div class="section clearfix" style="padding-top:20px;">
+    <script type="text/javascript" src="/plugins/advert/advert_js.ashx?id=57"></script>
+</div>
+      <!--精彩视频Begin-->       
+    <div class="section clearfix bigConBox" style="padding-top: 20px;">
+        <div class="index_sanBox" style="background-color:#f9f9f9;padding:20px 0;overflow:hidden">
+            <div class="chu-top cshipin">精彩视频</div>
+            <div class="chu-box cshipin-box">
+                
+                <div class="c-left4">
+                    <a href="/news/show-2270835.html"><img src="/upload2026/202609/16/202609161015238086.jpg" /></a>
+                    <a href="/news/show-2270835.html">CIES2026中国国际储能大会展览会</a>
+                </div>
+                
+                <div class="c-left4">
+                    <a href="/news/show-2270819.html"><img src="/upload2026/202610/12/202610121735371153.jpg" /></a>
+                    <a href="/news/show-2270819.html">CIES2026中国国际储能大会展览会盛大开幕</a>
+                </div>
+                
+                <div class="c-left4">
+                    <a href="/news/show-2270818.html"><img src="/upload2026/202610/12/202610121736265737.jpg" /></a>
+                    <a href="/news/show-2270818.html">第十六届中国国际储能大会在杭州召开</a>
+                </div>
+                
+                <div class="c-left4">
+                    <a href="/news/show-2270817.html"><img src="/upload2026/202609/16/202609160907177375.jpg" /></a>
+                    <a href="/news/show-2270817.html">CIES2026中国国际储能大会展览会欢迎您！</a>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+     <!--精彩视频End--> 
+    <div class="section clearfix" style="padding-top:20px;">
+        <div style="float:left;"> <script type="text/javascript" src="/plugins/advert/advert_js.ashx?id=59"></script></div>
+          <div style="float:right;">  <script type="text/javascript" src="/plugins/advert/advert_js.ashx?id=60"></script></div>
+</div>
+      <!--精彩视频Begin-->  
+   <div class="section clearfix bigConBox" style="padding-top:20px;">
+       <div class="index_shu">
+           <div class="s_title">
+               <a class="s_t" href="###">大会主题报告</a>
+               <a href="/news/741.html" class="s_more">查看更多</a>
+           </div>
+           <div class="shu_con">
+               
+               <div class="shu_con_box">
+               <a href="/news/show-2153630.html">付金建-关于大容量储能集成关键技术的几点思考 </a>
+               <em>下载</em>
+                   </div>
+               
+               <div class="shu_con_box">
+               <a href="/news/show-2153629.html">陈国璋-面向构网级液冷储能规划与系统集成设计 </a>
+               <em>下载</em>
+                   </div>
+               
+               <div class="shu_con_box">
+               <a href="/news/show-2153628.html">曾繁鹏-支撑新型电力系统的新型储能电站系统集成及运营关键技术 </a>
+               <em>下载</em>
+                   </div>
+               
+               <div class="shu_con_box">
+               <a href="/news/show-2153627.html">余贻鑫-分层分群的电网体系结构与储能市场格局 </a>
+               <em>下载</em>
+                   </div>
+               
+               <div class="shu_con_box">
+               <a href="/news/show-2153626.html">迟永宁-电力系统碳中和路径与新型电力系统构建关键技术 </a>
+               <em>下载</em>
+                   </div>
+               
+               <div class="shu_con_box">
+               <a href="/news/show-2074887.html">范金骥-分布式储能目前问题与后续发展展望 </a>
+               <em>下载</em>
+                   </div>
+               
+           </div>
+             </div>
+       </div>
+        <!--精彩视频End--> 
+     <!--产业研究报告Begin-->  
+       <div class="section clearfix bigConBox" style="padding-top:20px;">
+           <div class="index_shu">
+              <div class="s_title">
+                     <a class="s_t" href="###">产业研究报告</a>
+                   <a href="/news/743.html" class="s_more">查看更多</a>
+                 </div>
+            <div class="shu_con_list_con">
+          
+                 <a  href="/news/show-2265579.html"><img src="/upload2026/202608/10/202608101536192977.png" width="280px" /></a>
+               
+                 <a  href="/news/show-2265575.html"><img src="/upload2026/202608/10/202608101524278579.png" width="280px" /></a>
+               
+                 <a  href="/news/show-2265572.html"><img src="/upload2026/202608/10/202608101521319317.png" width="280px" /></a>
+               
+                 <a  href="/news/show-2265568.html"><img src="/upload2026/202608/10/202608101513285132.png" width="280px" /></a>
+               
+            </div>
+        </div>
+           </div>
+     <!--产业研究报告End--> 
+  
+    <div class="section clearfix bigConBox" style="padding-top:20px;">
+        <div class="index_sanBox ">
+            <div class="s_title">
+                <a class="s_t" href="/link.html">会员企业展示</a>
+                <a href="/link.html" class="s_more">查看更多</a>
+            </div>
+            <div class="mlink-box">
+                <a class="btn-left"><</a>
+                <a class="btn-right">></a>
+                <div class="c-link-box">
+                    <div class="c-max-box">
+                        
+                        <a target="_blank" href="https://www.evebattery.com/" title="亿纬储能">
+                            <img src="/uploadFiles/qiye/LOGO-07.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.catl.com/about/profile/" title="宁德时代">
+                            <img src="/upload2026/202602/09/202602091538360281.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://digitalenergy.kehua.com.cn/about" title="科华数能">
+                            <img src="/upload2026/202602/09/202602091403527498.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://cn.hithium.com/" title="海辰储能">
+                            <img src="/upload2026/202602/09/202602091536597126.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.bydglobal.com/cn/index.html" title="比亚迪储能">
+                            <img src="/upload2026/202602/09/202602091537474757.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.hyperstrong.com/about-us/profile" title="海博思创">
+                            <img src="/upload2026/202602/09/202602091429243524.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.naradapower.com/about/index.html" title="南都电源">
+                            <img src="/upload2026/202602/09/202602091422338017.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.gzzg.com.cn/gsjj/index.aspx" title="智光储能">
+                            <img src="/upload2026/202602/09/202602091434253739.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="http://www.soaring.com.cn/" title="索英电气">
+                            <img src="/upload2025/202501/23/202501232302412126.png" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.bmser.com/" title="协能科技">
+                            <img src="/upload2025/202501/23/202501232300167681.png" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.pinggaogroup.com/homePage-pc" title="平高集团">
+                            <img src="/uploadFiles/qiye/LOGO-05.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.sinochemlt.com/" title="中化蓝天">
+                            <img src="/upload2026/202602/09/202602091450019672.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="http://www.kgooer.com/welcome.html" title="科工电子">
+                            <img src="/upload2026/202602/09/202602091539336283.png" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.ginlong.com/?sdclkid=AL2l152sArDsb6DR&bd_vid=8252942430438541816" title="锦浪科技">
+                            <img src="/upload2026/202602/09/202602091445480690.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.shengyang.zkrqxh.com/" title="圣阳电源">
+                            <img src="/upload2026/202602/09/202602091442056408.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.qyhytech.com/" title="清源合一">
+                            <img src="/upload2026/202602/09/202602091439145382.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.caes.store/" title="中储国能">
+                            <img src="/upload2026/202602/09/202602091437463822.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.china-gold.com/" title="高特电子">
+                            <img src="/upload2026/202602/09/202602091435491310.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://cn.sungrowpower.com/" title="阳光电源">
+                            <img src="/upload2026/202602/09/202602091432319911.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.trinasolar.com/cn/" title="天合光能">
+                            <img src="/upload2026/202602/09/202602091431078230.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="http://rongkepower.com/" title="融科储能">
+                            <img src="/upload2026/202602/09/202602091427307644.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.lvchutec.com/sy" title="绿储科技">
+                            <img src="/upload2026/202602/09/202602091425310187.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.udantech.com/#/" title="优旦科技">
+                            <img src="/upload2026/202602/09/202602091424033661.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.weview.com/" title="纬景储能">
+                            <img src="/upload2026/202602/09/202602091540375215.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.newenergyxa.com/" title="新艾电气">
+                            <img src="/upload2026/202602/09/202602091415480248.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="http://www.weikongenergy.com/" title="沈阳微控">
+                            <img src="/upload2026/202602/09/202602091541523930.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.envicool.com/?lang=cn" title="英维克">
+                            <img src="/upload2026/202602/09/202602091414520406.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.cee-group.cn/" title="中电装备">
+                            <img src="/upload2026/202602/09/202602091511366722.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.tfzl.com/Index/lists/catid/29.html" title="同飞股份">
+                            <img src="/upload2026/202602/09/202602091405196386.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.ampacetech.com/" title="新能安">
+                            <img src="/upload2025/202508/01/202508010929111595.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="http://www.cies.net.cn/" title="中国国际储能大会">
+                            <img src="/upload2026/202602/09/202602091455366896.jpg" />
+                        </a>
+                        
+                        <a target="_blank" href="https://www.desn.com.cn/" title="数字储能网">
+                            <img src="/upload2025/202502/24/202502240950210916.png" />
+                        </a>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--页面底部-->
+    <div class="footer">
+    <div class="section">
+        <div class="foot-box">
+            <div class="copyright">
+              
+                  
+                <p>版权所有：中国储能网© Copyright 2009 - 2026. All Rights Reserved. 未经授权，禁止复制或建立镜像</p>
+             
+                <p>新闻和版权信息联系电话：010-88337719、010-88337717</p>
+                
+                <p> 
+                   <a href="/content/about.html">中国储能网</a>
+                   <a href="/content/contact.html">联系我们</a>
+                   <a href="/content/mian.html">免责声明</a>
+                  <a href="/content/lower.html">版权声明</a>
+                   <a href="/content/pin.html">诚聘英才</a>
+                </p>
+                 <p>广告热线：010-88337719、010-88337717</p>
+                  <p>联系地址：北京市西城区阜成门外大街1号四川大厦东塔楼30层</p>
+            </div>
+        </div>
+        
+    </div>
+    <div class="foot-nav">
+        <div class="section" style="text-align:center;">
+            <p><a href="https://beian.miit.gov.cn/" target="_blank">京ICP备12023756号-1</a>　　　<img class="foot-ga" src="/images/gongan.png"><a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010202010553" target="_blank">京公网安备11010202010553</a>　　　<a href="https://www.12377.cn/" target="_blank">违法和不良信息举报电话</a></p>
+        </div>
+    </div>
+</div>
+
+ <script>
+  (function () {
+    function autoZoom() {
+      var w = window.innerWidth || document.documentElement.clientWidth;
+      if (w > 1200) {
+        document.body.style.zoom = ((w * 0.8) / 1200).toFixed(4);
+      } else {
+        document.body.style.zoom = 1;
+      }
+    }
+    window.addEventListener('resize', autoZoom);
+    autoZoom();
+  })();
+  </script>
+
+    <!--/页面底部-->
+</body>
+</html>

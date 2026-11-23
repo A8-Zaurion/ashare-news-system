@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-20",
+  "items": [
+    {
+      "index": 0,
+      "landing": "first",
+      "landing_note": "市场监管总局首次发布AI+钢铁三项国家标准化指导性技术文件（场景分类/数据集/成熟度评估），属部委标准首发、尚无配套实施细则，改判first。"
+    },
+    {
+      "index": 3,
+      "landing": "preview",
+      "landing_note": "商务部在国新办发布会披露1-9月重点平台智能眼镜销售额增长1.1倍，属部委口径带明确行业指向的产业数据，非机械例行统计，改判preview。"
+    },
+    {
+      "index": 8,
+      "landing": "preview",
+      "landing_note": "乘联分会披露9月皮卡销量6.7万辆、同比+42.5%（环比+23%），行业协会行业销量数据且增速远超30%，属行业景气信号，改判preview。"
+    },
+    {
+      "index": 12,
+      "landing": "preview",
+      "landing_note": "工信部科技司披露人形机器人上半年整机产量超4万台、预计全年突破10万台，属部委披露的产业产量规模数据且行业指向明确，改判preview。"
+    },
+    {
+      "index": 18,
+      "landing": "routine",
+      "landing_note": "广交会第一期闭展仅披露境外采购商到会18.9万名、同比+13.3%，只有人数数据、无成交额/订单/签约，按展会类口径保留routine。"
+    },
+    {
+      "index": 19,
+      "landing": "routine",
+      "landing_note": "与[18]同一事实的重复稿，仍仅有人数与增速表述，无成交额或签约订单，维持routine。"
+    },
+    {
+      "index": 20,
+      "landing": "routine",
+      "landing_note": "智元联合NVIDIA及高校发布WorldOracle世界模型评测平台并向开发者开放评测提交，属机构自身评测工具/平台上线，命中routine第五类。"
+    },
+    {
+      "index": 21,
+      "landing": "routine",
+      "landing_note": "清华戴琼海团队1克无线介观显微镜成果发表于《自然》，全文无产业化、注册、量产或商用表述，属纯科研进展。"
+    }
+  ]
+}

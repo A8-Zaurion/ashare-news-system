@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="Cache-Control" content="no-transform" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no">
+    <meta http-equiv="x-rim-auto-match" content="none">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>投中网 | 创新经济的智识、洞见和未来</title>
+    <!--SEO优化-->
+    <meta name="description" content="投中网聚焦创新经济，提供创新经济领域的智识和洞见。投中网拥有立体化传播矩阵，十多年行业深耕，为新经济领域核心人群提供深入、独到的智识和创见，在私募股权投资行业和新商业领域均拥有权威影响力。投中网拥有商业深度、商业故事、资本市场、健康、教育、5G、汽车、消费、人工智能、Vtalk、投等舱、创投百科等多个频道和品牌栏目，投中网在投资中国、投资网站、投权投资平台、股权投资网、投资网、投中数据、投资信息、股权信息、创投网站、中国投资、投资行业、投资风险等领域均拥有权威影响力，洞察商业真相，关注商业进化，服务创新经济，推动新商业文明。">
+    <meta name="keywords" content="投中网,投中,投资,风险投资,私募股权投资,股权投资,投行,vc,pe,私募股权基金,风投,创业,融资,商业计划书,创新经济,资本市场,商业动态,投中数据,投资信息,创投网站,中国投资,投资行业,投资风险,chinaventure,venture capital">
+    <link rel="icon" href="/images/logo/logo_tiny.png" sizes="30x30">
+    <!--css-->
+    <link rel="stylesheet" href="/css/reset.v1.css">
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/inc_pc.css">
+    <link rel="stylesheet" href="/css/swiper.min.css">
+    <link rel="stylesheet" href="/css/page/index.css">
+    <!--js-->
+    <script type="text/javascript" src="/js/utils.js"></script>
+<script type="text/javascript" src="/js/jquery-3.0.0.min.js"></script>
+<script type="text/javascript" src="/js/common.js"></script>
+<script type="text/javascript" src="/js/TCaptcha.js"></script>
+<script type="text/javascript" src="/js/vue.min@2.5.16.js"></script>
+<script type="text/javascript" src="/js/swiper.min.js"></script>
+<script type="text/javascript" src="/js/seopush.js"></script>
+</head>
+
+<body>
+    <div id="page_content" class="page_content">
+
+        <header class="header_pc">
+    <div class="header_innner">
+        <a href="/index.html" class="logo_zone_pc">
+            <img alt="投中网" title="首页" src="/images/logo/logo_pc.png">
+        </a>
+        <nav class="nav_pc">
+            <ul class="nav_list">
+                <li :class="[activeUrl == 'index' ? 'active' : '']"><a class="level1" target="_blank" href="/index.html">首页</a></li>
+                <li :class="[activeUrl == 'institute' ? 'active' : '']"><a class="level1" target="_blank" href="/report/list.html">研究院</a></li>
+                <li :class="[activeUrl == 'ranklist' ? 'active' : '']"><a class="level1" target="_blank" href="/rank/list.html">榜单</a></li>
+                <li :class="[activeUrl == 'vtalk' ? 'active' : '']"><a class="level1" target="_blank" href="/vtalk/list.html">Vtalk</a></li>
+                <li :class="[activeUrl == 'meetinglist' ? 'active' : '']"><a class="level1" target="_blank" href="/meeting/list.html">会议</a></li>
+                <li :class="[activeUrl == 'community_introduce' ? 'active' : '']"><a class="level1" target="_blank" href="/community/community_introduce.html">投中社区</a></li>
+            </ul>
+        </nav>
+        <div class="userzone_pc">
+            <div class="search_all_btn" @click="openSearchZone()">搜索</div>
+            
+            <div class="userlogin_btn_box">
+                <div class="userlogin_btn"><span @click="openLoginZone(0)">登录</span>&nbsp;|&nbsp;<span @click="openLoginZone(2)">注册</span></div>
+                <div class="usercenter_drop">
+                    <div class="nav_userheadpic">
+                        <img src="/images/default_userheadpic.png" onerror="this.src='/images/default_userheadpic.png'" >
+                    </div>
+                    <ul>
+                        <li><a target="_blank" href="/usercenter/usercenter.html">个人中心</a></li>
+                        <li @click="toLogout">退出登录</li>
+                    </ul>
+                </div>
+            </div>
+                
+        </div>
+    </div>
+    <div class="search_content_pc">
+        <div class="search_content_pc_bg" @click="cancelSearch()"></div>
+        <div class="search_tiao_pc">
+            <div class="search_tiao_inner_pc">
+                <div class="searchinput_container clearfix">
+                    <input id="overallSearchInput" class="search_input" @keyup.enter="toSearchResultPage()" placeholder="在此输入您要查询的内容">
+                    <div class="to_search_btn" @click="toSearchResultPage()"></div>
+                </div>
+                <button class="cacelsearch_btn" @click="cancelSearch()"></button>
+            </div>
+        </div>
+    </div>
+</header>
+        
+        <div class="login_warpper_pc">
+    <div class="login_box_pc">
+        <div class="close_login_btn" @click="closeLoginWrapper()"></div>
+        <div class="login_tab_zone clearfix">
+            <ul class="login_tablist">
+                <li class="active" @click="tabLoginType(0)">快捷登录</li>
+                <li @click="tabLoginType(1)">密码登录</li>
+                <li class="newuser" @click="tabLoginType(2)">新用户注册</li>
+            </ul>
+        </div>
+        <p class="login_text">
+            <span class="active">验证即登录，未注册则自动创建新账号</span>
+            <span>如果手机号已注册则自动登录</span>
+        </p>
+        <div id="fastlogin_phone" class="input_zone con_placeholder">
+            <input type="text" maxlength="11" placeholder="请输入手机号" >
+        </div>
+        <div id="fastlogin_phonetips" class="tips_label"></div>
+        <div id="fastlogin_code" class="input_zone con_placeholder">
+            <input type="text" maxlength="6" placeholder="短信验证码">
+            <button id="TencentCaptcha" data-appid="2027481577" data-cbfn="tencentTestCallback" type="button" class="commonlogin_sendcode_hook sendcode_btn" @click="sendMessageCode()">发送验证码</button>
+        </div>
+        <div id="fastlogin_codetips" class="tips_label"></div>
+        <div id="commonlogin_account" class="input_zone con_placeholder">
+            <input type="text" placeholder="手机号/邮箱地址">
+        </div>
+        <div id="commonlogin_accounttips" class="tips_label"></div>
+        <div id="commonlogin_password" class="input_zone con_placeholder">
+            <input type="password" maxlength="16" placeholder="请输入登录密码">
+            <button class="forget_password_btn" @click="toForgetPasswordPage">忘记密码</button>
+        </div>
+        <div id="commonlogin_passwordtips" class="tips_label"></div>
+        <div class="user_agreement">登录即代表您已同意投中网<a href="/usercenter/user_agreement.html" target="_blank">《用户注册服务协议》</a>与<a href="/usercenter/private_policy.html" target="_blank">《隐私政策》</a></div>
+        <button id="loginButton" class="login_btn button-base" @click="doWriteInTest()">登录</button>
+        <button id="registerButton" class="login_btn button-base" @click="doWriteInTest(vm)">立即注册</button>
+    </div>
+</div>
+        
+        <!--频道导航-->
+        <input id="currentChannel" type="hidden" value="0">
+        <div class="index_channel_menu">
+    <ul class="clearfix">
+        <li id="channel0" @click="tabChannel('0')">推荐</li>
+        <li id="channel78" @click="tabChannel('78')">商业深度</li>
+        <li id="channel80" @click="tabChannel('80')">资本市场</li>
+        <li id="channel83" @click="tabChannel('83')">天府蓉城</li>
+        <li id="channel111" @click="tabChannel('111')">生物医药</li>
+        <li id="channel110" @click="tabChannel('110')">汽车出行</li>
+        <li id="channel112" @click="tabChannel('112')">新能源</li>
+        <li id="channel113" @click="tabChannel('113')">企业服务</li>
+        <li id="channel114" @click="tabChannel('114')">硬科技</li>
+        <li id="channel116" @click="tabChannel('116')">新消费</li>
+        <li @click="linkToSubjectList">专题</li>
+    </ul>
+</div>
+        
+        <!--广告-->
+        <!-- <div class="swiper-container" id="index_topadv_zone">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <div class="index_topadv_zone">
+                <a href="https://www.chinaventure.com.cn/meeting/special/202608/index.html" target="_blank">
+                    <img src="https://pic.chinaventure.com.cn/head/7500479831474176.jpg" />
+                </a>
+            </div>
+        </div>
+    </div> -->
+        
+        <!--主体1100-->
+        <div class="content_wrapper_min clearfix">
+            <!--主体730-->
+            <div class="content_left_pc">
+                <div class="newspic_banner">
+                    
+<!--首页banner 大于3个图位-->
+<div id="index_banner0" class="newspic_banner_zone clearfix">
+    <div class="newspic_more_banner_left">
+        <div class="morepic_banner swiper-container">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <a target="_blank" href="https://www.chinaventure.com.cn/news/78-20261012-393582.html">
+                        <img alt="月薪7万，招不到人？" title="月薪7万，招不到人？" src="https://pic.chinaventure.com.cn/head/7515301621006336.jpg?x-image-process=image/quality,q_80">
+                        <div class="meng_bg"></div>
+                        <h1>月薪7万，招不到人？</h1>
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a target="_blank" href="https://www.chinaventure.com.cn/news/80-20260928-393467.html">
+                        <img alt="DeepSeek、Kimi，开始抢人了｜Frontline" title="DeepSeek、Kimi，开始抢人了｜Frontline" src="https://pic.chinaventure.com.cn/head/7510232007704576.jpg?x-image-process=image/quality,q_80">
+                        <div class="meng_bg"></div>
+                        <h1>DeepSeek、Kimi，开始抢人了｜Frontline</h1>
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a target="_blank" href="https://www.chinaventure.com.cn/news/116-20260923-393424.html">
+                        <img alt="星巴克想当“包租公”" title="星巴克想当“包租公”" src="https://pic.chinaventure.com.cn/head/7508359934640128.jpg?x-image-process=image/quality,q_80">
+                        <div class="meng_bg"></div>
+                        <h1>星巴克想当“包租公”</h1>
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a target="_blank" href="https://www.chinaventure.com.cn/news/80-20260922-393403.html">
+                        <img alt="26亿元，张一鸣在北京又买了一块地" title="26亿元，张一鸣在北京又买了一块地" src="https://pic.chinaventure.com.cn/head/7507989825060864.jpg?x-image-process=image/quality,q_80">
+                        <div class="meng_bg"></div>
+                        <h1>26亿元，张一鸣在北京又买了一块地</h1>
+                    </a>
+                </div>
+                <div class="swiper-slide">
+                    <a target="_blank" href="https://www.chinaventure.com.cn/news/80-20260916-393297.html">
+                        <img alt="350亿打水漂，中东土豪也栽了" title="350亿打水漂，中东土豪也栽了" src="https://pic.chinaventure.com.cn/head/7505896968028160.jpg?x-image-process=image/quality,q_80">
+                        <div class="meng_bg"></div>
+                        <h1>350亿打水漂，中东土豪也栽了</h1>
+                    </a>
+                </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+    <div class="newspic_more_banner_right">
+        <ul>
+            <li>
+                <a target="_blank" href="https://www.chinaventure.com.cn/news/80-20261010-393561.html">
+                    <img src="https://pic.chinaventure.com.cn/head/7514593999978496.jpg?x-image-process=image/quality,q_80" alt="VC困在港股里" title="VC困在港股里">
+                    <h1>VC困在港股里</h1>
+                    <div class="meng_bg"></div>
+                </a>
+            </li>
+            <li>
+                <a target="_blank" href="https://www.chinaventure.com.cn/news/80-20260929-393476.html">
+                    <img src="https://pic.chinaventure.com.cn/head/7472538493911040.png?x-image-process=image/quality,q_80" alt="最猛清华副教授，7个月融了27亿" title="最猛清华副教授，7个月融了27亿">
+                    <h1>最猛清华副教授，7个月融了27亿</h1>
+                    <div class="meng_bg"></div>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+
+                    
+                </div>
+
+                <!--新闻列表Tab-->
+                <div class="news_list_zone">
+                    <!------0.推荐-------->
+                    <div class="common_static_zone_pc">
+                        <ul id="index_newstab_article01" class="common_newslist_pc">
+	    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261014-393616.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7516048630743040.jpg?x-image-process=image/quality,q_80" alt="陶教授忧天" title="陶教授忧天">
+
+            </div>
+            <h1>陶教授忧天</h1>
+            <h2>要支配AI，而不是被AI驯化。</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>6小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/110-20261014-393612.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7129718893576192.jpeg?x-image-process=image/quality,q_80" alt="全球汽车业百年三次大出清，留下的五条生存法则" title="全球汽车业百年三次大出清，留下的五条生存法则">
+
+            </div>
+            <h1>全球汽车业百年三次大出清，留下的五条生存法则</h1>
+            <h2>以史为鉴，可知兴替。</h2>
+            <p>
+                <span>锦缎</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>7小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261014-393608.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7480808491188224.png?x-image-process=image/quality,q_80" alt="扒了自由职业平台的数据，我发现普通人赚外快越来越难了" title="扒了自由职业平台的数据，我发现普通人赚外快越来越难了">
+
+            </div>
+            <h1>扒了自由职业平台的数据，我发现普通人赚外快越来越难了</h1>
+            <h2>打工人的退路，开始收窄了。</h2>
+            <p>
+                <span>硅基观察Pro</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>7小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/80-20261014-393615.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7485949898391552.png?x-image-process=image/quality,q_80" alt="出资12亿，“钼爷”于泳也要投DeepSeek?" title="出资12亿，“钼爷”于泳也要投DeepSeek?">
+
+            </div>
+            <h1>出资12亿，“钼爷”于泳也要投DeepSeek?</h1>
+            <h2>上海最神秘富豪于泳，参投正心谷新基金。正心谷是DeepSeek首轮融资的投资方。</h2>
+            <p>
+                <span>投中嘉川</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>7小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261014-393614.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7406581465481216.png?x-image-process=image/quality,q_80" alt="“蒂尔的问题意识不行”｜Findme" title="“蒂尔的问题意识不行”｜Findme">
+
+            </div>
+            <h1>“蒂尔的问题意识不行”｜Findme</h1>
+            <h2>根子在校园霸凌？</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>7小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/80-20261014-393610.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7505460286455808.jpg?x-image-process=image/quality,q_80" alt="不做“投资之王”的星爷不是好“喜剧之王”？" title="不做“投资之王”的星爷不是好“喜剧之王”？">
+
+            </div>
+            <h1>不做“投资之王”的星爷不是好“喜剧之王”？</h1>
+            <h2>星爷攒起了一把新筹码。</h2>
+            <p>
+                <span>金融八卦女频道</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>8小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261014-393606.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/6826041687408640.jpg?x-image-process=image/quality,q_80" alt="宁德时代，盯上了AI的生意？" title="宁德时代，盯上了AI的生意？">
+
+            </div>
+            <h1>宁德时代，盯上了AI的生意？</h1>
+            <h2>“卖铲人”追赶AI风口。</h2>
+            <p>
+                <span>豹变</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>8小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/80-20261014-393613.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7515969836548096.jpg?x-image-process=image/quality,q_80" alt="首发｜中科院博士后汪福全二次创业，一年融了20亿" title="首发｜中科院博士后汪福全二次创业，一年融了20亿">
+
+            </div>
+            <h1>首发｜中科院博士后汪福全二次创业，一年融了20亿</h1>
+            <h2>首创3D TokenPU架构。</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>12小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261014-393609.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn//head/7234756060119040.png?x-image-process=image/quality,q_80" alt="腾讯字节押注新风口，互动内容尽头是游戏？" title="腾讯字节押注新风口，互动内容尽头是游戏？">
+
+            </div>
+            <h1>腾讯字节押注新风口，互动内容尽头是游戏？</h1>
+            <h2>互动内容能否成为大厂新一轮增长引擎暂未可知，但眼下，巨头们正在集体押注。</h2>
+            <p>
+                <span>Tech星球</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>12小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/110-20261014-393607.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7455085118357504.jpg?x-image-process=image/quality,q_80" alt="切走车企利润的，不是电池就是智驾？" title="切走车企利润的，不是电池就是智驾？">
+
+            </div>
+            <h1>切走车企利润的，不是电池就是智驾？</h1>
+            <h2>认知捷径是有代价的。</h2>
+            <p>
+                <span>锌刻度</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>12小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/114-20261014-393611.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7469640015937536.png?x-image-process=image/quality,q_80" alt="星火辰光完成首轮融资" title="星火辰光完成首轮融资">
+
+            </div>
+            <h1>星火辰光完成首轮融资</h1>
+            <h2>本轮融资由红杉中国领投，三安光电跟投。</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>13小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261014-393605.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7515948168773632.jpeg?x-image-process=image/quality,q_80" alt="AI剪辑混战，钱从剪辑师流向了谁？" title="AI剪辑混战，钱从剪辑师流向了谁？">
+
+            </div>
+            <h1>AI剪辑混战，钱从剪辑师流向了谁？</h1>
+            <h2>剪辑变便宜了，钱却流向了算力。</h2>
+            <p>
+                <span>定焦One</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>13小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/113-20261014-393604.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7515945383755776.jpg?x-image-process=image/quality,q_80" alt="首发丨北大+南洋理工学霸组队，云蝶融资数亿元" title="首发丨北大+南洋理工学霸组队，云蝶融资数亿元">
+
+            </div>
+            <h1>首发丨北大+南洋理工学霸组队，云蝶融资数亿元</h1>
+            <h2>一个横截面丰富的“例外”。</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>13小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/114-20261014-393603.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7500813756792832.jpg?x-image-process=image/quality,q_80" alt="粤芯的IPO是广州创投的胜负手" title="粤芯的IPO是广州创投的胜负手">
+
+            </div>
+            <h1>粤芯的IPO是广州创投的胜负手</h1>
+            <h2>粤芯IPO和上市后的表现，既关乎到国资退出回报，也关系着广州的产业生态和"科技叙事"能不能闭环。</h2>
+            <p>
+                <span>投中嘉川</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>13小时前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/112-20261013-393601.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn//head/7259033517948928.png?x-image-process=image/quality,q_80" alt="众钠能源完成新一轮数亿元融资" title="众钠能源完成新一轮数亿元融资">
+
+            </div>
+            <h1>众钠能源完成新一轮数亿元融资</h1>
+            <h2>本轮融资资金将重点聚焦新一代钠电电芯产线扩建、下一代产品技术研发、市场渠道拓展、供应链及交付体系建设等。</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>1天前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261013-393599.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7515676457566208.png?x-image-process=image/quality,q_80" alt="“李飞飞都卖公司了，世界模型创业还有意义吗？”" title="“李飞飞都卖公司了，世界模型创业还有意义吗？”">
+
+            </div>
+            <h1>“李飞飞都卖公司了，世界模型创业还有意义吗？”</h1>
+            <h2>为了追逐世界模型，有些人“职业道德”都不讲了。</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>1天前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/112-20261013-393598.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7446392888885248.png?x-image-process=image/quality,q_80" alt="智瑞捷完成数千万元Pre-A轮融资" title="智瑞捷完成数千万元Pre-A轮融资">
+
+            </div>
+            <h1>智瑞捷完成数千万元Pre-A轮融资</h1>
+            <h2>本轮融资由中科创星领投，龙芯创投跟投，普朗克创投、光谷金控旗下子基金等原有股东持续加码增持。</h2>
+            <p>
+                <span>投中网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>1天前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/111-20261013-393591.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7423614269784064.jpeg?x-image-process=image/quality,q_80" alt="医疗公司，正在排队给AI半导体送钱" title="医疗公司，正在排队给AI半导体送钱">
+
+            </div>
+            <h1>医疗公司，正在排队给AI半导体送钱</h1>
+            <h2>医疗上市公司集体成为AI、半导体基金LP，谋求跨行业红利。</h2>
+            <p>
+                <span>动脉网</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>1天前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/78-20261013-393592.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn/head/7514508222267392.jpeg?x-image-process=image/quality,q_80" alt="“大模型时代的谷歌，可能永远不会出现”" title="“大模型时代的谷歌，可能永远不会出现”">
+
+            </div>
+            <h1>“大模型时代的谷歌，可能永远不会出现”</h1>
+            <h2>模型时代的谷歌，那种可以获取垄断价值的公司，在AI时代，可能永远都不会出现。</h2>
+            <p>
+                <span>锦缎</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>1天前</span>
+            </p>
+        </a>
+    </li>
+    <li class="clearfix">
+        <a target="_blank" href="/news/114-20261013-393587.html">
+            <div class="coverimg">
+                <img src="https://pic.chinaventure.com.cn//head/7193438004969472.png?x-image-process=image/quality,q_80" alt="2700亿A股龙头，要去港交所IPO了" title="2700亿A股龙头，要去港交所IPO了">
+
+            </div>
+            <h1>2700亿A股龙头，要去港交所IPO了</h1>
+            <h2>父子携手，撑起一个A+H股。</h2>
+            <p>
+                <span>直通IPO</span>
+                <span>&nbsp;·&nbsp;</span>
+                <span>1天前</span>
+            </p>
+        </a>
+    </li>
+
+</ul>
+                        
+                    </div>
+                    <!--动态请求列表-->
+                    <ul class="common_newslist_pc">
+                        <li v-for="(item,index) in newsObj0.showUserList" class="clearfix">
+                            <a target="_blank" :href="item.news_url">
+                                <div class="coverimg" >
+                                    <img :src="item.news_head_pic" :alt="item.news_title" :title="item.news_title">
+                                    <div class="newsPic_label clearfix" v-if="item.news_labels">
+                                        <span class="text label_bg_blue" v-text="item.news_labels"></span>
+                                        <span class="triangle label_border_blue"></span>
+                                    </div>
+                                </div>
+                                <h1 v-text="item.news_title"></h1>
+                                <h2 v-text="item.news_abstract"></h2>
+                                <p>
+                                    <span v-text="item.news_from"></span>
+                                    <span v-if="item.news_from">&nbsp;·&nbsp;</span>
+                                    <span v-text="item.news_custom_time"></span>
+                                </p>
+                            </a>
+                        </li>
+                    </ul>
+                    <div v-show="newsObj0.showLoading" class="common_loading_pc"></div>
+                    <div class="no_morelist" v-if="newsObj0.showNomore">——&nbsp;&nbsp;没有更多内容了&nbsp;&nbsp;——</div>
+                    <button v-show="!(newsObj0.showLoading) && !(newsObj0.showNomore)" class="click_getmore_pc" @click="stepAddNewsList(vm,'newsObj0')">点击加载更多</button>
+
+                </div>
+            </div>
+            <!--侧边栏340-->
+            <div class="content_right_pc">
+                <!--投中24H-->
+                <aside id="index_aside_hourfastinfo" class="aside_common_content">
+    
+    <div class="aside_commontitle_pc">
+        <h4>投中 · 24H</h4>
+        <span></span>
+        <a></a>
+    </div>
+    <ul class="common_fast24_pc clearfix">
+                <li>
+            <h1>云蝶科技宣布完成数亿元B+轮系列融资</h1>
+            <div class="detail clearfix">
+                <p>投中网获悉，广州云蝶科技股份有限公司（简称：云蝶科技）宣布完成数亿元B+轮系列融资。本轮由StellarS Capital、亚洲联合基建（00711.HK）、长浙投资等知名机构和个人联合投资。
+
+                           （<b>投中网</b>）
+                </p>
+                
+                
+                
+            </div>
+            <span>6小时前</span>
+        </li>
+        <li>
+            <h1>高维医药完成Pre-A轮融资</h1>
+            <div class="detail clearfix">
+                <p>近日，高维医药（杭州）有限公司（简称：高维医药）宣布完成Pre-A轮融资，年内累计融资达数亿元。本轮融资由华泰金斯瑞基金、东方嘉富联合领投，国方创投、瑞力投资、楚昌基金参与投资，老股东兴华鼎立、西湖创新、广发信德追加。
+
+                           （<b>投中网</b>）
+                </p>
+                
+                
+                
+            </div>
+            <span>6小时前</span>
+        </li>
+        <li>
+            <h1>扑浪量子宣布完成新一轮融资</h1>
+            <div class="detail clearfix">
+                <p>近日，深圳扑浪量子半导体有限公司（简称：扑浪量子）宣布完成新一轮融资，本轮由中信建投资本投资。
+
+                           （<b>投中网</b>）
+                </p>
+                
+                
+                
+            </div>
+            <span>6小时前</span>
+        </li>
+        <li>
+            <h1>算苗科技完成Pre-A2轮及A轮两轮融资</h1>
+            <div class="detail clearfix">
+                <p>投中网获悉，AI芯片公司算苗科技已于近日完成了Pre-A2轮（含其加入轮）及A轮两轮融资，由亦庄国投等北京市区两级国资平台领投。
+
+                           （<b>投中网</b>）
+                </p>
+                
+                
+                
+            </div>
+            <span>6小时前</span>
+        </li>
+        <li>
+            <h1>星火辰光完成首轮融资</h1>
+            <div class="detail clearfix">
+                <p>近日，北京星火辰光科技有限公司（简称：星火辰光）宣布完成首轮融资，本轮融资由红杉中国领投，三安光电跟投，云岫资本担任后续轮次独家财务顾问。
+
+                           （<b>投中网</b>）
+                </p>
+                
+                
+                
+            </div>
+            <span>6小时前</span>
+        </li>
+    </ul>
+    <a class="getmoreflash_pc" target="_blank" href="/flash/list.html">查看更多</a>
+    
+</aside>
+                
+
+                <!--专题图位入口-->
+                <aside id="index_aside_subjectEntrance" class="aside_common_content">
+    <div class="common_subjectEntrance_pc">
+    	        <a href="https://www.chinaventure.com.cn/news/80-20251230-389565.html" target="_blank">
+            <img src="https://pic.chinaventure.com.cn/head/7411682456371200.png?x-image-process=image/quality,q_80" title="投中榜·2025年度投资人榜单发布" alt="投中榜·2025年度投资人榜单发布" >
+        </a>
+    </div>
+</aside>
+               
+                <!--人物专访-->
+                
+
+                <!--本周热文-->
+                <aside id="index_aside_weekhotarticle" class="aside_common_content">
+    <div class="aside_commontitle_pc">
+        <h4>本周热文</h4>
+        <span></span>
+        <a></a>
+    </div>
+    <ul class="common_weekhotarticle_pc clearfix">
+    
+    	        
+        <li class="clearfix">
+            <a target="_blank" href="/news/114-20261009-393532.html">
+                <img src="https://pic.chinaventure.com.cn/head/7498928656220160.jpg?x-image-process=image/quality,q_80" title="微玖光电完成数亿元 Pre-A 轮融资">
+                <h1>微玖光电完成数亿元 Pre-A 轮融资</h1>
+                <p>5天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">1</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/78-20261008-393518.html">
+                <img src="https://pic.chinaventure.com.cn/head/6932882140430336.png?x-image-process=image/quality,q_80" title="河北电商硬刚拼多多">
+                <h1>河北电商硬刚拼多多</h1>
+                <p>6天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">2</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/80-20261008-393525.html">
+                <img src="https://pic.chinaventure.com.cn/head/7483808609730560.png?x-image-process=image/quality,q_80" title="35家新GP备案：谁还在进入一级市场？">
+                <h1>35家新GP备案：谁还在进入一级市场？</h1>
+                <p>6天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">3</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/114-20261008-393517.html">
+                <img src="https://pic.chinaventure.com.cn/head/7489931807031296.png?x-image-process=image/quality,q_80" title="本溯智能完成种子轮融资">
+                <h1>本溯智能完成种子轮融资</h1>
+                <p>6天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">4</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/114-20261009-393539.html">
+                <img src="https://pic.chinaventure.com.cn//head/7278242754985984.png?x-image-process=image/quality,q_80" title="腾讯重仓，深圳超级IPO要来了">
+                <h1>腾讯重仓，深圳超级IPO要来了</h1>
+                <p>5天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">5</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/80-20261008-393514.html">
+                <img src="https://pic.chinaventure.com.cn/head/7505102122254336.jpg?x-image-process=image/quality,q_80" title="具身智能冲击IPO：估值盛宴之后狂欢退潮">
+                <h1>具身智能冲击IPO：估值盛宴之后狂欢退潮</h1>
+                <p>6天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">6</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/78-20261010-393548.html">
+                <img src="https://pic.chinaventure.com.cn//head/7273253261279232.jpeg?x-image-process=image/quality,q_80" title="AI猫狗演短剧，谁在背后数钱？">
+                <h1>AI猫狗演短剧，谁在背后数钱？</h1>
+                <p>4天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">7</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/113-20261009-393529.html">
+                <img src="https://pic.chinaventure.com.cn/head/7514130504220672.jpg?x-image-process=image/quality,q_80" title="独家｜港大教授孔令鹏创业，拿下dLLM模型全球最大融资">
+                <h1>独家｜港大教授孔令鹏创业，拿下dLLM模型全球最大融资</h1>
+                <p>5天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">8</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/114-20261008-393522.html">
+                <img src="https://pic.chinaventure.com.cn/head/7493549956268032.jpg?x-image-process=image/quality,q_80" title="景立构宣布完成Pre-天使轮融资">
+                <h1>景立构宣布完成Pre-天使轮融资</h1>
+                <p>6天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">9</div>
+            </a>
+        </li>
+
+        
+        <li class="clearfix">
+            <a target="_blank" href="/news/80-20261010-393562.html">
+                <img src="https://pic.chinaventure.com.cn/head/7498996360675328.jpg?x-image-process=image/quality,q_80" title="超过四分之一的新锐AI公司，出自他们之手">
+                <h1>超过四分之一的新锐AI公司，出自他们之手</h1>
+                <p>4天前</p>
+                <div class="meng_bg"></div>
+                <div class="top1_label">10</div>
+            </a>
+        </li>
+
+    </ul>
+</aside>
+                
+                
+               	<!--专题图位入口2-->
+                <aside id="index_aside_subjectEntrance" class="aside_common_content">
+    <div class="common_subjectEntrance_pc">
+    	        <a href="https://fortunevc.zhiye.com/" target="_blank">
+            <img src="https://pic.chinaventure.com.cn/head/7172767656968192.jpg?x-image-process=image/quality,q_80" title="达晨诚聘" alt="达晨诚聘" >
+        </a>
+        <a href="https://www.effilink.co" target="_blank">
+            <img src="https://pic.chinaventure.com.cn//head/7366000982884352.png?x-image-process=image/quality,q_80" title="亿业云" alt="亿业云" >
+        </a>
+    </div>
+</aside>
+                
+                
+                <!--首页侧边栏广告位2-->
+                
+
+                
+
+                <!--自媒体联盟-->
+                <aside id="index_aside_selfmedia" class="aside_common_content">
+                    <div class="aside_commontitle_pc">
+                        <h4>投中专栏</h4>
+                        <span></span>
+                        <a></a>
+                    </div>
+                    <ul class="selfmedia_tab clearfix">
+                        <li class="active" @click="tabSelfmediaBoard(0)">创投头条</li>
+                        <li @click="tabSelfmediaBoard(1)">推荐机构</li>
+                    </ul>
+                    <div class="selfmedia_content_box">
+                        <!--创投头条-->
+                        <div class="selfmedia_tab_hook">
+                            <div id="index_aside_mediaarticle" class="common_selfmedia_article">
+    <ul class="selfmedia_great_article">
+    
+    	        <li>
+            <a target="_blank" href="/news/108-20241230-384546.html">
+                <img src="https://pic.chinaventure.com.cn/head/6981496594235392.jpg" alt="元禾汇" title="元禾汇">
+                <span>元禾汇</span>
+                <h1>AI大模型带来的芯片投资机会</h1>
+            </a>
+        </li>
+        <li>
+            <a target="_blank" href="/news/108-20240725-382192.html">
+                <img src="https://pic.chinaventure.com.cn/head/7178639858728960.jpg" alt="CMC资本" title="CMC资本">
+                <span>CMC资本</span>
+                <h1>AI 2.0革命：产业视角下生成式AI如何落地</h1>
+            </a>
+        </li>
+        <li>
+            <a target="_blank" href="/news/78-20260424-391088.html">
+                <img src="https://pic.chinaventure.com.cn/head/7454438939688960.jpg" alt="亚马逊全球开店" title="亚马逊全球开店">
+                <span>亚马逊全球开店</span>
+                <h1>亚马逊师利宾：在“K型曲线”的两边分化中，出海全球化很显然会是向上走的一支</h1>
+            </a>
+        </li>
+        <li>
+            <a target="_blank" href="/news/108-20250509-386215.html">
+                <img src="https://pic.chinaventure.com.cn/head/6899958854713344.jpg" alt="九鼎投资" title="九鼎投资">
+                <span>九鼎投资</span>
+                <h1>消费投资的静水流深：在不确定中播种「十年确定性」</h1>
+            </a>
+        </li>
+        <li>
+            <a target="_blank" href="/news/108-20250508-386197.html">
+                <img src="https://pic.chinaventure.com.cn/head/6899958854713344.jpg" alt="九鼎投资" title="九鼎投资">
+                <span>九鼎投资</span>
+                <h1>破局“大而不强”：中国制造业投资的双主线突围</h1>
+            </a>
+        </li>
+   	    
+    </ul> 
+</div>
+                            
+                        </div>
+                        
+
+                        <!--推荐机构logo轮播-->
+                        <div class="selfmedia_tab_hook" style="display:block;">
+                            <div id="index_aside_mediacompany" class="common_selfmedia_logoswiper swiper-container">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <ul class="common_selfmedia_list clearfix">
+            	                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6735119343681536.png?x-image-process=image/quality,q_80" alt="初心资本" title="初心资本">
+                    <span>初心资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn//head/7336562039717888.jpg?x-image-process=image/quality,q_80" alt="兴宜资本" title="兴宜资本">
+                    <span>兴宜资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn//head/7203317331525632.png?x-image-process=image/quality,q_80" alt="博远资本" title="博远资本">
+                    <span>博远资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6967727847636992.jpg?x-image-process=image/quality,q_80" alt="广汽资本" title="广汽资本">
+                    <span>广汽资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6947466754654208.png?x-image-process=image/quality,q_80" alt="胜恒投资" title="胜恒投资">
+                    <span>胜恒投资</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/7454438939688960.jpg?x-image-process=image/quality,q_80" alt="亚马逊全球开店" title="亚马逊全球开店">
+                    <span>亚马逊全球开店</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn//head/7273218939289600.jpg?x-image-process=image/quality,q_80" alt="中兴通讯" title="中兴通讯">
+                    <span>中兴通讯</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/7178639858728960.jpg?x-image-process=image/quality,q_80" alt="CMC资本" title="CMC资本">
+                    <span>CMC资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6981496594235392.jpg?x-image-process=image/quality,q_80" alt="元禾汇" title="元禾汇">
+                    <span>元禾汇</span>
+                </li>
+            </ul>
+        </div>
+        <div class="swiper-slide">
+            <ul class="common_selfmedia_list clearfix">
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6942007129800704.jpg?x-image-process=image/quality,q_80" alt="北拓资本" title="北拓资本">
+                    <span>北拓资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6904002365095936.jpg?x-image-process=image/quality,q_80" alt="华创资本" title="华创资本">
+                    <span>华创资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6899958854713344.jpg?x-image-process=image/quality,q_80" alt="九鼎投资" title="九鼎投资">
+                    <span>九鼎投资</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6605020850028544.png?x-image-process=image/quality,q_80" alt="CMC资本" title="CMC资本">
+                    <span>CMC资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/7003620960632832.jpg?x-image-process=image/quality,q_80" alt="雷石投资" title="雷石投资">
+                    <span>雷石投资</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6833644140232704.jpg?x-image-process=image/quality,q_80" alt="华和资本" title="华和资本">
+                    <span>华和资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6769491031621632.png?x-image-process=image/quality,q_80" alt="海尔资本" title="海尔资本">
+                    <span>海尔资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6714430058397696.jpg?x-image-process=image/quality,q_80" alt="凯辉基金" title="凯辉基金">
+                    <span>凯辉基金</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6713682964774912.jpg?x-image-process=image/quality,q_80" alt="海松资本" title="海松资本">
+                    <span>海松资本</span>
+                </li>
+            </ul>
+        </div>
+        <div class="swiper-slide">
+            <ul class="common_selfmedia_list clearfix">
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6815157162344448.jpg?x-image-process=image/quality,q_80" alt="金茂资本" title="金茂资本">
+                    <span>金茂资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6615414511501312.jpeg?x-image-process=image/quality,q_80" alt="加华资本" title="加华资本">
+                    <span>加华资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6534245388386304.jpg?x-image-process=image/quality,q_80" alt="华映资本" title="华映资本">
+                    <span>华映资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6534246248218624.jpg?x-image-process=image/quality,q_80" alt="盛景嘉成" title="盛景嘉成">
+                    <span>盛景嘉成</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6534257199546368.png?x-image-process=image/quality,q_80" alt="真格基金" title="真格基金">
+                    <span>真格基金</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6534244868292608.jpg?x-image-process=image/quality,q_80" alt="高榕资本" title="高榕资本">
+                    <span>高榕资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6534260752121856.jpg?x-image-process=image/quality,q_80" alt="远洋资本" title="远洋资本">
+                    <span>远洋资本</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6534245530992640.jpg?x-image-process=image/quality,q_80" alt="蓝驰创投" title="蓝驰创投">
+                    <span>蓝驰创投</span>
+                </li>
+                <li>
+                    <img src="https://pic.chinaventure.com.cn/head/6534246650871808.png?x-image-process=image/quality,q_80" alt="维京资本" title="维京资本">
+                    <span>维京资本</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="swiper-pagination"></div>
+</div>
+                           
+                        </div>
+                        
+                        
+                    </div>
+                </aside>
+
+                <!--首页侧边栏广告位-->
+                <aside id="index_aside_adv1" class="aside_common_content">
+    <div class="common_advpos_pc">
+    	        <a href="http://www.easeye.com.cn/" target="_blank">
+            <img src="https://pic.chinaventure.com.cn/head/6569132661145600.png?x-image-process=image/quality,q_80" title="亿业科技广告位" alt="亿业科技广告位" >
+        </a>
+    </div>
+</aside>
+                
+                
+                
+                <!--专栏-->
+               
+            </div>
+        </div>
+        
+        <div class="common_asidefixed_tools">
+    <a class="guestsignup_btn" target="_blank" href="/signup/guestinfo_collection.html">联系我们</a>
+    <a class="contribute_btn" target="_blank" href="/contribute.html">欢迎投稿</a>
+    <div class="appdownload_btn">
+        <div class="ercode_box_bg">
+            <div class="ercode_box">
+                <ul class="appcode_tab">
+                    <li class="active">投中网</li>
+                    <li>CVS投中数据</li>
+                </ul>
+                <ol class="appcode_box">
+                    <li class="active">
+                        <img id="downloadCodepic" src="/images/chinaventure_downloadcode.png" />
+                        <p>创新经济的<br>智识、洞见和未来</p>
+                    </li>
+                    <li>
+                        <img src="/images/cvsercode.png" />
+                        <p>投资人都在用的<br>数据专家</p>
+                    </li>
+                </ol>
+            </div> 
+        </div>
+    </div>
+    <div class="backtotop_btn">返回顶部</div>
+</div>
+
+        <footer id="footer_pc" class="footer_pc">
+    <div class="footer_innner">
+        <div class="footer_coperator clearfix">
+            <div id="index_footer_sponsor" class="footer_logozone_pc">
+                <h1 class="footer_title">
+                    <span>合作机构</span>
+                    <a href="/coperation.html?activeIndex=0" target="_blank">更多</a>
+                </h1>
+                <ul class="clearfix">
+                    <li><img title="第一财经" src="/images/coperation/media/第一财经.png"></li>
+                    <li><img title="界面新闻" src="/images/coperation/media/界面新闻.png"></li>
+                    <li><img title="新浪科技" src="/images/coperation/media/新浪科技.png"></li>
+                    <li><img title="新浪财经客户端" src="/images/coperation/media/新浪财经客户端.png"></li>
+                    <li><img title="凤凰网财经" src="/images/coperation/media/凤凰网财经.png"></li>
+                    <li><img title="36kr" src="/images/coperation/media/36kr.png"></li>
+                    <li><img title="财联社" src="/images/coperation/media/财联社.png"></li>
+                    <li><img title="GEEKPARK" src="/images/coperation/media/GEEKPARK.png"></li>
+                    <li><img title="华夏时报" src="/images/coperation/media/华夏时报.png"></li>
+                    <li><img title="钛媒体" src="/images/coperation/media/钛媒体.png"></li>
+                    <li><img title="和讯" src="/images/coperation/media/和讯.png"></li>
+                    <li><img title="雪球" src="/images/coperation/media/雪球.png"></li>
+                </ul>
+            </div>
+            <div id="index_footer_customer" class="footer_logozone_pc">
+                <h1 class="footer_title">
+                    <span>投中客户</span>
+                    <a href="/coperation.html?activeIndex=1" target="_blank">更多</a>
+                </h1>
+                <ul class="clearfix">
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951018487087104.png" title="深圳担保" alt="深圳担保"></li>
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951058941149184.png" title="联创资本" alt="联创资本"></li>
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951019497914368.png" title="普罗资本" alt="普罗资本"></li>
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951020231917568.png" title="钛信资本" alt="钛信资本" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951019833458688.png" title="创东方" alt="创东方" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951019636326400.png" title="基石资本" alt="基石资本" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951020080922624.png" title="华平投资" alt="华平投资" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951019938316288.png" title="澳银资本" alt="澳银资本" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951019757961216.png" title="毅达资本" alt="毅达资本" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951019686658048.png" title="高新投" alt="高新投" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951020001230848.png" title="紫金港资本" alt="紫金港资本" /></li> 
+                    <li><img src="https://pic.chinaventure.com.cn/head/6951022693974016.png" title="东方富海" alt="东方富海" /></li> 
+                </ul>
+            </div>
+            <div class="footer_linkzone_pc clearfix footer_link">
+                <h1 class="footer_title">
+                    <span>联系我们</span>
+                </h1>
+                <ul class="clearfix">
+                    <li><span>商务合作：sa@chinaventure.com.cn</span></li>
+                </ul>
+                <ul class="clearfix">
+                    <li class="m-t-10"><span>机构合作：md-pr@chinaventure.com.cn</span></li>
+                </ul>
+            </div>
+            <div id="index_footer_friendlink" class="footer_linkzone_pc clearfix">
+                <h1 class="footer_title">
+                    <span>友情链接</span>
+                </h1>
+                <ul class="clearfix"> 
+                    <li><a target="_blank" href="http://tech.qq.com">腾讯科技</a></li>
+                    <li><a target="_blank" href="http://www.caijing.com.cn">财经网</a></li>
+                    <li><a target="_blank" href="http://www.jrj.com.cn">金融界</a></li>
+                    <li><a target="_blank" href="http://capital.people.com.cn">人民创投</a></li>
+                    <li><a target="_blank" href="http://www.hexun.com">和讯</a></li>
+                    <li><a target="_blank" href="http://www.iresearch.cn">艾瑞网</a></li>
+                    <li><a target="_blank" href="https://www.youliancloud.cn/ ">有连云</a></li>
+                    <li><a target="_blank" href="http://www.easeye.com.cn/">亿业科技</a></li>
+                    <li><a target="_blank" href="https://www.catrust.cn/">国产SSL证书</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright_text">
+            <p><a href="https://www.12377.cn" target="_blank">违法和不良信息举报电话：(021)56790721</a>　<a href="https://www.chinaventure.com.cn/news/64-20260126-389940.html" target="_blank">举报邮箱：report2019@chinaventure.com.cn</a></p>
+            <p>Copyright &#169 2005-2023 ChinaVenture Investment Consulting Ltd. 投中网 <a href="https://beian.miit.gov.cn/" target="_blank">沪ICP备2023019928号-1</a></p>
+            <p>本站带宽由 ChinaCache 提供&nbsp;&nbsp;&nbsp;&nbsp;<a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010902003027" style="display:inline-block;text-decoration:none;"><img style="width:20px;height:20px;position:relative;top:5px;" src="/images/gongan.png"/>&nbsp;沪公网安备 31010902003027号</a>&nbsp;&nbsp;&nbsp;<a target="_blank" href="http://wap.scjgj.sh.gov.cn/businessCheck/verifKey.do?showType=extShow&serial=9031000020200109105830000005532081-SAIC_SHOW_310000-2c9be8bd717d3562017198bf4d8c0ffb065&signData=MEQCIATlMt5wh1D4jG0Rzra+Eq/qT9fo4I2bhjHWs+VSiQacAiA16eKQi3fn2qiEdfEQQ+FkLu+myHa5XhS+WRNKyOBCGA==" style="display:inline-block;text-decoration:none;"><img style="width:16px;height:20px;position:relative;top:5px;" alt="投中网电子营业执照" title="投中网电子营业执照" src="/images/dianziyingyezhizhao.png"/></a></p>
+        </div>
+    </div>
+</footer>
+        
+
+        <!--messageAlert静态模板-->
+        <!-- <div class="message_alert">
+            <div class="message_alert_bg"></div>
+            <div class="message_alert_content_pc">
+                <div class="message_alert_title">提示</div>
+                <div class="message_alert_closebtn">
+                    <span class="t1"></span>
+                    <span class="t2"></span>
+                </div>
+                <div class="message_alert_text">提示文本提示文本提示文本提示文本提示文本提示文本提示文本提示文本提示文本提示文本提示文本</div>
+                <div class="message_alert_btnzone">
+                    <button>确定</button>
+                    <button>再想想</button>
+                </div>
+            </div>
+        </div> -->
+    </div>
+</body>
+<script type="text/javascript" src="/js/page/index.js"></script>
+</html>

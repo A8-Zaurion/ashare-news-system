@@ -1,0 +1,1970 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<title>中华人民共和国应急管理部</title>
+	<meta  http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE11,chrome=1" />
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Cache-Control" content="no-cache"/>
+<meta name="SiteName" content="中华人民共和国应急管理部"/>
+<meta name="SiteDomain"content="www.mem.gov.cn"/>
+<meta name="SiteIDCode" content="bm34000001"/>
+
+	
+<link rel="shortcut icon" href="./image/favicon.ico">
+	<link rel="stylesheet" href="./images/comStyle.css">
+	<link rel="stylesheet" href="./images/style.css">
+<link rel="stylesheet" href="./images/comStyle.css">
+
+<script src='./images/jquery-3.6.0.min.js'></script>
+
+<script src="./images/jquery.superslide3.x.js"></script>
+
+
+<style>
+
+.carousel{
+
+border: none;
+
+}
+.category li{
+  margin-bottom:15px;
+}
+.category{
+margin-top:30px;
+}
+.dynamic .text{margin-bottom: 15px;}
+.headNews .topNews li{line-height: 55px;}
+.yingji_nav .navBar .tools ul li .input{width:266px;}
+.weixin_nr03 {
+    width: 370px;
+   
+    padding: 10px 20px;
+    background: #cfedff;
+    text-align: left;
+    position: absolute;
+    right: -10px;
+    bottom: 110%;
+   
+    z-index: 9999;
+    color: #000;
+}
+.weixin_nr03 p {
+    font-size: 20px;
+    height: 35px;
+    line-height: 35px;
+    text-indent: -2px;
+}
+.weixin_nr01{
+    padding: 10px 20px;
+    text-align: left;
+    position: absolute;
+    right: -20px;
+    bottom: 100%;
+    z-index: 9999;
+    color: #000;
+}
+.special dd span{padding: 0px 5px;}
+/*.hudong .hudong_bottom ul li {margin-right: 18px;}*/
+.hudong .hudong_bottom ul li.last{overflow: visible;}
+.headNews .topNews{background: #f1f1f1;width: 920px;height: auto;padding: 0 20px;overflow: hidden;position: relative;}
+.headNews .topNews li{height: auto;line-height: 61px;border-bottom: 1px solid #d8d8d8;font-size: 21px;text-align: center;font-weight:bold;}
+.headNews .topNews .moreDot{bottom: -3px;}
+.hudong .hudong_bottom ul li{margin-right:18px;}
+
+
+.hd{margin-top: 10px;}
+.hd ul li{height: 50px;
+    width: 326px;
+    background: #4b97d0;border-radius:5px;float:left;margin-right:10px;text-align: center;}
+.hd ul li a{line-height: 50px;
+    font-size: 18px;
+    color: white;}
+
+
+
+.imgTxt .list ul li a {
+    color: #000;
+    text-decoration: none;
+    font-family: SimSun;
+}
+
+.modelList03 ul li a {
+    font-family: SimSun;
+    color: #000;
+    text-decoration: none;
+}
+
+.warning .tab .tab_c .content {
+    color: #000;
+    display: none;
+    text-align: left;
+}
+
+.carousel .picBox {
+    width: 488px;
+    height: 325px;
+}
+
+.carousel .dot {
+    bottom: 4px;
+}
+
+
+</style>
+<script src="./images/common.utils.js"></script>
+    <script type="text/javascript">
+        $(function() {
+          
+			
+//console.log(doctytle);
+/*
+if(doctytle=="10"){
+
+
+$("#testUl").append(doctitle);
+}else{
+            showJsonpData("testUl", "https://www.gov.cn/pushinfo/v150203/pushinfo.jsonp",1);
+}
+*/
+showJsonpData("testUl", "https://www.gov.cn/pushinfo/v150203/pushinfo.jsonp",1);
+        });
+        function showJsonpData(objId, jsonpUrl, articleLimit) {
+            $.ajax({
+                url : jsonpUrl,
+                dataType : "jsonp",
+                jsonp : "pushInfoJsonpCallBack",
+                jsonpCallback:"pushInfoJsonpCallBack",
+                success : function(data) {
+                    $.each(data,function(i, json) {
+                        if (i>=articleLimit) return false;
+debugger;
+                        //var title=json.title;
+						var pubDate= json.pubDate
+  var doctitle='<a href="https://www.gov.cn/yaowen/liebiao/202610/content_7082819.htm">中共中央 国务院关于发展新质生产力的意见</a>';
+                                                var crtime="2026-10-09";
+						var startTime= new Date(Date.parse(pubDate))
+						var endTime = new Date(Date.parse(crtime))
+						if(startTime>endTime){
+							$("#"+objId).append("<a hre"+"f='"+json.link+"' style='font-size:20px;' target='_blank' title='"+json.title+"'>"+json.title+"</a>");
+						}else{
+							$("#"+objId).append(doctitle);
+						}
+ 
+
+                        
+                    })
+                },
+                error:function(){
+                }
+            });
+        }
+    </script>
+
+<script>
+/*
+        function newYear(){
+            window.open('https://www.mem.gov.cn/tanchuang/','提示-中华人民共和国应急管理部','height=240, width=540, top=0, left=0, toolbar=no, menubar=no, scrollbars=no, resizable=no, location=no, status=yes');
+
+        }
+*/
+</script>
+<script>
+    <!--弹窗-->
+    
+   
+/*   $(window).load(function () {
+           
+            if(document.all) {
+                document.getElementById("clickme").click();
+            }
+
+            else {
+                var e = document.createEvent("MouseEvents");
+                e.initEvent("click", true, true);
+                document.getElementById("clickme").dispatchEvent(e);
+            }
+        })
+ 
+*/
+
+<!--弹窗结束-->
+</script>
+</head>
+<body id="bid">
+<!--顶通-->
+
+<!-- 页主体 -->
+<div id="page_body" style="background-size: contain;">
+
+
+<!--top begin-->
+<SCRIPT LANGUAGE="JavaScript">
+
+	
+	function search_check() {
+		var sword =document.getElementById("iptSword").value.replace(/^\s+|\s+$/g,"");		
+		if(hasIllegalChar(sword )){
+			  alert("输入的字符串包含非法字符!");
+			  return false;
+		}else if(hasIllegalScriptChar(sword)){
+			  alert("输入的字符串包含非法字符");
+			  return false;
+		}else{
+			document.getElementById("sw").value=sword;
+		        document.searchform.submit();
+		}
+		//return true;
+	}
+        
+
+		function hasIllegalChar(value){
+		 reg=/[`~!@#$%^&*()_+<>?:\"{},.\/;\'[\]]/im;
+		 if(reg.test(value)){
+		  return true;
+		 }
+		}
+
+		function hasIllegalScriptChar(str) {
+		 return new RegExp(".*?script[^>]*?.*?(<\/.*?script.*?>)*", "ig").test(str);
+		}
+
+</SCRIPT>
+
+
+<style>
+.yingji_NavBox .NavBox ul li{margin-right:55px;}
+.yingji_nav .navBar .tools ul li .input{width:262px;}
+</style>
+<style media="print" type="text/css">
+ .yingji_nav
+{
+  display:none
+}    
+
+
+</style>
+<!--时间 begin-->
+<div class="yingji_nav">
+  <div class="navBar">
+    <div class="time" id="pDate"></div>
+    <div class="tools">
+      <ul>
+        <li class="searchBox cur" style="width:300px">
+          <form name="searchform" method="post" action="/was5/web/search" onSubmit="return search_check();" target="_blank">
+           <input type="hidden" name="channelid" id="channelid" value='201309' />
+	   <input type="hidden" name="perpage" value='15' />
+	   <input type="hidden" name="page" value='1' />
+            <input type="hidden" name="sw" id="sw" value='' />
+           <input type="hidden" name="date1" value='' />
+           <input type="hidden" name="date2" value='' />
+           <input type="hidden" name="stype" value='0' />
+          <img src="./images/search.png" id="query_btn" width="28" height="26" onclick="search_check();" class="sousuoIcon" />
+        
+         <!-- <div class="input" style="display:block;" >请输入检索词</div>-->
+         <input type="text" style="width:262px;display:block;" placeholder="请输入检索词" class="txt" name="iptSword" id="iptSword" value="" />
+          <div class="rbg"></div>
+          </form>
+        </li>
+       
+        <li>
+
+               <a href="#" target="_blank"><img src="./images/weibo.png" width="28" height="26" /></a>
+         
+          <div class="code">
+            <img src="./csym/images/P020200903653496548530.png" width="100%" height="100%" />
+          </div>
+        </li>
+        <li>
+          <a href="#" target="_blank"><img src="./images/weixin.png" width="28" height="26" /></a>
+          <div class="code">
+            <img src="./image/code.jpg" width="100%" height="100%" />
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+<!--时间 end-->
+
+
+  <!--banner-->
+  <div class="yingji_banner"><a href="javascript:void(0);" onclick="return false;" target="_blank"><img id="imag" src="./jg/images/P020250415553134787719.png" width="100%" height="100%" /></a></div>
+  <!--nav-->
+  <div class="yingji_NavBox">
+    <div class="NavBox">
+      <ul>
+        <li>
+          <a href="https://www.mem.gov.cn/" class="navList" target="_blank">首页</a>
+        </li>
+        <li>
+          <a href="./jg/" class="navList" target="_blank">机构</a>
+<!--
+          <div class="down">
+                                         
+                                           <a href="./jg/zyzz/" target="_blank">主要职责</a>
+                                         
+                                           <a href="./jg/ldxx/" target="_blank">领导信息</a>
+                                         
+                                           <a href="./jg/nsjg/" target="_blank">内设机构</a>
+                                         
+                                        </div>
+-->
+        </li>
+        <li>
+          <a href="./xw/" class="navList" target="_blank">新闻<i></i></a>
+          <div class="down">
+                                        
+                                            <a href="./xw/szzl/" target="_blank">时政要闻</a>
+                                        
+                                            <a href="./xw/yjyw/" target="_blank">应急要闻</a>
+                                        
+ 
+                                            <a href="./xw/yjglbgzdt/" target="_blank">工作动态</a>
+                                        
+                                            <a href="./xw/gdyj/" target="_blank">地方应急</a>
+                                        
+                                            <a href="./xw/jyll/" target="_blank">救援力量</a>
+                                        
+                                            <a href="./xw/zhsgxx/" target="_blank">灾害事故信息</a>
+                                        
+                                            <a href="./xw/xwfbh/" target="_blank">新闻发布会</a>
+                                        
+                                            <a href="./xw/mtxx/" target="_blank">媒体信息</a>
+                                        
+                                        </div>
+        </li>
+        <li>
+          <a href="./gk/" class="navList" target="_blank">公开<i></i></a>
+          <div class="down">
+                                           
+                                            <a href="./gk/zfxxgkpt/" target="_blank">政府信息公开</a>
+                                        
+                                            <a href="./gk/tzgg/" target="_blank">通知公告</a>
+                                        
+                                            <a href="./gk/zcjd/" target="_blank">政策解读</a>
+                                        
+                                            <a href="./gk/sgcc/" target="_blank">事故及灾害查处</a>
+                                        
+                                            <a href="./gk/rsxx/" target="_blank">人事信息</a>
+                                        
+                                            <a href="./gk/cwxx/" target="_blank">财务信息</a>
+                                        
+                                            <a href="./gk/ghjh/" target="_blank">计划规划</a>
+                                        
+                                            <a href="./gk/tjsj/" target="_blank">统计数据</a>
+                                        
+                                            <a href="./gk/jytabljggk/" target="_blank">建议提案办理</a>
+                                        
+                                            <a href="./gk/gwgg/" target="_blank">原国家安全监管总局文件</a>
+                                        
+                                        </div>
+        </li>
+        <li>
+          <a href="./fw/" class="navList" target="_blank">服务<i></i></a>
+          <div class="down">
+                                        
+                                            <a href="./fw/zffw/" target="_blank">政务服务</a>
+                                        
+                                            <a href="./fw/jsxx/" target="_blank">警示信息</a>
+                                        
+                                            <a href="./fw/flfgbz/" target="_blank">法律法规标准</a>
+                                        
+                                            <a href="./fw/yjya/" target="_blank">应急预案</a>
+                                        
+                                            <a href="./fw/yajzjxzxk/" target="_blank">应急管理部行政许可</a>
+                                        
+                                            <a href="./fw/xzzfgs/" target="_blank">行政执法公示</a>
+                                        
+                                            <a href="./fw/yjpf/" target="_blank">应急普法</a>
+                                        
+                                            <a href="./fw/cxfw/" target="_blank">查询服务</a>
+                                        
+                                            <a href="./fw/ywxt/" target="_blank">业务系统</a>
+                                        
+                                            <a href="./fw/dzzz/" target="_blank">应急管理部电子证照</a>
+                                        
+                                        </div>
+        </li>
+        <li>
+          <a href="./hd/" class="navList" target="_blank">互动<i></i></a>
+          <div class="down">
+                                        
+                                            <a href="./hd/zxft/" target="_blank">在线访谈</a>
+                                        
+                                            <a href="./hd/zqyj/" target="_blank">征求意见</a>
+                                        
+                                            <a href="./hd/hygq/" target="_blank">回应关切</a>
+                                        
+                                            <a href="./hd/gzly/" target="_blank">公众留言</a>
+                                        
+                                            <a href="./hd/tsjb/" target="_blank">国家政务服务投诉与建议</a>
+                                        
+ <!--<a href="https://www.mem.gov.cn/hd/wsxf1/yjwsxf/" target="_blank">网上信访</a>-->
+                                        </div>
+        </li>
+       
+        <li>
+          <a href="./dj/" class="navList" target="_blank">党建<i></i></a>
+ <div class="down">
+                                        
+                                            <a href="./dj/djyw/" target="_blank">党建要闻</a>
+                                        
+                                            <a href="./dj/jcdt_1/" target="_blank">基层党建</a>
+                                        
+                                            <a href="./dj/djjl/" target="_blank">党建交流</a>
+                                        
+                                            <a href="./dj/dflz/" target="_blank">党风廉政</a>
+                                        
+                                            <a href="./dj/xsdt/" target="_blank">巡视工作</a>
+                                        
+                                            <a href="./dj/gwgg/" target="_blank">公文公告</a>
+                                        
+                                            <a href="./dj/gzzd/" target="_blank">规章制度</a>
+                                        
+                                            <a href="./dj/qttz/" target="_blank">群团统战</a>
+                                        
+                                            <a href="./dj/xxyd/" target="_blank">学习园地</a>
+                                        
+                                        </div>
+                                                </li>
+        <li>
+          <a href="./shjyfw/" class="navList" target="_blank">社会救援服务<i></i></a>
+ <div class="down">
+ 
+                                            <a href="./shjyfw/tzgg_3324/" target="_blank">工作信息</a>
+                                        
+                                            <a href="./shjyfw/dwfc/" target="_blank">队伍风采</a>
+                                        
+        </li>
+        <li>
+          <a href="./kp/" class="navList" target="_blank">应急科普<i></i></a>
+          <div class="down">
+                                        
+                                            <a href="./kp/shaq/" target="_blank">生活安全</a>
+                                        
+                                            <a href="./kp/zrzh/" target="_blank">自然灾害</a>
+                                        
+                                            <a href="./kp/sgzn/" target="_blank">安全生产</a>
+                                        
+                                            <a href="./kp/yjkpcg/" target="_blank">应急科普场馆</a>
+                                        
+                                          </div>
+        </li> 
+      </ul>
+    </div>
+  </div>
+	<!--top end-->
+	<div class="column_wrapper">
+		<div class="vspace" style=" height:20px;"></div>
+		<div class="special">
+		<dl>
+		<dt><a href="./xw/ztzl/xxzl/"><img src="./xw/ztzl/images/P020190513330788928480.jpg" alt="" width="960" height="57" /></a></dt>
+				<dd style="font-size: 16px;background:none;">
+					<div class="left">
+                                          
+                                        </div>
+
+					<div class="right"><em><a href="./xw/ztzl/">更多专题</a></em></div>
+				</dd>
+			</dl>
+		</div>
+
+		<div class="headNews">
+		<div class="topNews">
+		<ul> 
+		    
+                    <li class="toutiao"><a href="https://www.gov.cn/yaowen/liebiao/202610/content_7083239.htm" target="_blank">习近平向第140届中国进出口商品交易会致贺信</a> </li>
+
+                    
+
+                 <!--   <li id="testUl"  style="font-size:19px;"></li>  -->
+
+
+		</ul>
+		<a href="./xw/szzl/" class="moreDot"></a>
+			</div>
+			<div class="vspace" style="height:18px;"></div>
+		</div>
+		<div class="vspace" style=" height:10px;"></div>
+	</div>
+	<div class="column_wrapper">
+		<div class="col_w492_l">
+			
+			<div class="carousel" id="carousel1">
+				<div class="picBox" style="overflow:  hidden;">
+					<ul>
+ 
+			<li class="show"><a href="https://www.gov.cn/yaowen/liebiao/202610/content_7083088.htm" target="_blank"><img src="./xw/ztzl/xxzl/202610/W020261013679178715623.jpg" alt="习近平出席全国卫生与健康大会并发表重要讲话" title="习近平出席全国卫生与健康大会并发表重要讲话" width="488" height="325" /></a></li>
+ 
+
+
+			<li class=""><a href="https://www.gov.cn/home/toutu/202610/content_7083145.htm" target="_blank"><img src="./jdtp/202610/W020261014319717719229.jpg" alt="习近平同博茨瓦纳总统博科会谈" title="习近平同博茨瓦纳总统博科会谈" width="488" height="325" /></a></li>
+
+
+			<li class=""><a href="./xw/yjyw/202609/t20260929_717891.shtml" target="_blank"><img src="./xw/yjyw/202609/W020260929385599911931.jpg" alt="应急管理部与中国工程院签署战略合作协议" title="应急管理部与中国工程院签署战略合作协议" width="488" height="325" /></a></li>
+
+
+			<li class=""><a href="./xw/yjyw/202609/t20260925_717659.shtml" target="_blank"><img src="./xw/yjyw/202609/W020260925443257727252.jpg" alt="张成中看望慰问基层消防救援指战员" title="张成中看望慰问基层消防救援指战员" width="488" height="325" /></a></li>
+
+
+			<li class=""><a href="./xw/yjyw/202609/t20260917_716808.shtml" target="_blank"><img src="./xw/yjyw/202609/W020260917491309521711.jpg" alt="第二届全国灾害信息员业务技能大赛在南京举行" title="第二届全国灾害信息员业务技能大赛在南京举行" width="488" height="325" /></a></li>
+
+						
+					</ul>
+				</div>
+				<div class="tit">
+					<ul>
+ 
+			<li class="current"><a href="https://www.gov.cn/yaowen/liebiao/202610/content_7083088.htm" target="_blank">习近平出席全国卫生与健康大会并发表重要讲话</a></li>
+
+ 					
+	
+                        <li class=""><a href="https://www.gov.cn/home/toutu/202610/content_7083145.htm" target="_blank">习近平同博茨瓦纳总统博科会谈</a></li>
+	
+                        <li class=""><a href="./xw/yjyw/202609/t20260929_717891.shtml" target="_blank">应急管理部与中国工程院签署战略合作协议</a></li>
+	
+                        <li class=""><a href="./xw/yjyw/202609/t20260925_717659.shtml" target="_blank">张成中看望慰问基层消防救援指战员</a></li>
+	
+                        <li class=""><a href="./xw/yjyw/202609/t20260917_716808.shtml" target="_blank">第二届全国灾害信息员业务技能大赛在南京举行</a></li>
+
+						
+					</ul>
+				</div>
+				<div class="dot"><ul></ul></div>
+			</div>
+		</div>
+		<div class="col_w450_r">
+			<div class="tabNews"  style="margin-top: -6px;">
+				<div class="tabNav">
+					<ul>
+						
+                                                <li class="cur"><a href="./xw/yjyw/" target="_blank">应急要闻</a></li>
+                                                
+                                            
+                                           
+					</ul>
+				</div>
+				<div class="tabCon">
+					<div class="listCon cur">
+						<div class="modelList01 list_w430">
+							<ul>
+								
+
+<li><a style="" href="./xw/yjyw/202610/t20261008_734779.shtml" target="_blank">应急管理部召开党委会议</a></li>
+
+<li><a style="" href="./xw/yjyw/202610/t20261005_718348.shtml" target="_blank">国务院安委办 应急管理部视频调度国庆假期安全防范工作</a></li>
+
+
+
+
+ 
+                                    <li><a href="./xw/bndt/202610/t20261013_735361.shtml" target="_blank">第四届全国危险化学品救援技能竞赛在河南濮阳举行</a></li>
+
+ 
+                                    <li><a href="./xw/bndt/202610/t20261006_718380.shtml" target="_blank">应急管理部持续调度国庆假期安全防范工作</a></li>
+
+ 
+                                    <li><a href="./xw/bndt/202610/t20261003_718206.shtml" target="_blank">应急管理部视频调度国庆假期安全防范工作</a></li>
+
+ 
+                                    <li><a href="./xw/bndt/202610/t20261001_718159.shtml" target="_blank">国务院安委办、应急管理部视频调度国庆假期安全防范工作</a></li>
+
+ 
+                                    <li><a href="./xw/bndt/202609/t20260929_717963.shtml" target="_blank">国务院安委会办公室召开全国烟花爆竹安全生产工作视频会议</a></li>
+
+ 
+                                    <li><a href="./xw/bndt/202609/t20260927_717756.shtml" target="_blank">国务院安委办、应急管理部调度抽查5省市中秋假期安全防范暗访检查工作</a></li>
+
+                                
+							</ul>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vspace" style="height:20px;"></div>
+	</div>
+
+	<!--工作动态--->
+
+	<div class="column_wrapper">
+		<div class="col_w450_r">
+			<div class="tabNews" id="tab04" style="margin-top: -6px;">
+			<div class="tabNav">
+			<ul>
+                           <li class="cur"><a href="./xw/mtxx/" target="_blank">媒体信息</a></li>
+                           <li><a href="./kp/" target="_blank">应急科普</a></li>  
+			</ul>
+			</div>
+
+				<div class="tabCon">
+					<div class="listCon cur">
+						<div class="modelList01 list_w430">
+							<ul>
+								
+                                                    <li><a href="https://mp.weixin.qq.com/s/lIF8Ma7QJGj1_GeexNQm_A" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组暗查暗访江苏连云港一企业：安全台账“光鲜”，上锁仓库“藏雷”</a></li>
+                                                
+                                                    <li><a href="https://mp.weixin.qq.com/s/ISeXVaHDiVithaMEp9eS9w" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组在江苏连云港一修造船厂“回头看”发现：三艘船连成一串 逃生路只剩“一线”</a></li>
+                                                
+                                                    <li><a href="https://mp.weixin.qq.com/s/cbfBqAp_E4SSSji5jfLNiw" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组在江西明查暗访发现：一烟花爆竹企业超量储存一倍多</a></li>
+                                                
+                                                    <li><a href="https://m.bjnews.com.cn/detail/1789645103129414.html?shareuser=158498025517981&share_type=1" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组在浙江明查暗访：安全培训，岂能变成应付检查的“纸面安全”</a></li>
+                                                
+                                                    <li><a href="https://mp.weixin.qq.com/s/oxCiLxV_67I9Mhu2gJn2Yw" target="_blank">[中央安全生产考核巡查明查暗访进行时]2万人的工业园区消防系统竟无水可用？部分火灾报警器从未使用过，门卫一走就断电？中央考核巡查组暗访福建多地</a></li>
+                                                
+							</ul>
+						</div>
+					</div>
+					<div class="listCon">
+						<div class="modelList01 list_w430">
+							<ul>
+
+								
+                                                    <li><a href="https://mp.weixin.qq.com/s/OqzUyY6TFNFhAZDGPz7pWQ" target="_blank">暴雨，大暴雨！局地有一定极端性，最强降雨时段→</a></li>
+                                                
+                                                    <li><a href="https://mp.weixin.qq.com/s/b708zda6IzCocmQ1T_4e6w" target="_blank">暴雨、大暴雨！新一轮降雨过程要来</a></li>
+                                                
+                                                    <li><a href="https://mp.weixin.qq.com/s/rP55zTLRxpxvLpQCfaAsPg" target="_blank">凌晨起火，一家4口逃不出，一个动作救了他们命！</a></li>
+                                                
+                                                    <li><a href="https://mp.weixin.qq.com/s/eupF7RTVUvFWnJwV6bDYLA" target="_blank">警惕！男童大面积烧伤进ICU，你家孩子可能也在玩！</a></li>
+                                                
+                                                    <li><a href="https://mp.weixin.qq.com/s/S3c8lM8kcxzfilGzh_UoJA" target="_blank">蒸上大闸蟹，闭目歇一会儿！醒来傻眼了……</a></li>
+                                                
+							</ul>
+						</div>
+					</div>
+					
+				</div>
+
+			</div>
+			
+          
+
+		</div>
+		<div class="col_w450_r" style="margin-left: 4px;float: left;">
+			<div class="tabNews" id="tab01" style="margin-top: -6px;">
+				<div class="tabNav">
+					<ul>
+
+                                                <li class="cur"><a href="./xw/yjglbgzdt/" target="_blank">工作动态</a></li>
+<li class=""><a href="./xw/gdyj/" target="_blank">地方应急</a></li>
+<li class=""><a href="./xw/jyll/" target="_blank">救援力量</a></li>
+
+						<!-- 
+                                               <li class="cur"><a href="./xw/yjglbgzdt/" target="_blank">工作动态</a></li>
+                                                <li><a href="./xw/gdyj/" target="_blank">地方应急</a></li><li><a href="./xw/jyll/" target="_blank">救援力量</a></li>
+                                            -->
+                                           
+					</ul>
+				</div>
+				<div class="tabCon">
+					<div class="listCon cur">
+						<div class="modelList01 list_w430">
+							<ul>
+								
+                                                    <li><a href="./xw/yjglbgzdt/202610/t20261013_735414.shtml" target="_blank">第四届全国危险化学品救援技能竞赛先进技术装备展览活动</a></li>
+                                                
+                                                    <li><a href="./xw/yjglbgzdt/202610/t20261012_735277.shtml" target="_blank">应急管理部公布9起生产经营单位事故隐患内部报告奖励...</a></li>
+                                                
+                                                    <li><a href="./xw/yjglbgzdt/202610/t20261012_735276.shtml" target="_blank">应急管理部公布6起安全生产举报案例</a></li>
+                                                
+                                                    <li><a href="./xw/yjglbgzdt/202610/t20261012_735179.shtml" target="_blank">一切就绪 等你来战——第四届全国危险化学品救援技能...</a></li>
+                                                
+                                                    <li><a href="./xw/yjglbgzdt/202610/t20261011_735121.shtml" target="_blank">巅峰对决——第四届全国危险化学品救援技能竞赛</a></li>
+                                                
+							</ul>
+						</div>
+					</div>
+					<div class="listCon">
+						<div class="modelList01 list_w430">
+							<ul>
+
+								
+                                                    <li><a href="./xw/gdyj/202610/t20261014_735626.shtml" target="_blank">四川省第37个国际减灾日暨第十届减灾兴川文化月启动仪式在什邡举行</a></li>
+                                                
+                                                    <li><a href="./xw/gdyj/202610/t20261014_735625.shtml" target="_blank">青海省森防指办公室安排部署森林草原防火区划定与防火期规范管理工作</a></li>
+                                                
+                                                    <li><a href="./xw/gdyj/202610/t20261013_735320.shtml" target="_blank">四川：聚力建设安全韧性家园 夯实防灾减灾根基</a></li>
+                                                
+                                                    <li><a href="./xw/gdyj/202610/t20261013_735318.shtml" target="_blank">广西召开安全生产责任保险工作现场推进会</a></li>
+                                                
+                                                    <li><a href="./xw/gdyj/202610/t20261011_735119.shtml" target="_blank">天津市应急管理局召开提升基层应急管理能力工作视频调度会议</a></li>
+                                                
+							</ul>
+						</div>
+					</div>
+					<div class="listCon">
+						<div class="modelList01 list_w430">
+							<ul>
+								 
+                                                    <li><a href="./xw/jyll/202610/t20261014_735629.shtml" target="_blank">新疆消防救援部门开展国际减灾日主题宣传活动</a></li>
+                                                
+                                                    <li><a href="./xw/jyll/202610/t20261013_735321.shtml" target="_blank">云南省消防救援总队印发消防救援专业资质认证办法等文件</a></li>
+                                                
+                                                    <li><a href="./xw/jyll/202610/t20261012_735180.shtml" target="_blank">内蒙古赤峰市消防救援局非现场监管模式全面上线</a></li>
+                                                
+                                                    <li><a href="./xw/jyll/202610/t20261011_735116.shtml" target="_blank">内蒙古阿拉善盟消防救援局圆满完成国庆期间消防安保任务</a></li>
+                                                
+                                                    <li><a href="./xw/jyll/202610/t20261011_735115.shtml" target="_blank">云南省首家监狱消防共建小型消防站揭牌</a></li>
+                                                
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="vspace" style="height:10px;"></div>
+	</div>
+
+<div class="vspace" style=" height:10px;"></div>
+
+
+
+<!--专题专栏-->
+<div class="column_wrapper" style="padding-top: 10px;">
+
+
+
+<a href="https://www.mem.gov.cn/xw/ztzl/2024/aqsczbgjsnxd/" target="_blank" style="display:block;float:left;"><img src="./xw/ztzl/202404/W020240407578485935072.png" style="width:470px;height:100px" /></a>
+
+
+<a href="https://www.mem.gov.cn/xw/ztzl/slcyfhj/" target="_blank" style="display:block;float:right;"><img src="./xw/ztzl/202404/W020250424382523300358.png" style="width:470px;height:100px" /></a>
+
+
+<div class="vspace" style="height:20px;"></div>
+</div>
+<style>
+.mediaReport{width:960px;overflow: hidden; margin:0 auto;}
+.mediaReport .leftCon{float: left;width:90px;font-size: 20px;font-weight: bold; text-align:center;}
+.mediaReport .leftCon dt{margin:13px 0 15px;text-align: center;}
+.mediaReport .leftCon a{color: #00558e;}
+.mediaReport .rightCon{float: right;width:860px;overflow: hidden;}
+.mediaReport .rightCon li{float:left;width: 200px;padding-left: 15px;}
+.mediaReport .rightCon dl img{width: 200px;height: 65px;}
+.mediaReport .rightCon dd{height:34px; text-align:center;overflow:hidden;/*background: #f7f8fa;*/padding:8px 2px;line-height:17px;font-size: 14px;}
+.mediaReport .rightCon dd a{color: #606060;font-family:SimSun;}
+.md{font-family: "microsoft yahei";position: relative;width: 960px;}
+.md .md_hd{height: 59px;width: 100%;}
+.md .md_hd .md_title{float: left;position:relative;height:59px;font-size: 32px;line-height: 42px;color: #d50008;font-weight: bold; overflow:hidden;}
+.md .md_hd .md_title i{color: #adadad;font-size: 23px;position: relative;top:-3px;}
+.md .md_hd .md_title a{color: #d50008; text-decoration:none;}
+.md .md_hd .md_title .title_bg{position: absolute;left: 0;right: 0;bottom: 0;*zoom:1;height: 17px;line-height:17px;text-align:center;/*background: url(../images/ztjy_gzdt_title.jpg) repeat-x;*/font-size: 12px;color: #ffffff;}
+/*.md .md_bd{padding-top: 56px;}*/
+.ztjy_con05{position:relative; /*width:1200px; height:187px;*/}
+.ztjy_con05 .scrollMid{ position:relative; width:1200px; height:187px; overflow:hidden;}
+.ztjy_con05 ul{ position:absolute; left:0; width:2400px;}
+.ztjy_con05 ul li{/*padding:7px 15px 0 15px; */width:342px; height:100px; overflow:hidden;/* background-color:#f1f1f1; */margin-right:10px; float:left;}
+.ztjy_con05 ul li h3{color:#333333; font-size:16px;line-height:20px;}
+.ztjy_con05 ul li h3 a{color:#333333; text-decoration:none;}
+.ztjy_con05 ul li h3 a:hover{color: #ad0601;}
+.ztjy_con05 ul li p{ color:#666666; font-size:16px; line-height:30px; text-indent:2em}
+.ztjy_con05 ul li p a{ color:#ff0018; font-size:14px;text-decoration:none;}
+.ztjy_con05 ul li p a:hover{color: #ad0601;}
+.ztjy_con05 .btn{ background-repeat:no-repeat; position:absolute; top:40px; width:20px; height:47px; display:block;}
+.ztjy_con05 .btn.btn_left{ background-image:url(https://www.mem.gov.cn/xw/ztzl/2019/srkzbwcxljsmztjy/images/P020190613779450117296.png); left:3px; z-index: 999;}
+.ztjy_con05 .btn.btn_right{background-image:url(https://www.mem.gov.cn/xw/ztzl/2019/srkzbwcxljsmztjy/images/P020190613779525748484.png); right:3px;}
+.ztjy_con05 .btn.btn_left:hover{ background-image:url(https://www.mem.gov.cn/xw/ztzl/2019/srkzbwcxljsmztjy/images/P020190613779602565130.png);}
+.ztjy_con05 .btn.btn_right:hover{background-image:url(https://www.mem.gov.cn/xw/ztzl/2019/srkzbwcxljsmztjy/images/P020190613780794606859.png);}
+.ztjy_con05 .btn{ background-repeat:no-repeat; position:absolute; top:23px; width:20px; height:47px; display:block;}
+
+</style>
+
+<div class="column_wrapper">
+        <div class="mediaReport">
+            <div class="md">
+                            
+                            <div class="md_bd">
+                                <div class="ztjy_con05 picMarquee-left" style="height:100px;">
+                                    <div class="scrollMid bd" style="height:100px;">
+<a href="javascript:;" class="btn btn_left sNext"></a>
+                                        <div class="tempWrap" style="overflow:hidden; position:relative; width:960px">
+                                            <ul style="width: 5343px; position: relative; overflow: hidden; padding: 0px; margin: 0px; left: -1496px;">
+                                            	
+						<li style="float: left;width: 233px;"><a href="https://www.mem.gov.cn/xw/ztzl/2024/xxgclsyjtsjcyjglnl/" style="display: inline-block;"><img src="./xw/ztzl/202412/W020250516372351596372.jpg" style="width:233px;height:100px;" /></a></li>
+						
+						<li style="float: left;width: 233px;"><a href="https://www.mem.gov.cn/kp/" style="display: inline-block;"><img src="./xw/ztzl/202402/W020240208541062936318.jpg" style="width:233px;height:100px;" /></a></li>
+						
+						<li style="float: left;width: 233px;"><a href="https://www.mem.gov.cn/xw/ztzl/fxkhjxs/" style="display: inline-block;"><img src="./xw/ztzl/202404/W020260618608227563108.jpg" style="width:233px;height:100px;" /></a></li>
+						
+						<li style="float: left;width: 233px;"><a href="https://www.mem.gov.cn/xw/ztzl/aqscbgt/" style="display: inline-block;"><img src="./xw/ztzl/202109/W020210930608181146483.png" style="width:233px;height:100px;" /></a></li>
+						
+						<li style="float: left;width: 233px;"><a href="https://www.gov.cn/zhuanti/2026qglh/" style="display: inline-block;"><img src="./xw/ztzl/202603/W020260304310271841271.png" style="width:233px;height:100px;" /></a></li>
+						
+
+                                           </ul>
+					</div>
+
+                                    </div>
+                                    	<a href="javascript:;" class="btn btn_right sPrev "></a>
+                                </div>
+                                <div class="clear"></div>
+                            </div>
+            </div>
+
+
+        </div>
+        <div class="vspace" style="height:20px;"></div>
+<script>
+//jQuery(".picMarquee-left").slide({mainCell:".bd ul",autoPlay:true,effect:"leftLoop",vis:4,easing:"swing",delayTime:700})
+//jQuery(".picMarquee-left").slide({mainCell:".bd ul",vis:4,prevCell:".sPrev",nextCell:".sNext",effect:"leftLoop"});
+jQuery(".picMarquee-left").slide({mainCell:".bd ul",autoPlay:true,effect:"leftLoop",vis:4,prevCell:".sPrev",nextCell:".sNext"});
+
+</script>
+</div>
+
+
+<!--专题专栏end-->
+
+	<!--<div class="column_wrapper">-->
+		<!-- 媒体报道 -->
+		<!--<div class="mediaReport">
+			<dl class="leftCon">
+				<dt><img src="./style/img/mediaReport_icon.jpg" alt="" /></dt>
+				<dd><a href="./xw/mtxx/">媒体报道</a></dd>
+			</dl>
+			<div class="rightCon">
+				<ul>
+					 
+                                    <li>
+                                        <dl>
+                                            <dt><a href="https://mp.weixin.qq.com/s/lIF8Ma7QJGj1_GeexNQm_A" target="_blank"><img src="./xw/mtxx/202610/W020261013675533394745.jpg" alt="" /></a></dt>
+                                            <dd style="height: inherit;"><a href="https://mp.weixin.qq.com/s/lIF8Ma7QJGj1_GeexNQm_A" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组暗查暗访江苏连云港一企业：安全台账“光鲜”，上锁仓库“藏雷”</a></dd>
+                                        </dl>
+                                    </li>
+                                    
+                                    <li>
+                                        <dl>
+                                            <dt><a href="https://mp.weixin.qq.com/s/ISeXVaHDiVithaMEp9eS9w" target="_blank"><img src="./xw/mtxx/202610/W020261013675657874243.jpg" alt="" /></a></dt>
+                                            <dd style="height: inherit;"><a href="https://mp.weixin.qq.com/s/ISeXVaHDiVithaMEp9eS9w" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组在江苏连云港一修造船厂“回头看”发现：三艘船连成一串 逃生路只剩“一线”</a></dd>
+                                        </dl>
+                                    </li>
+                                    
+                                    <li>
+                                        <dl>
+                                            <dt><a href="https://mp.weixin.qq.com/s/cbfBqAp_E4SSSji5jfLNiw" target="_blank"><img src="./xw/mtxx/202610/W020261013675766567768.jpg" alt="" /></a></dt>
+                                            <dd style="height: inherit;"><a href="https://mp.weixin.qq.com/s/cbfBqAp_E4SSSji5jfLNiw" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组在江西明查暗访发现：一烟花爆竹企业超量储存一倍多</a></dd>
+                                        </dl>
+                                    </li>
+                                    
+                                    <li>
+                                        <dl>
+                                            <dt><a href="https://m.bjnews.com.cn/detail/1789645103129414.html?shareuser=158498025517981&share_type=1" target="_blank"><img src="./xw/mtxx/202610/W020261012522528501725.png" alt="" /></a></dt>
+                                            <dd style="height: inherit;"><a href="https://m.bjnews.com.cn/detail/1789645103129414.html?shareuser=158498025517981&share_type=1" target="_blank">[中央安全生产考核巡查明查暗访进行时]中央安全生产考核巡查组在浙江明查暗访：安全培训，岂能变成应付检查的“纸面安全”</a></dd>
+                                        </dl>
+                                    </li>
+                                    
+				</ul>
+			</div>
+		</div>
+		<div class="vspace" style="height:20px;"></div>
+	</div>-->
+
+
+
+	
+	
+	<div class="vspace" style=" height:10px;"></div>
+	<div class="column_wrapper">
+
+		<div class="tabNews" id="tab02" style=" padding:13px 0px 0 0px;">
+			<div class="tabNav">
+				<ul>
+					<li class="cur"><a href="./gk/tzgg/">通知公告</a></li>
+                                    <li><a href="./gk/zcjd/">政策解读</a></li>
+                                    <li><a href="./fw/flfgbz/fg/">法律法规标准</a></li>
+				</ul>
+				<div class="tabRbox01">
+					<div class="gkptBtn"><a href="https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/" target="_blank">政府信息公开</a></div>
+				</div>
+			  
+			</div>
+			<div class="tabCon">
+				<div class="listCon cur">
+					<div class="modelList02 list_w862">
+						<ul class="">
+
+							
+                                            <li>
+                                                <a href="./gk/zfxxgkpt/fdzdgknr/202610/t20261014_735615.shtml" target="_blank">国务院安委会办公室 国家消防救援局关于开展2026年全国消防宣传月活动的通知</a>
+                                                <span>[10-14]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zfxxgkpt/fdzdgknr/202610/t20261008_734737.shtml" target="_blank">应急管理部关于公开征求《烟花爆竹经营许可实施办法（修订征求意见稿）》意见的通知</a>
+                                                <span>[10-08]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zfxxgkpt/fdzdgknr/202609/t20260929_717910.shtml" target="_blank">应急管理部办公厅 金融监管总局办公厅 国家矿山安监局综合司关于2026年精准开展安责险事故预防服务 助力重点高危行业领域企业提升安全生产管理水平的通知</a>
+                                                <span>[09-29]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zfxxgkpt/fdzdgknr/202609/t20260929_717898.shtml" target="_blank">国家防灾减灾救灾委员会办公室关于做好2026年国际减灾日有关工作的通知</a>
+                                                <span>[09-29]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zfxxgkpt/fdzdgknr/202609/t20260928_717809.shtml" target="_blank">国务院安委会办公室关于进一步健全完善生产安全事故警示教育工作机制的意见</a>
+                                                <span>[09-28]</span></li>
+                                        
+                                       
+						</ul>
+					</div>
+				</div>
+				<div class="listCon">
+					<div class="modelList02 list_w862">
+						<ul class="">
+							
+                                            <li>
+                                                <a href="./gk/zcjd/202609/t20260908_715528.shtml" target="_blank">一图读懂《危险化学品重大危险源储存单元感知数据接入规范》</a>
+                                                <span>[09-08]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zcjd/202609/t20260908_715527.shtml" target="_blank">一图读懂《应急管理数据》系列行业标准</a>
+                                                <span>[09-08]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zcjd/202609/t20260908_715526.shtml" target="_blank">一图读懂《应急专用数字集群（ePDT）通信系统技术规范 第2部分：公网对讲系统融合》</a>
+                                                <span>[09-08]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zcjd/202609/t20260908_715525.shtml" target="_blank">一图读懂《应急专用数字集群（ePDT）通信系统技术规范 第1部分：总体要求》</a>
+                                                <span>[09-08]</span></li>
+                                        
+                                            <li>
+                                                <a href="./gk/zcjd/202609/t20260908_715519.shtml" target="_blank">一图读懂《应急指挥无线宽带自组网系统技术规范》</a>
+                                                <span>[09-08]</span></li>
+                                        
+						</ul>
+					</div>
+				</div>
+				<div class="listCon">
+					<div class="modelList02 list_w862">
+						<ul class="">
+                                    
+                                            <li>
+                                                <a href="https://flk.npc.gov.cn/detail?id=2933e1a00644487bbd43d0960cb01931&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8D%B1%E9%99%A9%E5%8C%96%E5%AD%A6%E5%93%81%E5%AE%89%E5%85%A8%E6%B3%95" target="_blank">中华人民共和国危险化学品安全法</a>
+                                                <span>[01-28]</span></li>
+                                        
+                                            <li>
+                                                <a href="https://flk.npc.gov.cn/detail?id=ff8081818d6a424b01905f13edba2efb&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%AA%81%E5%8F%91%E4%BA%8B%E4%BB%B6%E5%BA%94%E5%AF%B9%E6%B3%95" target="_blank">中华人民共和国突发事件应对法</a>
+                                                <span>[07-15]</span></li>
+                                        
+                                            <li>
+                                                <a href="https://flk.npc.gov.cn/detail?id=ff8081817a66b816017a7956b7db0ad4&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%89%E5%85%A8%E7%94%9F%E4%BA%A7%E6%B3%95" target="_blank">中华人民共和国安全生产法</a>
+                                                <span>[07-15]</span></li>
+                                        
+                                            <li>
+                                                <a href="https://flk.npc.gov.cn/detail?id=ff8081817ab22e0c017abd909312060a&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B6%88%E9%98%B2%E6%B3%95" target="_blank">中华人民共和国消防法</a>
+                                                <span>[07-15]</span></li>
+                                        
+                                            <li>
+                                                <a href="https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf8122508f7&fileId=&type=&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%98%B2%E6%B4%AA%E6%B3%95" target="_blank">中华人民共和国防洪法</a>
+                                                <span>[07-15]</span></li>
+                                        
+                                        
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	 
+	</div>
+
+	<div class="vspace" style=" height:10px;"></div>
+	<div class="column_wrapper">
+		<div class="col_w280_l">
+			<ul class="category">
+				<li><div class="back"><a href="https://www.mem.gov.cn/fw/yajzjxzxk/" target="_blank"><img src="./image/Group01.jpg" width="40" height="40" />许可事项办理</a></div></li>
+				<li><div class="back"><a href="https://www.mem.gov.cn/fw/yajzjxzxk/zjxzxksxbljg/index.shtml" target="_blank"><img src="./image/Group02.jpg" width="40" height="40" />许可事项办理结果</a></div></li>
+				<li><div class="back"><a href="./fw/cxfw/" target="_blank"><img src="./image/Group03.jpg" width="40" height="40" />查询服务</a></div></li>
+				<li><div class="back"><a href="./fw/ywxt/" target="_blank"><img src="./image/Group04.jpg" width="40" height="40" />业务系统</a></div></li>
+			</ul>
+		</div>
+		<div class="col_w285_c">
+			<div class="warning">
+				<div class="text"><a href="./fw/jsxx/" target="_blank">警示信息</a></div>
+				<div class="tab" id="tab_01">
+					<div class="tab_c">
+
+                                                
+                                                    <div class="content cur">
+                                                        <h3 style="text-align: center;"><a href="./fw/jsxx/202610/t20261012_735205.shtml" target="_blank">历史上十月发生的危险化学品事故</a></h3>
+                                                        <p>2023年10月24日，宁夏宁东能源化工基地畅亿清洁能源公司发生储罐爆燃事故，造成4人死亡。事故的直接原因是：企业违规使用在建的乙二醇储罐储存工业废水，施工单位在乙二...</p>
+                                                    </div>
+                                                
+                                                
+                                                    <div class="content">
+                                                        <h3 style="text-align: center;"><a href="./fw/jsxx/202609/t20260901_710041.shtml" target="_blank">历史上九月发生的危险化学品事故</a></h3>
+                                                        <p>2023年9月7日，内蒙古鄂尔多斯亿鼎生态农业公司气化车间发生高压气体泄漏事故，造成10人死亡。事故的直接原因是：事故管道远传压力变送器位置违规变更，主管道与放空火...</p>
+                                                    </div>
+                                                
+                                                    <div class="content">
+                                                        <h3 style="text-align: center;"><a href="./fw/jsxx/202607/t20260730_678691.shtml" target="_blank">历史上八月发生的危险化学品事故</a></h3>
+                                                        <p>2017年8月17日，中石油大连石化公司140万吨/年重油催化裂化装置原料泵发生泄漏着火事故。事故的直接原因是：生产过程中原料油泵驱动端轴承异常损坏，导致原料油泵剧烈振...</p>
+                                                    </div>
+                                                
+                                            
+
+					</div>
+					<div class="tab_s">
+                                            
+                                                
+                                                    <i class="cur"></i>
+                                                
+                                                
+                                                   <i></i>
+                                                
+                                                   <i></i>
+                                                
+                                            
+
+                                        </div>
+				</div>
+			</div>
+		</div>
+		<div class="col_w345_r">
+			<div class="vspace" style="height:13px;"></div>
+			<div class="tabNews">
+				<div class="tabNav Nav_r">
+					<ul>
+						<li class="cur"><a href="./shjyfw/" target="_blank">社会救援服务</a></li>
+					</ul>
+				</div>
+				<div class="tabCon">
+					<div class="listCon cur">
+						<div class="dynamic">
+							<!--<div class="image"><a href="http://120.52.31.52/common/to_login.action?type=jy" target="_blank"><img src="./image/img01.jpg" width="325" height="126" /></a></div>
+							<div class="text"><a href="http://120.52.31.52/common/to_login.action?type=jy" target="_blank">社会力量参与抢险救灾<br/>网上申报系统</a></div>
+							<div class="but"><div class="back"><a href="http://120.52.31.52/common/to_login.action?type=jy">登录</a></div></div>-->
+<!-- <div class="image"><a href="javascript:void(0);" onclick="return false;" ><img src="./image/img01.jpg" width="325" height="126" /></a></div> -->
+<div class="image"><a href="javascript:void(0);" onclick="return false;" ><img src="./shjyfw/images/P020230306348642243974.png" width="326" height="126" /></a></div>
+
+<div class="hd">
+	<ul>
+		<li><a href="https://htgl-llgl.mem.gov.cn/"  target="_blank" style="font-size: 22px; ">登&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;录</a></li>
+	</ul>
+	<div style="clear: both;"></div>
+ </div>
+
+<!-- <div class="but" style="width:326px;float:left;"><div class="back" style="width:326px ;"><a href="https://htgl-llgl.mem.gov.cn/">登录</a></div></div>  -->
+
+<!--							<div class="text"><p>社会应急力量管理系统</p></div>
+							<div class="but" style="width:160px;float:left;"><div class="back" style="width:160px;"><a href="https://htgl-llgl.mem.gov.cn/">管理部门</a></div></div>
+                                                        <div class="but" style="width:160px;float:right;"><div class="back" style="width:160px;"><a href="http://llgl.mem.gov.cn/prescue.html">社会力量</a></div></div> -->
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="vspace" style=" height:10px;"></div>
+	<div class="column_wrapper">
+		<div class="col_w470_l" style="height:250px;">
+			<div class="tabNews" id="tab03" style=" margin-top:13px;">
+				<div class="tabNav">
+					<ul>
+						<li class="cur"><a href="./xw/xwfbh/" target="_blank">新闻发布会</a></li>
+						<li><a href="./hd/zxft/" target="_blank">在线访谈</a></li>
+					</ul>
+					
+					<div class="tabRbox02"><a href="./xw/xwfbh/" class="cur"></a><a href="./hd/zxft/"></a></div>
+				</div>
+				<div class="tabCon">
+					<div class="listCon cur">
+					   <div class="imgTxt">
+							<div class="image">
+  
+                                                    <a href="https://www.mem.gov.cn/xw/xwfbh/2026n10y09xwfbh_8027/" target="_blank"><img src="./xw/xwfbh/202610/W020261009575803507859.jpg" width="100%" height="100%" /></a>
+                                                    
+								
+							</div>
+							<div class="list">
+								<ul>  
+                                                            <li><a href="https://www.mem.gov.cn/xw/xwfbh/2026n10y09xwfbh_8027/" target="_blank">应急管理部举行第四届全国危险化学品救援技能竞赛新闻发布会</a></li>
+                                                        
+                                                            <li><a href="https://www.mem.gov.cn/xw/xwfbh/2026n8y24xwfbh/" target="_blank">国务院安委会办公室、国家防减救灾委办公室、应急管理部举行假期出行出游安全知识发布会</a></li>
+                                                        
+                                                            <li><a href="https://www.mem.gov.cn/xw/xwfbh/2026n8y24xwfbh_7898/" target="_blank">国新办就“躬身实干防风险 应急守护为民安”举行中外记者见面会</a></li>
+                                                        
+								</ul>
+							</div>
+							<div class="clear"></div>
+						</div>
+					</div>
+					<div class="listCon">
+						<div class="imgTxt">
+							<div class="image">
+								
+                                                        <a href="./gk/zcjd/202607/t20260710_675817.shtml" target="_blank"><img src="./gk/zcjd/202607/W020261010658295131956.jpg" width="100%" height="100%" /></a>
+                                                    
+							</div>
+							<div class="list">
+								<ul>
+									
+                                                            <li><a href="./gk/zcjd/202607/t20260710_675817.shtml" target="_blank">应急管理部有关业务司负责人就出台《安全评价机构资质条件》答记者问</a></li>
+                                                        
+                                                            <li><a href="./gk/zcjd/202607/t20260710_675816.shtml" target="_blank">应急管理部有关业务司负责人就修订出台《安全评价检测检验机构管理办法》答记者问</a></li>
+                                                        
+                                                            <li><a href="./gk/zcjd/202607/t20260706_674405.shtml" target="_blank">矿山、化工、消防、工贸等重点行业领域“打非治违”工作答记者问</a></li>
+                                                        
+								</ul>
+							</div>
+							<div class="clear"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col_w470_r">
+			<div class="vspace" style=" height:18px;"></div>
+			<div class="contBox" id="tablist">
+				<div class="tab_box">
+					<span class="cur"><a href="./hd/zqyj/">征求意见</a></span> | <span class=""><a href="./gk/jytabljggk/" >建议提案办理</a></span>
+				</div>
+				<div class="list_box">
+					<div class="listCon cur">
+						<div class="modelList03">
+							<ul>
+								 
+                                                    <li><a href="./gk/zfxxgkpt/fdzdgknr/202610/t20261012_735251.shtml" target="_blank">关于公开征求推荐性行业标准《危险化学品事故应急救援...</a></li>
+                                                
+                                                    <li><a href="./gk/zfxxgkpt/fdzdgknr/202610/t20261008_734737.shtml" target="_blank">应急管理部关于公开征求《烟花爆竹经营许可实施办法（...</a></li>
+                                                
+                                                    <li><a href="./gk/zfxxgkpt/fdzdgknr/202609/t20260921_717221.shtml" target="_blank">关于公开征求《危险化学品经营许可证管理办法(修订征求...</a></li>
+                                                
+                                                    <li><a href="./gk/zfxxgkpt/fdzdgknr/202609/t20260920_717064.shtml" target="_blank">关于公开征求《森林草原火灾数据统计规范》（征求意见...</a></li>
+                                                
+                                                
+							</ul>
+						</div>
+					</div>
+					<div class="listCon">
+						<div class="modelList03">
+							<ul>
+								 
+                                                    <li><a href="./gk/jytabljggk/jytablqk/2024jytabl_6878/202604/t20260408_599564.shtml" target="_blank">应急管理部2025年全国人大代表建议和全国政协委员提案...</a></li>
+                                                
+                                                    <li><a href="./gk/jytabljggk/rddbjydfzy/2025rd_6581/202512/t20251204_587583.shtml" target="_blank">对十四届全国人大三次会议第6656号建议的答复</a></li>
+                                                
+                                                    <li><a href="./gk/jytabljggk/zxwytadfzy/2025zx_6582/202508/t20250826_556205.shtml" target="_blank">关于政协第十四届全国委员会第三次会议第00792号（城乡...</a></li>
+                                                
+                                                    <li><a href="./gk/jytabljggk/zxwytadfzy/2025zx_6582/202508/t20250826_556201.shtml" target="_blank">关于政协第十四届全国委员会第三次会议第02164号（资源...</a></li>
+                                                
+							</ul>
+						</div>
+					</div>
+
+					<div class="vspace" style=" height:10px;"></div>
+					<div class="msg">
+						<div class="myMsg">
+							<a href="./hd/gzly/hdhdly/">我要留言</a>
+							<div class="rbg"></div>
+						</div>
+						<div class="lookMsg">
+							<a href="./hd/gzly/lyhf/">留言查看</a>
+							<div class="rbg"></div>
+						</div>
+						<div class="clear">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<div class="vspace" style=" height:20px;"></div>
+		<!--互动-->
+	  
+		<div class="hudong">
+			<div class="hudong_bottom">
+				<div class="content">
+					<ul>
+						<li class="con_l"><div class="back">
+                                                        <a href="https://dctjfx.mem.gov.cn/aqscjb#/" target="_blank">
+								<img src="./image/icon02.jpg" />
+								<span><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td>安全生产举报</td></tr></tbody></table></span>
+							</a>
+							
+						</div></li>
+
+						<li class="con_l"><div class="back">
+							<a href="javascript:void(0);" onclick="return false;"  target="_blank">
+								<img src="./image/icon01.jpg" />
+								<span><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td>事故举报电话：12350</td></tr></tbody></table></span>
+							</a>
+						</div></li>
+
+						<li class="con_l"><div class="back">
+							<a href="https://www.mem.gov.cn/hd/202106/t20210618_388879.shtml" target="_blank">
+								<img src="./image/icon03.jpg" />
+								<span style="font-size: 13px;padding-left: 0px;"><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td>涉及应急管理、安全生产行业协会<br>违规收费线索征集</td></tr></tbody></table></span>
+							</a>
+						</div></li>
+
+						<li class="con_l"><div class="back">
+							<a href="https://www.mem.gov.cn/hd/wsxf1/yjwsxf/index.shtml" target="_blank">
+								<img src="./image/icon04.jpg" />
+								<span><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td>网上信访</td></tr></tbody></table></span>
+							</a>
+						</div></li>
+
+<li class="con_l"><div class="back">
+							<a href="./hd/tsjb/"target="_blank">
+								<img src="./image/icon05.jpg" />
+								<span><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td>国家政务服务<br>投诉与建议</td></tr></tbody></table></span>
+							</a>
+						</div></li>
+<!--国务院 互联网+督查-->
+
+						<li class="con_l"><div class="back">
+							<a href="https://tousu.www.gov.cn/dc/2024zhdc/index.htm" onmouseover="$('.weixin_nr01').show();" onmouseout="$('.weixin_nr01').hide();" target="_blank">
+								<img src="./hd/images/P020190426637605810262.jpg" />
+								<span><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td>国务院 互联网+督查</td></tr></tbody></table></span>
+ <div class="weixin_nr01" style="display: none;"><img src="./hd/images/P020231025291090925043.png" style="width:290px;height:180px;" /></div>
+							</a>
+						</div></li>
+<!--国务院 互联网+督查-->
+						<li class="last" style="width:250px;"><div class="back">
+							<a  href="javascript:void(0);" onclick="return false;" style="width:100%;display:block" onmouseover="$('.weixin_nr03').show();" onmouseout="$('.weixin_nr03').hide();" target="_blank">
+								<img src="./image/icon06.jpg" />
+								<span><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td>形式主义 官僚主义<br/>问题举报监督</td></tr></tbody></table></span>
+
+<!--<div class="weixin_nr03" style="display: none;">
+                <p>形式主义、官僚主义问题监督</p>
+                <p style="font-weight: bold;">举报电话：010-83933287</p>
+                <p style="font-weight: bold;">电子邮箱：jgjw@chinasafety.gov.cn</p>
+</div>-->
+
+<div class="weixin_nr03" style="display: none;">
+                <p style="height: 60px;">
+				来信请寄：北京市西城区广安门南街70号应急管理部机关纪委 100054
+				</p>
+<!--                
+<p style="margin-top: 20px;height: 20px;">
+<span style="width: 30px;height: 16px;line-height: 10px;margin: 0px;">
+<img src="./hd/images/P020200518404138208263.png" style="margin: 0px;" />
+</span>
+<span style="margin-left: 40px;width: 222px;height: 16px;line-height: 16px;margin: 0pc 30px;">100054</span>
+</p>
+<p style="margin-top: 20px;height: 20px;">
+<span style="width: 30px;height: 16px;line-height: 10px;margin: 0px;">
+<img src="./hd/images/P020200518404471685848.png" style="margin: 0px;" />
+</span>
+<span style="margin-left: 40px;width: 222px;height: 16px;line-height: 16px;margin: 0pc 30px;">
+010-83933287</span>
+</p>
+-->                
+</div>
+
+							</a>
+						</div></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="vspace" style="height:30px;"></div>
+	</div>
+	<!--子站链接-->
+<!--子站链接-->
+	<div class="fiWrap">
+		<div class="fiWrap_top_box">
+			<div class="fiWrap_top">
+				<ul>
+                                        <li>国务院部门网站</li>
+					<li>相关链接</li>
+					<li>省应急厅（局）</li>
+					<li>有关媒体</li>
+				</ul>
+			</div>
+		</div>
+		<div class="fiWrap_con">
+                     
+                   <div class="fiBoxCen" id="scrollbar1">
+				<div class="scrollbar"><div class="track"><div class="thumb"><i class="stop"></i><div class="end"></div><i class="sbot"></i></div></div></div>
+				<div class="viewport">
+					<div class="overview">
+						<table class="fiList">
+							<tbody>
+                                                       
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.fmprc.gov.cn/">外交部</a></td>
+                                                    
+                                                    <td><a href="http://www.mod.gov.cn/">国防部</a></td>
+                                                    
+                                                    <td><a href="http://www.ndrc.gov.cn/">国家发展和改革委员会</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.moe.gov.cn/">教育部</a></td>
+                                                    
+                                                    <td><a href="http://www.most.gov.cn/">科学技术部</a></td>
+                                                    
+                                                    <td><a href="http://www.miit.gov.cn/">工业和信息化部</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="https://www.neac.gov.cn/">国家民族事务委员会</a></td>
+                                                    
+                                                    <td><a href="http://www.mps.gov.cn/">公安部</a></td>
+                                                    
+                                                    <td><a href="http://www.mca.gov.cn/">民政部</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.moj.gov.cn/">司法部</a></td>
+                                                    
+                                                    <td><a href="http://www.mof.gov.cn/">财政部</a></td>
+                                                    
+                                                    <td><a href="http://www.mohrss.gov.cn/">人力资源和社会保障部</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.mnr.gov.cn/">自然资源部</a></td>
+                                                    
+                                                    <td><a href="http://www.mee.gov.cn/">生态环境部</a></td>
+                                                    
+                                                    <td><a href="http://www.mohurd.gov.cn/">住房和城乡建设部</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.mot.gov.cn/">交通运输部</a></td>
+                                                    
+                                                    <td><a href="http://www.mwr.gov.cn/">水利部</a></td>
+                                                    
+                                                    <td><a href="http://www.moa.gov.cn/">农业农村部</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.mofcom.gov.cn/">商务部</a></td>
+                                                    
+                                                    <td><a href="http://www.mct.gov.cn/">文化和旅游部</a></td>
+                                                    
+                                                    <td><a href="http://www.nhc.gov.cn/">国家卫生健康委员会</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.mva.gov.cn/">退役军人事务部</a></td>
+                                                    
+                                                    <td><a href="https://www.mem.gov.cn/">应急管理部</a></td>
+                                                    
+                                                    <td><a href="http://www.pbc.gov.cn/">人民银行</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.audit.gov.cn/">审计署</a></td>
+                                                    
+                                                    <td><a href="http://www.moe.gov.cn/jyb_sy/China_Language/">国家语言文字工作委员会</a></td>
+                                                    
+                                                    <td><a href="http://nnsa.mee.gov.cn/">国家核安全局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.sasac.gov.cn/">国务院国有资产监督管理委员会</a></td>
+                                                    
+                                                    <td><a href="http://www.customs.gov.cn/">海关总署</a></td>
+                                                    
+                                                    <td><a href="http://www.chinatax.gov.cn/">国家税务总局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.samr.gov.cn/">国家市场监督管理总局</a></td>
+                                                    
+                                                    <td><a href="http://www.nrta.gov.cn/">国家广播电视总局</a></td>
+                                                    
+                                                    <td><a href="http://www.sport.gov.cn/">国家体育总局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.stats.gov.cn/">国家统计局</a></td>
+                                                    
+                                                    <td><a href="http://www.cidca.gov.cn/">国家国际发展合作署</a></td>
+                                                    
+                                                    <td><a href="http://www.nhsa.gov.cn/">国家医疗保障局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.counsellor.gov.cn/">国务院参事室</a></td>
+                                                    
+                                                    <td><a href="http://www.ggj.gov.cn/">国家机关事务管理局</a></td>
+                                                    
+                                                    <td><a href="http://www.cnca.gov.cn/">国家认证认可监督管理委员会</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.sac.gov.cn/">国家标准化管理委员会</a></td>
+                                                    
+                                                    <td><a href="http://www.ncac.gov.cn/">国家新闻出版署（国家版权局）</a></td>
+                                                    
+                                                    <td><a href="http://www.sara.gov.cn/">国家宗教事务局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.hmo.gov.cn/">国务院港澳事务办公室</a></td>
+                                                    
+                                                    <td><a href="http://www.gov.cn/guoqing/2018-06/22/content_5300522.htm">国务院研究室</a></td>
+                                                    
+                                                    <td><a href="http://www.gqb.gov.cn/">国务院侨务办公室</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.gwytb.gov.cn/">国务院台湾事务办公室</a></td>
+                                                    
+                                                    <td><a href="http://www.cac.gov.cn/">国家互联网信息办公室</a></td>
+                                                    
+                                                    <td><a href="http://www.scio.gov.cn/">国务院新闻办公室</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.news.cn/xinhuashe/">新华通讯社</a></td>
+                                                    
+                                                    <td><a href="http://www.cas.cn/">中国科学院</a></td>
+                                                    
+                                                    <td><a href="http://www.cass.cn/">中国社会科学院</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.cae.cn/">中国工程院</a></td>
+                                                    
+                                                    <td><a href="http://www.drc.gov.cn/">国务院发展研究中心</a></td>
+                                                    
+                                                    <td><a href="http://www.cnr.cn/">中央广播电视总台</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.cma.gov.cn/">中国气象局</a></td>
+                                                    
+                                                    <td><a href="https://www.nfra.gov.cn/">国家金融监督管理总局</a></td>
+                                                    
+                                                    <td><a href="http://www.csrc.gov.cn/">中国证券监督管理委员会</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.gjxfj.gov.cn/">国家信访局</a></td>
+                                                    
+                                                    <td><a href="http://www.lswz.gov.cn/">国家粮食和物资储备局</a></td>
+                                                    
+                                                    <td><a href="http://www.nea.gov.cn/">国家能源局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.tobacco.gov.cn/">国家烟草专卖局</a></td>
+                                                    
+                                                    <td><a href="https://www.nia.gov.cn/">国家移民管理局</a></td>
+                                                    
+                                                    <td><a href="http://www.forestry.gov.cn/">国家林业和草原局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.nra.gov.cn/">国家铁路局</a></td>
+                                                    
+                                                    <td><a href="http://www.caac.gov.cn/index.html">中国民用航空局</a></td>
+                                                    
+                                                    <td><a href="http://www.spb.gov.cn/">国家邮政局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.ncha.gov.cn/">国家文物局</a></td>
+                                                    
+                                                    <td><a href="http://www.natcm.gov.cn/">国家中医药管理局</a></td>
+                                                    
+                                                    <td><a href="http://www.chinamine-safety.gov.cn/">国家矿山安全监察局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.safe.gov.cn/">国家外汇管理局</a></td>
+                                                    
+                                                    <td><a href="https://www.nmpa.gov.cn/">国家药品监督管理局</a></td>
+                                                    
+                                                    <td><a href="http://www.cnipa.gov.cn">国家知识产权局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.forestry.gov.cn/">国家公园管理局</a></td>
+                                                    
+                                                    <td><a href="http://www.saac.gov.cn/">国家档案局</a></td>
+                                                    
+                                                    <td><a href="http://www.gjbmj.gov.cn">国家保密局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.oscca.gov.cn/">国家密码管理局</a></td>
+                                                    
+                                                </tr>
+                                            
+							</tbody></table>
+						<div class="clear"></div>
+					</div>
+				</div>
+			</div>
+
+			<div class="fiBoxCen" id="scrollbar2">
+				<div class="scrollbar"><div class="track"><div class="thumb"><i class="stop"></i><div class="end"></div><i class="sbot"></i></div></div></div>
+				<div class="viewport">
+					<div class="overview">
+						<table class="fiList">
+							<tbody>
+                                                       
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.mem.gov.cn/awhsy_3512/">国务院安全生产委员会办公室</a></td>
+                                                    
+                                                    <td><a href="https://www.119.gov.cn/">国家消防救援局</a></td>
+                                                    
+                                                    <td><a href="https://www.chinamine-safety.gov.cn/">国家矿山安全监察局</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://www.cea.gov.cn/">中国地震局</a></td>
+                                                    
+                                                    <td><a href="http://www.mem.gov.cn/jjz/">中央纪委国家监委驻应急管理部纪检监察组</a></td>
+                                                    
+                                                    <td><a href="http://www.nwserc.cn/">国家安全生产应急救援中心</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                    <td><a href="http://slcyfh.mem.gov.cn">中国森林草原防灭火网</a></td>
+                                                    
+                                                    <td><a href="https://www.cfri.edu.cn/#News">中国消防救援学院</a></td>
+                                                    
+                                                    <td><a href="https://www.redcross.org.cn/">中国红十字会</a></td>
+                                                    
+                                                </tr>
+                                            
+							</tbody></table>
+						<div class="clear"></div>
+					</div>
+				</div>
+			</div>
+			<div class="fiBoxCen" id="scrollbar3">
+				<div class="scrollbar"><div class="track"><div class="thumb"><i class="stop"></i><div class="end"></div><i class="sbot"></i></div></div></div>
+				<div class="viewport">
+					<div class="overview">
+						<table class="fiList1">
+							<tbody>
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjglj.beijing.gov.cn/">北京</a></td>
+                                                    
+                                                        <td><a href="http://yjgl.tj.gov.cn/">天津</a></td>
+                                                    
+                                                        <td><a href="http://yjgl.hebei.gov.cn/">河北</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjt.shanxi.gov.cn/">山西</a></td>
+                                                    
+                                                        <td><a href="http://yjglt.nmg.gov.cn/">内蒙古</a></td>
+                                                    
+                                                        <td><a href="http://yjgl.ln.gov.cn">辽宁</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjt.jl.gov.cn/">吉林</a></td>
+                                                    
+                                                        <td><a href="http://yjgl.hlj.gov.cn/">黑龙江</a></td>
+                                                    
+                                                        <td><a href="http://yjglj.sh.gov.cn/">上海</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjglt.jiangsu.gov.cn/">江苏</a></td>
+                                                    
+                                                        <td><a href="http://yjt.zj.gov.cn/">浙江</a></td>
+                                                    
+                                                        <td><a href="http://yjt.ah.gov.cn/">安徽</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjt.fujian.gov.cn/">福建</a></td>
+                                                    
+                                                        <td><a href="http://yjglt.jiangxi.gov.cn/">江西</a></td>
+                                                    
+                                                        <td><a href="http://yjt.shandong.gov.cn/">山东</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjglt.henan.gov.cn/">河南</a></td>
+                                                    
+                                                        <td><a href="http://yjt.hubei.gov.cn/">湖北</a></td>
+                                                    
+                                                        <td><a href="http://yjt.hunan.gov.cn/">湖南</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjgl.gd.gov.cn/">广东</a></td>
+                                                    
+                                                        <td><a href="http://yjglt.gxzf.gov.cn/">广西</a></td>
+                                                    
+                                                        <td><a href="http://yjglt.hainan.gov.cn/">海南</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjj.cq.gov.cn/">重庆</a></td>
+                                                    
+                                                        <td><a href="http://yjt.sc.gov.cn/">四川</a></td>
+                                                    
+                                                        <td><a href="http://yjgl.guizhou.gov.cn/">贵州</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjglt.yn.gov.cn/">云南</a></td>
+                                                    
+                                                        <td><a href="http://yjt.xizang.gov.cn/">西藏</a></td>
+                                                    
+                                                        <td><a href="http://yjt.shaanxi.gov.cn/">陕西</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjgl.gansu.gov.cn">甘肃</a></td>
+                                                    
+                                                        <td><a href="http://yjt.qinghai.gov.cn/">青海</a></td>
+                                                    
+                                                        <td><a href="http://nxyjglt.nx.gov.cn">宁夏</a></td>
+                                                    
+                                                </tr>
+                                            
+                                                <tr>
+                                                    
+                                                        <td><a href="http://yjgl.xinjiang.gov.cn/">新疆</a></td>
+                                                    
+                                                        <td><a href="http://yjglj.xjbt.gov.cn/">新疆生产建设兵团</a></td>
+                                                    
+                                                </tr>
+                                            
+							</tbody></table>
+						<div class="clear"></div>
+					</div>
+				</div>
+			</div>
+			<div class="fiBoxCen" id="scrollbar4">
+				<div class="scrollbar"><div class="track"><div class="thumb"><i class="stop"></i><div class="end"></div><i class="sbot"></i></div></div></div>
+				<div class="viewport">
+					<div class="overview">
+						 <table class="fiList1">
+                                        <tbody>
+                                        
+                                            <tr>
+                                                
+                                                    <td><a href="http://www.xinhuanet.com/">新华网</a></td>
+                                                
+                                                    <td><a href="http://www.people.com.cn/">人民网</a></td>
+                                                
+                                                    <td><a href="http://www.china.com.cn/">中国网</a></td>
+                                                
+                                            </tr>
+                                        
+                                            <tr>
+                                                
+                                                    <td><a href="http://www.cntv.cn/">CCTV</a></td>
+                                                
+                                                    <td><a href="http://www.qstheory.cn/">求是</a></td>
+                                                
+                                                    <td><a href="http://www.aqsc.cn/">中国安全生产网</a></td>
+                                                
+                                            </tr>
+                                        
+                                       
+                                        </tbody></table>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--foot begin-->
+<!--页尾-->
+<style>
+.footer_right{margin-top: 10px;float: right;margin-left: 0px;width:400px;}
+.footer_right a{float: left;margin-top: 10px;margin-left: 10px;}
+
+</style>
+                <div class="footer_wrap" style='overflow: visible;'>
+                    <div class="footer_box" style='overflow: visible;'>
+                        <div class="footer_left" style='width: 550px;overflow: visible;'>
+                            <div style="height: 19px;overflow: visible;">
+                                <a href="https://www.mem.gov.cn/wzdt/" target="_blank">网站地图</a>
+                                
+                               <!-- <a href="https://www.mem.gov.cn/wzdt/" target="_blank">网站声明</a>-->
+
+                                <span class="fonter_sx">|</span>
+                                
+<!--<a href="https://www.mem.gov.cn/hd/202110/t20211027_400884.shtml">联系我们
+                                  
+                                </a>
+ <span class="fonter_sx">|</span>-->
+<a href="javascript:void(0);" onclick="return false;" style="position:relative;" onmouseover="$('.weixin_nr02').show();" onmouseout="$('.weixin_nr02').hide();">联系我们
+                                   <div class="weixin_nr02" style="display:none;">
+                                       
+                                        网站技术支持电话: 010-64463685
+                                    </div>
+                                </a>
+                            </div>
+                            <p style="margin-top:20px;"><span>主办单位：应急管理部</span><!--<span style="margin-left: 32px;">承办单位：国家安全生产监督管理总局通信信息中心</span>--></p>
+                            <p><!--<span>协办单位：中国安全生产报社 中国煤炭报社</span>--><!--<span>网站管理员邮箱：</span>--></p>
+                            <p style="height:  25px;width: 535px;line-height: 25px;"><span style="margin-right:10px;">网站标识码bm34000001</span><a span style="margin-right:10px; "; href="https://beian.miit.gov.cn/" target="_blank">京ICP备18056520号-2</span></a> <a style="float:right;"href='http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700086'><img src="./csym/images/P020200903653739863394.png" />京公网安备11040102700086号</a></p>
+                            
+                        </div>
+                        <div class="footer_right" style="width:450px;">
+  
+                            <a href="http://bszs.conac.cn/sitename?method=show&id=090FA13E04291598E053012819ACCC31">
+<img src="./csym/images/P020200903653625466559.png" alt="" />
+
+</a>
+<a style="margin-top: 25px;" href="javascript:void(0);" onclick="return false;"  id="_span_jiucuo">
+<!--<img src="https://www.chinacoal-safety.gov.cn/images/jiucuo_1_1.png" alt="" />-->
+
+</a>
+<script id="_jiucuo_" sitecode='bm34000001' src='https://zfwzgl.www.gov.cn/exposure/jiucuo.js'></script>
+                            <a href="javascript:void(0);" onclick="return false;" style="margin-top: 0px;margin-left: 13px;" target="_self"><img src="./csym/images/P020200930605328396263.png" alt="" /></a>
+                        </div>
+                    </div>
+                </div>
+<!--foot end-->
+
+<!--侧栏-->
+
+<style>
+.weixin_nr05 {
+    width: 370px;
+   
+    padding: 10px 20px;
+    background: #cfedff;
+    text-align: left;
+    position: absolute;
+    right: -10px;
+    bottom: 110%;
+   
+    z-index: 9999;
+    color: #000;
+}
+.clWrap {
+       /* position: fixed;*/
+         position:absolute;
+        top: 220px;
+        left: 49%;
+        _position: absolute;
+        _bottom: auto;
+        _top:expression(eval(document.documentElement.scrollTop+89));
+       left:expression(eval(document.documentElement.scrollLeft+50%));
+        margin-left: 530px;
+        z-index: 999;
+        overflow: visible!important;
+    }
+.clBox{width:95px;text-align: center;padding-top:9px;overflow: visible!important;position: relative;}
+    .clBox ul li{cursor:pointer; width:150px;/*margin-top:10px;*/}
+    .icon{position: relative;overflow: visible!important;}
+</style>
+<div class="clWrap">
+    <div class="clBox" id ="added_block" style="background:none;">
+        
+        <ul class="icon">
+
+
+<li ><p onclick="javascript:document.getElementById('added_block').style.display='none';"><img src="./ygmt/images/P020200610367826161767.gif" alt="" position: relative; style="" /></p></li>
+
+<li style=""><a href="https://www.gov.cn/hudong" target="_blank"><img src="./ygmt/images/P020260414705272656986.jpg" alt="" position: relative; /><span></span></a></li> 
+
+<!--<li><a href="./hd/yjzjzl_6311/" target="_blank"><img src="./hd/yjzjzl_6311/images/P020250710560180736865.png" alt="" /><span></span></a></li> -->
+
+</ul>
+  
+    </div>
+</div>
+
+
+<!--侧栏-->
+
+<script type="text/javascript" src="./js/jquery.tinyscrollbar.js"></script>
+<script src="./images/index.js"></script>
+<script>
+
+
+$(document).ready(function(){
+	$("a").each(function(){ //
+		$(this).click(function(){ //a
+			var ym0=$(this).attr('href'); //
+//console.log(ym0);
+			if(ym0 == null || ym0 == "" || ym0 == undefined){ //
+				return false;
+			}else{
+				//ym0=ym0.toLowerCase();//href
+				if( ym0.indexOf("mem")!=-1 || ym0.indexOf("./")!=-1 ||  ym0.indexOf("www.mem.gov.cn")!=-1 || ym0.indexOf("120")!=-1 || ym0.indexOf("javascript:")!=-1
+){ //
+					return;
+				} else { //
+				//	return confirm('温馨提示：您访问的链接即将离开应急管理部官方网站，是否继续？');
+				}
+			}
+		});
+	});
+})
+
+
+</script>
+
+<script>
+$(function(){
+$(".hudong .hudong_bottom ul li.con_l").eq(0).animate({ width: "250px" }, { queue: false, duration: "normal" });
+$(".hudong .hudong_bottom ul li.con_l").eq(0).find("span").css("width", "250px").animate({ opacity: "show" }, "slow");
+var con_l_cur = 0;
+$(".hudong .hudong_bottom ul li.con_l").hover(function () {
+  var con_l = $(this).index();
+  if (con_l_cur != con_l) {
+    con_l_cur = con_l;
+    $(".hudong .hudong_bottom ul li.con_l").animate({ width: "70px" }, { queue: false, duration: "normal" }).find("span").animate({ opacity: "hide" }, "fast");
+    $(this).animate({ width: "250px" }, { queue: false, duration: "normal", complete: function () { $(this).css("overflow", "visible"); } });
+    $(this).find("span").css("width", "250px").animate({ opacity: "show" }, "slow");
+  }
+}, function () { });
+})
+
+
+</script>
+
+ <script type="text/javascript">
+
+/*
+
+var xin = true,
+    yin = true;
+var step = 1;
+var delay = 30;
+var $obj;
+$(function() {
+ $obj = $("#imgDiv");
+    
+   
+    var time = window.setInterval("move()", delay);
+    $obj.mouseover(function() {
+        clearInterval(time)
+    });
+    $obj.mouseout(function() {
+        time = window.setInterval("move()", delay)
+    });
+
+});
+*/
+function move() {
+    var left = $obj.offset().left;
+    var top = $obj.offset().top;
+    var L = T = 0; //左边界和顶部边界
+    var R = $(window).width() - $obj.width(); // 右边界
+    var B = $(window).height() - $obj.height(); //下边界
+    if (left < L) {
+        xin = true; // 水平向右移动
+    }
+    if (left > R) {
+        xin = false;
+    }
+    if (top < T) {
+        yin = true;
+    }
+    if (top > B) {
+        yin = false;
+    }
+    left = left + step * (xin == true ? 1 : -1);
+    top = top + step * (yin == true ? 1 : -1);
+    // 给div 元素重新定位
+    $obj.offset({
+        top: top,
+        left: left
+    })
+}
+$(function() {
+    $("#a").click(function() {
+        var b = $("#a").parent();
+        $(b).remove();
+    })
+})
+
+/*$("#imgDiv").draggable();*/
+
+var time=setInterval(function () {
+	  $("#imgDiv").hide();
+			   
+        },6000);
+		
+
+
+</script>
+
+
+</body>
+</html>

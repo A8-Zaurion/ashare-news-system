@@ -1,0 +1,504 @@
+# ══════════════════════════════════════════════════════════════════
+# 抓取频率（v2.9.55，2026-10-02 左总："盘中不收集消息，你忘了吗"）
+# ──────────────────────────────────────────────────────────────────
+# 🔑 核心事实（决定了本配置）：
+#   ① **选股只用【隔夜窗口】消息**（上一交易日 15:00 → 当日 09:00）
+#      → 盘中（9:30~15:00）的消息**既不进当日窗口、也不进次日窗口** → **对选股毫无用处**。
+#   ② 盘中抓取原本只为【消息看板展示】，而左总**盘中不看**（只在 9:00 验收）。
+#   ⇒ 结论：**盘中根本不用抓**。只保留盘后（隔夜窗口）抓取。
+#
+# 本版调整：
+#   盘中 `poll_interval_trading: 0` = **完全不抓**（0 的定义见下）
+#   盘后 `poll_interval_after_hours: 600`（10 分钟，安全边界）
+#
+# ⚠️ `0` 的语义（v2.9.55 新定义，代码已同步）：
+#   · `orchestrator.start()`：建 job 时若 trading=0 → 用 `after_hours` 值建（APScheduler 不接受 seconds=0）
+#   · `orchestrator._adjust_intervals()`：交易时段 target<=0 → **pause_job**；收盘后自动 **resume**
+#   · `_health_check()` / 自检 `check_source_alive()`：**交易时段直接跳过**
+#     （否则盘中"无新消息"会天天误报）
+#   （v2.9.55 之前 `0` 只是"跳过调整"、并不停抓，语义已改）
+#
+# ⚠️ 盘后 600s 是**安全边界，不要更松**：
+#   盘后消息 = 隔夜窗口 = **选股唯一原料**，漏了补不回来；
+#   各源单轮容量 cls 39 / 东财 40 / 同花顺 40 / 见闻 30 / sina 20 条，
+#   A股盘后高峰（15:00~21:00）1 小时可达 100+ 条 → 10 分钟 ≈ 17 条，仍在容量内。
+#   再拉长到 15 分钟以上，高峰就会静默漏消息。
+#   （cls/sina 有【深翻页追补】兜底；东财/同花顺/见闻没有 → 想再松须先给它们加）
+#
+# 效果：请求量 610 → **约 570 次/天**（盘后 19h × 5 源 × ~6 次/h），相对最初 ~3000 次 **−81%**；
+#       盘中（4h）**零请求**，彻底消除盘中封禁风险。
+#
+# 回滚：盘中改回 1800（v2.9.54）或 600（v2.9.53）；或改回 30/60/90（最初）。
+# ══════════════════════════════════════════════════════════════════
+# v2.10.40（2026-10-14 左总"把消息源增多，争夺一手消息，增加权威性"）：
+#   新增【新华财经】(xinhua) —— 官方通稿/宏观数据/部委消息一手源。
+#   实测真独家率 100%（vs 库内 5 源近 3 天 5424 条，15/15 全部没有）：
+#     含财联社漏掉的"海关总署：9月集成电路出口449.51亿美元，同比增长136%"等官方数据快讯。
+#   入口：首页 http://www.xinhua08.com/（服务端渲染可解析；/kx/ 频道页 403、/kx/index.html 是 SPA 空壳）。
+#   ⚠️ 生效需重启服务（vbs 是"没起才起"，服务在跑不会自动重启）。
+#   回滚：删本文件 xinhua 段 + registry.py 的 XinhuaScraper 注册（备份 .bak-加消息源）。
+# ══════════════════════════════════════════════════════════════════
+# v2.10.41（2026-10-14 第二批加源：**官方部委原发源**）：
+#   新增【央行 pbc】【发改委 ndrc】【商务部 mofcom】【上交所 sse】——
+#   这四家是财经媒体转载的**权威源头**，一手发布、媒体常滞后，含
+#   "央行开展7000亿元买断式逆回购""成品油调价""广交会/外贸数据"等真硬料。
+#   时间戳：央行 URL 前14位=秒级时间戳（最干净）；其余三家日期来自列表页。
+#   ⚠️ 生效需重启服务（vbs 是"没起才起"）。回滚：删本文件 4 段 + registry.py 4 行注册
+#      （备份 registry.py.bak-加部委源 / sources.yaml.bak-加部委源 / source_ids.py.bak-加部委源）。
+# ══════════════════════════════════════════════════════════════════
+sources:
+  sina:
+    name: "新浪财经"
+    enabled: true
+    poll_interval_trading: 0        # v2.9.55：盘中**不抓**（盘中消息不进选股窗口）
+    poll_interval_after_hours: 600  # 盘后 10 分钟（隔夜窗口 = 选股原料）
+    max_retries: 3
+    timeout: 15
+
+  wallstreetcn:
+    name: "华尔街见闻"
+    enabled: true             # v2.9.51 启用（评测：2日真独家政策/行业 115 条）
+    poll_interval_trading: 0        # v2.9.55：盘中不抓
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 15
+
+  eastmoney:
+    name: "东方财富快讯"
+    enabled: true             # v2.9.51 新增（评测：2日真独家政策/行业 144 条）
+    poll_interval_trading: 0        # v2.9.55：盘中不抓
+    poll_interval_after_hours: 600  # ⚠️ 无深翻页，不宜更松
+    max_retries: 3
+    timeout: 15
+
+  ths:
+    name: "同花顺快讯"
+    enabled: true             # v2.9.51 新增（评测：2日真独家政策/行业 117 条）
+    poll_interval_trading: 0        # v2.9.55：盘中不抓
+    poll_interval_after_hours: 600  # ⚠️ 无深翻页，不宜更松
+    max_retries: 3
+    timeout: 15
+
+  cls:
+    name: "财联社电报"
+    enabled: true
+    base_url: "https://www.cls.cn"
+    poll_interval_trading: 0        # v2.9.55：盘中不抓
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 15
+
+  xinhua:
+    name: "新华财经"
+    enabled: true              # v2.10.40 新增（2026-10-14 加源；实测真独家率 100%）
+    poll_interval_trading: 0        # 盘中不抓
+    poll_interval_after_hours: 600  # 盘后 10 分钟
+    max_retries: 3
+    timeout: 15
+
+  csm:
+    name: "中证网"
+    enabled: true              # v2.10.40 新增（中国证券报·三大证券报；实测独家率 69%）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 15
+
+  zqrb:
+    name: "证券日报"
+    enabled: true              # v2.10.40 新增（三大证券报；实测独家率 82%，个股/产业硬新闻）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 15
+
+  stats:
+    name: "国家统计局"
+    enabled: true              # v2.10.40 新增（官方原发；独家率 100%；更新慢→长间隔 1800s）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 15
+
+  # ── v2.10.41（2026-10-14 第二批加源：官方部委原发源，权威性最高）──
+  pbc:
+    name: "央行"
+    enabled: true              # v2.10.41 新增（官方原发；货币政策/金融数据/公开市场；URL 含秒级时间戳）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 900
+    max_retries: 3
+    timeout: 15
+
+  ndrc:
+    name: "发改委"
+    enabled: true              # v2.10.41 新增（官方原发；产业政策/成品油调价/发布会）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 900
+    max_retries: 3
+    timeout: 15
+
+  mofcom:
+    name: "商务部"
+    enabled: true              # v2.10.41 新增（官方原发；外贸/消费/对外经贸）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 900
+    max_retries: 3
+    timeout: 15
+
+  sse:
+    name: "上交所"
+    enabled: true              # v2.10.41 新增（官方原发；交易所规则/监管动向；更新慢→1800s）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 15
+
+  csrc:
+    name: "证监会"
+    enabled: true              # v2.10.41 新增（官方原发；资本市场最高监管机构；JSON 接口秒级时间戳）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 900
+    max_retries: 3
+    timeout: 15
+
+  cnstock:
+    name: "上海证券报"
+    enabled: true              # v2.10.41 新增（三大证券报收官；"上证智讯"栏目=公司业绩/公告硬快讯）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  stcn:
+    name: "证券时报"
+    enabled: true              # v2.10.42 新增（三大证券报最后一块；首页快讯栏=业绩预告/公司动态）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 15
+
+  nbd:
+    name: "每日经济新闻"
+    enabled: true              # v2.10.42 新增（市场化财经头部；URL 直带日期；独家报道多）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 15
+
+  mof:
+    name: "财政部"
+    enabled: true              # v2.10.42 新增（官方原发；财政政策/国债/财政数据；更新慢→1800s）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 15
+
+  nea:
+    name: "国家能源局"
+    enabled: true              # v2.10.42 新增（官方原发；新能源/电力/煤炭/天然气；更新慢→1800s）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 15
+
+  gov:
+    name: "中国政府网"
+    enabled: true              # v2.10.42 新增（最高级别官方原发；国务院/中共中央政策原文；静态 JSON）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  miit:
+    name: "工信部"
+    enabled: true              # v2.10.42 新增（官方原发；产业政策/规划；JPAAS 接口；题材最源头）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 25
+
+  nfra:
+    name: "金融监管总局"
+    enabled: true              # v2.10.43 新增（官方原发；"一行一局一会"收官；静态 JSON；监管动态/政策法规/解读）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 900
+    max_retries: 3
+    timeout: 15
+
+  j21:
+    name: "21财经"
+    enabled: true              # v2.10.43 新增（海外路透独家最快中文转载 + 产业深度独家调查；栏目页 SSR）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  smm:
+    name: "上海有色网"
+    enabled: true              # v2.10.44 新增（行业垂直；有色/锂/铜/稀土/新能源材料行情快讯；__NEXT_DATA__ JSON）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  moa:
+    name: "农业农村部"
+    enabled: true              # v2.10.44 新增（官方原发；农产品批发价格指数/生猪价格/农业政策；URL 带日期）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  nhsa:
+    name: "国家医保局"
+    enabled: true              # v2.10.44 新增（官方原发；医药/医保政策 DRG-DIP/集采/医疗服务价格；URL 带日期）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  sasac:
+    name: "国资委"
+    enabled: true              # v2.10.44 新增（官方原发；央企动态/国企改革；首页 <span>[MM-DD]</span>）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  mysteel:
+    name: "我的钢铁网"
+    enabled: true              # v2.10.45 新增（行业垂直；钢铁/基建/地产链；URL 自带 YYMMDD+HH）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  oilchem:
+    name: "隆众资讯"
+    enabled: true              # v2.10.45 新增（行业垂直；化工/能源/橡塑；URL 自带 YY-MMDD-HH）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  100ppi:
+    name: "生意社"
+    enabled: true              # v2.10.45 新增（行业垂直；大宗商品涨跌；URL 自带 YYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  caixin:
+    name: "财新网"
+    enabled: true              # v2.10.46 新增（市场化财经头部；独家调查；URL 带日期 /YYYY-MM-DD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  safe:
+    name: "国家外汇管理局"
+    enabled: true              # v2.10.46 新增（官方原发；外汇储备/跨境资金/汇率/QFII；URL /safe/YYYY/MMDD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  mot:
+    name: "交通运输部"
+    enabled: true              # v2.10.46 新增（官方原发；交通/物流/港口/基建；URL 带 tYYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  mee:
+    name: "生态环境部"
+    enabled: true              # v2.10.46 新增（官方原发；环保/双碳/污染防治；URL 带 tYYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  eeo:
+    name: "经济观察网"
+    enabled: true              # v2.10.47 新增（市场化财经深度/独家调查；URL 带日期 /YYYY/MMDD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  menet:
+    name: "米内网"
+    enabled: true              # v2.10.47 新增（医药行业垂直；URL 带精确到秒时间戳 YYYYMMDDHHMMSS）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  lswz:
+    name: "国家粮食和物资储备局"
+    enabled: true              # v2.10.47 新增（官方原发；粮食/物资储备/轮换/抛储；URL /YYYY-MM/DD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  mwr:
+    name: "水利部"
+    enabled: true              # v2.10.47 新增（官方原发；水利/基建/防汛；URL 带 tYYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  jjckb:
+    name: "经济参考报"
+    enabled: true              # v2.10.48 新增（新华社主办·权威财经；URL 带日期 YYYYMMDD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  caijing:
+    name: "财经网"
+    enabled: true              # v2.10.48 新增（《财经》杂志旗下；URL 带日期 /YYYYMMDD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  ce:
+    name: "中国经济网"
+    enabled: true              # v2.10.48 新增（经济日报主办；URL 带 tYYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  cnipa:
+    name: "国家知识产权局"
+    enabled: true              # v2.10.48 新增（官方原发；专利/商标/知识产权政策；URL /art/Y/M/D/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  nra:
+    name: "国家铁路局"
+    enabled: true              # v2.10.48 新增（官方原发；铁路/轨交/基建；URL 带 tYYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  cpnn:
+    name: "中国电力报"
+    enabled: true              # v2.10.48 新增（电力/能源；URL 带 tYYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  qbitai:
+    name: 量子位
+    enabled: true
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 2
+    timeout: 20
+  bjbusiness:
+    name: "北京商报"
+    enabled: true              # v2.10.49 新增（财经/商业媒体；URL 带日期 /YYYY/MMDD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  cena:
+    name: "中国电子报"
+    enabled: true              # v2.10.49 新增（半导体/电子/信息技术；URL 带 YYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  cnpharm:
+    name: "中国医药报"
+    enabled: true              # v2.10.49 新增（医药行业权威·药监局主管；URL /c/YYYY-MM-DD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  natcm:
+    name: "国家中医药管理局"
+    enabled: true              # v2.10.49 新增（官方原发；中医药政策；URL /YYYY-MM-DD/）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  forestry:
+    name: "国家林草局"
+    enabled: true              # v2.10.49 新增（官方原发；林业/草原/生态；URL 带 YYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  chinaventure:
+    name: "投中网"
+    enabled: true              # v2.10.50 新增（创投/一级市场；URL /news/栏目-YYYYMMDD-ID.html）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 20
+
+  ctei:
+    name: "中国纺织经济信息网"
+    enabled: true              # v2.10.50 新增（纺织/服装行业；URL 带 tYYYYMMDD）
+    poll_interval_trading: 0
+    poll_interval_after_hours: 1800
+    max_retries: 3
+    timeout: 20
+
+  jin10:
+    name: "金十数据"
+    enabled: true              # v2.10.46 启用（采集器 v2.9.50 早已写好；7x24 快讯：期货/外汇/大宗/宏观+个股）
+    base_url: "https://www.jin10.com"
+    poll_interval_trading: 0
+    poll_interval_after_hours: 600
+    max_retries: 3
+    timeout: 15
+
+  lhb:
+    name: "龙虎榜"
+    enabled: false
+    poll_interval_trading: 600
+    poll_interval_after_hours: 600
+
+  cninfo:
+    name: "巨潮公告"
+    enabled: false  # v2.7.79 停用：D 巨潮订单档已删，订单股并入 B 档但被 EXCLUDE 误杀，纯死重
+    poll_interval_trading: 900
+    poll_interval_after_hours: 900
+
+  northflow:
+    name: "北向资金"
+    enabled: false
+    poll_interval_trading: 120
+    poll_interval_after_hours: 0
+
+trading_hours:
+  timezone: "Asia/Shanghai"
+  morning_start: "09:00"
+  morning_end: "11:30"
+  afternoon_start: "13:00"
+  afternoon_end: "15:30"
+  weekdays: [1, 2, 3, 4, 5]
+
+user_agents:
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36"
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0"

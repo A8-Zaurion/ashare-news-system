@@ -1,0 +1,348 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="zh-CN" lang="zh-CN">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<meta name="keywords" content="ͨ��,���Ų�,��Ӫ��,�й��ƶ�,�й�����,�й���ͨ,�豸��,��Ϊ,����,������,NSN,����������Ѷ,ASB,���,����,�ն�,�����ֻ�,ƻ��,����,ŵ����,Andriod,����ͨ��,LTE,4G,3G,TD-LTE,�����й�,FTTH,PON,IPRAN,PTN,оƬ,������,�ƶ�������,�����ں�,�Ƽ���,��������,��ά,����,��Ϣ��ȫ"/>
+<meta name="description" content="C114���й����������רҵͨ����ҵ��ֱ�Ż���վ�����й�ͨ��������ʷ�Ͼá���ģ�ϴ󡢸�����Ϲ������ý�塣C114ͨ����ȫ�桢��ʱ���������й��ƶ������š���ͨ����Ϊ�����ˡ������ŵȹ�������Ӫ�̡��豸����Ѷ�Լ���ҵ�¶�̬��C114ͨ���˼�԰�ǹ��ڽϴ��ͨ��רҵ������"/>
+<title>��Ѷ - C114ͨ����</title>
+<base target="_blank">
+<link rel="stylesheet" type="text/css" href="css/css_index2.css">
+<script type="text/javascript" src="//www.c114.com.cn/js/channel.js"></script>
+<script>
+    browserCheck("//m.c114.com.cn/column/?id=1");
+</script>
+<script src="//www.c114.com.cn/js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript">
+$(function(){
+//�̶�������
+	var navOffset=$(".qc_m_nav").offset().top;
+	var hideScrollBotTop = $('.hide_scroll_bot').offset().top;
+	var hideScrollBotHeight = $('.hide_scroll_bot').height();
+    var $c114App   = $('.c114-app'),
+        $window    = $(window);
+
+    function moveTop(name){
+    	var offset = name.offset();
+    	$window.scroll(function() {
+	     	if($window.scrollTop() >= offset.top){
+		        $(".c114-app").addClass("fixed2");
+		    }else{
+		        $(".c114-app").removeClass("fixed2");
+		    }  
+
+	        if($window.scrollTop() >= navOffset){
+		        $(".qc_m_nav").addClass("qc_m_nav_fixed");
+		        $(".qc_m_nav_father").addClass("fixed");
+		    }else{
+		        $(".qc_m_nav").removeClass("qc_m_nav_fixed");
+		        $(".qc_m_nav_father").removeClass("fixed");
+		    } 
+
+		    var sideBarHeight2 = $('.qc_l').height();
+		    if($window.scrollTop() >= hideScrollBotTop + hideScrollBotHeight){
+		    	var newPosition2 = ($window.scrollTop() - sideBarHeight2) + 250;
+	      		$('.hide_scroll_fir').addClass("fixed2");
+	      		$('.qc_l').css({'height':'390px','overflow':'hidden'});
+		    }
+		    else if($window.scrollTop() < 1359){ 
+		    	$('.qc_l').css({'height':'auto'});
+	            $('.hide_scroll_fir').removeClass("fixed2"); 
+	        } 
+	    });         
+    }
+    
+    moveTop($c114App);
+	//�л�
+	$('.qc_m_nav .qc_nav_c').click(function(){
+		$('body,html').animate({scrollTop:navOffset-35},0);
+	    var _index = $(this).index();
+	    //console.log(_index);
+	    $(this).addClass('selected').siblings().removeClass('selected');
+	    $('.nav_content_c').eq(_index).addClass('nav_content_act').siblings().removeClass('nav_content_act');
+	});
+	//sA1('https://www.rohde-schwarz.com.cn/product/smbv100b-productstartpage_63493-519808.html?WT.mc_id=site_com_dsp__c114_18-07/08_smbv100b','/news/images_a/ld-180725.gif','250','60','top-ad')
+	//sA1('http://www.hengxin.com/','/news/images_a/hx-190827.gif','530','80','ad1')
+	sA1('https://www.cioe.cn/','/news/images_a/cioe-251128.gif','530','80','ad2')
+	//sA1('http://conference.cioe.cn/page/gtxzylt.html','/news/images_a/20190524170446.jpg','530','80','ad3')
+	//�õ�Ƭ
+	slide()
+	function slide(){	
+	    var i = 0;
+	    var width1 = $('.slide li').width();
+	    var clone = $(".slide li").first().clone();
+	    $(".slide ul").append(clone);
+	    var size = $(".slide ul li").size();
+	    for (var j = 0; j < size-1; j++) {
+	    	var div = $('<div><span></span></div>')
+	        $(".slide_btn").append(div);
+	    }
+	    $(".slide_btn div").click(function () {
+	        var index = $(this).index();
+	        i = index;
+	        move();
+	    });
+
+	    $(".slide_btn div").first().addClass("act");
+	    function move() {
+	        if (i == size) {
+	            $(".slide ul").css({ 'marginLeft': 0 });
+	            i = 1;
+	        }
+	        if (i == -1) {
+	            $(".slide ul").css({ 'marginLeft': -(size - 1) * width1 });
+	            i = size - 2;
+	        }
+	        $(".slide ul").stop().animate({ 'marginLeft': -i * width1 }, 300);
+
+	        if (i == size - 1) {
+	            $(".slide_btn div").eq(0).addClass("act").siblings().removeClass("act");
+	        } else {
+	            $(".slide_btn div").eq(i).addClass("act").siblings().removeClass("act");
+	        }
+	    }
+	    var t = setInterval(function () { i++; move(); }, 5000);
+
+	    $(".slide").hover(function () {
+	        clearInterval(t);
+	    }, function () {
+	        t = setInterval(function () { i++; move(); }, 5000); 
+	    });
+    }
+})	
+
+</script>
+</head>
+
+
+<body>
+<div class="top1">
+    <div class="top1-1">
+        <p class="top1-1-1 l"><a href="https://www.c114.com.cn">C114ͨ����</a>&nbsp; | &nbsp;<a href="//www.txrjy.com">ͨ���˼�԰</a></p>
+        <div class="top1-1-2 r">
+            <form method="get" action="//www.c114.com.cn/search" name="top-search">
+                <input name="q" type="text" maxlength="100" class="k"/>
+                <input type="hidden" name="s" value="16713270392367255988"/><input type="hidden" name="stp" value="1"/>
+                <input class="sub" value="" type="submit"/>
+            </form>
+            <ul>
+                <li><a href="//www.txrjy.com/thread-675151-1-1.html"><img src="/images/18/top-wx.png"/></a></li>
+                <li><a href="http://weibo.com/1892507065/profile"><img src="/images/18/top-wb.png"/></a></li>
+                <li><a href="//app.c114.com.cn/"><img src="/images/18/top-app.png"/></a></li>
+                <li><a href="//m.c114.com.cn/"><img src="/images/18/top-wap.png"/></a></li>
+                <li><a href="//en.c114.com.cn/"><img src="/images/18/top-en.png"/></a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="tab top1-s"></div>
+
+<div class="tab top2">
+    <div class="top2-1"><a href="https://www.c114.com.cn"><img src="/images/18/logo.png"/></a></div>
+	<div class="top2-2">
+		<p><a href="https://www.c114.com.cn/news/">��Ѷ</a><a href="https://www.c114.com.cn/tech/">����</a><a href="https://www.c114.com.cn/market/">�г�</a><a href="https://www.c114.com.cn/expo/">��չ</a><a href="https://www.c114.com.cn/video/">��Ƶ</a><a href="https://www.c114.com.cn/live/" class="last">ֱ��</a></p>
+		<p><a href="https://www.c114.com.cn/news/550.html">���</a><a href="https://www.c114.com.cn/local/">��Ӫ</a><a href="https://www.c114.com.cn/news/18.html">�豸</a><a href="https://www.c114.com.cn/news/51.html">�ն�</a><a href="https://www.c114.com.cn/vno/">����</a><a href="https://www.c114.com.cn/swrh/" class="last">���</a></p>
+	</div>
+	<div class="top2-3">
+		<p><a href="https://www.c114.com.cn/wireless/">����</a><a href="https://www.c114.com.cn/ftth/">��ͨ��</a><a href="https://www.c114.com.cn/enterprises/">ר��</a><a href="https://www.c114.com.cn/blockchain/">������</a><a href="https://www.c114.com.cn/bss/">֧��</a><a href="https://www.c114.com.cn/news/50.html">����</a><a href="https://baike.c114.com.cn" class="last">ͨ�Űٿ�</a></p>
+		<p><a href="https://www.c114.com.cn/anfang/">����</a><a href="https://www.c114.com.cn/m2m/">������</a><a href="//www.c114.com.cn/quantum/">����</a><a href="https://www.c114.com.cn/cloud/">�Ƽ���</a><a href="https://www.c114.com.cn/security/">��ȫ</a><a href="https://www.c114.com.cn/satellite/">����</a><a href="https://www.c114.com.cn/ai/" class="last">�˹�����</a></p>
+	</div>
+    <div class="top2-4" id="top-ad"><a href="//app.c114.com.cn/"><img src="/default_inc/a/images/app-180102.png" border="0" width="250" height="60"></a></div>
+</div>
+<!-- <div class="tab Advertisement">
+	<script type="text/javascript">sA1('http://t.cr-nielsen.com/hat?_t=r&type=clk&_inst=nl&hat_id=ODEwMTIyMDgmMzI3MTY1NjImzl0&_l=aHR0cDovL21hbGwuMTAwMTAuY29tLz9XVC5tY19pZD1qaXR1YW5fMTgzNV9zY2JfdHNrZiZ1dG1fc291cmNlPW1lZGlhJnV0bV9tZWRpdW09Y3BjJnV0bV90ZXJtPTE4MzUmdXRtX2NvbnRlbnQ9dGV4dGxpbmsmdXRtX2NhbXBhaWduPWppdHVhbl8xODM1X3NjYl90c2tm&_z=m&rnd=13611837','/default_inc/a/images/lt-18110302.jpg',1070,80,'-1');</script>
+</div> -->
+<div class="tab main_content overHide">
+<!--
+	<div style="height:80px;margin:10px 0 0;">
+		<div class="l"><script>sA1('http://app.c114.com.cn','/default_inc/a/images/app-530-80.jpg','530','80','-1')</script></div>
+		<div class="r" onmousedown="hit('256','Home-AD9')"><script>sA1('https://www.corning.com/cn/zh/products/communication-networks/applications/data-center/cleanadvantage.html','images_a/kn-200420.gif','530','80','-1');	//'http://app.c114.com.cn','/default_inc/a/images/app-530-80.jpg','530','80'</script></div>
+	</div>
+-->
+	<div class="page-title">
+		<h2>��ѶƵ��</h2>
+	</div>
+	<div class="qc_l fl">
+		<div class="bo1 hide_scroll_fir">
+            <h3 class="t1"><a href="//www.c114.com.cn/topic/">�ȵ�</a></h3>
+            <div class="slide">
+            	<ul>
+            		<li><a href="https://www.c114.com.cn/topic/6615.html"><img src="//image.c114.com.cn/cover/a1300555.jpg"/><div class="slide-text">��ר�ⱨ�����Ϻ�����ʮһ����</div></a></li><li><a href="https://www.c114.com.cn/topic/6614.html"><img src="//image.c114.com.cn/cover/a1299897.jpg"/><div class="slide-text">�Ϻ���ͨ5G-A+AI���ܽ�����������</div></a></li><li><a href="https://www.c114.com.cn/topic/6494.html"><img src="//image.c114.com.cn/cover/a1277976.jpg"/><div class="slide-text">�Ϻ�����ʮ����:ʮ��ܽ� �ƽ�����</div></a></li>
+            	</ul>
+            	<div class="slide_btn"></div>
+            </div>
+			<ul class="list1 list1_c">
+			<li><a href="https://www.c114.com.cn/topic/6695.html">�ȵ� | �����ͨ�ţ���ҵ������</a></li><li><a href="https://www.c114.com.cn/topic/6652.html">��չ | MWC26�����ƶ�ͨ�Ŵ��</a></li><li><a href="https://www.c114.com.cn/topic/6687.html">�߻� | ������Ӫ�̷���Token��Ӫ</a></li><li><a href="https://www.c114.com.cn/topic/2026codf/">ר�� | 2026�й���ͨ�Ÿ�������չ��̳</a></li><li><a href="https://www.c114.com.cn/topic/6566.html">ר�� | 5G������ ����Mobile AI��ʱ��</a></li>
+            </ul>
+        </div> 
+        <div class="space"></div>
+        <div class="bo1">
+            <h3 class="t1"><a href="//www.c114.com.cn/interview/">ר��</a></h3>
+            <div class="list_img"><a href="https://www.c114.com.cn/interview/340/a1318094.html"><img src="//image.c114.com.cn/cover/a1317703.jpg" alt="�Ի�����������������Ӳ���ѵ����������壬���ڵ����ϵͳ������ʱ��"></a><a href="https://www.c114.com.cn/interview/340/a1318094.html" class="a_tit">�Ի�����������������Ӳ���ѵ����������壬���ڵ����ϵͳ������ʱ��</a></div><ul class="list1 list1_c"><li><a href="https://www.c114.com.cn/interview/340/a1318095.html">�Ի���ͨ�Ž��壺��ȫ�����������£�ΪAIʱ���̾�һ��ȷ���Թ�·</a></li><li><a href="https://www.c114.com.cn/interview/340/a1318085.html">ר�ø�ͨ�߹ܣ�����һͨ�ô��ԡ���������AI���Ž⣬�ֲ�ʽ����+ϵͳ�������������</a></li><li><a href="https://www.c114.com.cn/interview/340/a1318086.html">ר���й��ƶ���������IETF��Խ��ƪRFC��̱���׼ȷ���ձ�׼��չ�����������ߡ�</a></li><li><a href="https://www.c114.com.cn/interview/340/a1318087.html">ר���ǵ¿Ƽ�����̫��scale up���Ա�׼�����ҵ��������</a></li><li><a href="https://www.c114.com.cn/interview/340/a1318088.html">ר����ͨ������������Ӧ��ê����ֵ����ͨԪ������Tokenһվʽ��ϸ����Ӫ</a></li></ul>
+        </div>  
+        <div class="space"></div>
+        <div class="bo1 hide_scroll_bot">
+            <h3 class="t1"><a href="//www.c114.com.cn/topic/">��չ����</a></h3>
+            <div class="list_img"><a href="https://www.c114.com.cn/topic/6765.html"><img src="//image.c114.com.cn/cover/c6765.jpg" alt=""></a><a href="https://www.c114.com.cn/topic/6765.html" class="a_tit">������5G-A��������ҵ��̳</a></div><ul class="list1 list1_c"><li><a href="https://www.c114.com.cn/topic/6757.html">2026���й�������Ϣͨ��չ����</a><span>9/15</span></li><li><a href="https://www.c114.com.cn/topic/6744.html">��27���й����ʹ�粩����</a><span>9/1</span></li><li><a href="https://www.c114.com.cn/topic/6729.html">AI+���͹���Ӧ����̳</a><span>7/17</span></li><li><a href="https://www.c114.com.cn/topic/6721.html">2026�����˹����ܴ��</a><span>7/6</span></li><li><a href="https://www.c114.com.cn/topic/6714.html">2026 MWC �Ϻ�</a><span>6/12</span></li></ul>
+        </div>
+
+	</div>
+	<div class="qc_m fl">
+		<!-- <div class="Advertisement mb1">
+			<script type="text/javascript">sA1('http://www.rittal.cn','/news/images_a/wt-220507.jpg',530,60,'-1');</script>
+		</div> -->
+		<div class="topNews">
+			<div class="top-news"><h1><a href="https://www.c114.com.cn/news/6564/a1318957.html">��Ͷ�ʳ�86��Ԫ���й����������ٸ���Ϣ԰�����ڣ�2.2�ڣ�����</a></h1><p><a href="https://www.c114.com.cn/news/118/a1318982.html">��̸�й��ƶ�RoCE���� �������ɿ��ˡ���ô�㣿</a><a class="last" href="https://www.c114.com.cn/news/118/a1319000.html">�й��ƶ�400G OTN�豸����</a></p><p><a href="https://www.c114.com.cn/news/16/a1318988.html">�㶫�ƶ�ԭ���ܾ�����־�˱���������</a><a class="last" href="https://www.c114.com.cn/news/118/a1318834.html">�й��ƶ�MTN BIP�����ٻ�ר��������</a></p></div><div class="top-news"><h2><a href="https://www.c114.com.cn/news/6564/a1318980.html">ITU-R WP5D��53�λ����չ� 6Gǰ���о�ȫ�����</a></h2><p><a href="https://www.c114.com.cn/news/6564/a1318971.html">Omdia����2026����ȫ���᣺�۽�Token����</a><a class="last" href="https://www.c114.com.cn/quantum/5285/a1319004.html">2026�����Ӽ����г�Ԥ���18����Ԫ</a></p><p><a href="https://www.c114.com.cn/news/16/a1318864.html">ŵ����ǰ��CEO����Telenor Connexion���³�</a><a class="last" href="https://www.c114.com.cn/news/16/a1318876.html">����SK��Ѷ����AI Token����</a></p></div><div class="top-news"><h2><a href="https://www.c114.com.cn/news/6564/a1318976.html">��ɽ����ͨ���۽���������Ѷ���۹������ڼ�</a></h2><p><a href="https://www.c114.com.cn/news/6564/a1318958.html">���ټ������չ���оƬ���̿�����</a><a class="last" href="https://www.c114.com.cn/ftth/5472/a1317916.html">�ŵ��ǣ�50G-PON��ҵ����ȫ�����</a></p><p><a href="https://www.c114.com.cn/news/16/a1318848.html">���ع���½������ �ɼ۴��ǳ�400%</a><a class="last" href="https://www.c114.com.cn/ftth/5472/a1317912.html">������ο���AI Scale���͹���Ӧ�ã�</a></p></div>
+		</div>
+		<!-- <div class="Advertisement mt1">
+			<script type="text/javascript">sA1('http://www.hengxin.com','/news/images_a/hx-220923.gif',530,80,'-1');</script>
+		</div> -->
+		<div class="qc_m_nav_father">
+			<div class="qc_m_nav">
+				<span class="selected qc_nav_c">�Ƽ�</span>
+				<span class="qc_nav_c">���</span>
+				<span><a href="//www.c114.com.cn/local/">��Ӫ</a></span>
+				<span><a href="//www.c114.com.cn/news/18.html">�豸</a></span>
+				<span class="qc_nav_c">�ն�</span>
+				<span class="qc_nav_c">����</span>
+				<span><a href="//www.c114.com.cn/news/24.html">�ƾ�</a></span>
+				<span class="qc_nav_c">����</span>
+			</div>
+		</div>
+		<div class="nav-content">
+			<div class="nav_content_c nav_content_act">
+				<div class="content_c_list">
+					<div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319166.html">Ҫ����ũ����ֵأ�Ҫ������Ӫ�����۾���������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;�Ƹ�ɽ</div><div class="new_list_time fl">20:58</div><div class="new_list_look fr"><span class="see">183</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319163.html">ȫ���׸����Эͬ��غ���ƽ̨��ع��ݣ��й��������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl">17:47</div><div class="new_list_look fr"><span class="see">509</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319161.html">�������³ɹ���ռ������й���ͨ����ι���Ԫ��AIƽ̨�ģ�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;��ɽ</div><div class="new_list_time fl">17:17</div><div class="new_list_look fr"><span class="see">340</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319159.html">�Ϲ�ɷݣ�Ԥ��ǰ�����Ⱦ�����ͬ������72.38%-117.97%</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl">16:57</div><div class="new_list_look fr"><span class="see">536</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319148.html">����߿�������Ŀ���Ϻ�������Ԥ��¶</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl">15:50</div><div class="new_list_look fr"><span class="see">340</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319146.html">�Ӱ�վ��Ƭ�����齻��������ƶ���4.9G+FA SUL�����ƶ�AIʱ�����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl">15:49</div><div class="new_list_look fr"><span class="see">691</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319126.html">23.35��Ԫ���й��ƶ�����洢���ɣ���ģΪ640��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;�ž�</div><div class="new_list_time fl">14:19</div><div class="new_list_look fr"><span class="see">1148</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319117.html">������28 ���ص������Ϻ���Ϣͨ��ҵ ��ʮ���塱 �滮��¯</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl">13:57</div><div class="new_list_look fr"><span class="see">941</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319115.html">�Ϻ���AI+���족����������ͼ�׷�������Ӫ�̵�����ҵ������������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl">13:36</div><div class="new_list_look fr"><span class="see">1691</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319109.html">�й���ͨԺ�������Ӽ��㱨�棺��������80����Ԫ����ʷ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;��ɽ</div><div class="new_list_time fl">12:31</div><div class="new_list_look fr"><span class="see">751</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319100.html">Coherent��CPO/NPO���г���10����Э�ͻ���PhotonLink����Q4����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl">11:08</div><div class="new_list_look fr"><span class="see">1760</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319094.html">��ͨ�Ƴ�������TH6-Davisson CPO����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl">11:06</div><div class="new_list_look fr"><span class="see">1433</span></div></div></div><div id="ad2" class="new_list_c"></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319080.html">С���ֻ������������ȫ���г��ݶ���ˮ��10%</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl">10:47</div><div class="new_list_look fr"><span class="see">4848</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319078.html">����600�ֹ���Ԥ�ư����ܣ������������Ŀ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;��ɽ</div><div class="new_list_time fl">10:45</div><div class="new_list_look fr"><span class="see">2826</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319074.html">�й���������400G DWDM/OTN�豸�½����ּ���</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl">10:43</div><div class="new_list_look fr"><span class="see">1058</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319071.html">ŵ���ǳ���ECE�����ģ�˳�ר��ҵ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;��˹</div><div class="new_list_time fl">10:40</div><div class="new_list_look fr"><span class="see">1946</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319054.html">����ʮ���꣺�չ�����ҵ��ź�·��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl">08:15</div><div class="new_list_look fr"><span class="see">1524</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319049.html">IDC���棺Ӣΰ���й��г�AIоƬ�ݶ��»�����Ϊ��С���</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">9452</span></div></div></div><div id="ad3" class="new_list_c"></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319045.html">Anthropic�ƻ���NTT���������ձ����ģ��������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1186</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319043.html">�ǽ�V9�����ĸ�������40������MPV����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1287</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319040.html">������������������ʽ�����½׶Σ���һ��ͨ����ռ�Ƚ�С</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">2550</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319022.html">�ƶ���������������⽻����5G-A�״����ף��ٳ������ϲ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1754</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319019.html">Q3��Ӫ��AIDC�б꣺225����ĿԤ��ϼ�366��Ԫ �ų����Ӱ˴�������Ŧ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">2677</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319009.html">������������ȯ��������ʵʩ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1242</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319005.html">����4.7����Ԫ���й�1����Ԫ������Ԥ��2026�����Ӽ����г�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1823</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319003.html">�й��ƶ��ֲ�ʽ�洢���ɣ���ģΪ641�ף�����޼۽�11��Ԫ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;�ž�</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1461</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1319001.html">�й��ƶ�400G OTN�豸���ɣ�Ԥ���ɹ�ҵ��˿�2264��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;�ž�</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1467</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1318999.html">Ӣΰ���˼�����֣��������Ϳɲ�ι�ģ����̬USFP</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">5654</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1318997.html">��Ѷ������Ԥ��ǰ�����Ⱦ�����ͬ������1866.00%��2072.95%</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1162</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/4app/3542/a1318995.html">Դ�ܿƼ���Ԥ��2026��Q3������ͬ������578.85%��659.70%</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl"><span>10/13</span></div><div class="new_list_look fr"><span class="see">1868</span></div></div></div>
+				</div>
+			</div>
+			<div class="nav_content_c">
+				<div class="content_c_list">
+					<div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1313802.html">���ʺ���������ѯ�����ٿ�ȫ�����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">����΢��&nbsp;&nbsp;</div><div class="new_list_time fl"><span>7/13</span></div><div class="new_list_look fr"><span class="see">2761</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1313800.html">���Ų����Ĳ��ţ���2035�꣬ȫ�潨�����ͻ�����������ʩ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">����΢��&nbsp;&nbsp;</div><div class="new_list_time fl"><span>7/13</span></div><div class="new_list_look fr"><span class="see">3334</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1311872.html">���Ų�������ί����2026������λ��������������ʵ��ʵѵר���ж�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">����΢��&nbsp;&nbsp;</div><div class="new_list_time fl"><span>6/9</span></div><div class="new_list_look fr"><span class="see">4343</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1311673.html">���Ų�����չ6G���·�չ��ʡЭͬ�Ե�ר���ж�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>6/5</span></div><div class="new_list_look fr"><span class="see">5834</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1311651.html">���Ų���166��������ҵ���ž�Ӫ�Ե����� ����ȫ����ֵ����ҵ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">���Ų���վ&nbsp;&nbsp;</div><div class="new_list_time fl"><span>6/4</span></div><div class="new_list_look fr"><span class="see">3582</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1307461.html">���Ų�����2026����Ϣͨ��ҵ��ȫ�������������а�ȫ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>3/24</span></div><div class="new_list_look fr"><span class="see">5094</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1306799.html">���Ų���׼5G��Ϣ��ͨ��׼</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>3/12</span></div><div class="new_list_look fr"><span class="see">7180</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1306739.html">���Ų��ٿ�2026����Ϣͨ��ҵ�з罨���߾��繤������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">���Ų���վ&nbsp;&nbsp;</div><div class="new_list_time fl"><span>3/11</span></div><div class="new_list_look fr"><span class="see">3350</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1306716.html">�Ĳ��ţ��ƶ��Ƽ����ո�������չ ���˹����ܡ����ɵ�·�����ӿƼ������򿪷�ר����Ʒ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>3/11</span></div><div class="new_list_look fr"><span class="see">4284</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1304689.html">���Ų�ȫ�濪չ����̬�Ƹ�֪�Զ�����⹤��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">����΢��&nbsp;&nbsp;</div><div class="new_list_time fl"><span>1/28</span></div><div class="new_list_look fr"><span class="see">4343</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1302301.html">���Ų���������L3���Զ���ʻ���Ͳ�Ʒ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>12/15</span></div><div class="new_list_look fr"><span class="see">5652</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1301811.html">���Ų��ٿ������ �о�ı����ʮ���塱������֮�깤�������ۺ����Ρ��ھ�ʽ������Ϊ�ص�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">����΢��&nbsp;&nbsp;</div><div class="new_list_time fl"><span>12/8</span></div><div class="new_list_look fr"><span class="see">4038</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1301809.html">���Ų��ｨ������Ϣ��׼������ίԱ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;��ɽ</div><div class="new_list_time fl"><span>12/8</span></div><div class="new_list_look fr"><span class="see">4141</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1300198.html">���Ų����ӿ�����ҵ���Խ��� ����AI�����ӿƼ��ȹؼ�����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>11/11</span></div><div class="new_list_look fr"><span class="see">5050</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1298868.html">���Ų���2027���������ȫ�򸲸ǡ���Ч��ͨ�ĳ�����뼶����������ϵ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>10/17</span></div><div class="new_list_look fr"><span class="see">6389</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1298426.html">���Ų����߲��ţ����貼������������ʩ ������������ҵ�ں�Ӧ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>10/11</span></div><div class="new_list_look fr"><span class="see">5309</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1298358.html">���Ų�������֯��չΪ�����������������ҵ����������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>10/11</span></div><div class="new_list_look fr"><span class="see">5892</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1298355.html">���Ų�ȫ���ƹ���ֵ����ҵ�����֤��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>10/11</span></div><div class="new_list_look fr"><span class="see">4913</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1298271.html">�����ŷ����Ƽ����¹棺��2027�����ƶ���ر�׼30������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>10/9</span></div><div class="new_list_look fr"><span class="see">5289</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/550/a1298153.html">�����г�̨ʵʩϸ�� ���ֵͿվ��÷�չ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>9/30</span></div><div class="new_list_look fr"><span class="see">5949</span></div></div></div>
+				</div>
+			</div>
+			<div class="nav_content_c">
+				<!-- <div class="content_c_list">
+					
+				</div> -->
+			</div>
+			<div class="nav_content_c">
+				<!-- <div class="content_c_list">
+					
+				</div> -->
+			</div>
+			<div class="nav_content_c">
+				<div class="content_c_list">
+					<div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318993.html">һ�� 16 ��Ʒ��ȫ������������ʷ����ǿ��ȫ���콢��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>10/12</span></div><div class="new_list_look fr"><span class="see">747</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318991.html">����185Hz���ٸ�ˢ��һ�� 16��ʽ�������������ּ�5199Ԫ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl"><span>10/12</span></div><div class="new_list_look fr"><span class="see">1325</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318703.html">�������ص��������� 8 ��������棬iQOO16 ���շ���������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/30</span></div><div class="new_list_look fr"><span class="see">768</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318678.html">�羺������iQOO Pad Ultra�������������ּ�5499Ԫ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/29</span></div><div class="new_list_look fr"><span class="see">759</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318676.html">���3+2��Ϸ������ͼ����iQOO16��ʽ�������������ּ�5499Ԫ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl"><span>9/29</span></div><div class="new_list_look fr"><span class="see">1665</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318653.html">iQOO 16�������ۻ������⣺��֡���У�ս���ɲ�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl"><span>9/29</span></div><div class="new_list_look fr"><span class="see">1374</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318604.html">9ϵ���ã�8ϵ�۸񣡼�ͥ�ǻ��콢MPV����V8Ԥ�ۼ�32.98����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/29</span></div><div class="new_list_look fr"><span class="see">837</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318601.html">�ǽ�RX��ʽ���У�25.98��-38.98��Ԫ�����������׿�Xϵ��SUV����������ԴSUV�ݿر��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">914</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318600.html">�ǽ�RX������������Ʒ�����ᣬ����ذ���Ʒ��ʽ���С�����Ԥ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">699</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318599.html">�ǽ�R7ȫ��������У�5��Ͷ��ʵ��8��ȫά������25�򼶼���SUV����ѡ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">997</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318580.html">��ҫMagic9ϵ�з�����ȫ�������ݣ��ۼ�4499Ԫ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;�ž�</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">2474</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318575.html">����������ÿ��ĳ����ǽ�RXЯ���¼ݿ����ܡ�L3���ܹ���ʽ���У��ۼ�25.98��Ԫ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">1747</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318571.html">��������ȫϵ�ۼƽ�����155������������м����������ľ�����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">1237</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318569.html">������ͬԾ���ǽ�ȫϵ�ۼƽ�������ͻ��20�������Ŷ��Ѻ��б�ʱ��ζ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">1584</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318518.html">һ�ӷ���ȫ�����С��羺��о�������졸185FPS ����ǹ������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">660</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318230.html">�����+��������棡��ͨ��������������8������������AIʱ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;�ž�</div><div class="new_list_time fl"><span>9/23</span></div><div class="new_list_look fr"><span class="see">1888</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318131.html">vivo�׿���ж�����ʽ������vivo Buds Clip�������ϡ�΢��СC����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/21</span></div><div class="new_list_look fr"><span class="see">1205</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318130.html">vivo WATCH 6��ʽ�����������ủ����������±��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/21</span></div><div class="new_list_look fr"><span class="see">739</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1318128.html">vivoӰ����һ��ʮ��Ŀ�ƪ֮����vivo X500ϵ����ʽ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;ˮ��</div><div class="new_list_time fl"><span>9/21</span></div><div class="new_list_look fr"><span class="see">1606</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/51/a1317767.html">2026 vivo�����ߴ�᣺ԭϵͳ7���� ���˻����ܼ������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/17</span></div><div class="new_list_look fr"><span class="see">947</span></div></div></div>
+				</div>
+			</div>
+			<div class="nav_content_c">
+				<div class="content_c_list">
+					<div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318940.html">SpaceX�չ���ƵƵ���Բ���ƴͼ����׼��Ϊ����������Ӫ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/10</span></div><div class="new_list_look fr"><span class="see">2909</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318921.html">������ļ��1000����Ԫ����AI���ַ�չ���������Ͷ���߻���֮����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/10</span></div><div class="new_list_look fr"><span class="see">1565</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318828.html">WBA��Wi-Fi��Ϊ6G���ļ�������ʵ�ַ��ڸ��ǡ����ɻ�ȱ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/8</span></div><div class="new_list_look fr"><span class="see">1706</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318826.html">ƻ������LGı��������ͥ��������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/8</span></div><div class="new_list_look fr"><span class="see">1494</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318824.html">���ǵ���Ԥ��2026��Ӫҵ�������ư��ں�Ԫ��ͬ������782%</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/8</span></div><div class="new_list_look fr"><span class="see">10707</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318815.html">��˹�˳��壺̨���罫������AI��Բ��Terafab��Ӫ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/8</span></div><div class="new_list_look fr"><span class="see">2798</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318813.html">�ȸ��������������Ŀ����������ͣ�� �Դ������������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>10/8</span></div><div class="new_list_look fr"><span class="see">1840</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318724.html">ƻ��CEO���鹫˾���ӿ��Ʒ���������¾۽�����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>9/30</span></div><div class="new_list_look fr"><span class="see">1659</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318721.html">Anthropic��׼2������Ԫ��ֵ�����ܴ���AI����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>9/30</span></div><div class="new_list_look fr"><span class="see">1788</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1318540.html">�ȸ����ܽ������׿�TPU����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>9/28</span></div><div class="new_list_look fr"><span class="see">2760</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1317632.html">AI��չ��ɲ�������棬��ʹͶ���߶��г�֧���Ż���������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>9/15</span></div><div class="new_list_look fr"><span class="see">1236</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1316893.html">ӡ���������ǲ��й����̵����豸</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>9/3</span></div><div class="new_list_look fr"><span class="see">4313</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1316680.html">OpenAI��̩��������������Ŀ����������AI������ҵ��չ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/31</span></div><div class="new_list_look fr"><span class="see">1439</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1316493.html">��Ϊ����մ�ɶ�����Wi-Fiר������Э��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/27</span></div><div class="new_list_look fr"><span class="see">1738</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1315962.html">Anthropic�⽫ѭ���Ŵ��������100����Ԫ���ϣ���������������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/19</span></div><div class="new_list_look fr"><span class="see">1296</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1315953.html">������Gravis RoboticsͶ��2����Ԫ����������ҵ�Զ���ˮƽ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/19</span></div><div class="new_list_look fr"><span class="see">1126</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1315943.html">Netscout����������������豸���ٽ�ʬ������в</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/19</span></div><div class="new_list_look fr"><span class="see">1175</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1315940.html">Dell��Oro��ȫ��RAN�г��������� ǰ�幩Ӧ�̷ݶ��ܼ�96%</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/19</span></div><div class="new_list_look fr"><span class="see">2393</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1315880.html">���ȸ�ƻ���Pixel�ֻ�����Ǩ���й�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/18</span></div><div class="new_list_look fr"><span class="see">3877</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/116/a1315878.html">��Ӣΰ��������OpenAI�������ĵ��ʽ�֧��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>8/18</span></div><div class="new_list_look fr"><span class="see">4400</span></div></div></div>
+				</div>
+			</div>
+			<div class="nav_content_c">
+				<!-- <div class="content_c_list">
+					
+				</div> -->
+			</div>
+			<div class="nav_content_c">
+				<div class="content_c_list">
+					<div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1282557.html">�Ƽ�����ǻ۴��ˡ�ͬ��Բ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">ͨ����Ϣ��&nbsp;&nbsp;���ջ�</div><div class="new_list_time fl"><span>1/23</span></div><div class="new_list_look fr"><span class="see">1928</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1282411.html">�й��������ϴ����թ��ץ�� 7 �����ˡ���� 160 ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">IT֮��&nbsp;&nbsp;</div><div class="new_list_time fl"><span>1/21</span></div><div class="new_list_look fr"><span class="see">2703</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1262320.html">�ٽ衰ά�޿������������Ű�װ��թר�á��ں��ӡ���һ���������˱�ץ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">IT֮��&nbsp;&nbsp;</div><div class="new_list_time fl"><span>5/13</span></div><div class="new_list_look fr"><span class="see">1607</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1262253.html">�شű��쾯���ҹ��󲿷ֵ����̲�ͨ�ź͵�����λ���ܲ�ͬ�̶�Ӱ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">������&nbsp;&nbsp;</div><div class="new_list_time fl"><span>5/11</span></div><div class="new_list_look fr"><span class="see">1168</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1248472.html">ƭ�Ӷ����ˡ������ˡ����й��ƶ����ݣ�80/90�󱻵�թ�������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">��Ƽ�&nbsp;&nbsp;</div><div class="new_list_time fl"><span>11/20</span></div><div class="new_list_look fr"><span class="see">2019</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1247026.html">�ٷ������ӡ����ޡ��շѵõ����� ���ǰҪȫ����������ֱ����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">��Ƽ�&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>11/3</span></div><div class="new_list_look fr"><span class="see">1574</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1241790.html">#�ǻۿͷ�����������#10010���߿ͷ�#������#</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;</div><div class="new_list_time fl"><span>9/1</span></div><div class="new_list_look fr"><span class="see">2593</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1234555.html">���ѷ�������÷������תǮ�������ű�ͣ������Ӫ�̳�������Ц������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">IT֮��&nbsp;&nbsp;Զ��</div><div class="new_list_time fl"><span>6/11</span></div><div class="new_list_look fr"><span class="see">1878</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1231682.html">���ֵ�ƽ̨���ִ�����ʵ���ֻ���������Ƶ</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">ITʱ��&nbsp;&nbsp;������</div><div class="new_list_time fl"><span>5/12</span></div><div class="new_list_look fr"><span class="see">22509</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1225845.html">����Э������2022�������Ϣ��������������Ȩ�汣�����桷</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">C114ͨ����&nbsp;&nbsp;���</div><div class="new_list_time fl"><span>3/8</span></div><div class="new_list_look fr"><span class="see">2169</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1206591.html">Ů��������թƭ������ʱ����׬8000Ԫ��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">��Ƽ�&nbsp;&nbsp;�Ϸ���Q</div><div class="new_list_time fl"><span>8/25</span></div><div class="new_list_look fr"><span class="see">2918</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1197596.html">Ӧ�������䳬24�걻�й���ͨ��Լ �����ˣ��Է����ڲ��涨</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">��Ƽ�&nbsp;&nbsp;��ľ</div><div class="new_list_time fl"><span>5/27</span></div><div class="new_list_look fr"><span class="see">3612</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1194376.html">��ͨ��˾��������ů�Ļ��� ���������ߡ�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">������ͨ����&nbsp;&nbsp;��ͨ��˾���� ׯ����</div><div class="new_list_time fl"><span>4/25</span></div><div class="new_list_look fr"><span class="see">4376</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1192358.html">��������������Ϊʲô��Ը���ֻ��ˣ����ֻ����绻�ֻ���</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">������&nbsp;&nbsp;</div><div class="new_list_time fl"><span>4/1</span></div><div class="new_list_look fr"><span class="see">4379</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1192355.html">�����ձ������ֻ�Ӧ�á������桱������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">�����ձ�&nbsp;&nbsp;</div><div class="new_list_time fl"><span>4/1</span></div><div class="new_list_look fr"><span class="see">4414</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1191588.html">���飺84.1%�ܷ����꼴��е����⻹�����ˢ�ֻ�</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">�й����걨&nbsp;&nbsp;��԰��</div><div class="new_list_time fl"><span>3/24</span></div><div class="new_list_look fr"><span class="see">4184</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1181414.html">������Ӧ�����ϻ������Ч���� ���Դ����յ����ض�������������</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">�����ձ�&nbsp;&nbsp;ʷһ��</div><div class="new_list_time fl"><span>11/29</span></div><div class="new_list_look fr"><span class="see">4993</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1181347.html">�������� û�뵽ˢ�ֻ�����񫻹��</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">������&nbsp;&nbsp;</div><div class="new_list_time fl"><span>11/28</span></div><div class="new_list_look fr"><span class="see">4801</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1177863.html">С�׻�Ӧ���ֻ�����İ������Ƭ��ϵ���˺�ͬʱ��¼ �����˷���</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">��Ƽ�&nbsp;&nbsp;����</div><div class="new_list_time fl"><span>10/22</span></div><div class="new_list_look fr"><span class="see">5052</span></div></div></div><div class="new_list_c"><h6><a href="https://www.c114.com.cn/news/549/a1168727.html">�������ز������ֻ�App��� 92.7%�ܷ��߸е�����</a></h6><div class="new_list_c_bot"><div class="new_list_author fl">�й����걨&nbsp;&nbsp;��־ΰ</div><div class="new_list_time fl"><span>7/22</span></div><div class="new_list_look fr"><span class="see">5158</span></div></div></div>
+				</div>
+			</div>
+		</div>
+		<div class="scdate">
+			<form name="form_scdate" action="//www.c114.com.cn/news/roll.asp" method="post">
+				<span>�������� | </span>
+				<span class="scdate_right">��ʱ���ѯ: </span>
+				<select name=y>
+					<option value=1999>1999</option><option value=2000>2000</option><option value=2001>2001</option><option value=2002>2002</option><option value=2003>2003</option><option value=2004>2004</option><option value=2005>2005</option><option value=2006>2006</option><option value=2007>2007</option><option value=2008>2008</option><option value=2009>2009</option><option value=2010>2010</option><option value=2011>2011</option><option value=2012>2012</option><option value=2013>2013</option><option value=2014>2014</option><option value=2015>2015</option><option value=2016>2016</option><option value=2017>2017</option><option value=2018>2018</option><option value=2019>2019</option><option value=2020>2020</option><option value=2021>2021</option><option value=2022>2022</option><option value=2023>2023</option><option value=2024>2024</option><option value=2025>2025</option><option value=2026 selected>2026</option>
+				</select><select name=m>
+					<option value=1>1</option><option value=2>2</option><option value=3>3</option><option value=4>4</option><option value=5>5</option><option value=6>6</option><option value=7>7</option><option value=8>8</option><option value=9>9</option><option value=10 selected>10</option><option value=11>11</option><option value=12>12</option>
+				</select><select name=d>
+					<option value=1>1</option><option value=2>2</option><option value=3>3</option><option value=4>4</option><option value=5>5</option><option value=6>6</option><option value=7>7</option><option value=8>8</option><option value=9>9</option><option value=10>10</option><option value=11>11</option><option value=12>12</option><option value=13>13</option><option value=14 selected>14</option><option value=15>15</option><option value=16>16</option><option value=17>17</option><option value=18>18</option><option value=19>19</option><option value=20>20</option><option value=21>21</option><option value=22>22</option><option value=23>23</option><option value=24>24</option><option value=25>25</option><option value=26>26</option><option value=27>27</option><option value=28>28</option><option value=29>29</option><option value=30>30</option><option value=31>31</option>
+				</select><input type=image height=20 width=40 src="images/submit.gif" name=searchdate align=absmiddle class="s">
+			</form>
+		</div>
+	</div>
+	<div class="qc_r fl">
+		<!--��� start-->
+		<div class="Advertisement">
+			<script type="text/javascript">sA1('https://mp.weixin.qq.com/s/Hul892Xxtkpf0bH5a718JQ','images_a/zy-240826.jpg',250,80,'-1');</script>
+		</div>
+        <div class="space"></div>
+		<!--��� end-->
+		<div class="bo1">
+            <h3 class="t1"><a href="//www.c114.com.cn/topic/">ר��</a></h3>
+            <ul class="d5-1 d5-1-hg">
+                <li><a href="https://www.c114.com.cn/topic/6757.html"><img src="https://image.c114.com.cn/20260921/17899792996558.jpg" /></a><span>9/22</span> <a href="https://www.c114.com.cn/topic/6757.html">2026���й�������Ϣͨ��չ����</a></li><li><a href="https://www.c114.com.cn/topic/cioe26/"><img src="https://image.c114.com.cn/20260921/17899794907461.jpg" /></a><span>9/9</span> <a href="https://www.c114.com.cn/topic/cioe26/">��27���й����ʹ�粩����</a></li><li><a href="https://www.c114.com.cn/topic/6732.html"><img src="https://image.c114.com.cn/202203301553.jpg" /></a><span>8/20</span> <a href="https://www.c114.com.cn/topic/6732.html">������Ӫ��2026���ϰ���ҵ���̵�</a></li><li><a href="https://www.c114.com.cn/topic/6721.html"><img src="https://image.c114.com.cn/20260722/17846883553226.jpg" /></a><span>7/17</span> <a href="https://www.c114.com.cn/topic/6721.html">2026�����˹����ܴ��</a></li><li><a href="https://www.c114.com.cn/topic/6714.html"><img src="https://image.c114.com.cn/20260623/17822038649643.jpg" /></a><span>6/23</span> <a href="https://www.c114.com.cn/topic/6714.html">2026 MWC �Ϻ�</a></li><li><a href="https://www.c114.com.cn/topic/6696.html"><img src="https://image.c114.com.cn/20260520/17792617456182.jpg" /></a><span>5/20</span> <a href="https://www.c114.com.cn/topic/6696.html">�ҵ��ƶ����£������ƶ�ר����</a></li><li><a href="https://www.c114.com.cn/topic/6695.html"><img src="https://image.c114.com.cn/2026520153446520.jpg" /></a><span>5/15</span> <a href="https://www.c114.com.cn/topic/6695.html">�����ͨ�ţ���ҵ������</a></li><li><a href="https://www.c114.com.cn/topic/6687.html"><img src="https://image.c114.com.cn/2026520152678669.jpg" /></a><span>4/30</span> <a href="https://www.c114.com.cn/topic/6687.html">���ر�߻���������Ӫ�̷���Token��Ӫ</a></li><li><a href="https://www.c114.com.cn/topic/6641.html"><img src="https://image.c114.com.cn/20265201527211321.jpg" /></a><span>2/25</span> <a href="https://www.c114.com.cn/topic/6641.html">��֦ɢҶ�����̵���Ӫ��רҵ�ӹ�˾</a></li><li><a href="https://www.c114.com.cn/topic/6652.html"><img src="https://image.c114.com.cn/20265201536102250.jpg" /></a><span>3/2</span> <a href="https://www.c114.com.cn/topic/6652.html">MWC26�����ƶ�ͨ�Ŵ��</a></li><li><a href="https://www.c114.com.cn/topic/6626.html"><img src="https://image.c114.com.cn/20251223/17664727353056.jpg" /></a><span>12/18</span> <a href="https://www.c114.com.cn/topic/6626.html">���Ľ�6Gǰ�ؼ�����������̳</a></li><li><a href="https://www.c114.com.cn/topic/6617.html"><img src="https://image.c114.com.cn/20251128/17642999849152.jpg" /></a><span>11/19</span> <a href="https://www.c114.com.cn/topic/6617.html">����ȫ�� ����AI��5G-Aȫ��ȫ�� ����������</a></li>
+            </ul>
+        </div>  
+        <div class="space"></div>
+        <div class="review">
+        	<div class="review_con">
+        		<a href="5510.html"><img src="images/mzhg.png"></a>
+        		<ul>
+        			<li><a href="https://www.c114.com.cn/news/16/a1318945.html">���������е��������ʦ��9����Ӫ��AIDC����Ԥ�㳬137��</a><span><span>10/11</span></span></li>
+        		</ul>
+        	</div>
+        </div>
+        <div class="space"></div>
+        <div class="bo1">
+            <h3 class="t1"><a>ÿ���������а�</a></h3>
+            <ul class="list1">
+                <li><a href="https://www.c114.com.cn/news/119/a1293276.html">�й���ͨ����ȫ��������ģ���칹��ѵ�ɹ�</a></li><li><a href="https://www.c114.com.cn/other/241/a1293194.html">�����ƶ�OTN��Ʒר�����ȹ�ģ����DNI������ʵ�ָ߿ɿ�����������</a></li><li><a href="https://www.c114.com.cn/news/94/a1293293.html">�����ճ���5G-A�þ���ÿһ�붼����</a></li><li><a href="https://www.c114.com.cn/news/126/a1293190.html">�����׸���������ͨ���ϻ�Ϊ�Ƴ�B60���������һվʽ������ҵ����Ͱ���</a></li><li><a href="https://www.c114.com.cn/news/117/a1293205.html">�й����ŷ���ȫ����3.0��Ƥ�飺���塰ȫ����������2030�������������</a></li><li><a href="https://www.c114.com.cn/news/16/a1293236.html">���Ų�л�棺����6�µף�5G��վ��455��� 5G�û���11.18�ڻ�</a></li><li><a href="https://www.c114.com.cn/news/116/a1293196.html">�����������ɣ������ƻ����겿��10�ڸ�AI������</a></li><li><a href="https://www.c114.com.cn/news/16/a1293244.html">�Ĵ�ͨ������2024���ҵ������ȫA</a></li><li><a href="https://www.c114.com.cn/news/117/a1293223.html">�й�������������ʽ΢�����ܻ����м��ɣ���ģ300��̨</a></li>
+            </ul>
+        </div>  
+        <div class="space"></div>
+        <!-- <div class="nofollow">
+        <a href="https://www.rohde-schwarz.com.cn/product/smbv100b-productstartpage_63493-519808.html?WT.mc_id=site_com_dsp__c114_18-07/08_smbv100b" onmousedown="hit('85','NEWS-AD1')" rel="external nofollow">���������޵���ʩ�ߴ�</a>
+        </div>
+        <div class="space"></div> -->
+        <div class="bo1 c114-app">
+            <h3 class="t1"><a>C114 App</a></h3>
+            <img class="c114_app" src="//www.c114.com.cn/topic/images/z_tp/c114-app.png">
+        </div>  
+	</div>
+
+</div>
+<div class="foot">
+    <div class="tab">
+        <div class="foot-1"><img src="/images/18/logo2.png"/></div>
+        <div class="foot-2">
+            <p><a href="//www.c114.com.cn/aboutus/c114.asp">C114���</a> | <a href="//www.c114.com.cn/news/other/contact.asp">��ϵ����</a> | <a href="//www.c114.com.cn/sitemap.html">��վ��ͼ</a> | <a href="//m.c114.com.cn/">�ֻ���</a></p>
+            <p>Copyright&copy;1999-2018 c114 All Rights Reserved | ��ICP��12002291��</p>
+            <p><a href="//www.c114.com.cn/aboutus/copyright.asp">C114 �й�ͨ���� ��Ȩ����</a> �ٱ��绰��021-54451141</p>
+        </div>
+        <div class="foot-3">
+            <p><a href="http://www.miibeian.gov.cn"><img src="/images/b2.jpg"/></a></p>
+            <p><a href="http://www.zx110.org"><img src="/images/zx110.gif"/></a></p>
+            <p><a href="http://www.shjbzx.cn/"><img src="/images/b1.gif"/></a></p>
+            <p><a href="http://218.242.124.22:8081/businessCheck/verifKey.do?showType=extShow&serial=9031000020160406143826000000522929-SAIC_SHOW_310000-20120228134828980571&signData=MEUCIQD3lf5BuLIFpVrWK8yaYE3PX5yd7T475hm4euruV4NKhwIgS16nzxDBLihgeQMyJgI/Q/Ww/rQj0EQrgoSzBN6YUlA="><img src="/images/lz1.gif" width="108" height="40" /></a></p>
+            <p><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402000772"><img src="/images/beian16.jpg" width="108" height="40"/></a></p>
+        </div>
+    </div>
+</div>
+<div style="display:none">
+	<script type="text/javascript">
+	var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+	document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3F3d113c8324b108865d5f578fa799f678' type='text/javascript'%3E%3C/script%3E"));
+	</script>
+	
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YD8KXPNBE7"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-YD8KXPNBE7');
+	</script>
+</div>
+<!-- 2026-10-14 22:09:58 -->
+<script type="text/javascript" src="//www.c114.com.cn/js/bbs-hit.js"></script>
+<img src="//www.c114.com.cn/counter/?t=CN&e=1">
+
+</body>
+</html>

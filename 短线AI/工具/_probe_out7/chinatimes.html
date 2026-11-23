@@ -1,0 +1,1632 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+        <title>华夏时报网_人道·公益·民生</title>
+        <meta name="keywords" content="人道,公益,民生,财经,新媒体,资讯" />
+        <meta name="description" content="《华夏时报》官方网站，以中央级综合性主流媒体《华夏时报》专业的采编队伍为依托，以华夏时报社大数据、大智库优质资源为基础，以整合业内有影响力的专家团队、各类深受客户认可的品牌活动等为抓手，秉承“思想创造价值”理念，树立“公益 慈善 民生”价值观，现已成为新兴、专业的主流财经新闻网站。" />
+        <meta name="author" content="华夏时报"/>
+        <meta name="Copyright" content="华夏时报版权所有" />
+        <meta name="renderer" content="webkit" />
+        <meta property="wb:webmaster" content="41bc2daae7c93630" />
+        <!--#1 start 20151209 14:24:22-->
+        <meta name="applicable-device" content="pc">
+        <meta property="og:title" content="华夏时报网_人道·公益·民生" />
+        <meta property="og:description" content="《华夏时报》官方网站，以中央级综合性主流媒体《华夏时报》专业的采编队伍为依托，以华夏时报社大数据、大智库优质资源为基础，以整合业内有影响力的专家团队、各类深受客户认可的品牌活动等为抓手，秉承“思想创造价值”理念，树立“公益 慈善 民生”价值观，现已成为新兴、专业的主流财经新闻网站。" />
+        <!--<meta property="og:image" content="" />-->
+        
+        <meta property="og:image" content="https://styles.chinatimes.net.cn/logo/chinatimes_logo.jpg" />
+        
+                 
+         
+
+        <link rel="Shortcut Icon" href="https://styles.chinatimes.net.cn/images/favicon.ico?v=1791941756" />
+        <link rel="icon" href="https://styles.chinatimes.net.cn/images/favicon.ico?v=1791941756" />
+        <link rel="apple-touch-icon-precomposed" href="https://styles.chinatimes.net.cn/images/app_logo.png?v=1791941756">
+        <script type="text/javascript" src="https://styles.chinatimes.net.cn/js/jquery-3.7.1.min.js"></script>
+        <link href="https://styles.chinatimes.net.cn/css/hxsb.css?v=1791941756" rel="stylesheet" type="text/css" />        <script type="text/javascript">
+        $(function() {
+            $(".newList img").lazyload({
+                placeholder : "https://styles.chinatimes.net.cn/images/nopic.jpg?v=1791941756",
+                effect : "fadeIn",
+                failurelimit : 20
+            });
+        });
+        </script>
+		<script>
+			var _hmt = _hmt || [];
+			(function() {
+			  var hm = document.createElement("script");
+			  hm.src = "https://hm.baidu.com/hm.js?b02aa9d6352257a143d533af4c1fe2af";
+			  var s = document.getElementsByTagName("script")[0]; 
+			  s.parentNode.insertBefore(hm, s);
+			})();
+		</script>
+		<link rel="stylesheet" type="text/css" href="https://styles.chinatimes.net.cn/iShare/style/fonts/iconfont.css">
+    	<link rel="stylesheet" type="text/css" href="https://styles.chinatimes.net.cn/iShare/style/css/ishare.css">
+    	
+
+     	<!--# hotTag-->
+<style>
+        /* body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        } */
+
+        /* .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        } */
+
+        /* .carousel-title {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #333;
+            text-align: center;
+        } */
+
+        /* .carousel-container {
+            width: 90%;     
+            height: 60px;       
+            overflow: hidden; */
+            /* border: 1px solid #ddd; */
+            /* padding: 2px; */
+            /* background-color: white; */
+            /* border-radius: 8px; */
+            /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+            /* margin: 0 auto;
+            position: relative;
+        } */
+
+        .carousel-wrapper {
+            width: 1000px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            position: relative;
+             /* 长度超出800px隐藏 */
+            overflow: hidden;
+        }
+
+        /* .carousel-wrapper {
+            width: 100%;
+            height: 100%;
+            
+        } */
+
+        .carousel-page {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 2s ease-in-out;
+            display: flex;
+            
+            flex-wrap: wrap;
+            /* justify-content: space-between; */
+            /*gap: 30px;   设置元素之间的间距为30px */
+        }
+
+        .carousel-page.active {
+            opacity: 1;
+        }
+
+        .carousel-item {
+            width: 800px;
+            height: 100%;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            /* justify-content: space-between; */
+            opacity: 0; /* 初始隐藏原始ul */
+        }
+
+        .carousel-page li {
+            /* width: calc(800px / 3 - 20px); */
+            margin: 5px;
+            list-style-type: none; /* 去掉列表项前面的圆点 */
+            
+
+        }
+
+        .carousel-page li a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            font: 14px/20px "Microsoft YaHei","微软雅黑",SimHei,"黑体",sans-serif;
+            color: #666; /* 连接字体颜色改为666 */
+            /* border: 1px solid #eee; */
+            /* border-radius: 4px; */
+            /* background-color: #f9f9f9; */
+            transition: background-color 0.5s;
+            text-align: center;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;           
+        }
+
+        .carousel-item a:hover {
+            background-color: #e9e9e9;
+            color: black; /* 悬停时也保持黑色 */
+        }
+
+        .carousel-item a:visited {
+            color: black; /* 已访问链接也保持黑色 */
+        }
+    </style>
+         
+		
+ </head>
+    <body>
+        
+                <div id="header">
+            <div class="headerCon">
+                <div id="logo_box" class="logo"><a href="https://www.chinatimes.net.cn"><img id="logoImg" src="https://styles.chinatimes.net.cn/images/hxsb_logo.png?v=1791941756" class="logo" alt="华夏时报网"/></a></div>
+                        <ul id="nav" class="nav">
+                            <li class="nav_item nav_item_add"><a class="nav_item_link"  href="#">中央级主流财经媒体</a></li>
+                            <!--<li class="nav_item nav_item_add"><a class="nav_item_link " href="https://www.chinatimes.net.cn/category/20.html">人道慈善</a></li>-->
+                            <!--<li class="nav_item nav_item_add"><a class="nav_item_link " href="#">公益</a></li>-->
+                            <!--<li class="nav_item nav_item_add"><a class="nav_item_link " href="#">民生</a></li>-->
+                            <!--<li class="nav_item nav_item_add"><a class="nav_item_link " href="https://www.chinatimes.net.cn/finance">财经</a></li>-->
+                        </ul>
+
+				      <div style="float:right">
+                        <a href="https://www.chinatimes.net.cn/single_page/1.html" target="_blank">关于我们</a> | 
+						<a href="https://www.chinatimes.net.cn/single_page/5.html" target="_blank">报刊订阅</a> | 
+						<a href="https://www.chinatimes.net.cn/single_page/9.html" target="_blank">广告刊例</a> |
+                        <a href="https://www.chinatimes.net.cn/single_page/18.html" target="_blank">相关公告</a>         
+					</div>
+
+
+                <div id="navinfo" class="navinfo" style="margin-left: 200px;">
+                    <div class="search">
+                        <!--
+						<20200511>
+						-->
+						<form action="/search.html" method="get">
+                            <input class="searchinput" type="text" name="k" onfocus="fource();" onblur="javascript:unfource();" />
+							<input  type="hidden" name="skey" onfocus="fource();" onblur="javascript:unfource();" value="c22c5c7b2d5ed2ad8a79ed64180f9187" />
+                            <input type="submit" value="搜索" class="searchbtn" />
+                        </form>
+                    </div>
+                    <div class="member" id="member">
+                                            </div>
+                </div>
+            </div>
+        </div>
+        <div class="cl"></div>
+        
+        <div class="nav_mod">
+			<div class="hd">
+				<div class="hd_block">
+					<ul class="links">
+
+                        
+                        <li><a href="https://www.chinatimes.net.cn/finance/yaowen">要闻</a></li>
+                        <li><a href="https://kuaixun.chinatimes.net.cn">快讯</a></li>
+                        <li><a href="https://www.chinatimes.net.cn/finance/diaocha">调查</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/zhengce">宏观</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/zhengquan">证券</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/jinrong">金融</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/gongsi">产业</a></li>
+                        <li><a href="https://www.chinatimes.net.cn/finance/jiankang">健康</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/dichan">地产</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/qiche">汽车</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/nengyuan">能源</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/gongyi">公益</a></li>
+						<li><a href="https://www.chinatimes.net.cn/finance/rendao">人道</a></li>
+						<li><a href="https://www.chinatimes.net.cn/category/quyu">区域</a></li>
+                        <li><a href="https://www.chinatimes.net.cn/finance/guandian">评论</a></li>
+                        <li><a href="https://www.chinatimes.net.cn/category/29.html">报社文化</a></li>
+						
+					</ul>
+				</div>
+			</div>
+		</div>
+        
+        
+        <!--<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"> -->
+<link rel="stylesheet" href="https://styles.chinatimes.net.cn/swiper/swiper-bundle.min.css"> 
+
+<!--
+<style>
+        body{background: url(https://styles.chinatimes.net.cn/images/testtest/22.png) no-repeat 50% 90px ;}
+        .main{margin-top:70px; padding: 10px;}
+</style>
+-->
+
+     <!--# 快讯开始-->
+<style>
+        /* 热点快讯样式 */
+        .kxhotnews {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .kxhotnews ul {
+            list-style: none;
+            margin: 0;
+            padding: 10px 0;
+        }
+        
+        .kxhotnews ul li {
+            padding: 0;
+        }
+        
+        .kxhotnews ul li div {
+            padding: 6px 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .kxhotnews ul li div:hover {
+            background-color: #f5f5f5;
+            padding-left: 15px;
+        }
+        
+        /*.kxhotnews .hd {*/
+        /*    position: relative;*/
+        /*    border-bottom: 2px solid #c00; */
+        /*   padding-bottom: 8px;              */
+        /*    margin-bottom: 10px;*/
+        /*}*/
+        
+        /*.kxhotnews .hd h2 {*/
+        /*     font-size: 18px;  */
+        /*      color: #c00; */ 
+        /*      margin: 0;*/ 
+        /*      display: inline-block;*/ 
+        /*      font-weight: bold;*/ 
+        /*}*/
+        
+.kxhotnews .hd{height:34px; margin-bottom:10px;padding:0 0px; border-bottom: solid #ddd 2px;}
+.kxhotnews .hd h2{float:left;font:18px/34px "Microsoft YaHei";color:#333; border-bottom: solid #8A141A 2px;}
+        
+        #refresh-hot-news:hover {
+            color: #c00 !important;
+        }
+        
+        /* 快讯滚动容器 */
+        .hot-news-scroll-wrapper {
+            height: 400px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .hot-news-scroll-inner {
+            position: absolute;
+            width: 100%;
+            animation: scroll-up 60s linear infinite;
+        }
+        
+        /* 鼠标悬浮时停止滚动 */
+        .hot-news-scroll-wrapper:hover .hot-news-scroll-inner {
+            animation-play-state: paused;
+        }
+        
+        @keyframes scroll-up {
+            0% {
+                transform: translateY(0);
+            }
+            100% {
+                transform: translateY(-50%);
+            }
+        }
+        
+        /* 快讯时间样式 */
+        .hot-news-time {
+            display: inline-block;
+            color: #999;
+            font-size: 12px;
+            margin-right: 8px;
+            min-width: 45px;
+            font-family: 'Arial', sans-serif;
+            position: relative;
+            padding-left: 10px;
+        }
+        
+        /* 时间前的红点 */
+        .hot-news-time::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            background-color: #c00;
+            border-radius: 50%;
+        }
+        
+        /* 快讯标题样式 */
+        .hot-news-title {
+            text-decoration: none;
+            margin-left:10px;
+            color: #333;
+            font-size: 16px;
+            line-height: 24px;
+            display: block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .hot-news-title:hover {
+            color: #c00;
+        }
+        
+        /* 快讯列表项之间的虚线分隔 */
+        .hot-news-item {
+            border-bottom: 1px dashed #eee;
+            padding: 8px 0;
+        }
+        
+        .hot-news-item:last-child {
+            border-bottom: none;
+        }
+</style>
+        <!--# 快讯结束-->
+
+<style>
+    /*html,*/
+    /*body {*/
+    /*  position: relative;*/
+    /*  height: 100%;*/
+    /*}*/
+
+    /*body {*/
+    /*  background: #eee;*/
+    /*  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;*/
+    /*  font-size: 14px;*/
+    /*  color: #000;*/
+    /*  margin: 0;*/
+    /*  padding: 0;*/
+    /*}*/
+    
+    .div1 {
+    width: 1200px;
+    margin: 0 auto;
+    min-height: 100px;
+    background: #FFF;
+    overflow: hidden;
+    }
+    
+    .div1 .swiper_one {
+      width: 100%;
+      height: 100%;
+    }
+
+    .div1 .swiper .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+      .div1 .swiper .swiper-slide img{
+        width: 290px;
+        /*height: 90px;*/
+        /*width: 230px;*/
+        /*height: 71px;*/
+    }
+
+    .div1 .hd {
+    height: 34px;
+    margin-bottom: 10px;
+    padding: 0 0px;
+    border-bottom: solid #ddd 2px;
+    }
+    
+    .div1 .hd h2 {
+        float: left;
+        font: 26px / 34px "Microsoft YaHei";
+        color: #333;
+        border-bottom: solid #8A141A 2px;
+    }
+    
+    .div1 .hd h2 a:hover {
+    /*color: #8F1D22;*/
+    /*color: #fef;*/
+    text-decoration: none;
+    }
+    
+    
+  </style>
+  
+
+
+
+  <!-- Demo styles -->
+  <style>
+    /*html,*/
+    /*body {*/
+    /*  position: relative;*/
+    /*  height: 100%;*/
+    /*}*/
+
+    /*body {*/
+    /*  background: #eee;*/
+    /*  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;*/
+    /*  font-size: 14px;*/
+    /*  color: #000;*/
+    /*  margin: 0;*/
+    /*  padding: 0;*/
+    /*}*/
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /*body {*/
+    /*  background: #000;*/
+    /*  color: #000;*/
+    /*}*/
+
+    .swiper {
+      width: 100%;
+      height: 300px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .swiper-slide {
+      background-size: cover;
+      background-position: center;
+    }
+
+    .mySwiper2 {
+      height: 80%;
+      width: 100%;
+    }
+
+    .mySwiper {
+      height: 20%;
+      box-sizing: border-box;
+      padding: 10px 0;
+    }
+
+    .mySwiper .swiper-slide {
+      width: 25%;
+      height: 100%;
+      opacity: 0.4;
+    }
+
+    .mySwiper .swiper-slide-thumb-active {
+      opacity: 1;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+  
+		<style>
+			.pic-container {
+				width: 200px;
+				height: 150px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				overflow: hidden;
+			}
+			
+			.pic-container img {
+				min-width: 100%;
+				min-height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+			
+			.pic-m-container {
+				width: 270px;
+				height: 240px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				overflow: hidden;
+			}
+			
+			.pic-m-container img {
+				min-width: 100%;
+				min-height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+		</style>
+
+ 
+<!--div class="main" style="margin-top: 125px"-->
+	<div class="main">
+    <!--div class="adtop"><img src="http://www.chinatimes.net.cn/hxsb/images/static/top_ad_new.gif" width="800" height="100"/></div-->
+    <div class="hottags"><h2>热门标签</h2><div class="carousel-wrapper"><ul class="carousel-item"><li><a target="_blank" href="https://www.chinatimes.net.cn/article/154587.html">政治局会议定调A股</a></li><li><a target="_blank" href="https://www.chinatimes.net.cn/tag/2586.html">黄金周观察</a></li><li><a target="_blank" href="https://www.chinatimes.net.cn/tag/2880">大宗风云</a></li><li><a target="_blank" href="https://www.chinatimes.net.cn/article/154595.html">AI红利下三星电子的得与失</a></li><li><a target="_blank" href="https://www.chinatimes.net.cn/zhuanti/gongyi_huiketing">华夏公益会客厅</a></li><li><a target="_blank" href="https://h5.chinatimes.net.cn/2024/ESG2024/">华夏ESG观察</a></li></ul></div></div>    <div style="border:solid 1px #F1F1F1; border-radius: 5px; overflow: hidden; margin-bottom:10px; overflow: hidden; height: 100px;" class="ad_s1"><a href="/jump/222.html" target="_blank" title="亚残运会"><img src="https://uploads.chinatimes.net.cn/ad/202610/20261014093533W0jUZpTuZj.jpg" alt="亚残运会" rel="nofollow" width="1200" height="100" /></a></div>    <div class="mainLeft">
+        <div class="newTop"><div class="newTopL"><div class="pic"><a href="https://www.chinatimes.net.cn/article/156207.html " title="前三季度就业大盘稳中向好！“十五五”时期精准破解青年就业难题 " target="_blank"><img src="https://uploads.chinatimes.net.cn/article/202610/20261012161202RCaeUmQqEN.jpg" width="550" height="300" alt="前三季度就业大盘稳中向好！“十五五”时期精准破解青年就业难题" title="前三季度就业大盘稳中向好！“十五五”时期精准破解青年就业难题" /><div class="h1bg"></div><h1>前三季度就业大盘稳中向好！“十五五”时期精准破解青年就业难题</h1></a></div><div class="cl"></div><div class="abstract">摘要：<a href="https://www.chinatimes.net.cn/article/156207.html" target="_blank">“今年1至9月，城镇新增就业1052万人、完成全年目标任务的87.7%，前8个月城镇调查失业率均值为5.2%，就业形势总体稳定。”人社部新闻发言人、副部长李忠在会上表示。</a></div><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/11985.html" target="_blank">刘昱汝</a></span><span class="time">2026-10-12 17:40:22</span><div class="tags"></div></div></div><div class="newTopR"><div class="item"><h2><a href="https://www.chinatimes.net.cn/article/156208.html" title="大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩预期｜大宗风云 " target="_blank">大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩预期｜大宗风云</a></h2><p><a href="https://www.chinatimes.net.cn/article/156208.html" target="_blank">近期碳酸锂期货持续下跌，并非现货基本面突然恶化。</a></p><div class="tags"><span><a href="https://www.chinatimes.net.cn/tag/2880.html" target="_blank"  style="color: #fff;background:#8f1d22">大宗风云</a></span></div><span class="author"><a href="https://www.chinatimes.net.cn/user/1160.html" target="_blank">叶青</a> </span><span class="time">2026-10-12 20:57:54</span></div><div class="item"><h2><a href="https://www.chinatimes.net.cn/article/156214.html" title="宜信立案背后：兑付难产，投资人要等几年？ " target="_blank">宜信立案背后：兑付难产，投资人要等几年？</a></h2><p><a href="https://www.chinatimes.net.cn/article/156214.html" target="_blank">10月12日，北京警方依法对宜信相关公司涉嫌违法犯罪立案侦查，实际控制人唐某、赵某等多名犯罪嫌疑人已被依法采取刑事强制措施。风...</a></p><span class="author"><a href="https://www.chinatimes.net.cn/user/11472.html" target="_blank">付乐</a> </span><span class="time">2026-10-12 20:45:31</span></div><div class="item"><h2><a href="https://www.chinatimes.net.cn/article/156199.html" title="中国体育代表团运动员陆续抵达名古屋｜直通名古屋 " target="_blank">中国体育代表团运动员陆续抵达名古屋｜直通名古屋</a></h2><p><a href="https://www.chinatimes.net.cn/article/156199.html" target="_blank">10月12日，出征第五届亚洲残疾人运动会的中国体育代表团首批人员抵达日本爱知·名古屋。</a></p><div class="tags"><span><a href="https://www.chinatimes.net.cn/tag/3035.html" target="_blank"  style="color: #fff;background:#8f1d22">直通名古屋</a></span></div><span class="author"><a href="https://www.chinatimes.net.cn/user/1770.html" target="_blank">王晓慧</a> </span><span class="time">2026-10-12 17:42:35</span></div></div></div>    
+
+
+<div style="float:left; border-bottom:solid 1px #f1f1f1; padding-bottom:10px; margin-top:10px;" class="ad_s3">
+    
+     <a href="https://www.chinatimes.net.cn/zhuanti/wlqyjzldyx" target="_blank" title="未来企业竞争力调研行">
+	    <img src="https://uploads.chinatimes.net.cn/ad/202610/wlqyjzldyx.jpg" alt="未来企业竞争力调研行" date="202609" rel="nofollow" width="870" height="100" original="https://uploads.chinatimes.net.cn/ad/202610/wlqyjzldyx.jpg" style="display: inline;">
+	</a>
+	    
+</div>
+
+
+
+<div style="float:left; border-bottom:solid 1px #f1f1f1; padding-bottom:10px; margin-top:10px;" class="ad_s3">
+    
+     <a href="https://www.chinatimes.net.cn/zhuanti/jjcjrsww" target="_blank" title="聚焦残疾人“十五五”">
+	    <img src="https://uploads.chinatimes.net.cn/ad/202607/canjiren01.webp" alt="聚焦残疾人“十五五”" date="20260626" rel="nofollow" width="870" height="100" original="https://uploads.chinatimes.net.cn/ad/202607/canjiren01.webp" style="display: inline;">
+	</a>
+	    
+</div><div class="newList cl"><div class="newListL">
+        <div class="item"><a href="https://www.chinatimes.net.cn/article/156171.html" title="华夏时评：国常会增量政策的落地逻辑" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261010171344qptAMv6ngW.jpg" style="width:200px;height:150px;" alt="华夏时评：国常会增量政策的落地逻辑" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/guandian" target="_blank" class="type">评论</a><h2><a href="https://www.chinatimes.net.cn/article/156171.html" target="_blank" title="华夏时评：国常会增量政策的落地逻辑">华夏时评：国常会增量政策的落地逻...</a></h2><p class="f12 l22">对于市场而言，四季度更值得关注的，不是还有多少增量政策“在路上”，而是已经落地的这些资金和政策，能否在年内从“加紧加力”真正走到“实物工作量”。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/2772.html" target="_blank">本报评论员</a>&nbsp;</span><span class="time">2026-10-10 19:32:46</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156235.html" title="华盛锂电多个股东接连减持，称产品价格未来存较大不确定性" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013200221xjHslvYT4e.jpg" style="width:200px;height:150px;" alt="华盛锂电多个股东接连减持，称产品价格未来存较大不确定性" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/nengyuan" target="_blank" class="type">能源</a><h2><a href="https://www.chinatimes.net.cn/article/156235.html" target="_blank" title="华盛锂电多个股东接连减持，称产品价格未来存较大不确定性">华盛锂电多个股东接连减持，称产品...</a></h2><p class="f12 l22">近年来，华盛锂电前三大股东阵营金农联实业、实际控制人沈锦良阵营、苏州敦行系均在持续减持套现，而减持集中发生在公司股价大涨、业绩复苏的窗口期。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12017.html" target="_blank">胡雅文</a>&nbsp;</span><span class="time"><font   color="red">今天 07:22</font></span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156237.html" title="长安汽车全球化布局再落一子，长安启源正式进入欧洲市场" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013204906PftL2BTfUb.png" style="width:200px;height:150px;" alt="长安汽车全球化布局再落一子，长安启源正式进入欧洲市场" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/qiche" target="_blank" class="type">汽车</a><h2><a href="https://www.chinatimes.net.cn/article/156237.html" target="_blank" title="长安汽车全球化布局再落一子，长安启源正式进入欧洲市场">长安汽车全球化布局再落一子，长安...</a></h2><p class="f12 l22">在长安全球化战略版图中，欧洲市场是品牌向上突破、技术落地与体系能力建设的核心高地。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/11390.html" target="_blank">刘凯</a>&nbsp;</span><span class="time">2026-10-13 22:33:26</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156238.html" title="华熙生物发布讣告，原首席科学家郭学平逝世，享年61岁｜快讯" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013213736NZh5u6BTKr.png" style="width:200px;height:150px;" alt="华熙生物发布讣告，原首席科学家郭学平逝世，享年61岁｜快讯" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/jiankang" target="_blank" class="type">健康</a><h2><a href="https://www.chinatimes.net.cn/article/156238.html" target="_blank" title="华熙生物发布讣告，原首席科学家郭学平逝世，享年61岁｜快讯">华熙生物发布讣告，原首席科学家郭...</a></h2><p class="f12 l22">10月13日，华熙生物微信公众号发布信息《深切哀悼郭学平先生》。内容显示，华熙唐安生物科技（深圳）有限公司董事长、原华熙生物科技股份有限公司副总...</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/11286.html" target="_blank">郭怡琳</a>&nbsp;</span><span class="time">2026-10-13 22:05:01</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156234.html" title="一边回购注销，一边低价定增，磷化工龙头兴发集团30亿元开发磷矿引关注" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013200102X1FC75uQ8w.png" style="width:200px;height:150px;" alt="一边回购注销，一边低价定增，磷化工龙头兴发集团30亿元开发磷矿引关注" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/nengyuan" target="_blank" class="type">能源</a><h2><a href="https://www.chinatimes.net.cn/article/156234.html" target="_blank" title="一边回购注销，一边低价定增，磷化工龙头兴发集团30亿元开发磷矿引关注">一边回购注销，一边低价定增，磷化...</a></h2><p class="f12 l22">10月11日晚间，国内磷化工龙头企业兴发集团（600141.SH）公告称，30亿元向特定对象发行A股股票方案获得宜昌市国资委批复。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12053.html" target="_blank">何一华</a>&nbsp;</span><span class="time">2026-10-13 21:40:11</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156236.html" title="尊界V800踏板断裂事件警示：行业标准只是底线，刹车踏板绝不应在驾驶中出现断裂" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013201230WKbRpDd2en.png" style="width:200px;height:150px;" alt="尊界V800踏板断裂事件警示：行业标准只是底线，刹车踏板绝不应在驾驶中出现断裂" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/qiche" target="_blank" class="type">汽车</a><h2><a href="https://www.chinatimes.net.cn/article/156236.html" target="_blank" title="尊界V800踏板断裂事件警示：行业标准只是底线，刹车踏板绝不应在驾驶中出现断裂">尊界V800踏板断裂事件警示：行...</a></h2><p class="f12 l22">尊界事件引发的讨论，恰逢监管部门对汽车研发验证体系进行系统性调整的窗口期。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/2618.html" target="_blank">田野</a>&nbsp;<a href="https://www.chinatimes.net.cn/user/326.html" target="_blank">于建平</a>&nbsp;</span><span class="time">2026-10-13 21:27:49</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156232.html" title="太二“鲜活”模式曙光初现，九毛九门店年内净减60家，复苏挑战仍存" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013172053Flpa7lc1cj.png" style="width:200px;height:150px;" alt="太二“鲜活”模式曙光初现，九毛九门店年内净减60家，复苏挑战仍存" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/gongsi" target="_blank" class="type">产业</a><h2><a href="https://www.chinatimes.net.cn/article/156232.html" target="_blank" title="太二“鲜活”模式曙光初现，九毛九门店年内净减60家，复苏挑战仍存">太二“鲜活”模式曙光初现，九毛九...</a></h2><p class="f12 l22">九毛九（09922.HK）旗下主力品牌太二酸菜鱼（下称“太二”）的“鲜活”模式效果初现。10月12日，九毛九披露第三季度营运公告显示，太二自营店...</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/11904.html" target="_blank">周梦婷</a>&nbsp;</span><span class="time">2026-10-13 20:48:36</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156231.html" title="“银行螺丝钉”退出券商，钉系列投顾方未变更，“主理人说”栏目停更已超三个月" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/202610131704285A60SPH0qc.jpg" style="width:200px;height:150px;" alt="“银行螺丝钉”退出券商，钉系列投顾方未变更，“主理人说”栏目停更已超三个月" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/zhengquan" target="_blank" class="type">证券</a><h2><a href="https://www.chinatimes.net.cn/article/156231.html" target="_blank" title="“银行螺丝钉”退出券商，钉系列投顾方未变更，“主理人说”栏目停更已超三个月">“银行螺丝钉”退出券商，钉系列投...</a></h2><p class="f12 l22">回归雪球，他需要面对的是自己早期账号名中的那句“定投十年赚十倍”。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12288.html" target="_blank">栗鹏菲</a>&nbsp;</span><span class="time">2026-10-13 20:19:10</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156233.html" title="上汽大众加码增程SUV，应对新能源竞争 “不做速成车”" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013195110sMTDaewPTP.png" style="width:200px;height:150px;" alt="上汽大众加码增程SUV，应对新能源竞争 “不做速成车”" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/qiche" target="_blank" class="type">汽车</a><h2><a href="https://www.chinatimes.net.cn/article/156233.html" target="_blank" title="上汽大众加码增程SUV，应对新能源竞争 “不做速成车”">上汽大众加码增程SUV，应对新能...</a></h2><p class="f12 l22">作为ID.ERA家族车型，ID.ERA 8X定位大五座中大型增程SUV，与此前上市的六座旗舰SUV ID.ERA 9X形成产品组合。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12383.html" target="_blank">刘杰</a>&nbsp;<a href="https://www.chinatimes.net.cn/user/326.html" target="_blank">于建平</a>&nbsp;</span><span class="time">2026-10-13 20:16:13</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156217.html" title="信立泰借钱回购有新进展，利润总额下滑“白马人设”还撑得住吗？" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013100111ClxS8rLxE8.jpeg" style="width:200px;height:150px;" alt="信立泰借钱回购有新进展，利润总额下滑“白马人设”还撑得住吗？" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/jiankang" target="_blank" class="type">健康</a><h2><a href="https://www.chinatimes.net.cn/article/156217.html" target="_blank" title="信立泰借钱回购有新进展，利润总额下滑“白马人设”还撑得住吗？">信立泰借钱回购有新进展，利润总额...</a></h2><p class="f12 l22">10月9日，深圳信立泰药业股份有限公司（下称“信立泰”，股票代码：002294.SZ）披露了最新回购进展公告。公司于2026年5月29日董事会通...</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12232.html" target="_blank">张斯文</a>&nbsp;</span><span class="time">2026-10-13 17:59:09</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156222.html" title="「长镜头」《三星堆：未来往事》上映在即，博纳影业两连板后回调，首部AI超写实院线电影能否撑起预期" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013152046rCYyE8rhjz.jpg" style="width:200px;height:150px;" alt="「长镜头」《三星堆：未来往事》上映在即，博纳影业两连板后回调，首部AI超写实院线电影能否撑起预期" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/gongsi" target="_blank" class="type">产业</a><h2><a href="https://www.chinatimes.net.cn/article/156222.html" target="_blank" title="「长镜头」《三星堆：未来往事》上映在即，博纳影业两连板后回调，首部AI超写实院线电影能否撑起预期">「长镜头」《三星堆：未来往事》上...</a></h2><p class="f12 l22">虽然首部AI超写实院线电影尚未上映，但博纳影业的股价已经先起飞。10月12日，博纳影业股价涨停，实现两连板，六个交易日三个涨停板。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/7939.html" target="_blank">于玉金</a>&nbsp;</span><span class="time">2026-10-13 17:54:26</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156219.html" title="9家分食不足1亿元市场，天士力“控费增利”背后的隐忧" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/202610131100473mdrG0vfJA.jpeg" style="width:200px;height:150px;" alt="9家分食不足1亿元市场，天士力“控费增利”背后的隐忧" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/jiankang" target="_blank" class="type">健康</a><h2><a href="https://www.chinatimes.net.cn/article/156219.html" target="_blank" title="9家分食不足1亿元市场，天士力“控费增利”背后的隐忧">9家分食不足1亿元市场，天士力“...</a></h2><p class="f12 l22">10月10日，天士力医药集团（600535.SH）发布公告，宣布其全资子公司天津天士力之骄药业收到国家药品监督管理局核准签发的注射用吲哚菁绿《药...</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12232.html" target="_blank">张斯文</a>&nbsp;</span><span class="time">2026-10-13 15:21:30</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156221.html" title="硬件平权加速，红旗天工07能否改变20万级纯电轿车市场格局？" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013140818RNGPvgxVJq.jpg" style="width:200px;height:150px;" alt="硬件平权加速，红旗天工07能否改变20万级纯电轿车市场格局？" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/qiche" target="_blank" class="type">汽车</a><h2><a href="https://www.chinatimes.net.cn/article/156221.html" target="_blank" title="硬件平权加速，红旗天工07能否改变20万级纯电轿车市场格局？">硬件平权加速，红旗天工07能否改...</a></h2><p class="f12 l22">当前20万级纯电赛道竞争逻辑已从基础续航、空间比拼转向核心硬件与智能能力的全面较量，天工07的打法可以概括为拿更高规格的硬件砸更低的价格。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/11390.html" target="_blank">刘凯</a>&nbsp;</span><span class="time">2026-10-13 14:37:02</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156220.html" title="从全家开户冲收益，到担心破发不敢申购，港股打新“退烧”" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261013135251Jb7zfgNtUA.jpg" style="width:200px;height:150px;" alt="从全家开户冲收益，到担心破发不敢申购，港股打新“退烧”" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/zhengquan" target="_blank" class="type">证券</a><h2><a href="https://www.chinatimes.net.cn/article/156220.html" target="_blank" title="从全家开户冲收益，到担心破发不敢申购，港股打新“退烧”">从全家开户冲收益，到担心破发不敢...</a></h2><p class="f12 l22">今年6月，一位刚接触港股打新的股民小李（化名）向静雅发了条消息，说自己又拉着两位亲戚开了港股账户。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12413.html" target="_blank">裴萌琪</a>&nbsp;</span><span class="time">2026-10-13 14:16:27</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156216.html" title="茅台重夺“股王”！公募白酒仓位砍到0.97％，险资逆势新进" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261012215901wTSTuGmCSB.jpg" style="width:200px;height:150px;" alt="茅台重夺“股王”！公募白酒仓位砍到0.97％，险资逆势新进" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/zhengquan" target="_blank" class="type">证券</a><h2><a href="https://www.chinatimes.net.cn/article/156216.html" target="_blank" title="茅台重夺“股王”！公募白酒仓位砍到0.97％，险资逆势新进">茅台重夺“股王”！公募白酒仓位砍...</a></h2><p class="f12 l22">截至二季度末，贵州茅台在公募重仓股中的排名，由一季度末的第4位降至第13位。</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/11779.html" target="_blank">张玫</a>&nbsp;</span><span class="time">2026-10-12 22:32:54</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156208.html" title="大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩预期｜大宗风云" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261012163716s4dF7zdwm8.png" style="width:200px;height:150px;" alt="大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩预期｜大宗风云" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/zhengquan" target="_blank" class="type">证券</a><h2><a href="https://www.chinatimes.net.cn/article/156208.html" target="_blank" title="大跌34％！碳酸锂期货跌破11万元创年内新低，市场提前交易供给过剩预期｜大宗风云">大跌34％！碳酸锂期货跌破11万...</a></h2><p class="f12 l22">近期碳酸锂期货持续下跌，并非现货基本面突然恶化。</p><div class="tags"><span><a href="https://www.chinatimes.net.cn/tag/2880.html" target="_blank">大宗风云</a></span></div><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/1160.html" target="_blank">叶青</a>&nbsp;</span><span class="time">2026-10-12 20:57:54</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156212.html" title="卖试剂盒不灵了，卖自己股票很行？九安医疗到底是医疗器械公司，还是风投基金" target="_blank" class="pic"><div class="pic-container"><img src="https://uploads.chinatimes.net.cn/article/202610/20261012165628tpFr4T7Tj0.jpeg" style="width:200px;height:150px;" alt="卖试剂盒不灵了，卖自己股票很行？九安医疗到底是医疗器械公司，还是风投基金" loading="lazy"/></div></a><a href="https://www.chinatimes.net.cn/finance/jiankang" target="_blank" class="type">健康</a><h2><a href="https://www.chinatimes.net.cn/article/156212.html" target="_blank" title="卖试剂盒不灵了，卖自己股票很行？九安医疗到底是医疗器械公司，还是风投基金">卖试剂盒不灵了，卖自己股票很行？...</a></h2><p class="f12 l22">10月9日，天津九安医疗电子股份有限公司（下称“九安医疗”，股票代码：002432.SZ）发布公告，截至9月30日，公司已通过集中竞价交易方式累...</p><div class="info"><span class="author"><a href="https://www.chinatimes.net.cn/user/12232.html" target="_blank">张斯文</a>&nbsp;</span><span class="time">2026-10-12 20:45:56</span><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="ad_s3"><a href="/jump/115.html" target="_blank" title="中国残疾人服务平台"><img src="https://uploads.chinatimes.net.cn/ad/202007/20200730150750Y8TKy5GAFC.png" alt="中国残疾人服务平台" rel="nofollow" width="540" height="100" /></a></div><br /></div>    <div class="newListR">
+                <div class="item"><a href="https://www.chinatimes.net.cn/article/156192.html" title="房贷贴息落地后的首个长假：一线城市热门新房售楼处人挤人，市场预计分化持续" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011184026Psr3JH0BWl.jpg" style="width:270px;height:240px;" alt="房贷贴息落地后的首个长假：一线城市热门新房售楼处人挤人，市场预计分化持续" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156192.html" target="_blank">房贷贴息落地后的首个长假：一线城市热门新房售楼处人挤人，市场预计分化持续</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/10012.html" target="_blank">李凯旋</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156197.html" title="画家李小达：走出《纠缠》，站在“身残志坚”叙事之外" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/202610112239313eVlhrpTtL.jpg" style="width:270px;height:240px;" alt="画家李小达：走出《纠缠》，站在“身残志坚”叙事之外" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156197.html" target="_blank">画家李小达：走出《纠缠》，站在“身残志坚”叙事之外</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/11535.html" target="_blank">周南</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156194.html" title="国务院批复“十五五”残疾预防行动计划 迭代升级筑牢全生命周期健康防线" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011220221R3GlFlQ1Ap.jpg" style="width:270px;height:240px;" alt="国务院批复“十五五”残疾预防行动计划 迭代升级筑牢全生命周期健康防线" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156194.html" target="_blank">国务院批复“十五五”残疾预防行动计划 迭代升级筑牢全生命周期健康防线</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/1770.html" target="_blank">王晓慧</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156196.html" title="第15万辆新能源商用车下线！比亚迪能否把客车优势复制到重卡领域？" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011222819kbvQsjb6du.png" style="width:270px;height:240px;" alt="第15万辆新能源商用车下线！比亚迪能否把客车优势复制到重卡领域？" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156196.html" target="_blank">第15万辆新能源商用车下线！比亚迪能否把客车优势复制到重卡领域？</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/11390.html" target="_blank">刘凯</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156190.html" title="赴港IPO等待监管审批，锦江酒店上半年九成利润来自铂涛集团" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011183546GC8Dmk4aAk.jpg" style="width:270px;height:240px;" alt="赴港IPO等待监管审批，锦江酒店上半年九成利润来自铂涛集团" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156190.html" target="_blank">赴港IPO等待监管审批，锦江酒店上半年九成利润来自铂涛集团</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/12327.html" target="_blank">黄指南</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156195.html" title="春风动力拿下WorldWCR三年合约，国产摩托从参赛车队走向赛事供车方" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011220835WTLbUbtTnQ.png" style="width:270px;height:240px;" alt="春风动力拿下WorldWCR三年合约，国产摩托从参赛车队走向赛事供车方" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156195.html" target="_blank">春风动力拿下WorldWCR三年合约，国产摩托从参赛车队走向赛事供车方</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/12383.html" target="_blank">刘杰</a> <a href="https://www.chinatimes.net.cn/user/326.html" target="_blank">于建平</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156189.html" title="一个放量，一个稳价！广深楼市的数字分野" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011182858frBNX9CFwq.jpg" style="width:270px;height:240px;" alt="一个放量，一个稳价！广深楼市的数字分野" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156189.html" target="_blank">一个放量，一个稳价！广深楼市的数字分野</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/12327.html" target="_blank">黄指南</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156188.html" title="板块涨超2％，14亿元主力资金抢筹！券商股突然爆发，谁是幕后推手？" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011154447qg7axGhuGF.jpg" style="width:270px;height:240px;" alt="板块涨超2％，14亿元主力资金抢筹！券商股突然爆发，谁是幕后推手？" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156188.html" target="_blank">板块涨超2％，14亿元主力资金抢筹！券商股突然爆发，谁是幕后推手？</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/157.html" target="_blank">王兆寰</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div><div class="item"><a href="https://www.chinatimes.net.cn/article/156187.html" title="央行汇率报告打破人民币单边行情预期" target="_blank"><div class="pic-m-container"><img src = "https://uploads.chinatimes.net.cn/article/202610/20261011084139LZ8jA6AJYs.jpeg" style="width:270px;height:240px;" alt="央行汇率报告打破人民币单边行情预期" loading="lazy"/></div></a><h2><a href="https://www.chinatimes.net.cn/article/156187.html" target="_blank">央行汇率报告打破人民币单边行情预期</a></h2><div style="overflow:hidden; padding-bottom:5px;"><p><a href="https://www.chinatimes.net.cn/user/2199.html" target="_blank">冉学东</a> </p><div class="info_icon"><span class="info_like"></span><span class="info_collect"></span><span class="info_comment"></span></div></div></div>    </div>
+</div>    </div>
+    <div class="mainRight">
+        
+		<div class="ad_s4">
+    	        <a href="https://www.chinatimes.net.cn/zhuanti/xjpdjsx" target="_blank" title="习近平党建思想">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202607/xjpdjsx.jpg" alt="习近平党建思想"   width="300" height="100">
+                </a>
+		</div>
+        
+        
+		<div class="ad_s4">
+    	        <a href="/zhuanti/xjpjjsx" target="_blank" title="习近平经济思想">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202207/xjpjjsx.jpg" alt="奋斗百年路，起航新征程！"   width="300" height="100">
+                </a>
+		</div>
+
+		<div class="ad_s4">
+    	        <a href="https://www.chinatimes.net.cn/zhuanti/weidazhengcheng" target="_blank" title="伟大征程">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202606/weidazhengcheng.webp" alt="伟大征程"   width="300" height="100">
+                </a>
+		</div>
+		
+		<div class="ad_s4">
+    	        <a href="https://www.chinatimes.net.cn/tag/2994.html" target="_blank" title="树立和践行正确政绩观学习教育">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202603/zhengjiguanxuexijiaoyu.webp" alt="树立和践行正确政绩观学习教育"   width="300" height="100">
+                </a>
+		</div>
+
+		<div class="ad_s4">
+    	        <a href="https://www.chinatimes.net.cn/tag/3031" target="_blank" title="赓续长征精神 奋进复兴征程">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202609/changzheng-300.webp" alt="赓续长征精神 奋进复兴征程"   width="300" height="100">
+                </a>
+		</div>
+		
+		<div class="ad_s4">
+    	        <a href="https://www.chinatimes.net.cn/zhuanti/wangluoanquan2026" target="_blank" title="2026年国家网络安全宣传周">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202609/wangluoanquan2026.jpeg" alt="2026年国家网络安全宣传周"   width="300" height="100">
+                </a>
+		</div>
+		
+		    		 
+
+		
+		<!--<div class="ad_s4">-->
+  <!--  	        <a href="https://www.chinatimes.net.cn/zhuanti/yujianmeiligongfang" target="_blank" title="遇见美丽工坊">-->
+  <!--                  <img src="https://uploads.chinatimes.net.cn/ad/202604/meiligongfang.webp" alt="遇见美丽工坊"   width="300" height="100">-->
+  <!--              </a>-->
+		<!--</div>-->
+		
+
+         <!-- //轮播2开始 -->
+        <div class="ad_s4">
+            <div id="slideCarouselAd" class="slide-carousel" style="position:relative;width:300px;height:100px;overflow:hidden;">
+                <div class="slide-track" style="display:flex;width:1200px;">
+                    
+                    <a href="https://www.chinatimes.net.cn/zhuanti/fuzhibolanhui2026" target="_blank" title="2026福祉博览会" class="slide-item" style="width:300px;height:100px;flex:0 0 300px;display:block;">
+                        <img src="https://uploads.chinatimes.net.cn/ad/202609/CREXPO2026-300.webp" alt="2026福祉博览会" width="300" height="100">
+                    </a>
+                    <a href="https://www.chinatimes.net.cn/zhuanti/yujianmeiligongfang" target="_blank" title="遇见美丽工坊" class="slide-item" style="width:300px;height:100px;flex:0 0 300px;display:block;">
+                        <img src="https://uploads.chinatimes.net.cn/ad/202604/meiligongfang.webp" alt="遇见美丽工坊"   width="300" height="100">
+                    </a>
+                    <a href="https://www.chinatimes.net.cn/zhuanti/lianbohui2026" target="_blank" title="聚焦链博会" class="slide-item" style="width:300px;height:100px;flex:0 0 300px;display:block;">
+                        <img src="https://uploads.chinatimes.net.cn/ad/202606/lianbohui2026.jpg" alt="聚焦链博会" width="300" height="100">
+                    </a>
+                    <a href="https://www.chinatimes.net.cn/article/153145.html" target="_blank" title="社会责任报告" class="slide-item" style="width:300px;height:100px;flex:0 0 300px;display:block;">
+                        <img src="https://uploads.chinatimes.net.cn/ad/202605/shehuizeren.webp" alt="社会责任报告" width="300" height="100">
+                    </a>
+                    <a href="/zhuanti/zhucanri2026" target="_blank" title="聚焦全国助残日" class="slide-item" style="width:300px;height:100px;flex:0 0 300px;display:block;">
+                        <img src="https://uploads.chinatimes.net.cn/ad/202609/2026zhucanri-300.webp" alt="聚焦全国助残日" width="300" height="100">
+                    </a>
+                </div>
+            </div>
+            <style>
+                .slide-carousel .slide-track {
+                    transition: transform 0.8s ease-in-out;
+                    will-change: transform;
+                }
+                .slide-carousel .slide-track .slide-item img {
+                    display: block;
+                }
+            </style>
+            <script>
+                (function(){
+                    function initSlideCarousel() {
+                        var wrap = document.getElementById('slideCarouselAd');
+                        if (!wrap || wrap.getAttribute('data-slide-init')) return;
+                        wrap.setAttribute('data-slide-init', '1');
+                        var track = wrap.querySelector('.slide-track');
+                        if (!track) return;
+                        var width = wrap.offsetWidth || 300;
+                        var items = track.querySelectorAll('.slide-item');
+                        if (items.length < 2) return;
+                        // 复制第一张追加到末尾，用于最后一张切回第一张时的无缝滑动
+                        track.appendChild(items[0].cloneNode(true));
+                        var current = 0; // 当前展示的图片序号（不含末尾克隆项）
+                        function go(i, animate) {
+                            if (!animate) {
+                                track.style.transition = 'none';
+                            }
+                            track.style.transform = 'translateX(-' + (i * width) + 'px)';
+                            if (!animate) {
+                                void track.offsetWidth;
+                                track.style.transition = '';
+                            }
+                        }
+                        go(0, false);
+                        setInterval(function(){
+                            current = (current + 1) % items.length;
+                            if (current === 0) {
+                                // 第3张切回第1张：先滑到末尾克隆的第1张，滑入动画结束后立即无动画归位，
+                                // 保证第1张停留时长与其他图片一致，切换间隔始终为 7 秒
+                                go(items.length, true);
+                                setTimeout(function(){
+                                    go(0, false);
+                                }, 900);
+                            } else {
+                                go(current, true);
+                            }
+                        }, 7000);
+                    }
+                    if (document.readyState === 'loading') {
+                        document.addEventListener('DOMContentLoaded', initSlideCarousel);
+                    } else {
+                        initSlideCarousel();
+                    }
+                })();
+            </script>
+        </div>
+         <!-- //轮播2结束 -->
+		
+		
+
+		
+        <div class="kxhotnews">
+            <div class="hd">
+                <h2 style="font-size: 16px;color: #c00;margin: 0;display: inline-block;font-weight: bold;">快讯</h2>
+                <span id="refresh-hot-news" style="font-size:12px;color:#999;cursor:pointer;float:right;margin-top:8px;">🔄 刷新</span>
+            </div>
+            <div class="hot-news-scroll-wrapper">
+                <div class="hot-news-scroll-inner" id="hot-news-list">
+                    <li style="text-align:center;padding:20px;color:#999;">加载中...</li>
+                </div>
+            </div>
+        </div>
+		
+		        
+
+        
+        <!--<div class="brand pt10">-->
+        <!--<div class="brand ">-->
+            <!--<div class="hd">-->
+            <!--    <h2>微信</h2>-->
+            <!--</div>-->
+        <!--    <div>-->
+        <!--        <img src="https://styles.chinatimes.net.cn/pics/index/weixinjuzhen.jpg"  width="300"  alt="微信" />-->
+        <!--    </div>-->
+        <!--</div>-->
+        
+        <div class="brand pt10">
+            <div class="hd">
+                <h2>品牌活动</h2>
+            </div>
+            <div>
+                <a href="https://www.chinatimes.net.cn/single_page/pinpaihuodong/" target="_blank">
+                <img src="https://uploads.chinatimes.net.cn/ad/202601/pinpaihuodong.webp"  width="300"  alt="品牌活动" />
+                </a>
+            </div>
+        </div>
+        
+        
+        <div class="brand pt10">
+            <div class="hd">
+                <h2>新闻精选</h2>
+            </div>
+            <div>
+                <a href="https://www.chinatimes.net.cn/news-highlights" target="_blank">
+                <img src="https://uploads.chinatimes.net.cn/ad/202511/jingxuan.webp"  width="300"  alt="新闻精选" />
+                </a>
+            </div>
+        </div>
+        
+        
+        
+
+		
+    <!--<div class="brand pt10">-->
+
+        
+            
+        <!--<div class="brand pt10">-->
+        <div class="brand">
+            <div class="hd">
+                <h2>会客厅</h2>
+            </div>
+            <div style="margin-top:10px">
+                <a href="https://www.chinatimes.net.cn/video?cid=44 " target="_blank">
+                    <img src="https://styles.chinatimes.net.cn/pics/index/hxxwhkt.jpg"  width="300"  alt="华夏新闻会客厅" />
+                </a>
+            </div>
+            <div style="margin-top:10px">
+                <a href="https://www.chinatimes.net.cn/zhuanti/gongyi_huiketing" target="_blank">
+                    <img src="https://styles.chinatimes.net.cn/pics/index/hxgyhkt.jpg"  width="300"  alt="华夏公益会客厅" />
+                </a>
+            </div>
+        </div>
+        
+        
+        <!--20230522<div class="ad_s4">-->
+        <!--        <a href="https://www.chinatimes.net.cn/zhuanti/2023quanguolianghui" target="_blank" title="聚焦2023全国两会">-->
+        <!--            <img src="https://uploads.chinatimes.net.cn/ad/202303/quanguolianghui2023.jpg" alt="聚焦2023全国两会"  width="300" height="100">-->
+        <!--        </a>-->
+        <!--</div>-->
+
+
+
+<!--
+        <div class="ad_s4">
+                <a href="https://www.chinatimes.net.cn/zhuanti/feifanshinian" target="_blank" title="非凡十年">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202209/feifanshinian.jpg" alt="非凡十年"  width="300" height="100">
+                </a>
+        </div>
+
+
+
+        <div class="ad_s4">
+                <a href="https://www.chinatimes.net.cn/tag/2364.html" target="_blank" title="人民幸福生活是最大的人权">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202205/renquan_01.jpg" alt="人民幸福生活是最大的人权"  width="300" height="100">
+                </a>
+        </div>
+-->
+
+
+
+
+<!--
+        <div class="ad_s4">
+                <a href="https://www.chinatimes.net.cn/zhuanti/canjirenhuiyi2021" target="_blank" title="全国残疾人事业工作会议专题">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202104/quanguocanjirenhuiyi2021.jpg" alt="全国残疾人事业工作会议专题" rel="nofollow" width="300" height="100">
+                </a>
+        </div>
+ --> 
+       
+<!--
+		<div class="ad_s4">
+                <a href="https://www.chinatimes.net.cn/article/108137.html" target="_blank" title="社会责任报告">
+                    <img src="https://uploads.chinatimes.net.cn/ad/202104/shehuizeren.jpg" alt="社会责任报告" rel="nofollow" width="300" height="100">
+                </a>
+        </div>
+ -->      
+
+		
+		
+
+		
+		
+		
+		
+		<div style="clear:both"></div>
+		
+        <div class="hotwords">
+    <ul>
+        <li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/article/154053.html">广西救灾一线</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/article/154053.html">广西救灾一线</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/article/154073.html">紧急驰援广西</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/article/154073.html">紧急驰援广西</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/article/154167.html">《扩大消费“十五五”规划》</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/article/154167.html">《扩大消费“十五五”规划》</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/article/154103.html">九部门出台新政助推零售业创新升级</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/article/154103.html">九部门出台新政助推零售业创新升级</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/article/154116.html">群尔库木沙漠，种下40万株红柳</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/article/154116.html">群尔库木沙漠，种下40万株红柳</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/zhuanti/jjcjrsww">聚焦残疾人“十五五”</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/zhuanti/jjcjrsww">聚焦残疾人“十五五”</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/tag/2880">大宗风云</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/tag/2880">大宗风云</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/search.html?k=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&amp;skey=657e56cf7e30b5efe76839d65083fb6e">人工智能</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/search.html?k=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&amp;skey=657e56cf7e30b5efe76839d65083fb6e">人工智能</a></li><li><a target="_blank" class="a" href="https://www.chinatimes.net.cn/tag/2864">财报异动透视镜</a><a target="_blank" class="d" href="https://www.chinatimes.net.cn/tag/2864">财报异动透视镜</a></li>    </ul>
+</div>
+<script type="text/javascript">
+    var ___lis___ = $(".hotwords li"), ___words___ = $('.a');
+    $.each(___lis___, function (i, item) {
+        $(item).mouseenter(function (e) {
+            $('.d', this).animate({top: '0px'}, 200, function () {
+            });
+        });
+        $(item).mouseleave(function (e) {
+            $('.d', this).animate({top: '98px'}, 200, function () {
+            });
+        });
+    });
+    $.each(___words___, function (i, item) {
+        $(item).find('img').length == 0 && $(item).css({"padding-top": (98 - item.offsetHeight) / 2 + "px"}) || $(item).css({"padding": 0, 'width': $(item).width() + 9 + 'px'});
+        $(item).css({
+            "visibility": "visible"
+        });
+    });
+</script>
+<div class="hotnews">
+    <div class="hd">
+        <h2>热点文章</h2>
+    </div>
+    <ul>
+        <li><a href="https://www.chinatimes.net.cn/article/156049.html" target="_blank"><img src="https://uploads.chinatimes.net.cn/article/202609/20260930142950hWFJHDxax9.jpg" title="记者实探千叶珠宝：总部无人、加盟店清仓，有人豪掷270万元抢黄金" alt="记者实探千叶珠宝：总部无人、加盟店清仓，有人豪掷270万元抢黄金" loading="lazy"/></a><div class="hotnewsbody"><h3><a href="https://www.chinatimes.net.cn/article/156049.html" title="记者实探千叶珠宝：总部无人、加盟店清仓，有人豪掷270万元抢黄金" target="_blank">记者实探千叶珠宝：总部无人、加盟店清仓，有人豪掷270万元抢黄金</a></h3></div></li><li><a href="https://www.chinatimes.net.cn/article/156074.html" target="_blank"><img src="https://uploads.chinatimes.net.cn/article/202610/20261001190053mRJvsFSTp6.jpg" title="9月PMI重回扩张区间：三大指数同步站上荣枯线，经济动能有所修复" alt="9月PMI重回扩张区间：三大指数同步站上荣枯线，经济动能有所修复" loading="lazy"/></a><div class="hotnewsbody"><h3><a href="https://www.chinatimes.net.cn/article/156074.html" title="9月PMI重回扩张区间：三大指数同步站上荣枯线，经济动能有所修复" target="_blank">9月PMI重回扩张区间：三大指数同步站上荣枯线，经济动能有所修复</a></h3></div></li><li><a href="https://www.chinatimes.net.cn/article/156079.html" target="_blank"><img src="https://uploads.chinatimes.net.cn/article/202610/20261002173452QEZLeecyHr.jpeg" title="2岁娃连吃8个月儿童装银鳕鱼汞中毒，商家称儿童装并非儿童食品" alt="2岁娃连吃8个月儿童装银鳕鱼汞中毒，商家称儿童装并非儿童食品" loading="lazy"/></a><div class="hotnewsbody"><h3><a href="https://www.chinatimes.net.cn/article/156079.html" title="2岁娃连吃8个月儿童装银鳕鱼汞中毒，商家称儿童装并非儿童食品" target="_blank">2岁娃连吃8个月儿童装银鳕鱼汞中毒，商家称儿童装并非儿童食品</a></h3></div></li><li><a href="https://www.chinatimes.net.cn/article/156106.html" target="_blank"><img src="https://uploads.chinatimes.net.cn/article/202610/20261008101110rkRXT0QnVK.jpg" title="焦炭首轮提降落地！年内累计上涨620元／吨，专家预计节后再跌2到3轮" alt="焦炭首轮提降落地！年内累计上涨620元／吨，专家预计节后再跌2到3轮" loading="lazy"/></a><div class="hotnewsbody"><h3><a href="https://www.chinatimes.net.cn/article/156106.html" title="焦炭首轮提降落地！年内累计上涨620元／吨，专家预计节后再跌2到3轮" target="_blank">焦炭首轮提降落地！年内累计上涨620元／吨，专家预计节后再跌2到3轮</a></h3></div></li><li><a href="https://www.chinatimes.net.cn/article/156065.html" target="_blank"><img src="https://uploads.chinatimes.net.cn/article/202609/20260930192704u56lH8VBBR.png" title="押注海上风电！吉鑫科技7亿元落子盐城滨海，上半年净利成色不足" alt="押注海上风电！吉鑫科技7亿元落子盐城滨海，上半年净利成色不足" loading="lazy"/></a><div class="hotnewsbody"><h3><a href="https://www.chinatimes.net.cn/article/156065.html" title="押注海上风电！吉鑫科技7亿元落子盐城滨海，上半年净利成色不足" target="_blank">押注海上风电！吉鑫科技7亿元落子盐城滨海，上半年净利成色不足</a></h3></div></li><li><a href="https://www.chinatimes.net.cn/article/156091.html" target="_blank"><img src="https://uploads.chinatimes.net.cn/article/202610/20261005172831p7ruZb5kW9.jpg" title="金价回调叠加品牌促销，黄金首饰市场迎结构性回暖｜黄金周观察" alt="金价回调叠加品牌促销，黄金首饰市场迎结构性回暖｜黄金周观察" loading="lazy"/></a><div class="hotnewsbody"><h3><a href="https://www.chinatimes.net.cn/article/156091.html" title="金价回调叠加品牌促销，黄金首饰市场迎结构性回暖｜黄金周观察" target="_blank">金价回调叠加品牌促销，黄金首饰市场迎结构性回暖｜黄金周观察</a></h3></div></li>    </ul>
+</div>
+<div class="hotnews" style="margin-bottom: 4px;">
+    <div class="hd">
+        <h2>特别策划</h2>
+    </div>
+    <div class="hot_rdcs" style=" position: relative; margin: 10px 0 0; height: 500px; overflow: hidden;">
+
+
+    <div style="--swiper-navigation-color: #fff; --swiper-pagination-color: #fff" class="swiper mySwiper2">
+        <div class="swiper-wrapper">
+            
+            
+
+            <div class="swiper-slide">
+               <a href="https://www.toutiao.com/video/7629187019180229154/" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb67.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://static.chinatimes.net.cn/h5/2026/milano2026/" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb65.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://m.chinatimes.net.cn/article/151465.html" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb64.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/zhuanti/xinchunzoujiceng2026" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb63.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://m.chinatimes.net.cn/article/150771.html" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb62.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/zhuanti/jingjinianbao2025" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb66.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/zhuanti/quanguolianghui2026" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb61.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/zhuanti/fuzhibolanhui2025" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb60.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/zhuanti/yishuhuiyan2025" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb55.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/zhuanti/feifan5nian" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb53.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/article/148216.html" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb52.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/article/148396.html" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb51.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/article/149785.html" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb46.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+            <div class="swiper-slide">
+               <a href="https://www.chinatimes.net.cn/article/149469.html" target="_blank"> 
+                    <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb47.webp" loading="lazy"/>
+               </a>
+            </div>
+            
+
+
+            
+
+            
+
+                        
+        </div>
+         
+      </div>
+      <div thumbsSlider="" class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            
+            
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb67.webp" loading="lazy"/>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb65.webp" loading="lazy"/>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb64.webp" loading="lazy"/>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb63.webp" loading="lazy" />
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb62.webp" loading="lazy" />
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb66.webp" loading="lazy"/>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb61.webp" loading="lazy" />
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb60.webp" loading="lazy" />
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb55.webp" loading="lazy" />
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb53.webp" loading="lazy" />
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb52.webp" loading="lazy" />
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb51.webp" loading="lazy"/>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb46.webp" loading="lazy"/>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://styles.chinatimes.net.cn/images/zhuanti/hb47.webp" loading="lazy"/>
+            </div>
+         
+        </div>
+      </div>
+    
+      <!-- Swiper JS -->
+            <script type="text/javascript" src="https://styles.chinatimes.net.cn/swiper/swiper-bundle.min.js"></script>
+    
+      <!-- Initialize Swiper -->
+      <script>
+        var swiper = new Swiper(".mySwiper", {
+          loop: true,
+          spaceBetween: 10,
+          slidesPerView: 4,
+          freeMode: true,
+          watchSlidesProgress: true,
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+            },
+        });
+        var swiper2 = new Swiper(".mySwiper2", {
+          loop: true,
+          spaceBetween: 10,
+        //   navigation: {
+        //     nextEl: ".swiper-button-next",
+        //     prevEl: ".swiper-button-prev",
+        //   },
+          thumbs: {
+            swiper: swiper,
+          },
+          autoplay: {
+            delay: 2500,
+            disableOnInteraction: false,
+            },
+        });
+      </script>
+            
+            
+            
+    </div>
+</div>
+
+<div class="column">
+    <div class="hd">
+        <h2><a href="https://www.chinatimes.net.cn/column" target='_blank'>专栏</a></h2>
+    </div>
+    <div class="item"><div class="authorInfo"><div class="pic fl"><a href="https://www.chinatimes.net.cn/user/12041.html" target="_blank"><img src = "https://uploads.chinatimes.net.cn/user/202308/20230830172032K7LHVdFRvM.jpg" style="width:80px;height:80px;" alt=益思 title="益思" /></a></div><div class="author"><a href="https://www.chinatimes.net.cn/user/12041.html" target="_blank">益思</a></div><div class="introduce"><a href="https://www.chinatimes.net.cn/user/12041.html" target="_blank">“益思”是华夏公益特别推出的一档公益评论专栏，结合公益慈善事业发展进程中的热点、焦点和难点，携手各界热心公益的专业人士---解读国家政策，普及公益法律，建言献计，为完善公益慈善思想、提升行业发展理念而持续努力，共创美好。</a></div></div><h3><a href="https://www.chinatimes.net.cn/article/154822.html" target="_blank">以真心塑真人，方能让艺术生命力绵长不息</a></h3></div><div class="item"><div class="authorInfo"><div class="pic fl"><a href="https://www.chinatimes.net.cn/user/3901.html" target="_blank"><img src = "https://uploads.chinatimes.net.cn/user/202210/20221029120353UzKzfssemz.jpg" style="width:80px;height:80px;" alt=李超 title="李超" /></a></div><div class="author"><a href="https://www.chinatimes.net.cn/user/3901.html" target="_blank">李超</a></div><div class="introduce"><a href="https://www.chinatimes.net.cn/user/3901.html" target="_blank">浙商证券首席经济学家</a></div></div><h3><a href="https://www.chinatimes.net.cn/article/153893.html" target="_blank">6月PMI：经济边际回暖，内需仍需修复</a></h3></div><div class="item"><div class="authorInfo"><div class="pic fl"><a href="https://www.chinatimes.net.cn/user/9167.html" target="_blank"><img src = "https://uploads.chinatimes.net.cn/user/202210/20221029120734fPgeSmjdrZ.jpg" style="width:80px;height:80px;" alt=李迅雷 title="李迅雷" /></a></div><div class="author"><a href="https://www.chinatimes.net.cn/user/9167.html" target="_blank">李迅雷</a></div><div class="introduce"><a href="https://www.chinatimes.net.cn/user/9167.html" target="_blank">中泰证券首席经济学家</a></div></div><h3><a href="https://www.chinatimes.net.cn/article/156128.html" target="_blank">再论系统思考的重要性</a></h3></div></div>
+
+<!--div class="brand pt10">
+<div class="hd">
+    <h2>微信</h2>
+</div>
+<div>
+    <img src="https://styles.chinatimes.net.cn/images/weixinjuzhen.jpg"  width="300"  alt="微信" />
+</div>
+</div-->        <div style="clear:both"></div>
+        
+        
+        <!--<div style="display: none">-->
+                    <!--</div>-->
+        
+        
+
+	   <div class="brand pt10">
+            <div>
+                <a href="https://www.chinatimes.net.cn/single_page/50.html" target="_blank" title="">  
+                    <img src="https://styles.chinatimes.net.cn/pics/index/hxjbrk.jpg" width="300" alt="">
+                </a>
+            </div>
+</div>
+
+
+    </div>
+</div>
+
+
+
+
+<!--专题开始 -->
+
+<div class="div1" style="margin-top:5px">
+    
+    <div class="hd"><h2><a href="https://www.chinatimes.net.cn/single_page/zhuanti" target="_blank">专题</a></h2>
+    </div>
+
+      <div class="swiper_one">
+        <div class="swiper-wrapper">
+            
+            <!--2026全国两会特别报道 -->
+            <div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/quanguolianghui2026" target="_blank"><img src="https://uploads.chinatimes.net.cn/ad/202603/lianghui2026-300.webp" loading="lazy"style="width:290px;height:90px;" /></a></div>
+            
+            
+            <!--2026新春走基层 -->
+            <div class="swiper-slide"><a href="https://www.chinatimes.net.cn//zhuanti/xinchunzoujiceng2026" target="_blank"><img src="https://uploads.chinatimes.net.cn/ad/202602/xczjc2026.webp" loading="lazy"style="width:290px;height:90px;" /></a></div>
+            
+            
+            
+            <!--2025（第五届）华夏公益论坛 -->
+            <div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/2025/huaxiagongyiluntan/" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt14.webp" loading="lazy"style="width:290px;height:90px;" /></a></div>
+            
+            <!--2025华夏机构投资者年会 -->
+            <div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/jigoutouzizhe2025/" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt15.webp" loading="lazy" style="width:290px;height:90px;"/></a></div>
+            
+            <!--全国第十二届残运会暨第九届特奥会 -->
+            <div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/2025/quanguocanteaohui/" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt16.webp" loading="lazy" style="width:290px;height:90px;"/></a></div>
+            
+            <!--聚焦2025华夏大健康 -->
+            <div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/dajiankang2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt24.webp" loading="lazy" style="width:290px;height:90px;"/></a></div>
+            
+            <!--第九届华夏城市产业链发展大会 -->
+            <div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/chengshichanyelian2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt17.webp" loading="lazy" style="width:290px;height:90px;"/></a></div>
+            
+            <!--2025华夏ESG管理体系大会 -->
+            <div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/esg2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt18.webp" loading="lazy" style="width:290px;height:90px;"/></a></div>
+            
+            <!--第三届链博会 -->
+            <div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/2025/lianbohui2025/" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt19.webp" loading="lazy" style="width:290px;height:90px;"/></a></div>
+            
+            <!--聚焦第35次全国助残日 -->
+            <div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/2025/quanguozhucanri/" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt21.webp" loading="lazy" style="width:290px;height:90px;"/></a></div>
+            
+            
+            <!--https://www.chinatimes.net.cn/zhuanti/szqhsj-->
+            
+             <!--2025全国两会特别报道 -->
+            <!--<div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/quanguolianghui2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt1.jpg"/></a></div>-->
+            <!--科技助残论坛特别报道-->
+            <div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/zgcforum2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt2.jpg"/></a></div>
+             <!--第二届全国社会心理服务创新发展大会 -->
+            <!--<div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/shxlfwcxfzdh2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt3.jpg"/></a></div>-->
+             <!--守望者——醉春糖之消费新动向（2025第112届全国糖酒商品交易会） -->
+            <div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/qgtjh2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt4.jpg"/></a></div>
+             <!--2025新春走基层 -->
+            <!--<div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/xinchunzoujiceng2025" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt5.jpg"/></a></div>-->
+            
+             <!--2024华夏公益周 -->
+            <!--<div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/huaxiagongyizhou2024" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt6.jpg"/></a></div>-->
+             <!--2024中国经济年报 -->
+            <!--<div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/jingjinianbao2024" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt7.jpg"/></a></div>-->
+             <!--2024巴黎残奥会专题 -->
+            <!--<div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/2024/Paralympic2024" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt8.jpg"/></a></div>-->
+             <!--2024上市公司ESG管理体系大会 -->
+            <!--<div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/2024/ESG2024" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt9.jpg"/></a></div>-->
+             <!--聚焦2024中国国际福祉博览会 -->
+            <!--<div class="swiper-slide"><a href="https://h5.chinatimes.net.cn/2024/crexpo2024" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt10.jpg"/></a></div>-->
+             <!--建国75周年 -->
+            <!--<div class="swiper-slide"><a href="https://www.chinatimes.net.cn/tag/2899.html" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt11.jpg"/></a></div>-->
+             <!--聚焦全国助残日——科技助残 我们在行动 -->
+            <!--<div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/quanguozhucanri" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt12.jpg"/></a></div>-->
+             <!--三中全会时间 -->
+            <!--<div class="swiper-slide"><a href="https://www.chinatimes.net.cn/zhuanti/sanzhongquanhui2024" target="_blank"><img src="https://styles.chinatimes.net.cn/images/zhuanti/zt13.jpg"/></a></div>-->
+            
+                        
+        </div>
+      </div>
+  </div>
+ 
+
+        <!--<script type="text/javascript" src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>-->
+        <script type="text/javascript" src="https://styles.chinatimes.net.cn/swiper/swiper-bundle.min.js"></script>
+     
+  <script>
+    var swiper = new Swiper('.swiper_one', {
+      slidesPerView: 4,
+      direction: getDirection(),
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      on: {
+        resize: function () {
+          swiper.changeDirection(getDirection());
+        },
+      },
+    });
+
+    function getDirection() {
+      var windowWidth = window.innerWidth;
+      var direction = window.innerWidth <= 760 ? 'vertical' : 'horizontal';
+
+      return direction;
+    }
+  </script>
+  
+ <!--专题结束 -->
+ 
+ 
+ 
+        <!--快讯开始 -->
+        <script>
+            // 加载热点快讯数据
+            function loadHotNews() {
+                const hotNewsList = document.getElementById('hot-news-list');
+                const refreshBtn = document.getElementById('refresh-hot-news');
+                
+                // 显示加载状态
+                if (hotNewsList) {
+                    hotNewsList.innerHTML = '<li style="text-align:center;padding:20px;color:#999;">加载中...</li>';
+                }
+                
+                // 禁用刷新按钮
+                if (refreshBtn) {
+                    refreshBtn.style.cursor = 'not-allowed';
+                    refreshBtn.style.opacity = '0.5';
+                }
+                
+                // 从 API 获取热点快讯数据（跨域访问）
+                fetch('https://kuaixun.chinatimes.net.cn/api/proxy/news/result?page=1&pageSize=10')
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('网络响应失败');
+                        }
+                        return response.json();
+                    })
+                    .then(data => {
+                        console.log('[热点快讯] API 返回数据:', data);
+                        
+                        if (data.code === 0 && data.data && data.data.list) {
+                            const newsList = data.data.list;
+                            
+                            if (newsList.length === 0) {
+                                hotNewsList.innerHTML = '<li style="text-align:center;padding:20px;color:#999;">暂无快讯</li>';
+                                return;
+                            }
+                            
+                            // 构建快讯 HTML（带时间）
+                            let html = '';
+                            newsList.forEach((news, index) => {
+                                const title = news.title || '无标题';
+                                const id = news.id || 0;
+                                const formattedTime = news.time ? news.time.substring(11, 16) : '--:--'; // 提取 HH:mm
+                                
+                                // 生成文章链接
+                                const articleUrl = `https://kuaixun.chinatimes.net.cn/a/${id}.html`;
+                                
+                                html += `
+                                    <div class="hot-news-item" style="margin-bottom:0;">
+                                        <span class="hot-news-time">${formattedTime}</span>
+                                        <a href="${articleUrl}" 
+                                           class="hot-news-title"
+                                           title="${title}" 
+                                           target="_blank"
+                                           onmouseover="this.style.color='#c00'" 
+                                           onmouseout="this.style.color='#333'">
+                                            ${title}
+                                        </a>
+                                    </div>
+                                `;
+                            });
+                            
+                            // 为了实现无缝滚动，复制一份数据
+                            html = html + html;
+                            
+                            hotNewsList.innerHTML = html;
+                            
+                            // 启用刷新按钮
+                            if (refreshBtn) {
+                                refreshBtn.style.cursor = 'pointer';
+                                refreshBtn.style.opacity = '1';
+                            }
+                            
+                            console.log('[热点快讯] 加载完成，共', newsList.length, '条');
+                        } else {
+                            throw new Error(data.message || '数据格式错误');
+                        }
+                    })
+                    .catch(error => {
+                        console.error('[热点快讯] 加载失败:', error);
+                        if (hotNewsList) {
+                            hotNewsList.innerHTML = '<li style="text-align:center;padding:20px;color:#f00;">加载失败，请稍后重试</li>';
+                        }
+                        // 启用刷新按钮
+                        if (refreshBtn) {
+                            refreshBtn.style.cursor = 'pointer';
+                            refreshBtn.style.opacity = '1';
+                        }
+                    });
+            }
+            
+            // 绑定刷新按钮事件
+            document.addEventListener('DOMContentLoaded', function() {
+                const refreshBtn = document.getElementById('refresh-hot-news');
+                if (refreshBtn) {
+                    refreshBtn.addEventListener('click', function() {
+                        loadHotNews();
+                    });
+                }
+                
+                // 页面加载时自动获取快讯
+                loadHotNews();
+            });
+        </script>
+        <!--快讯结束 -->
+        <div class="footer">
+            <div class="foot_bottom" style="width:1200px;">
+
+
+                <div class="co">
+                      <!-- 二维码区域 -->
+                    <div style="text-align:center;margin:0px auto 0px;padding:20px 0;border-top:1px solid #eee;">
+                        <!-- <p style="font-size:14px;color:#666;margin-bottom:15px;">关注我们</p> -->
+                        <div style="display:flex;justify-content:center;align-items:center;gap:30px;flex-wrap:wrap;">
+                            <div style="text-align:center;">
+                                <img src="https://styles.chinatimes.net.cn/images/QRcode/hx_weibo.webp" alt="微博二维码" style="width:120px;height:120px;object-fit:cover;border:1px solid #eee;border-radius:4px;"/>
+                                <p style="font-size:12px;color:#666;margin-top:8px;">华夏时报官方微博</p>
+                            </div>
+                            <div style="text-align:center;">
+                                <img src="https://styles.chinatimes.net.cn/images/QRcode/hx_weixin.webp" alt="微信二维码" style="width:120px;height:120px;object-fit:cover;border:1px solid #eee;border-radius:4px;"/>
+                                <p style="font-size:12px;color:#666;margin-top:8px;">华夏时报微信订阅号</p>
+                            </div>
+                            <div style="text-align:center;">
+                                <img src="https://styles.chinatimes.net.cn/images/QRcode/hx_shipinhao.webp" alt="视频号二维码" style="width:120px;height:120px;object-fit:cover;border:1px solid #eee;border-radius:4px;"/>
+                                <p style="font-size:12px;color:#666;margin-top:8px;">华夏时报视频号</p>
+                            </div>
+                            <div style="text-align:center;">
+                                <img src="https://styles.chinatimes.net.cn/images/QRcode/hx_douyin.webp" alt="抖音二维码" style="width:120px;height:120px;object-fit:cover;border:1px solid #eee;border-radius:4px;"/>
+                                <p style="font-size:12px;color:#666;margin-top:8px;">华夏时报抖音号</p>
+                            </div>
+                            <div style="text-align:center;">
+                                <img src="https://styles.chinatimes.net.cn/images/QRcode/hxcjrzs_weixin.webp" alt="华夏残疾人之声公众号二维码" style="width:120px;height:120px;object-fit:cover;border:1px solid #eee;border-radius:4px;"/>
+                                <p style="font-size:12px;color:#666;margin-top:8px;">华夏残疾人之声微信订阅号</p>
+                            </div>
+                            <div style="text-align:center;">
+                                <img src="https://styles.chinatimes.net.cn/images/QRcode/hxcjrzs_shipinhao.webp" alt="华夏残疾人之声视频号二维码" style="width:120px;height:120px;object-fit:cover;border:1px solid #eee;border-radius:4px;"/>
+                                <p style="font-size:12px;color:#666;margin-top:8px;">华夏残疾人之声视频号 </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 二维码区域结束 -->
+                    
+                    
+                    <div style="margin:0 auto;border:0px solid #000;width:600px;height:30px">
+                        <p style="font-size: 16px; text-align: center;"> <a href="/">网站首页</a> | <a href="/single_page/zhuanti/"> 专题 </a> | <a href="/search.html?k=%E6%90%9C+%E7%B4%A2+%E5%86%85+%E5%AE%B9&skey=61a0a6dd8af84e967c511bcf97270804">网站搜索</a></p>
+                    </div>
+                    
+                    <div style="margin:0 auto;border:0px solid #000;width:600px;height:30px">
+                        <p style="font-size: 12px; text-align: center;"> 中国残疾人联合会主管主办 华夏时报社运营管理 </p>
+                    </div>
+                    
+                    <p>版权所有：华夏时报社  Copyright © 2026 ChinaTimes.net.cn All Rights Reserved.</p>
+                    <p><a target="_blank" href="https://beian.miit.gov.cn" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;">京ICP备18018798号 </a> | <a target="_blank" href="https://uploads.chinatimes.net.cn/article/202409/20240924x3autcxfwxBMyTpx.jpg" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;">互联网新闻信息服务许可证：10120180015 </a>  | 	<a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010202007128" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;"><img src="https://styles.chinatimes.net.cn/images/gonganbeian.png" alt="京公网安备" /> <span>京公网安备 11010202007128号</span></a></p>
+					<a href="http://www.12377.cn" target="_blank">中国互联网举报中心</a> | 违法和不良信息举报：010-59250005
+                    | 网站技术支持：华夏时报总编室
+                    <p><a href="#" style="color:#ccc">电脑版</a> | <a href="https://m.chinatimes.net.cn/?f=pc-index">手机版</a></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="yb_conct">
+            <div class="yb_bar">
+            <ul>
+            <li class="yb_top">返回顶部</li>
+            <li class="yb_weibo">
+            <a target="_blank" href="http://weibo.com/chinatimes001" title="华夏时报">华夏时报</a>
+                <img class="hd_qr" src="https://styles.chinatimes.net.cn/images/xinlangweibo.png?v=1791941756" width="125" alt="华夏时报"/>
+            </li>
+            <li class="yb_ercode" style="height:53px;"><span>订阅号</span>
+                <img class="hd_qr" src="https://styles.chinatimes.net.cn/images/weixin.jpg?v=1791941756" width="125" alt="华夏时报"/>
+                <!--img class="hd_qr" src="https://styles.chinatimes.net.cn/images/1.png?v=1791941756" width="125" alt=""/-->
+            </li>
+            </ul>
+            </div>
+        </div>
+        <script>
+            var winPosOld = 0;
+            $(window).scroll(function(event){
+                var winPos = $(window).scrollTop();
+                
+                if(Math.abs(winPosOld)>Math.abs(winPos))
+                {
+                    $('#header').attr('style','transform: translateY(0%);transition: all 500ms cubic-bezier(0.190, 1.000, 0.220, 1.000);');
+                }else{
+                    $('#header').attr('style','transform: translateY(-100%);transition: all 500ms cubic-bezier(0.190, 1.000, 0.220, 1.000);');
+                }
+                winPosOld = winPos;
+            });
+            
+
+            /*
+            function onScroll(e) {
+                if(window.scrollY >origOffsetY){
+                    $('#header').attr('style','transform: translateY(-100%);transition: all 500ms cubic-bezier(0.190, 1.000, 0.220, 1.000);');
+                }else if(window.scrollY==0){
+                    $('#header').attr('style','transform: translateY(0%);transition: all 500ms cubic-bezier(0.190, 1.000, 0.220, 1.000);');
+                        $('#logoImg').attr('src','https://styles.chinatimes.net.cn/images/hxsb_logo.png?v=1791941756');
+                        
+                        $('#logoImg').attr('style','transition: all 500ms cubic-bezier(0.01, 0.98, 0.5, 0.91); width:170px;height:74px;');
+                        header.attr('style','transform: translateY(0%);transition: all 500ms cubic-bezier(0.190, 1.000, 0.220, 1.000);');
+                        $('#logo_box').attr('style','margin-top:0px;');
+                        $('#nav').attr('style','padding:6px 0 0 0;');
+                        $('#navinfo').attr('style','margin-top: 6px;');
+                        $('#member').attr('style','height: 70px;');
+                }else{
+                    $('#logoImg').attr('src','https://styles.chinatimes.net.cn/images/small_logo.png?v=1791941756');
+                    $('#logoImg').attr('style','transition: all 500ms cubic-bezier(0.190, 1.000, 0.220, 1.000);width:127px;height:32px;');
+                    $('#header').attr('style','height:55px;padding:0;transform: translateY(0%);transition: all 500ms cubic-bezier(0.190, 1.000, 0.220, 1.000);');
+                    header.attr('style','height:55px;padding:0;');
+                    $('#logo_box').attr('style','margin-top:10px;');
+                    $('#navinfo').attr('style','margin-top: 0px;');
+                    $('#nav').attr('style','padding:0px;');
+                    $('#member').attr('style','height: 55px;');
+                }
+                //window.scrollY >= origOffsetY ? header.addClass('headerCon_small') :header.removeClass('headerCon_small');
+                origOffsetY = window.scrollY;
+            }
+            document.addEventListener('scroll', onScroll);
+            */
+            function fource(){
+                $('.searchinput').attr('style','border:solid #8F1D22 1px; border-right:0;');
+                $('.searchbtn').attr('style','border:solid #8F1D22 1px; border-left:0;');
+            }
+            function unfource(){
+                $('.searchinput').attr('style','');
+                $('.searchbtn').attr('style','');
+            }
+            
+        </script>
+        <script>
+            $(function() {
+                    // 悬浮窗口
+                    $(".yb_conct").hover(function() {
+                            $(".yb_conct").css("right", "5px");
+                            $(".yb_bar .yb_ercode").css('height', '300px');
+                            $(".yb_bar .yb_weibo").css('height', '180px');
+                            
+                    }, function() {
+                            $(".yb_conct").css("right", "-107px");
+                            $(".yb_bar .yb_ercode").css('height', '53px');
+                            $(".yb_bar .yb_weibo").css('height', '53px');
+                    });
+                    // 返回顶部
+                    $(".yb_top").click(function() {
+                            $("html,body").animate({
+                                    'scrollTop': '0px'
+                            }, 300)
+                    });
+            });
+        </script>
+        <div style="display: none">
+
+        </div>
+
+
+
+
+<!-- hotTag-->
+  <script>
+        // 当DOM内容完全加载完成后执行以下代码
+        document.addEventListener('DOMContentLoaded', function() {
+            // 获取原始的ul元素及其li子元素
+            const originalUl = document.querySelector('.carousel-item');  // 选择类名为carousel-item的ul元素
+            // 直接克隆每个li元素，确保即使原始ul被移除，仍能保持链接和内容的对应关系
+            const items = Array.from(originalUl.children).map(item => item.cloneNode(true));  // 将ul的子元素（li）转换为数组并克隆每个元素
+            const totalItems = items.length;  // 获取li元素的总数
+            const itemsPerView = 6;  // 每次轮播显示6个li元素
+            
+            // 计算需要多少页
+            const totalPages = Math.ceil(totalItems / itemsPerView);  // 计算总页数，向上取整
+            
+            // 创建轮播容器
+            const wrapper = document.querySelector('.carousel-wrapper');  // 选择轮播包装器
+            
+            // 保存原始ul，以便稍后恢复
+            const originalUlClone = originalUl.cloneNode(true);
+            wrapper.innerHTML = '';  // 清空包装器中的内容
+            
+            // 创建每一页
+            const pages = [];  // 创建一个数组来存储所有页面
+            for (let i = 0; i < totalPages; i++) {  // 循环创建每一页
+                const pageDiv = document.createElement('div');  // 创建一个新的div元素作为页面
+                pageDiv.className = 'carousel-page';  // 为新页面设置类名
+                pageDiv.style.position = 'absolute';  // 设置页面为绝对定位
+                pageDiv.style.width = '100%';  // 设置页面宽度为100%
+                pageDiv.style.height = '100%';  // 设置页面高度为100%
+                pageDiv.style.opacity = '0';  // 设置初始透明度为0（隐藏）
+                pageDiv.style.transition = 'opacity 1.5s ease-in-out';  // 设置淡入淡出过渡效果，持续2秒
+                pageDiv.style.zIndex = '1';  // 设置初始z-index为1
+                
+                // 添加对应的li元素到此页
+                const startIndex = i * itemsPerView;  // 计算当前页的起始li索引
+                const endIndex = Math.min(startIndex + itemsPerView, totalItems);  // 计算当前页的结束li索引
+                
+                for (let j = startIndex; j < endIndex; j++) {  // 循环添加li元素到当前页
+                    if (j < items.length) {  // 确保索引不超过数组长度
+                        const clonedLi = items[j].cloneNode(true);  // 克隆li元素及其内容
+                        pageDiv.appendChild(clonedLi);  // 将克隆的li元素添加到当前页面
+                    }
+                }
+                
+                // 第一页设为可见
+                if (i === 0) {  // 如果是第一页
+                    pageDiv.style.opacity = '1';  // 设置透明度为1（显示）
+                    pageDiv.classList.add('active');  // 添加active类
+                    pageDiv.style.zIndex = '2';  // 设置活动页面的z-index为2
+                }
+                
+                pages.push(pageDiv);  // 将创建的页面添加到pages数组中
+                wrapper.appendChild(pageDiv);  // 将页面添加到轮播包装器中
+            }
+            
+            // 不再恢复原始ul，因为items数组已经包含了完整的链接和内容信息
+            // 移除原始ul，避免冲突
+            originalUl.remove();
+            
+            let currentPage = 0;  // 初始化当前页面索引为0
+            let intervalId;  // 声明定时器ID变量
+
+            // 跳转到指定页面的函数
+            function goToPage(pageIndex) {  // 接收页面索引作为参数
+                // 确保索引有效
+                if (pageIndex < 0) pageIndex = totalPages - 1;  // 如果索引小于0，则跳转到最后一页
+                if (pageIndex >= totalPages) pageIndex = 0;  // 如果索引大于等于总页数，则跳转到第一页
+                
+                // 隐藏所有页面
+                pages.forEach(page => {  // 遍历所有页面
+                    page.style.opacity = '0';  // 设置透明度为0（隐藏）
+                    page.classList.remove('active');  // 移除active类
+                    page.style.zIndex = '1';  // 重置z-index为1
+                });
+                
+                // 显示目标页面
+                pages[pageIndex].style.opacity = '1';  // 设置目标页面透明度为1（显示）
+                pages[pageIndex].classList.add('active');  // 为目标页面添加active类
+                pages[pageIndex].style.zIndex = '2';  // 设置活动页面的z-index为2
+                currentPage = pageIndex;  // 更新当前页面索引
+            }
+
+            // 跳转到下一页的函数
+            function nextPage() {  // 无参数函数
+                goToPage(currentPage + 1);  // 跳转到下一页
+            }
+
+            // 自动播放函数
+            function startAutoPlay() {  // 无参数函数
+                intervalId = setInterval(nextPage, 5000);  // 设置定时器，每5000毫秒（5秒）执行nextPage函数
+            }
+
+            // 停止自动播放函数
+            function stopAutoPlay() {  // 无参数函数
+                if (intervalId) {  // 如果定时器ID存在
+                    clearInterval(intervalId);  // 清除定时器
+                }
+            }
+
+            // 开始自动播放
+            startAutoPlay();  // 调用自动播放函数
+
+            // 鼠标悬停时暂停
+            const container = document.querySelector('.carousel-wrapper');  // 选择轮播包装器作为容器
+            container.addEventListener('mouseenter', stopAutoPlay);  // 当鼠标进入容器时停止自动播放
+            container.addEventListener('mouseleave', startAutoPlay);  // 当鼠标离开容器时开始自动播放
+        });
+    </script>
+
+
+
+
+
+
+
+        <!--[if lte IE 7]> 
+        <div class="browser-msg tc">
+          <p class="txt">为了获得更好的浏览体验，建议使用以下浏览器：</p>
+          <ul class="browsers">
+            <li>
+              <a href="http://www.google.cn/intl/zh-cn/chrome/browser/desktop/index.html" target="_blank">
+                <img class="icon" src="https://styles.chinatimes.net.cn/images/chrome.png" width="50" height="50"></img>
+                <span class="name">Chrome</span>
+              </a>
+            </li>    
+            <li>
+              <a href="http://www.firefox.com.cn" target="_blank">
+                <img class="icon" src="https://styles.chinatimes.net.cn/images/firefox.png" width="50" height="50"></img>
+                <span class="name">Firefox</span>
+              </a>
+            </li>    
+            <li>
+              <a href="http://www.apple.com/cn/safari/" target="_blank">
+                <img class="icon" src="https://styles.chinatimes.net.cn/images/safari.png" width="50" height="50"></img>
+                <span class="name">Safari</span>
+              </a>
+            </li>    
+            <li>
+              <a href="http://windows.microsoft.com/zh-cn/internet-explorer/download-ie" target="_blank">
+                <img class="icon" src="https://styles.chinatimes.net.cn/images/ie.png" width="50" height="50"></img>
+                <span class="name">IE8以上版本</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <![endif]--> 
+
+
+  <!-- 360 start --> 
+  <!-- 20200511--> 
+  <!-- end --> 
+    </body>
+</html>

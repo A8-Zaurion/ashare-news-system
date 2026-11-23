@@ -1,0 +1,13 @@
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+*.pyc
+*.log*
+nssm.exe
+config/settings.py
+config/stock_names.json
+config/performance.json
+config/auto_optimize.json
+config/credibility.json
+日志/

@@ -1,0 +1,882 @@
+{
+ "date": "2026-10-09",
+ "total": 122,
+ "by_sector": {
+  "航运": [
+   "600751"
+  ],
+  "其他计算机设备": [
+   "002197",
+   "603106",
+   "603496",
+   "603660",
+   "001229",
+   "002970",
+   "002990",
+   "300042",
+   "300130",
+   "300248",
+   "300249",
+   "300302",
+   "300324",
+   "300333",
+   "300386",
+   "300508",
+   "300552",
+   "300789",
+   "300847",
+   "301339",
+   "301391",
+   "301600"
+  ],
+  "电池化学品": [
+   "002805",
+   "300035",
+   "688148",
+   "688275",
+   "688733",
+   "000695",
+   "301292",
+   "301349"
+  ],
+  "印制电路板": [
+   "002579",
+   "300936",
+   "603175",
+   "603386",
+   "603459",
+   "605058",
+   "605258",
+   "688020",
+   "688655",
+   "001232",
+   "002134",
+   "002141",
+   "300739",
+   "301041",
+   "301132",
+   "301176",
+   "301282",
+   "301366",
+   "301628"
+  ],
+  "锂电池": [
+   "688345",
+   "000049"
+  ],
+  "半导体材料": [
+   "688584",
+   "688720",
+   "688727",
+   "688783",
+   "688797",
+   "002119",
+   "003026",
+   "300706",
+   "301678"
+  ],
+  "锂": [
+   "603399"
+  ],
+  "半导体设备": [
+   "301369",
+   "603690",
+   "688328",
+   "688419",
+   "688478",
+   "688605",
+   "688785",
+   "003043",
+   "301583",
+   "301629",
+   "301717"
+  ],
+  "垂直应用软件": [
+   "603990",
+   "300188",
+   "301162",
+   "600654",
+   "603383",
+   "688109",
+   "688171",
+   "688291",
+   "688296",
+   "688326",
+   "688479",
+   "688507",
+   "688590",
+   "688631",
+   "000948",
+   "002298",
+   "300047",
+   "300377",
+   "300380",
+   "300465",
+   "300520",
+   "300525",
+   "300542",
+   "300561",
+   "300598",
+   "300663",
+   "300730",
+   "300830",
+   "300925",
+   "300996",
+   "301337"
+  ],
+  "汽车电子电气系统": [
+   "605333",
+   "688533",
+   "688612",
+   "688667",
+   "001365",
+   "002664",
+   "002870",
+   "002937",
+   "300681",
+   "300745",
+   "300863",
+   "301221",
+   "301310",
+   "301488",
+   "301499",
+   "301607",
+   "301631",
+   "301656"
+  ]
+ },
+ "picks": [
+  {
+   "code": "600751",
+   "sector": "航运",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "002197",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "603106",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "603496",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "603660",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "001229",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "002970",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "002990",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300042",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300130",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300248",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300249",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300302",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300324",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300333",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300386",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300508",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300552",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300789",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300847",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "301339",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "301391",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "301600",
+   "sector": "其他计算机设备",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "002805",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300035",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "688148",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "688275",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "688733",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "000695",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "301292",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "301349",
+   "sector": "电池化学品",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "002579",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "300936",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "603175",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "603386",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "603459",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "605058",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "605258",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "688020",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "688655",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "001232",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "002134",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "002141",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "300739",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "301041",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "301132",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "301176",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "301282",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "301366",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "301628",
+   "sector": "印制电路板",
+   "tier": "S",
+   "landing": "preview"
+  },
+  {
+   "code": "688345",
+   "sector": "锂电池",
+   "tier": "S",
+   "landing": "first"
+  },
+  {
+   "code": "000049",
+   "sector": "锂电池",
+   "tier": "S",
+   "landing": "first"
+  },
+  {
+   "code": "688584",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "688720",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "688727",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "688783",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "688797",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "002119",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "003026",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "300706",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "301678",
+   "sector": "半导体材料",
+   "tier": "A",
+   "landing": "preview"
+  },
+  {
+   "code": "603399",
+   "sector": "锂",
+   "tier": "A",
+   "landing": "first"
+  },
+  {
+   "code": "301369",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "603690",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688328",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688419",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688478",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688605",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688785",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "003043",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301583",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301629",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301717",
+   "sector": "半导体设备",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "603990",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300188",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301162",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "600654",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "603383",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688109",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688171",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688291",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688296",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688326",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688479",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688507",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688590",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688631",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "000948",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "002298",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300047",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300377",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300380",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300465",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300520",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300525",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300542",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300561",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300598",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300663",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300730",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300830",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300925",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300996",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301337",
+   "sector": "垂直应用软件",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "605333",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688533",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688612",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "688667",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "001365",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "002664",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "002870",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "002937",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300681",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300745",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "300863",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301221",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301310",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301488",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301499",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301607",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301631",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  },
+  {
+   "code": "301656",
+   "sector": "汽车电子电气系统",
+   "tier": "B",
+   "landing": "first"
+  }
+ ]
+}

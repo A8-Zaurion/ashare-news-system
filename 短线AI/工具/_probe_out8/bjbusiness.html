@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=0.3">
+    <title>北京商报网-财经商业新闻与深度报道</title>
+    <meta name="keywords" content="北京商报,北京商报网,财经新闻,商业资讯,金融新闻,经济日报,行业报道" />
+    <meta name="description" content="《北京商报》隶属于北京日报报业集团，北京权威综合类经济日报，深耕首都财经商业、金融产经领域，拥有全域融媒体矩阵，主办北京商业、餐饮、金融业权威品牌评选活动。" />
+    <link rel="shortcut icon" href="https://upload.bbtnews.com.cn/2019/1106/1573023542651.png" />
+    <link rel="stylesheet" href="https://img.bbtnews.com.cn/templates/bbtnews/2019/css/fontSize.css">
+    <link rel="stylesheet" href="https://img.bbtnews.com.cn/templates/bbtnews/2019/css/ft-carousel.css?v=2">
+    <link rel="stylesheet" href="https://img.bbtnews.com.cn/templates/bbtnews/2019/css/Home.css?v=64">
+    <script src="https://img.bbtnews.com.cn/templates/bbtnews/2019/js/jquery-1.8.2.min.js"></script>
+    <script src="https://img.bbtnews.com.cn/templates/bbtnews/2019/js/ft-carousel.min.js"></script>
+    <script src="https://img.bbtnews.com.cn/templates/bbtnews/2019/js/moment.min.js"></script>
+    <script src="https://img.bbtnews.com.cn/templates/bbtnews/2019/js/vue.js"></script>
+    <script src>
+        (function(){
+            var bp = document.createElement('script');
+            var curProtocol = window.location.protocol.split(':')[0];
+            if (curProtocol === 'https') {
+                bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+            }
+            else {
+                bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+            }
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(bp, s);
+        })();
+    </script>
+
+    <style>
+        .hot_list:nth-child(1) .num, .hot_list:nth-child(2) .num, .hot_list:nth-child(3) .num{
+            background: #f3413d;
+        }
+        .hot_list:nth-child(1) .clearfix{
+            display: block;
+        }
+        .hot_list:nth-child(1) .thumbnail{
+            display: none;
+        }
+        .more_btn{
+            cursor: pointer;
+        }
+        .head_news p:nth-child(1){
+            font-weight:bold;
+            color:#333;
+        }
+        .right_adTwo{
+            height:auto
+        }
+        .BJ_nav{
+            width: 100%;
+            height:80px;
+            padding: 10px 0;
+        }
+        .BJ_nav .nav_list{
+            height: 100%;
+            line-height: 40px;
+        }
+        .BJ_nav .nav_list>li{
+            padding: 0 6.7px;
+            letter-spacing: 1px;
+        }
+
+        .BJ_nav .nav_list>li:hover{
+            background-color:#0091ec;
+        }
+        .moreNav{
+            position: relative;
+        }
+        .moreNav .twoNav{
+            position: absolute;
+            top: 50px;
+            left: 0;
+            background: #0091ec;
+            z-index: 10;
+            width: 120px;
+            padding: 5px;
+            text-align: center;
+            height: 300px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            scrollbar-arrow-color: #f4ae21;
+            display: none;
+        }
+        .moreNav .twoNav>li{
+            line-height: 28px;
+            font-size: 14px;
+        }
+        .moreNav .twoNav::-webkit-scrollbar {/*滚动条整体样式*/
+            width: 4px;     /*高宽分别对应横竖滚动条的尺寸*/
+            height: 4px;
+        }
+        .moreNav .twoNav::-webkit-scrollbar-thumb {/*滚动条里面小方块*/
+            border-radius: 5px;
+            -webkit-box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+            background: rgba(0,0,0,0.2);
+        }
+        .moreNav .twoNav::-webkit-scrollbar-track {/*滚动条里面轨道*/
+            -webkit-box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+            border-radius: 0;
+            background: rgba(0,0,0,0.1);
+        }
+        #head_wd{
+            width:203px;
+            height:32px;
+            background:rgba(255,255,255,1);
+            border-radius:2px;
+            border:1px solid rgba(195,195,195,1);
+            margin-top: 23px;
+            font-size: 14px;
+            padding-left: 3px;
+            padding-right: 30px;
+        }
+        .search_frame{position: relative}
+        .search-button{
+            background: url("https://upload.bbtnews.com.cn/2019/0507/1557214562716.png") no-repeat;
+            background-size: 100% 100%;
+            width: 20px;
+            height: 20px;
+            border: none;
+            outline: none;
+            margin-left: -30px;
+            line-height: 32px;
+            vertical-align: middle;
+            position: absolute;top: 30px;right: 10px
+        }
+        .bar_logo{
+            float: left;
+        }
+        .real_News{
+            width: 570px;
+            float: left;
+            margin-top: 8px;
+        }
+        .real_icon{
+            margin-left: 3px;
+        }
+        .winBox{
+            width: 450px;
+        }
+        .BJ_topBar,.BJ_nav{
+        }
+        .BJ_content{
+            background: #fff
+        }
+
+    </style>
+    <script>
+        var _hmt = _hmt || [];
+        (function() {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?440cbae9930387f2b2397b131bf2c2f1";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+</head>
+<body >
+<div class="box">
+    <!--首页广告806.html-->
+    <!--topBar-->
+    <div class="BJ_topBar">
+    <div class="wrap">
+        <div class="bar_logo">
+            <a href="/">
+                <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019/img/logo.png" alt="">
+            </a>
+        </div>
+        <div class="real_News">
+    <div class="real_icon">
+        <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019/img/real.png" alt="">
+    </div>
+    <div class="winBox">
+        <ul class="real_scroll">
+                           <li><a href="http://www.bbtnews.com.cn/2026/1014/607966.shtml" target="_blank">9月贷款“降速提质”，债券、股票融资占社融增量近50%</a> <span>2026-10-14 22:42</span></li>
+                           <li><a href="http://www.bbtnews.com.cn/2026/1014/607965.shtml" target="_blank">豆包手机冷场</a> <span>2026-10-14 22:36</span></li>
+                           <li><a href="http://www.bbtnews.com.cn/2026/1014/607964.shtml" target="_blank">多地设银行不正当竞争举报通道！从行业公约到公众监督，“反内卷”治理再进一步</a> <span>2026-10-14 22:13</span></li>
+                           <li><a href="http://www.bbtnews.com.cn/2026/1014/607963.shtml" target="_blank">跨界“追光”火速终止！东百集团收购快灵光电股权折戟</a> <span>2026-10-14 22:12</span></li>
+                           <li><a href="http://www.bbtnews.com.cn/2026/1014/607962.shtml" target="_blank">【西街观察】IPO公司莫动歪心思</a> <span>2026-10-14 22:00</span></li>
+                   </ul>
+    </div>
+</div>
+         <div class="bar_search flex">
+            <div class="search_frame" >
+                    <input class="search-input fl-l" id="head_wd" placeholder="搜索" name="q" />
+                    <button type="submit" onClick="bt_submit_onclick()" class="search-button"></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!--导航-->
+        <style>
+        .nav_list_two li{
+             padding: 0 9px !important;
+        }
+    </style>
+    <div class="BJ_nav">
+        <div class="wrap" style="width:1001px;">
+            <ul class="nav_list flex">
+                <li><a  href="https://www.bbtnews.com.cn/news/Recommend/" target="_blank"> 推荐</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/yaowenzx/zhengjingpd/" target="_blank"> 政经</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/yaowenzx/guojipd/" target="_blank"> 国际</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/yaowenzx/culture/" target="_blank"> 文化</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/shangyexinwenzhongxi/shangyepd/" target="_blank"> 商业</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/shangyexinwenzhongxi/Wine/" target="_blank"> 酒业</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/shangyexinwenzhongxi/dianshangpd/" target="_blank"> 电商</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/shangyexinwenzhongxi/canyinpd/" target="_blank"> 餐饮</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/shangyexinwenzhongxi/shishangpd/" target="_blank"> 时尚</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/chanjingzx/qichepd/" target="_blank"> 汽车</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/chanjingzx/jiankangpd/" target="_blank"> 健康</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/chanjingzx/yanglaopd/" target="_blank"> 养老</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/chanjingzx/jiaoyupd/" target="_blank"> 教育</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/Company%20Research%20New/KJPD/" target="_blank"> 科技</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/Company%20Research%20New/Fast%20moving%20consumer/" target="_blank"> 快消</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/Company%20Research%20New/rypd/" target="_blank"> 乳饮</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/Company%20Research%20New/Medical%20Channel/" target="_blank"> 医药</a></li>
+                <li><a href="https://www.bbtnews.com.cn/xmtcp/lanshipin/diyishijian/" target="_blank"> 视频</a></li>
+                <li><a href="https://www.bbtnews.com.cn/zhongwaiqiye/" target="_blank"> 中外</a></li>
+                <li><a href="https://www.bbtnews.com.cn/zhiku/" target="_blank"> 智库</a></li>
+                <li><a href="https://www.bbtnews.com.cn/magazine/" target="_blank"> 特刊</a></li>
+            </ul>
+            <ul class="nav_list flex nav_list_two">
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/Company%20Research%20New/shangshigongsipd/" target="_blank"> 上市公司</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/caijingxinwenzx/yinxinglicaipd/" target="_blank"> 银行理财</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/caijingxinwenzx/jinrongkejipd/" target="_blank"> 金融科技</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/caijingxinwenzx/Fund%20securities%20firm/" target="_blank"> 基金券商</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/caijingxinwenzx/baoxianpd/" target="_blank"> 保险</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/yaowenzx/Innovation%20Beijing/" target="_blank"> 创新北京</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/chanjingzx/lvyoupd/" target="_blank"> 高端旅游</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/shangyexinwenzhongxi/Home%20furnishing%20indu/" target="_blank"> 家居产业</a></li>
+                <li><a href="https://www.bbtnews.com.cn/chuizhipd/chanjingzx/xinbeijingloushi/" target="_blank"> 新北京楼市</a></li>
+         
+            </ul>
+        </div>
+    </div>
+
+    <!--主内容-->
+    <div class="BJ_content wrap">
+        <!--实时新闻-->
+
+        <div class="flex">
+            <!--左侧内容-->
+            <div class="left_content">
+                        <div class="head_news">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607859.shtml" target="_blank">
+                <p class="moreText" title="前8月卫健减税降费超2400亿" alt="前8月卫健减税降费超2400亿">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/1791906574936.jpg"/>
+</ a>
+        </div>
+    
+                <!--轮播以及新闻-->
+                <div class="banner_news ft-carousel" id="carouse">
+    <ul class="carousel-inner">
+                    <li class="carousel-item">
+                <a href="http://www.bbtnews.com.cn/2026/1013/607875.shtml" target="_blank">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_670_377_1791906528532.jpg"/>
+                    <div class="inner_tit moreText">
+                        <p class="moreText">阶跃手机遇上行业冷静期</p>
+                    </div>
+                </a>
+           </li>
+                    <li class="carousel-item">
+                <a href="http://www.bbtnews.com.cn/2026/1013/607867.shtml" target="_blank">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_670_377_1791906507803.jpg"/>
+                    <div class="inner_tit moreText">
+                        <p class="moreText">台架合格难消断裂质疑 尊界风波遭多重拷问</p>
+                    </div>
+                </a>
+           </li>
+                    <li class="carousel-item">
+                <a href="http://www.bbtnews.com.cn/2026/1013/607877.shtml" target="_blank">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_670_377_1791906542343.jpg"/>
+                    <div class="inner_tit moreText">
+                        <p class="moreText">3800点失而复得 沪指探底回升</p>
+                    </div>
+                </a>
+           </li>
+                    <li class="carousel-item">
+                <a href="http://www.bbtnews.com.cn/2026/1013/607866.shtml" target="_blank">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_670_377_1791906469590.jpg"/>
+                    <div class="inner_tit moreText">
+                        <p class="moreText">微软宣布史上最大自研芯片押注</p>
+                    </div>
+                </a>
+           </li>
+            </ul>
+</div>
+                <script>
+    var newsListAds = [[{"contentid":357286,"icon":"blank","iconsrc":"","title":"\u6df1\u84dd\u667a\u5e93","color":"","url":"https:\/\/xinwen.bjd.com.cn\/shenlanzhiku\/slzk?appStoryId=s663c419ae4b0ff2202faedfb","subtitle":"","suburl":"","thumb":"https:\/\/upload.bbtnews.com.cn\/\/2023\/0601\/1685606967888.jpg","description":"","time":1779457812,"pictures":[],"type":"ad"}],[{"contentid":false,"icon":"blank","iconsrc":"","title":"\u6587\u65c5\u4eac\u6d25\u5180\u4e13\u9898\u62a5\u9053","color":"","url":"https:\/\/special.bbtnews.com.cn\/240808\/index.shtml","subtitle":"","suburl":"","thumb":"https:\/\/upload.bbtnews.com.cn\/2024\/0815\/1723719742830.jpg","description":"","time":1610607199,"pictures":[],"type":"ad"}],[{"contentid":false,"icon":"blank","iconsrc":"","title":"\u5317\u4eac2022\u5e74\u51ac\u5965\u4f1a\u4e13\u9898\u62a5\u9053","color":"","url":"http:\/\/special.bbtnews.com.cn\/211025\/index.shtml","subtitle":"","suburl":"","thumb":"https:\/\/upload.bbtnews.com.cn\/2021\/1027\/1635317457314.jpg","description":"","time":1585550400,"pictures":[],"type":"ad"}],[{"contentid":false,"icon":"blank","iconsrc":"","title":"\u521b\u5efa\u6587\u660e\u57ce\u5e02\u667a\u80fd\u7ba1\u7406\u7cfb\u7edf","color":"","url":"http:\/\/www.ruiyitechs.com\/PracticeCenter.html","subtitle":"","suburl":"","thumb":"https:\/\/upload.bbtnews.com.cn\/2022\/0405\/1649139417539.png","description":"\u521b\u5efa\u6587\u660e\u57ce\u5e02\u667a\u80fd\u7ba1\u7406\u7cfb\u7edf","time":1565233357,"pictures":[],"type":"ad"}]];
+</script>
+                <script>
+    var newsFirstPage = [[{"contentid":607926,"icon":"","iconsrc":"","title":"\u52a9\u8d37\u4e1a\u81ea\u5f8b\u52a0\u7801\uff01\u4e92\u8054\u7f51\u8d37\u6b3e\u81ea\u5f8b\u7b79\u5907\u7ec4\u5c06\u6269\u5bb9\uff0c\u7d27\u76ef\u8d44\u91d1\u632a\u7528\u98ce\u9669","color":"","url":"http:\/\/www.bbtnews.com.cn\/2026\/1014\/607926.shtml","subtitle":"","suburl":"","thumb":"2026\/1014\/1791976316335.png","description":"\u4e8b\u5173\u52a9\u8d37\u884c\u4e1a\uff0c\u518d\u8fce\u81ea\u5f8b\u5c42\u9762\u5f3a\u7ea6\u675f\u3002\n\n","time":1791976317}],[{"contentid":607923,"icon":"","iconsrc":"","title":"\u5df4\u9ece\u8f66\u5c55\u683c\u5c40\u751f\u53d8\uff1a\u4f20\u7edf\u73a9\u5bb6\u7f3a\u5e2d\uff0c20\u4f59\u5bb6\u4e2d\u56fd\u8f66\u4f01\u767b\u573a","color":"","url":"http:\/\/www.bbtnews.com.cn\/2026\/1014\/607923.shtml","subtitle":"","suburl":"","thumb":"2026\/1014\/1791973571632.png","description":"10\u670813\u65e5\uff0c2026\u5e74\u5df4\u9ece\u8f66\u5c55\u6b63\u5f0f\u8fdb\u5165\u516c\u4f17\u5f00\u653e\u65e5\u3002","time":1791973576}],[{"contentid":607871,"icon":"","iconsrc":"","title":"\u897f\u5355\u5927\u60a6\u57ce\u518d\u6539\u9020 \u8fde\u5eca\u4e32\u8d77\u5546\u5708\u65b0\u573a\u666f","color":"","url":"http:\/\/www.bbtnews.com.cn\/2026\/1013\/607871.shtml","subtitle":"","suburl":"","thumb":"2026\/1013\/1791906378105.jpg","description":"\u5f00\u4e1a\u8fd120\u5e74\u7684\u5317\u4eac\u7b2c\u4e00\u5ea7\u5927\u60a6\u57ce\uff0c\u6b63\u5f0f\u542f\u52a8\u7b2c\u4e8c\u8f6e\u6539\u9020\u3002","time":1791906381}],[{"contentid":607872,"icon":"","iconsrc":"","title":"\u76d1\u7ba1\u6574\u987f\u201c\u5feb\u8fd4\u578b\u201d\u4e24\u5168\u4fdd\u9669","color":"","url":"http:\/\/www.bbtnews.com.cn\/2026\/1013\/607872.shtml","subtitle":"","suburl":"","thumb":"2026\/1013\/1791906379282.jpg","description":"2027\u5e74\u201c\u5f00\u95e8\u7ea2\u201d\u542f\u5e55\u4e4b\u9645\uff0c\u4eba\u8eab\u9669\u201c\u5feb\u8fd4\u578b\u201d\u4ea7\u54c1\u8fce\u6765\u6392\u67e5\u6574\u6539\u3002","time":1791906382}],[{"contentid":607865,"icon":"","iconsrc":"","title":"2026\uff08\u7b2c\u4e5d\u5c4a\uff09\u4e3b\u9898\u516c\u56ed\u548c\u5ea6\u5047\u533a\u53d1\u5c55\u5927\u4f1a\u5c06\u4e8e10\u670816\u65e5\u4e3e\u529e","color":"","url":"http:\/\/www.bbtnews.com.cn\/2026\/1013\/607865.shtml","subtitle":"","suburl":"","thumb":"2026\/1013\/1791906283660.jpg","description":"\u4e3a\u62a2\u6293\u201c\u5341\u4e94\u4e94\u201d\u6587\u65c5\u4ea7\u4e1a\u9ad8\u8d28\u91cf\u53d1\u5c55\u6218\u7565\u673a\u9047\uff0c\u4f9d\u6258\u5317\u4eac\u73af\u7403\u5ea6\u5047\u533a\u5f00\u56ed5\u5468\u5e74\u3001\u4e0a\u6d77\u8fea\u58eb\u5c3c\u5ea6\u5047\u533a\u5f00\u56ed10\u5468\u5e74\u7684\u884c\u4e1a\u53d1\u5c55\u8282\u70b9\uff0c\u52a9\u529b\u5317\u4eac\u57ce\u5e02\u526f\u4e2d\u5fc3\u6587\u65c5\u4ea7\u4e1a\u96c6\u7fa4\u5efa\u8bbe\uff0c\u63a8\u52a8\u4e3b\u9898\u516c\u56ed\u884c\u4e1a\u5411\u79d1\u6280\u8d4b\u80fd\u3001IP\u521b\u65b0\u3001\u4f53\u9a8c\u5347\u7ea7\u65b9\u5411\u8f6c\u578b\u5347\u7ea7\uff0c10\u670816\u65e5\uff0c\u7531\u4e2d\u56fd\u65c5\u6e38\u7814\u7a76\u9662\u6307\u5bfc\uff0c\u5317\u4eac\u9996\u5bf0\u6587\u5316\u65c5\u6e38\u6295\u8d44\u6709\u9650\u516c\u53f8\uff08\u4ee5\u4e0b\u7b80\u79f0\u201c\u9996\u5bf0\u6295\u8d44\u201d\uff09\u4e0e\u5317\u4eac\u5546\u62a5\u793e\u8054\u5408\u4e3b\u529e\uff0c\u897f\u8857\u4f20\u5a92\u627f\u529e\u76842026\uff08\u7b2c\u4e5d\u5c4a\uff09\u4e3b\u9898\u516c\u56ed\u548c\u5ea6\u5047\u533a\u53d1\u5c55\u5927\u4f1a\uff08\u4ee5\u4e0b\u7b80\u79f0\u201c\u5927\u4f1a\u201d\uff09\u5c06\u5728\u4eac\u4e3e\u529e\u3002","time":1791906284}]];
+</script>
+                <!--新闻列表-->
+                <div id="news-container">
+                    <news-list />
+                </div>
+            </div>
+            <!--右侧内容-->
+            <div class="right_content">
+
+                <div class="lan_video">
+    <div class="video_nav">
+        <a href="http://www.bbtnews.com.cn/xmtcp/lanshipin/diyishijian/" target="_blank">
+            <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019/img/lanVideo.png" alt="">
+        </a>
+    </div>
+    <div class="video_top">
+        <a href="http://www.bbtnews.com.cn/2024/1010/532587.shtml" target="_blank">
+            <div class="video_imgCont">
+                <img src="https://upload.bbtnews.com.cn/2024/1010/thumb_317_164_1728547642988.png" alt="">   <!-- 视频详情-->
+                <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019//img/videBtn.png" alt="">
+            </div>
+            <div class="video_title textMoreTwo">李波涛：深蓝智库建设代表着媒体向“新”而行，是融合发展的必然</div>
+        </a>
+    </div>
+    <div class="video_bottom flex">
+                       <div class="video_small ">
+                    <a href="http://www.bbtnews.com.cn/2024/1010/532590.shtml" target="_blank">
+                        <div class="video_imgCont">
+                            <img src="https://upload.bbtnews.com.cn/2024/1010/thumb_154_80_1728547396583.png" alt="">   <!-- 视频详情-->
+                            <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019//img/videBtn.png" alt="">
+                        </div>
+                        <div class="video_title textMoreTwo">北京日报超级客户端“北京商报版”正式上线 </div>
+                    </a>
+                </div>
+                           <div class="video_small ">
+                    <a href="http://www.bbtnews.com.cn/2024/1010/532589.shtml" target="_blank">
+                        <div class="video_imgCont">
+                            <img src="https://upload.bbtnews.com.cn/2024/1010/thumb_154_80_1728547677519.png" alt="">   <!-- 视频详情-->
+                            <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019//img/videBtn.png" alt="">
+                        </div>
+                        <div class="video_title textMoreTwo">服贸会今日开幕了 跟着记者抢先看亮点</div>
+                    </a>
+                </div>
+                </div>  
+</div>
+                <div class="right_line"></div>
+
+                <div class="magazine_culture">
+    <div class="right_title">《中外企业文化》</div>
+    <a href="/" target="_blank">
+        <div class="flex magazine_cont">
+            <div class="data_img">
+                <img src="https://upload.bbtnews.com.cn/2024/1010/1728549404100.png" alt="《中外企业文化》杂志">
+            </div>
+            <div class="magazine_detail">
+                <div class="magazine_title">向新要质，以改发力</div>
+                <div class="periodical_num">CN 11-3656/G0</div>
+                <div class="periodical_num">ISSN 1006-6462</div>
+                <div class="periodical_num">出刊期数：月刊</div>
+                <div class="flex magazine_price ">
+                    <div class="new_price">
+                        价格：<span>20.00</span>
+                    </div>
+                    <div class="balance">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="subscribe_btn ">
+            在线订阅
+        </div>
+    </a>
+</div>
+                <div class="right_line"></div>
+
+                <div class="magazine_data">
+    <div class="data_top">
+        <div class="right_title">《系列专题报告》</div>
+        <div class="moreBtn">
+            <a href="https://www.bbtnews.com.cn/magazine/wce/2025/355/" target="_blank">
+                查看更多>>
+            </a>
+        </div>
+    </div>
+    <a href="https://www.bbtnews.com.cn/magazine/wce/2025/355/" target="_blank">
+        <div class="flex magazine_cont">
+            <div class="data_img">
+                <img src="https://upload.bbtnews.com.cn/2026/0115/1768456886714.png">
+            </div>
+            <div class="magazine_detail">
+                <div class="magazine_title">深蓝智库年度系列专题报告</div>
+            </div>
+        </div>
+        <div class="subscribe_btn">
+            在线阅读
+        </div>
+    </a>
+</div>
+                <div class="right_line"></div>
+
+                <div class="digital_newspaper">
+    <div class="newspaper_top flex">
+        <div class="right_title">数字报</div>
+        <div class="moreBtn">
+            <a href="https://epaper.bbtnews.com.cn/epaper/index.html" target="_blank">
+                查看更多>>
+            </a>
+        </div>
+    </div>
+    <div class="newspaper_img">
+        <a href="https://epaper.bbtnews.com.cn/epaper/index.html" target="_blank">
+            <img id="epaper_img" src="https://epaperapi.bbtnews.com.cn//upload/music/20260119/1_1.jpg.jpg.jpg" alt="2024-08-08期" />
+        </a>
+    </div>
+</div>
+
+                <div class="right_line"></div>
+
+                <div class="right_adTwo">
+    <a href="https://special.bbtnews.com.cn/241114/index.shtml" target="_blank">
+        <img src="https://upload.bbtnews.com.cn/2026/0203/1770107444421.jpg" alt="">
+    </a>
+    <div class="close_btn"></div>
+</div>
+
+                <div class="right_line"></div>
+
+                <div class="sb_observe">
+    <div class="right_title">商报观察</div>
+    <div class="container">
+        <ul class="observe_list">
+                                    <li class="observe_listDetail">
+                            <a href="http://www.bbtnews.com.cn/2026/1013/607751.shtml" class="flex" target="_blank">
+                                <div class="observe_img">
+                                    <img src="https://upload.bbtnews.com.cn/2019/0312/thumb_100_80_1552352841840.png"
+                                         alt="">
+                                </div>
+                                <div class="observe_cont">
+                                    <p>别让“速成车”毁了汽车创新 </p>
+                                    <p>文丨陶凤      
+</p>
+                                </div>
+                            </a>
+                        </li>
+                                            <li class="observe_listDetail">
+                            <a href="http://www.bbtnews.com.cn/2026/1013/607878.shtml" class="flex" target="_blank">
+                                <div class="observe_img">
+                                    <img src="https://upload.bbtnews.com.cn/2019/0312/thumb_100_80_1552352841909.png"
+                                         alt="">
+                                </div>
+                                <div class="observe_cont">
+                                    <p>大盘调整期增持回购利好效应更强 </p>
+                                    <p>文丨周科竞</p>
+                                </div>
+                            </a>
+                        </li>
+                                            <li class="observe_listDetail">
+                            <a href="http://www.bbtnews.com.cn/2025/0115/544106.shtml" class="flex" target="_blank">
+                                <div class="observe_img">
+                                    <img src="https://upload.bbtnews.com.cn/2019/0312/thumb_100_80_1552352841244.png"
+                                         alt="">
+                                </div>
+                                <div class="observe_cont">
+                                    <p>提振消费，“大力出奇迹” </p>
+                                    <p>文丨韩哲</p>
+                                </div>
+                            </a>
+                        </li>
+                                            <li class="observe_listDetail">
+                            <a href="http://www.bbtnews.com.cn/2026/1008/607435.shtml" class="flex" target="_blank">
+                                <div class="observe_img">
+                                    <img src="https://upload.bbtnews.com.cn/2019/0312/thumb_100_80_1552352841929.png"
+                                         alt="">
+                                </div>
+                                <div class="observe_cont">
+                                    <p>苹果强制开发者适配 折叠屏后来者很急切 </p>
+                                    <p>文 | 张绪旺      
+</p>
+                                </div>
+                            </a>
+                        </li>
+                           
+        </ul>
+    </div>
+</div>
+
+                <div class="right_adSmall right_threeAD">
+    <a href="" target="_blank">
+        <img src="https://upload.bbtnews.com.cn/2026/0527/1779857676388.jpg" alt="">
+    </a>
+    <div class="close_btn"></div>
+</div>
+
+
+                <div class="brand_activity">
+    <div class="right_title">品牌活动</div>
+    <div class="brandActivity_cont">
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/zhiku/" class="img" title="深蓝智库年度论坛" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/2024/1014/thumb_1728887223831.png"
+                         class="scale"
+                         alt="深蓝智库年度论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    深蓝智库年度论坛
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2024/0722/522852.shtml" class="img" title="深蓝智库系列沙龙" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/2024/1014/thumb_1728887218876.png"
+                         class="scale"
+                         alt="深蓝智库系列沙龙" height="124">
+                </div>
+                <div class="brand-title">
+                    深蓝智库系列沙龙
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://special.bbtnews.com.cn/211123/index.shtml" class="img" title="北京十大商业品牌" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502352438399.jpg"
+                         class="scale"
+                         alt="北京十大商业品牌" height="124">
+                </div>
+                <div class="brand-title">
+                    北京十大商业品牌
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2024/0914/530233.shtml" class="img" title="北京餐饮品牌大会" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1509254219470.jpg"
+                         class="scale"
+                         alt="北京餐饮品牌大会" height="124">
+                </div>
+                <div class="brand-title">
+                    北京餐饮品牌大会
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2024/0916/530374.shtml" class="img" title="智慧康养前沿论坛" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1524638865696.png"
+                         class="scale"
+                         alt="智慧康养前沿论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    智慧康养前沿论坛
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2024/0914/530215.shtml" class="img" title="酒业文化论坛" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1501651711537.jpg"
+                         class="scale"
+                         alt="酒业文化论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    酒业文化论坛
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358464320.jpg"
+                         class="scale"
+                         alt="北京金融论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    北京金融论坛
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2017/0623/198806.shtml" class="img" title="北京新能源汽车促销节" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358421340.jpg"
+                         class="scale"
+                         alt="北京新能源汽车促销节" height="124">
+                </div>
+                <div class="brand-title">
+                    北京新能源汽车促销节
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://special.bbtnews.com.cn/200204-1/" class="img" title="企业社会责任峰会" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/2024/1014/thumb_1728889254458.png"
+                         class="scale"
+                         alt="企业社会责任峰会" height="124">
+                </div>
+                <div class="brand-title">
+                    企业社会责任峰会
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2020/1208/378799.shtml" title="北京商业高峰论坛" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502352483866.jpg"
+                         class="scale"
+                         alt="北京商业高峰论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    北京商业高峰论坛
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://mp.weixin.qq.com/s/_vlwbHwNphiXoUzsbR4FHQ"
+               class="img" title="艺势峰会" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/2024/1015/thumb_1728960902513.jpg"
+                         class="scale"
+                         alt="艺势峰会" height="124">
+                </div>
+                <div class="brand-title">
+                    艺势峰会
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2020/1201/377832.shtml" title="SCPR" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358398238.jpg"
+                         class="scale"
+                         alt="SCPR" height="124">
+                </div>
+                <div class="brand-title">
+                    SCPR
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://mp.weixin.qq.com/s?__biz=MjM5ODg0NzYwMQ==&mid=2650429031&idx=4&sn=2ba2ded27aca4f3966f0629ffe085b65&chksm=beca837989bd0a6fabfda58479c727c081225c63a7882c5faf5c5ddc22e5c4b07e62823c99be&mpshare=1&scene=23&srcid=08104JyHGdwwjVYDS4aI8j3w#rd"
+               class="img" title="中国家居品牌大会" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358320554.jpg"
+                         class="scale"
+                         alt="中国家居品牌大会" height="124">
+                </div>
+                <div class="brand-title">
+                    中国家居品牌大会
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2016/0823/158705.shtml" class="img" title="在线教育趋势论坛" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358348445.jpg"
+                         class="scale"
+                         alt="在线教育趋势论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    在线教育趋势论坛
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2016/1226/175520.shtml" class="img" title="智慧物流论坛" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502352424780.jpg"
+                         class="scale"
+                         alt="智慧物流论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    智慧物流论坛
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://mp.weixin.qq.com/s/5OG9GWYPd8MkYXf1AKJfVg" class="img" title="510工程" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502594004888.jpg"
+                         class="scale"
+                         alt="510工程" height="124">
+                </div>
+                <div class="brand-title">
+                    510工程
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2024/0914/530233.shtml" class="img" title="中国餐饮十大品牌" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358333968.jpg"
+                         class="scale"
+                         alt="中国餐饮十大品牌" height="124">
+                </div>
+                <div class="brand-title">
+                    中国餐饮十大品牌
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502352447115.jpg"
+                         class="scale"
+                         alt="电子商务大会" height="124">
+                </div>
+                <div class="brand-title">
+                    电子商务大会
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358436838.jpg"
+                         class="scale"
+                         alt="北京拍卖季" height="124">
+                </div>
+                <div class="brand-title">
+                    北京拍卖季
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2016/0726/155801.shtml" class="img" title="跨境电商消费体验季" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358573705.jpg"
+                         class="scale"
+                         alt="跨境电商消费体验季" height="124">
+                </div>
+                <div class="brand-title">
+                    跨境电商消费体验季
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2017/0309/184410.shtml" title="互联网共享用车论坛" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502352464800.jpg"
+                         class="scale"
+                         alt="互联网共享用车论坛" height="124">
+                </div>
+                <div class="brand-title">
+                    互联网共享用车论坛
+                </div>
+            </a>
+        </div>
+        <div class="brand" style="pointer-events: none;">
+            <a href="https://fcdc.net.cn/" class="img" title="中国酒业品牌价值榜" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358309728.jpg"
+                         class="scale"
+                         alt="中国酒业品牌价值榜" height="124">
+                </div>
+                <div class="brand-title">
+                    中国酒业品牌价值榜
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://mp.weixin.qq.com/s/IlrVCp1E2YH1Jcwg93YxGw" class="img" title="节能产品促销节" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358449778.jpg"
+                         class="scale"
+                         alt="节能产品促销节" height="124">
+                </div>
+                <div class="brand-title">
+                    节能产品促销节
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2019/1114/325543.shtml" class="img" title="老年消费月" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1509061048470.png"
+                         class="scale"
+                         alt="老年消费月" height="124">
+                </div>
+                <div class="brand-title">
+                    老年消费月
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2018/0702/250304.shtml" title="京燕杯" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1501649848766.jpg"
+                         class="scale"
+                         alt="京燕杯" height="124">
+                </div>
+                <div class="brand-title">
+                    京燕杯
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2020/1210/379087.shtml" title="金融十大品牌" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1501649663907.jpg"
+                         class="scale"
+                         alt="金融十大品牌" height="124">
+                </div>
+                <div class="brand-title">
+                    金融十大品牌
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358706735.jpg"
+                         class="scale"
+                         alt="北京品牌推介活动" height="124">
+                </div>
+                <div class="brand-title">
+                    北京品牌推介活动
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2020/0115/332580.shtml" title="跨年促销节" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358590264.jpg"
+                         class="scale"
+                         alt="跨年促销节" height="124">
+                </div>
+                <div class="brand-title">
+                    跨年促销节
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2017/0306/183834.shtml" class="img" title="中国书画名人堂" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502594745131.jpg"
+                         class="scale"
+                         alt="中国书画名人堂" height="124">
+                </div>
+                <div class="brand-title">
+                    中国书画名人堂
+                </div>
+            </a>
+        </div>
+        <div class=" brand">
+            <a href="https://www.bbtnews.com.cn/2017/0309/184399.shtml" title="王府井消费地图" target="_blank">
+                <div class="brand-img">
+                    <img src="https://upload.bbtnews.com.cn/home/thumb_124_124_1502358381712.jpg"
+                         class="scale"
+                         alt="王府井消费地图" height="124">
+                </div>
+                <div class="brand-title">
+                    王府井消费地图
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+
+                <div class="brand_style">
+    <div class="style_classify">
+        <a href="https://special.bbtnews.com.cn/241017/index.shtml" target="_blank">
+            <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019/img/juzhen.png" alt="">
+        </a>
+    </div>
+    <div class="style_classify">
+        <a href="https://special.bbtnews.com.cn/241017-1/index.shtml" target="_blank">
+            <img src="https://upload.bbtnews.com.cn/2024/1017/1729146894969.jpg" alt="">
+        </a>
+    </div>
+    <div class="style_classify">
+        <a href="https://special.bbtnews.com.cn/170424-1/" target="_blank">
+            <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019/img/shop.png" alt="">
+        </a>
+    </div>
+</div>
+
+                <div class="right_line"></div>
+
+
+
+                <ul>
+    <li class="hot_list ">
+        <span class="num">01</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607751.shtml" class="flex" title="别让“速成车”毁了汽车创新" href="http://www.bbtnews.com.cn/2026/1013/607751.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2022/0427/thumb_93_62_1651042203161.png">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">别让“速成车”毁了汽</p>
+                    <p class="textMoreTwo">近日，四部门发布加强汽车产品创新设计和研...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607751.shtml" target="_blank">别让“速成车”毁了汽车创新 </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">02</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607758.shtml" class="flex" title="北京推住宅“悬浮”试点" href="http://www.bbtnews.com.cn/2026/1013/607758.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791821012378.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">北京推住宅“悬浮”试</p>
+                    <p class="textMoreTwo">10月12日，北京市规自委发布《关于本市住宅...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607758.shtml" target="_blank">北京推住宅“悬浮”试点 </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">03</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1011/607623.shtml" class="flex" title="金价震荡之下 银行扎堆积存金“打折”抢客" href="http://www.bbtnews.com.cn/2026/1011/607623.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1011/thumb_93_62_1791733515415.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">金价震荡之下 银行扎</p>
+                    <p class="textMoreTwo">今年以来，国际金价走出大幅震荡行情。</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1011/607623.shtml" target="_blank">金价震荡之下 银行扎堆积存金“打折”抢客 </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">04</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607753.shtml" class="flex" title="2030年北京中心城区绿色出行比例将达78%" href="http://www.bbtnews.com.cn/2026/1013/607753.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791820921253.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">2030年北京中心城区绿</p>
+                    <p class="textMoreTwo">10月12日，《北京市“十五五”时期现代综合...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607753.shtml" target="_blank">2030年北京中心城区绿色出行比例将达78% </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">05</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607866.shtml" class="flex" title="微软宣布史上最大自研芯片押注" href="http://www.bbtnews.com.cn/2026/1013/607866.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791906294962.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">微软宣布史上最大自研</p>
+                    <p class="textMoreTwo">明年起，微软将以吉瓦级规模部署新一代自研...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607866.shtml" target="_blank">微软宣布史上最大自研芯片押注 </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">06</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607871.shtml" class="flex" title="西单大悦城再改造 连廊串起商圈新场景" href="http://www.bbtnews.com.cn/2026/1013/607871.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791906378105.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">西单大悦城再改造 连</p>
+                    <p class="textMoreTwo">开业近20年的北京第一座大悦城，正式启动第...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607871.shtml" target="_blank">西单大悦城再改造 连廊串起商圈新场景 </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">07</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607872.shtml" class="flex" title="监管整顿“快返型”两全保险" href="http://www.bbtnews.com.cn/2026/1013/607872.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791906379282.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">监管整顿“快返型”两</p>
+                    <p class="textMoreTwo">2027年“开门红”启幕之际，人身险“快返型...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607872.shtml" target="_blank">监管整顿“快返型”两全保险 </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">08</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607750.shtml" class="flex" title="2026北京接诉即办改革论坛发布多项治理研究成果" href="http://www.bbtnews.com.cn/2026/1013/607750.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791820861684.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">2026北京接诉即办改革</p>
+                    <p class="textMoreTwo">10月12日，2026北京接诉即办改革论坛在国家...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607750.shtml" target="_blank">2026北京接诉即办改革论坛发布多项治理研究 </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">09</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607752.shtml" class="flex" title="2026诺奖：让经济稳定“可判断”" href="http://www.bbtnews.com.cn/2026/1013/607752.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791820901661.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">2026诺奖：让经济稳定</p>
+                    <p class="textMoreTwo">在全球能源危机、地区通胀高企，经济指标剧...</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607752.shtml" target="_blank">2026诺奖：让经济稳定“可判断” </a>
+        </div>
+    </li>
+
+        <li class="hot_list ">
+        <span class="num">10</span>
+        <div class="clearfix">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607755.shtml" class="flex" title="京东抢跑“双11” 电商竞争逻辑生变" href="http://www.bbtnews.com.cn/2026/1013/607755.shtml" target="_blank">
+                <div class="clearfix_img">
+                    <img src="https://upload.bbtnews.com.cn/2026/1013/thumb_93_62_1791820952570.jpg">
+                </div>
+                <div class="clearfix_detail">
+                    <p class="moreText">京东抢跑“双11” 电</p>
+                    <p class="textMoreTwo">今年“双11”，京东打出第一枪。</p>
+                </div>
+            </a>
+        </div>
+        <div class=" moreText thumbnail ">
+            <a href="http://www.bbtnews.com.cn/2026/1013/607755.shtml" target="_blank">京东抢跑“双11” 电商竞争逻辑生变 </a>
+        </div>
+    </li>
+
+    </ul>
+
+
+
+
+                <div class="right_adSmall">
+    <a href="https://www.bbtnews.com.cn/" target="_blank">
+        <img src="https://upload.bbtnews.com.cn//2024/1017/1729146891891.jpg" alt="">
+    </a>
+    <div class="close_btn"></div>
+</div>
+
+            </div>
+        </div>
+    </div>
+    <!--相关连接-->
+    <div class="BJ_related">
+    <div class="related_cont">
+        <div class="related_title">
+            <div class="related_title_cont">
+                <div class="FriendshipBtn">
+                    <p class="titleTar">友情链接</p>
+                    <p class="transverseLine "></p>
+                </div>
+                <div class="related_line">|</div>
+                <div class="CooperativeBtn">
+                    <p class="titleTar">合作伙伴</p>
+                    <p class="transverseLine nowHide"></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="Friendship">
+            <ul class="related_one">
+                <li><a href="https://bjrbdzb.bjd.com.cn/bjrb/mobile/2022/20220817/20220817_m.html?v=1660719342801#page0" target="_blank">北京日报 </a></li>
+                <li><a href="https://bjrbdzb.bjd.com.cn/bjwb/mobile/2022/20220817/20220817_m.html?v=1660719356187#page0" target="_blank">北京晚报</a></li>
+                <li><a href="http://www.bjd.com.cn/" target="_blank">京报网</a></li>
+                <li><a href="http://www.eeo.com.cn/" target="_blank">经济观察报</a></li>
+                <li><a href="http://www.eastmoney.com/" target="_blank">东方财富</a></li>
+                <li><a href="http://www.caijing.com.cn/" target="_blank">财经网</a></li>
+                <li><a href="https://www.yicai.com/" target="_blank">第一财经</a></li>
+                <li><a href="http://www.china.com.cn/" target="_blank">中国网</a></li>
+                <li><a href="https://www.china.com/" target="_blank">中华网</a></li>
+                <li><a href="http://www.chinanews.com/" target="_blank">中国新闻网</a></li>
+                <li><a href="http://www.jwview.com/" target="_blank">中新经纬</a></li>
+                <li><a href="https://www.cls.cn/" target="_blank">财联社</a></li>
+                <li><a href="http://www.cnki.net/" target="_blank">中国知网</a></li>
+                <li><a href="http://www.cyol.net/" target="_blank">中国青年报</a></li>
+                <li><a href="http://www.21jingji.com/" target="_blank">21世纪经济报道</a></li>
+                <li><a href="http://www.zqrb.cn/" target="_blank">证券日报</a></li>
+                <li><a href="http://www.investorchina.cn/" target="_blank">思维财经</a></li>
+                <li><a href="https://www.nbd.com.cn/" target="_blank">每日经济新闻</a></li>   
+                <li><a href="http://www.ynet.com/index.html" target="_blank">北京青年报</a></li> 
+                <li><a href="http://www.eastday.com/" target="_blank">东方网</a></li>
+                <li><a href="https://www.cnfin.com/" target="_blank">新华财经</a></li> 
+                <li><a href="http://www.hbjjrb.com/" target="_blank">河北经济网</a></li> 
+            </ul>
+        </div>
+        <div class="Cooperative">
+            <ul class="Cooperative_cont">
+                <li><a href="http://www.ciftis.org" target="_blank">中国(北京)国际服务贸易交易会</a></li>
+                <li><a href="https://www.toutiao.com/" target="_blank">今日头条</a></li>
+                <li><a href="https://www.baidu.com/" target="_blank">百度</a></li>
+                <li><a href="https://www.sina.com.cn/" target="_blank">新浪</a></li>
+                <li><a href="https://www.qq.com/" target="_blank">腾讯</a></li>
+                <li><a href="https://www.163.com/" target="_blank">网易</a></li>
+                <li><a href="http://business.sohu.com/" target="_blank">搜狐财经</a></li>
+                <li><a href="http://www.yidianzixun.com/" target="_blank">一点资讯</a></li>
+                <li><a href="https://www.huawei.com/cn/" target="_blank">华为</a></li>
+                <li><a href="https://www.360.cn/" target="_blank">360</a></li>
+                <li><a href="https://www.iqiyi.com/" target="_blank">爱奇艺</a></li>
+                <li><a href="https://www.ximalaya.com/" target="_blank">喜马拉雅</a></li>
+                <li><a href="https://www.bilibili.com/" target="_blank">哔哩哔哩</a></li>
+                <li><a href="https://www.douyin.com/" target="_blank">抖音</a></li>
+                <li><a href="https://www.kuaishou.com/" target="_blank">快手</a></li>
+                <li><a href="http://mp.yangshipin.cn/" target="_blank">央视频</a></li>
+                <li><a href="https://xueqiu.com/" target="_blank">雪球</a></li>
+                <li><a href="https://www.zhihu.com/" target="_blank">知乎</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+    <!--底部导航-->
+    <div class="item_bottom_nav">
+    <div class="item_bottom_cont">
+        <div class="item_bottom_img">
+            <img src="https://img.bbtnews.com.cn/templates/bbtnews/2019/img/bottom_login.png" alt="">
+        </div>
+        <div class="item_bottom_detail">
+            <div class="link">
+                <a href="http://special.bbtnews.com.cn/170424-1/" target="_blank">商报简介</a><span>|</span>
+                <a href="http://www.bbtnews.com.cn/about/copyright.shtml" target="_blank">版权声明</a><span>|</span>
+                <a href="http://www.bbtnews.com.cn/" target="_blank">在线反馈</a><span>|</span>
+                <a href="http://www.bbtnews.com.cn/about/contact.shtml" target="_blank">联系我们</a><span>|</span>
+                <a href="http://www.bbtnews.com.cn/guanggao/" target="_blank">广告</a> 
+            </div>
+            <p>本网站所有内容属北京商报社有限公司，未经许可不得转载。 商报总机：010-64101978 版权合作：010-64101926</p>
+            <p>商报地址：北京市朝阳区和平里西街21号 邮编：100013 法律顾问：北京市中同律师事务所（010-82011988） </p>
+            <p style="position: relative;"><a target="_blank" href="https://xyt.xinchacha.com/getpcInfo?sn=1534741770015838208&certType=8&url=*.bbtnews.com.cn"><img style="width:33px;height:15px;" src="https://xyt.xinchacha.com/img/icon/icon8.png"></a><img style="width:33px;height:15px;" src="https://upload.bbtnews.com.cn/2021/1221/1640063174488.png"><a style="color:#777" target="_blank" href="https://www.12377.cn/">网上有害信息举报</a>&nbsp;&nbsp;违法和不良信息举报电话：010-84276691  举报邮箱：bjsb@bbtnews.com.cn</p>
+            <p><a style="color:#777" href="https://beian.miit.gov.cn">ICP备案编号：京ICP备08003726号-1</a>&nbsp;&nbsp;<img src="https://upload.bbtnews.com.cn/2021/0826/1629956823826.png" style="height:13px;"/><a target="_blank" style="color:#777" href="https://www.beian.gov.cn/portal/index.do">京公网安备11010502045556号</a>&nbsp;&nbsp;<a style="color:#777" target="_blank" href="https://upload.bbtnews.com.cn/2022/0214/certificate.png">互联网新闻信息服务许可证11120220001号</a></p>
+        </div>
+    </div>
+</div>
+
+    <script type="text/x-template" id="news-item-text">
+        <li class="list_text">
+            <div class="text_cont textMoreTwo">
+                <a :href="article.url" target="_blank">{{article.title}}</a>
+            </div>
+            <div class="flex text_detail">
+                <a class="source" v-if="article.catname" :href="article.caturl" target="_blank">
+                    {{article.catname}}
+                </a>
+                <div class="authTime">
+                    <span v-if="article.author"></span>&nbsp;{{article.timeText}}
+                </div>
+            </div>
+        </li>
+    </script>
+    <script type="text/x-template" id="news-item-pic">
+        <li class="list_imgText">
+            <div class="flex">
+                <div class="left_img">
+                    <a :href="article.url" target="_blank">
+                        <img :src="article.thumb" alt="">
+                    </a>
+                </div>
+                <div class="right_detail">
+                    <a class="detail_source" v-if="article.catname" :href="article.caturl" target="_blank">
+                        {{article.catname}}
+                    </a>
+                    <div class="detail_cont textMoreTwo">
+                        <a :href="article.url" target="_blank">{{article.title}}</a>
+                    </div>
+                    <div class="detail_authTime">
+                        <span v-if="article.author"></span>&nbsp;{{article.timeText}}
+                    </div>
+                </div>
+            </div>
+        </li>
+    </script>
+    <script type="text/x-template" id="news-item-pics">
+        <li class="list_imgs">
+            <div class="img_title textMoreTwo">
+                <a :href="article.url" target="_blank">{{article.title}}</a>
+            </div>
+            <div class="flex img_num">
+                <img :src="item.image" alt="" v-for="(item,key) in article.pictures" :key="key">
+            </div>
+            <div class="flex imgs_detail">
+                <a :href="article.caturl" class="source" target="_blank">{{article.catname}}</a>
+                <div class="authTime"><span v-if="article.author">
+                        </span>&nbsp;{{article.timeText}}
+                </div>
+            </div>
+        </li>
+    </script>
+    <script type="text/x-template" id="news-item-ad">
+        <li class="list_ad">
+            <a :href="article.url" target="_blank">
+                <img :src="article.thumb" alt="">
+                <div>广告</div>
+            </a>
+        </li>
+    </script>
+    <script type="text/x-template" id="news-item">
+        <div v-if="article.type !== 'ad'">
+            <news-item-pics :article="article" v-if="article.pictures.length > 0" />
+            <news-item-pic :article="article" v-else-if="article.thumb" />
+            <news-item-text :article="article" v-else-if="!article.thumb" />
+        </div>
+        <news-item-ad :article="article" v-else-if="article.type === 'ad'" />
+    </script>
+    <script type="text/x-template" id="news-list">
+        <div class="lists_news">
+            <ul class="list_show">
+                <news-item v-for="(item, key) in initData" :key="key + '-1'" :article="item" />
+                <news-item v-for="(item, key) in data" :key="key" :article="item" />
+            </ul>
+            <ul class="list_show"></ul>
+            <div class="more_btn" @click="getNext">
+                加载更多文章
+            </div>
+        </div>
+    </script>
+
+    <script>
+        if (window.location.protocol === 'http:') {
+            // 将http重定向到https，保留原始页面的路径部分
+            window.location.href = 'https://www.bbtnews.com.cn';
+        }
+    </script>
+
+    <script>
+        (function () {
+            Vue.component('news-item-text', {
+                template: '#news-item-text',
+                props: ['article']
+            });
+            Vue.component('news-item-pic', {
+                template: '#news-item-pic',
+                props: ['article']
+            });
+            Vue.component('news-item-pics', {
+                template: '#news-item-pics',
+                props: ['article']
+            });
+            Vue.component('news-item-ad', {
+                template: '#news-item-ad',
+                props: ['article']
+            });
+            Vue.component('news-item', {
+                template: '#news-item',
+                props: ['article']
+            });
+            Vue.component('news-list', {
+                template: '#news-list',
+                data: function () {
+                    var initData = [];
+                    var initIDs = [];
+                    if(typeof newsFirstPage !== 'undefined') {
+                        if(newsListAds.length > 0) {
+                            initData.push(newsListAds[0][0]);
+                        }
+                        for(var i= 0; i < newsFirstPage.length; i++) {
+                            if (newsFirstPage[i].length > 0) {
+                                newsFirstPage[i][0].pictures = [];
+                                if (newsFirstPage[i][0].thumb) {
+                                    newsFirstPage[i][0].thumb = 'https://upload.bbtnews.com.cn/' + newsFirstPage[i][0].thumb;
+                                }
+                                newsFirstPage[i][0].timeText = moment(newsFirstPage[i][0].time * 1000).format('MM月D日 HH:mm');
+                                initData.push(newsFirstPage[i][0]);
+                                initIDs.push(newsFirstPage[i][0].contentid + '')
+                            }
+                        }
+                        if(newsListAds.length > 1) {
+                            initData.push(newsListAds[1][0]);
+                        }
+                    }
+                    return {
+                        initData: initData,
+                        initIDs: initIDs,
+                        data: [],
+                        page: 1,
+                        size: 22,
+                        next: true
+                    }
+                },
+                methods: {
+                    // getData: function () {
+                    //     var page = this.page;
+                    //     var size = this.size;
+                    //     var vm = this
+                    //     var initIDs = vm.initIDs;
+                    //     $.ajax({
+                    //         url: 'https://api.bbtnews.com.cn/v1/index.php?controller=home&action=get_list&page='+page+'&size='+size,
+                    //         dataType: 'json',
+                    //         success: function (res) {
+                    //             var data = res.data.filter(function(item) {
+                    //                 return initIDs.indexOf(item.contentid) === -1
+                    //             }).map(function (item) {
+                    //                 if(item.thumb != ''){
+                    //                     item.thumb = item.thumb.replace(/^http:\/\//, 'https://');
+                    //                 }
+                    //                 item.url = item.url.replace(/^http:\/\//, 'https://');
+                    //                 item.timeText = moment(parseInt(item.published) * 1000).format('MM月D日 HH:mm');
+                    //                 return item;
+                    //             });
+                    //             if (page === 1 && data.length >= 5 && newsListAds.length > 2) {
+                    //                 data.splice(5, 0, newsListAds[2][0]);
+                    //             }
+                    //             if (page === 1 && data.length >= 11 && newsListAds.length > 3) {
+                    //                 data.splice(11, 0, newsListAds[3][0]);
+                    //             }
+                    //             vm.data = vm.data.concat(data);
+                    //             vm.next = Math.ceil(parseInt(res.total)/size) > page
+                    //         }
+                    //     })
+                    // },
+                    getData: function () {
+                        var page = this.page;
+                        var size = this.size;
+                        var vm = this
+                        var initIDs = vm.initIDs;
+                        $.ajax({
+                            url: 'https://api.bbtnews.com.cn/v1/index.php?controller=home&action=get_list&page='+page+'&size='+size,
+                            dataType: 'json',
+                            success: function (res) {
+                                var data = res.data.filter(function(item) {
+                                    // 过滤掉已存在ID的，以及url为空或null的数据
+                                    return initIDs.indexOf(item.contentid) === -1 && item.url != null && item.url !== '';
+                                }).map(function (item) {
+                                    // thumb 处理：只有非空字符串才替换
+                                    if(item.thumb && item.thumb !== ''){
+                                        item.thumb = item.thumb.replace(/^http:\/\//, 'https://');
+                                    }
+                                    // url 这里肯定有值，因为已经在 filter 中过滤了
+                                    item.url = item.url.replace(/^http:\/\//, 'https://');
+                                    item.timeText = moment(parseInt(item.published) * 1000).format('MM月D日 HH:mm');
+                                    return item;
+                                });
+                                if (page === 1 && data.length >= 5 && newsListAds.length > 2) {
+                                    data.splice(5, 0, newsListAds[2][0]);
+                                }
+                                if (page === 1 && data.length >= 11 && newsListAds.length > 3) {
+                                    data.splice(11, 0, newsListAds[3][0]);
+                                }
+                                vm.data = vm.data.concat(data);
+                                vm.next = Math.ceil(parseInt(res.total)/size) > page
+                            }
+                        })
+                    },
+                    getNext: function () {
+                        if (this.next) {
+                            var vm = this;
+                            this.page += 1;
+                            this.$nextTick(function () {
+                                vm.getData();
+                            })
+                        }
+                    }
+                },
+                mounted: function () {
+                    this.getData();
+                }
+            });
+
+            new Vue({
+                el: '#news-container'
+            });
+        })();
+    </script>
+    <script src="https://img.bbtnews.com.cn/templates/bbtnews/2019/js/Home.js?v=20191008"></script>
+    <script src="https://img.bbtnews.com.cn/templates/bbtnews/2019/js/ads.js?v=2"></script>
+    <script>
+        (function(){
+            var bp = document.createElement('script');
+            var curProtocol = window.location.protocol.split(':')[0];
+            if (curProtocol === 'https') {
+                bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+            }
+            else {
+                bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+            }
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(bp, s);
+        })();
+
+        $(".moreNav").hover(function (){
+            $(".twoNav").show();
+        },function (){
+            $(".twoNav").hide();
+        });
+        $(".twoNav").hover(function(){
+            $(this).show();
+        },function () {
+            $(this).hide();
+        })
+        // function bt_submit_onclick(){
+        //     var value = $('#head_wd').val();
+        //     console.log(value,'搜索的值');
+        //     window.location.href = "http://zhannei.baidu.com/cse/search?s=8738480631321151369&entry=1&q="+value;
+        //     return false;
+        // }
+        function bt_submit_onclick(){
+            var value = $('#head_wd').val();
+            // 去掉所有中文引号（“ ” ‘ ’）和英文引号（" '）
+            value = value.replace(/["“”‘’']/g, '');
+            console.log(value, '搜索的值');
+            // 仍然需要对剩余字符进行 URL 编码，避免其他特殊字符干扰
+            window.location.href = "http://zhannei.baidu.com/cse/search?s=8738480631321151369&entry=1&q=" + encodeURIComponent(value);
+            return false;
+        }
+        // 获取电子报封面begin------------------------------
+        $.ajax({
+            url: 'https://epaperapi.bbtnews.com.cn/api/newspaper/getHomePage',
+            dataType: 'json',
+            success: function (res) {
+                $('#epaper_img').attr('src',res.data.pageimage);
+            }
+        })
+        // 获取电子报封面end--------------------------------
+    </script>
+</div>
+</body>
+</html>

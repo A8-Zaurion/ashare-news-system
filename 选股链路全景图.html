@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1500px; background: #F7F8FA; padding: 38px 40px 30px;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #1F2937;
+  }
+  h1 { font-size: 40px; font-weight: 800; letter-spacing: -0.5px; }
+  .sub { margin-top: 12px; font-size: 15px; color: #64748B; }
+  .sub b { color: #2563EB; }
+  .funnel { display: flex; gap: 14px; margin-top: 22px; }
+  .fbox { flex: 1; text-align: center; }
+  .fbar { color: #fff; font-weight: 700; font-size: 17px; padding: 9px 0; border-radius: 5px; }
+  .fcap { font-size: 12.5px; color: #64748B; margin-top: 7px; }
+  .stage { margin-top: 34px; font-size: 25px; font-weight: 800; display: flex; align-items: center; gap: 12px; }
+  .stage .bar { width: 6px; height: 26px; border-radius: 3px; }
+  .stage .note { font-size: 14px; font-weight: 400; color: #94A3B8; }
+  .card {
+    background: #fff; border-radius: 9px; margin-top: 14px;
+    border-left: 6px solid #ccc; padding: 17px 22px 18px;
+    box-shadow: 0 1px 3px rgba(15,23,42,.07);
+  }
+  .chd { display: flex; align-items: center; gap: 11px; margin-bottom: 13px; }
+  .ico { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center;
+         justify-content: center; color: #fff; font-size: 15px; font-weight: 700; flex-shrink: 0; }
+  .ct { font-size: 20px; font-weight: 700; }
+  .tag { font-size: 12.5px; color: #64748B; background: #F1F5F9; border-radius: 4px; padding: 2px 9px; }
+  .tag.new { color: #B91C1C; background: #FEE2E2; font-weight: 700; }
+  .row { display: flex; gap: 14px; padding: 4px 0; font-size: 15px; line-height: 1.5; }
+  .k { width: 108px; flex-shrink: 0; color: #94A3B8; }
+  .v { flex: 1; color: #334155; }
+  .v b { color: #0F172A; }
+  .hl { color: #B91C1C; font-weight: 700; }
+  .ok { color: #047857; font-weight: 700; }
+  .foot { margin-top: 34px; font-size: 13px; color: #94A3B8; }
+  .two { display: flex; gap: 16px; margin-top: 24px; }
+  .panel { flex: 1; background: #fff; border-radius: 9px; padding: 18px 22px 20px;
+           box-shadow: 0 1px 3px rgba(15,23,42,.07); }
+  .panel h3 { font-size: 17px; font-weight: 700; margin-bottom: 11px; }
+  .panel .line { font-size: 14.5px; color: #475569; line-height: 1.75; }
+  .panel .line em { color: #B91C1C; font-style: normal; font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; margin-top: 12px;
+          background: #fff; border-radius: 9px; overflow: hidden; box-shadow: 0 1px 3px rgba(15,23,42,.07); }
+  th { text-align: left; padding: 12px 20px; color: #64748B; font-weight: 600; background: #F8FAFC; font-size: 14px; }
+  td { padding: 12px 20px; border-top: 1px solid #F1F5F9; color: #334155; }
+  .warn { margin-top: 14px; background: #FEF3F2; border-left: 6px solid #DC2626; border-radius: 9px;
+          padding: 16px 22px; font-size: 14.5px; line-height: 1.75; color: #7F1D1D; }
+  .dlist { background: #fff; border-radius: 9px; margin-top: 12px; padding: 8px 0;
+           box-shadow: 0 1px 3px rgba(15,23,42,.07); }
+  .drow { display: flex; gap: 16px; padding: 9px 22px; font-size: 14.5px; }
+  .drow .no { width: 30px; font-weight: 800; color: #2563EB; }
+  .drow .nm { width: 250px; color: #0F172A; font-weight: 600; }
+  .drow .st { width: 90px; color: #64748B; }
+  .drow .ds { flex: 1; color: #475569; }
+</style>
+</head>
+<body>
+
+<h1>短线选股链路全景图</h1>
+<div class="sub">消息 → 板块 → 个股 · 全链路 12 步　｜　对应代码 短线AI/src/　｜　<b>v2.10.17（2026-10-07）</b></div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">🔴 v2.10.37 变更（2026-10-17）：<b>取消 SAB 档位机制</b> —— 左总"取消 SAB，只看分数"。① 消息分级 S/A/B/C 与个股 S/A/B 档<b>全部下架</b>（看板/推送均不显示）；② 六问打分始终执行，<b>只输出分数</b>（ai_score），原第⑩步"定档"取消；③ 推送改<b>按分数排序平铺</b>（原 S/A/B 三段分组）；④ 模拟盘买入过滤由「只买 [A,S]」改为「按分数序取前 N + 最低分数门槛（默认 0）」。<span class="hl">下文凡提到「档位/S档/A档/B档/只推 S/A」的，均为历史留档，已不再生效。</span></div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.10.9~v2.10.17 变更：<b>看板整改 9 项（2026-10-07 全天）</b> —— ① <b>开盘缺口胶囊写明方向</b>（<code>开 −2.1%</code> → <code>高开 +0.1%</code>／<code>低开 −2.1%</code>／<code>平开 0.0%</code>，高开红低开绿）；② <b>三个看板统一衬线体</b>（原先短线=衬线+等宽、消息=无衬线、模拟盘=雅黑）；③ <b>指数条自动滚动</b>（内容渲染两份 + 到半程回绕 = 无缝；隐藏滚动条、悬停暂停、30 秒重绘按比例恢复位置）；④ <b>「无驱动消息」诚实化</b>（<span class="hl">兜底期没消息挂上的板块：列标题写「无驱动消息」+ 橙框说明「票来自快照、不是消息推出来的」+ 箭头改断线虚线 + 0 消息不给强度点</span>）；⑤ <b>两看板板块口径统一</b>（消息看板热板块按<b>申万一级</b>归并 31→24，<code>人工智能</code>+<code>计算机软件</code> 合并为一条，每项带 <code>members</code> 供前端筛选）；⑥ <b>消息看板 18 → 60 FPS</b>（2845 行：删每行 <code>backdrop-filter</code>／斜光动画，<b>入场动画无条件重放</b> → 改 <code>body.first-paint</code> 门控只播首次）；⑦ 🔴 <b>只有交易日 9:00 才有票</b>（原来只要 <code>.board_links.json</code> 缺失就<b>无条件兜底历史快照</b> ⇒ <span class="hl">把上一次的票当今天显示</span>，交易日 8:00–9:00 也会犯）；⑧ <b>消息看板降亮</b>（删 S/A 整行高亮 + hover 金色光晕 + 徽章渐变色块，等级只留文字颜色）；⑨ <b>模拟盘重排</b>（首屏 hero 三大字：总资产／收益率／持仓；净值曲线 Y 轴<b>纳入初始资金</b> + 加最高/最低刻度，<span class="hl">原来 ±0.5% 的小波动被自适应画成"崩盘"</span>）。</div>
+<details style="margin-top:10px"><summary style="cursor:pointer;color:#6B7280;font-weight:600;font-size:.92em;padding:6px 0">📜 历史变更（v2.9.51 ~ v2.10.8，点开查看）</summary>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.10.8 变更：<b>自检告警扩到 10 项（适配新看板 + 补「静默失效」盲区）</b> —— 原 4 项（消息源断流 / 初筛塌陷 / 出口市值越界 / 选股空产出）＋ 🆕 六项：<span class="hl">⑤ 模拟盘当日未结算</span>（交易日 ≥15:30 且 <code>账户状态.json</code>「最后运行」不是今天）｜⑥ 看板入口缺失 / 指向错（<code>总看板.vbs</code> 须含 <code>/all</code>）｜⑦ 看板链路未落盘（有选股快照但 <code>.board_links.json</code> 非当日 → 看板<b>静默降级</b>成兜底）｜⑧ 看板四路由（<code>/</code>、<code>/news-board</code>、<code>/sim</code>、<code>/all</code>）非 200｜⑨ <code>system.log</code> 停写 &gt;60 分钟｜⑩ C 盘剩余 &lt;30GB。<b>全部零 token</b>（只读本地文件 + <code>127.0.0.1</code> 探活，不调任何 AI）；多条异常<b>合并成 1 条</b>推微信，同类每天最多 1 次。⚠️ 原理上<b>不能</b>检测「服务进程死活」—— 自检跑在服务进程内，进程死则自检也停、推不出来。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.10.7 变更：<b>三个看板合并为「/all」三合一</b> —— 新路由 <code>GET /all</code>（<code>src/展示/api/routes/all_board.py</code>）= 一条 42px 标签栏 + 整块 iframe 舞台，顶部切【短线看板 <code>/</code>】/【消息看板 <code>/news-board</code>】/【模拟盘看板 <code>/sim</code>】。<span class="hl">原三页代码一行未改</span>（纯增量），三个原网址照常可用、可单独开；iframe <b>懒加载</b>（切到才建）+ 切走 <code>display:none</code> <b>不卸载</b> → 各页自己的 30 秒刷新继续跑，切回来即最新。桌面入口合并为<b>唯一</b> <code>总看板.vbs</code>；旧三个 vbs 移出根目录（备份目录 <code>_旧看板入口备份_20261007\</code> 已于 2026-10-10 删除，不再可还原）；⚠️ <code>短线看板-自启动.vbs</code> <b>保留</b>（Windows 任务计划每天 8:55 直接绑定它，内部已改调 总看板.vbs）。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.10.6 变更：<b>看板八项优化 —— 指数条 + 顶栏统计 + 分时统一刻度</b> —— ① 🔑 <b>分时图改「统一刻度」</b>：原来每张图各用自己的 min/max ⇒ <span class="hl">振幅 1% 和 8% 画出来一模一样（会误判"稳/猛"）</span>；现全部共用一把尺子（昨收居中 ±R%，R 取全屏最大偏离、股票夹 3~10%、指数夹 1.5~4%）。② 🆕 <b>大盘及相关指数条</b>：上证 / 深证成指 / 创业板指 / 科创50 / 沪深300 / 中证1000 / 北证50 —— 点位 + 涨跌幅 + 迷你分时（⚠️ 代码须带前缀 <code>sh000001</code>；<code>000001</code> 不加前缀 = 平安银行）。③ 🆕 <b>顶栏统计胶囊</b>：模拟盘持仓/累计收益 ｜ 今日候选数 + 档位分布 ｜ <b>大盘闸门开启状态（上证开盘缺口 ≥ −0.5%）</b>。④ 🆕 <b>行内开盘缺口胶囊</b>（<code>开 −2.1%</code>）—— "温吞低开"是模拟盘最大杀手，不该藏在悬停里。⑤ 🆕 <b>卡片信号强度</b>（消息数 × 定价权重）并<b>按强度排序</b>（原按"票数"排，票数 ≠ 强弱）。⑥ 🆕 顶部一级板块胶囊<b>可点</b>→平滑滚到对应分组。新接口 <code>GET /api/v1/board/summary</code>。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.10.3 变更：<b>看板个股行 = 迷你分时图 + 实时涨跌幅 + 正文字号放大</b> —— ① 个股补 <code>pct</code>（<b>涨红跌绿</b>）/ <code>open_gap</code> / <code>cur_price</code>（走 <code>src/工具.price_check</code>，腾讯批量、失败静默）；② 消息标题 .68→<b>.82rem</b>、个股名 .68→<b>.84rem</b>、涨跌幅 <b>.82rem</b>，行距放宽；③ <span class="hl">个股行中间空白处插入「迷你分时图」</span> —— 新建 <code>src/工具/intraday.py</code>（腾讯 <code>appstock/app/minute/query</code>，<b>同一响应自带昨收/今开 → 不必二次查行情</b>；剔 &gt;15:00 盘后价；下采样 61 点；<b>25 秒缓存</b>；最多 40 只、并发 6、失败静默），前端 <code>sparkSVG()</code> 画折线 + <b>虚线基准（昨收）</b> + 淡填充。⚠️ 非交易日拿的是<b>上一交易日</b>的分时（与涨跌幅同口径）。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.10.1 变更：<b>申万层级对齐 + 看板重排（去长线）</b> —— ① 查出系统有<b>三套互不相通的板块词表</b>（申万三级 336 个 / 消息 tags 粗粒度 39 个 / 推送线粗粒度），<span class="hl">tags 的 39 个名里只有 1 个在申万三级表内</span> ⇒ 原来"拿 tags 连三级"必然连不上；② 新建 <code>src/工具/sector_hierarchy.py</code>：<b>实测三级码前两位 = 一级码前两位</b>，336 个三级恰好分 <b>31 组 = 31 个申万一级</b>（全通，纯机械不用 AI），并把一级映射成<b>粗粒度显示名</b>（27→半导体 / 71→人工智能 / 62→基建）与底部 tags 同名 ⇒ <b>上下天然对齐</b>；③ 看板由"跨三栏贝塞尔曲线"改为 <b>按一级分组 → 每个三级行业一张【链路卡】（左＝推它的消息 / 中＝短箭头 / 右＝它出的票）</b>，同卡即同一条链、不再需要长线。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.10.0 变更：<b>看板三列链路</b> —— 左【消息源】→ 中【推送板块】→ 右【个股】，中间用 SVG 连线、<b>连线中点标「定价档」</b>（零定价／半定价／已定价）。定价直接复用 <code>news_deep_read</code> 早就在判的 <code>landing</code>（<b>不新增 AI 字段</b>），由 <code>ai_penetration._dump_board_links()</code> 落盘 <code>配置/.board_links.json</code>（<b>纯追加、不改任何选股判断</b>）；新接口 <code>/api/v1/board/links</code>（文件缺失时用历史快照兜底）；原「逻辑推断·实时」收进右上角抽屉。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.9.57 变更：<b>历史消息回填</b> —— 新增 <code>工具/补历史消息.py</code>，把<b>更早的历史消息挖进库</b>（"补全"只补最近空档，回填才是挖历史），供回测用。<b>两轮共 +52,943 条</b>：① 东财 3→14 天、同花顺 3→15 天、见闻 3→15 天，cls 把 9/28~9/30 从 200/151/118 补到 480/487/469 条；② <b>cls 再往前 3 个月到 2025-12-25</b>（+39,462 条）→ cls 现覆盖 <b>9 个月+</b>、全库 <b>154,508 条</b>。⚠️ 两个坑：<code>normalize()</code> 默认"追补只收 48 小时"→ 历史被静默丢光（已加 <code>max_age</code>）；<code>_poll_source</code> <b>最后一次性提交</b> → 中途停 = 全白跑。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.9.56 变更：① <b>盘前补全</b> —— 8:40 + <b>交易日任何时段开机</b>各跑一次「深翻页补空档」（5 源全支持），保证 9:00 选股时隔夜窗口完整；<b>cls 深翻页换到 /v1/roll 接口</b>（老的 /api/cache 实测只能回溯 1.3 小时，这是"开机补不回隔夜消息"的真因）；② <b>模拟盘候选从「前 5 只」放开为「看板全部」</b>（原来等于替左总先筛了一遍，现改由 5 道关去卡）；配套盘口改<b>批量取</b>（腾讯一次 50 只）→ 请求数反而更少；③ 开机时若已过 15:20 且仍有持仓，<b>补做模拟盘结算</b>。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.9.55 变更：<b>盘中完全不抓</b>（盘中消息不进选股窗口、左总盘中不看）→ 盘中零请求、总量 −81%；盘后保留 10 分钟/轮。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.9.52 变更：初筛位置门槛 <b>dd &gt; 25% → 10%</b>（左总"看板票量放大、深筛放宽"）。实测 678 条 / 9 天（开盘价买 / 持 2 天）：看板票 <b>16.4 → 40.1 只/天（+144%）</b>、期望 −0.54pp 但 t 值 4.17 → <b>5.01 反而更强</b>；模拟盘层仍有 32 只可选、胜率 65.6%。</div>
+<div class="sub" style="margin-top:6px;color:#B91C1C;font-weight:600">v2.9.51 变更：消息源 2 个 → 5 个（新增东方财富 / 同花顺，恢复华尔街见闻）。实测 9/29~9/30 两个交易日：候选源新增 349 条原有 2 源拿不到的政策/行业消息（但能推出的板块只多 2 个 —— 增量在"同板块更多消息"，不在"新板块"）。</div>
+</details>
+
+<div class="funnel">
+  <div class="fbox"><div class="fbar" style="background:#64748B">约 1900 条</div><div class="fcap">5 源原始消息 / 天</div></div>
+  <div class="fbox"><div class="fbar" style="background:#94A3B8">约 1700 条</div><div class="fcap">过 boring 关键词</div></div>
+  <div class="fbox"><div class="fbar" style="background:#2563EB">约 8 条</div><div class="fcap">AI 初筛好消息</div></div>
+  <div class="fbox"><div class="fbar" style="background:#EA580C">≤400 只</div><div class="fcap">六问深筛上限</div></div>
+  <div class="fbox"><div class="fbar" style="background:#059669">按分数取</div><div class="fcap">分数筛选后约 8 只</div></div>
+</div>
+
+<div class="stage"><span class="bar" style="background:#F59E0B"></span>阶段一 · 消息侧<span class="note">（第 ①②③④ 步）</span></div>
+
+<div class="card" style="border-left-color:#F59E0B">
+  <div class="chd"><div class="ico" style="background:#F59E0B">①</div><div class="ct">抓消息</div><span class="tag">采集</span><span class="tag new">v2.9.51 扩到 5 源</span><span class="tag new">v2.9.56 盘前补全</span></div>
+  <div class="row"><div class="k">数据源</div><div class="v"><b>cls 财联社</b> + <b>sina 新浪</b> + <b>eastmoney 东方财富</b> + <b>ths 同花顺</b> + <b>wallstreetcn 华尔街见闻</b>（cninfo/金十/龙虎榜/北向 4 源已停）</div></div>
+  <div class="row"><div class="k">加源依据</div><div class="v">与财联社全量接口逐条比对：2 个交易日里，东财 144 / 同花顺 117 / 见闻 115 条是原有 2 源拿不到的政策/行业消息；金十仅 6 条 → 不开</div></div>
+  <div class="row"><div class="k">频率</div><div class="v"><span class="hl">盘中不抓</span>（盘中消息不进选股窗口）｜ 盘后 <b>10 分钟/轮</b>（v2.9.55）</div></div>
+  <div class="row"><div class="k">⏰ 盘前补全</div><div class="v"><b>v2.9.56</b>：<b>8:40 定时 + 开机各一次</b> 深翻页补"没抓到的空档"（目标 = max(库内最新−1min, 上一交易日 15:00)，已最新则一页即停）；<b>交易日任何时段开机都补</b>（含 9:00~14:59 盘中 —— 否则 morning 补推的隔夜窗口是空的）；5 源全支持；<span class="hl">cls 走 /v1/roll 接口（老的 /api/cache 只能回溯 1.3 小时）</span>；9:00 选股会等它跑完</div></div>
+  <div class="row"><div class="k">补全请求量</div><div class="v">实测：常态（关一晚）<b>约 65 次</b>／最坏（长假后首次开机）<b>约 365 次 / 3 分钟</b>；但机器整夜开着时盘后轮询一晚本就要 <b>约 945 次</b>（17.5h × 6轮/h × 9次/轮）→ <span class="hl">补全比正常轮询还少</span>；全部顺序发起、单源串行无并发；8:40 与开机撞车有单飞保护</div></div>
+  <div class="row"><div class="k">⚠️ 补全的边界</div><div class="v">gap-aware 只补<b>尾部空档</b>（目标是"库内最新一条"，轮询在跑就一页即停）→ <span class="hl">补不了"中间空洞"</span>：某轮若只取到最新 40 条、漏了中间 10 条，就补不回来 ⇒ <b>盘后 600s 不能随便拉长</b>（各源单轮仅 20~40 条，高峰 1 小时上百条）</div></div>
+  <div class="row"><div class="k">📥 历史回填</div><div class="v"><b>v2.9.57</b>：<code>工具/补历史消息.py</code> 把<b>更早的历史</b>挖进库（补全只补最近空档，回填才是挖历史），供回测用；走生产同一条链路、与实时抓取同构。<span class="hl">各源实测回溯：cls 2 年+ ｜ 见闻/东财/同花顺 ≥14~15 天 ｜ sina 仅 ~4 天</span>。<b>两轮共 +52,943 条</b>：cls <b>+39,462</b> 挖到 <b>2025-12-25</b>（覆盖 <b>9 个月+</b>）、东财/同花顺/见闻各补到 14~15 天；全库 <b>154,508 条</b><br>⚠️ 三个坑：① <code>normalize()</code> 默认"追补只收 48 小时"→ 历史被静默丢光（已加 <code>max_age</code>，不传时行为不变）② <code>_poll_source</code> <b>最后一次性提交</b> → 中途停=全白跑 ③ Git Bash 里 <code>tasklist //FI</code> 过滤失效 → 残留进程占锁致 <code>database is locked</code></div></div>
+  <div class="row"><div class="k">🖥️ 看板链路（v2.10.3）</div><div class="v">主页 = <b>顶部一级板块条</b> + <b>按一级分组的「行业链路卡」</b>：每张卡 <span class="hl">左＝推它的消息（按定价优先，前 6 条 + 可展开）、中＝短箭头、右＝它出的票</span>，同卡即同一条链 ⇒ 不再需要跨栏长线。<br><b>个股行</b>（v2.10.2/3）：<span class="hl">中间一条「迷你分时图」</span>（当日 1 分钟价格 → 内联 SVG，虚线＝昨收，<b>涨红跌绿</b>）+ 实时<b>涨跌幅</b>（<code>.pct</code>）+ AI 分；行情走 <code>src/工具.price_check</code>（腾讯批量），分时走 <code>src/工具/intraday.py</code>（腾讯分时，同一响应自带昨收/今开，25 秒缓存、最多 40 只、失败静默）。<br><b>定价档</b> = <code>news_deep_read</code> 的 <code>landing</code>（<b>不新增 AI 字段</b>）：<code>first→零定价</code>｜<code>preview→半定价</code>｜<code>landing→已定价</code>｜<code>routine→不上板</code>；板块取该板块下<b>最不利</b>一档。<br><b>数据</b>：<code>ai_penetration._dump_board_links()</code> 在选股末尾落盘 <code>配置/.board_links.json</code>（<b>纯追加，不改任何选股判断</b>）→ <code>GET /api/v1/board/links</code>；<b>🔴 v2.10.15 起不再兜底历史快照</b>：<code>board_links</code> <span class="hl">先判交易日</span> → 非交易日返回 <code>source:"closed"</code>（🌴 今日休市）、交易日但当日链路未落盘返回 <code>source:"pending"</code>（⏳ 今天还没出票），<b>两者都不返回票</b>。<br><b>🔑 层级对齐</b>：<code>sector_hierarchy.py</code> —— <span class="hl">申万三级码前两位 = 一级码前两位</span>（336 个三级恰分 <b>31 组 = 31 个一级</b>，全通）；一级映射成<b>粗粒度显示名</b>（27→半导体 / 71→人工智能 / 62→基建 / 64→机械设备）与消息 tags 同名 ⇒ <b>上下同一套叫法</b>。兜底里"消息 tags → 一级 → 当天该一级下的三级"挂靠，对不上就不连</div></div>
+  <div class="row"><div class="k">🛡️ 抗封设计</div><div class="v">① <b>盘中完全不抓</b>（一天最长的 4 小时零请求）② 单源串行、顺序发起、<b>无并发</b> ③ 翻页间隔：常规 0.3~0.5s/页，<b>深翻页放慢到 1.0s/页</b>（像人工点"下一页"）④ <b>熔断</b>：某源连续失败 3 次 → 停手 10 分钟 ⑤ <b>5 源冗余 + 告警</b>（单源被封不影响其余 4 源，90 分钟无消息推微信）<br>⚠️ 这些是<b>第三方非官方接口</b>，对方随时可能限流/改接口——这个风险靠"少发请求"消不掉，靠的是<b>多源冗余 + 立刻发现 + 能换源</b></div></div>
+  <div class="row"><div class="k">入库</div><div class="v">ashare_news.db（标题指纹去重 + simhash 相似度去重 + 跨源交叉验证）</div></div>
+  <div class="row"><div class="k">时区</div><div class="v">published_at=北京时间 / ingested_at=UTC —— 窗口过滤必须按北京基准（v2.7.90 修过此处）</div></div>
+  <div class="row"><div class="k">⚠️ 加源必读</div><div class="v"><span class="hl">新增源必须同步 5 处硬编码</span>（初筛 ai_news_filter / stats 统计 / orchestrator 看板与战报 / 自检口径 / sources.yaml），漏一处则新源消息入库却不进链路</div></div>
+</div>
+
+<div class="card" style="border-left-color:#F59E0B">
+  <div class="chd"><div class="ico" style="background:#F59E0B">②</div><div class="ct">打标签分级</div><span class="tag">代码自动，不调 AI</span></div>
+  <div class="row"><div class="k">打什么</div><div class="v">公司名→代码、板块标签、重要性(0-10)、分类(cat:政策/行业/公司)、消息分级 S/A/B/C</div></div>
+  <div class="row"><div class="k">分级</div><div class="v">S=政策+重要性≥8 ／ A=行业+≥7 ／ B=默认 ／ C=公司小公告（不推微信）</div></div>
+  <div class="row"><div class="k">板块粒度</div><div class="v">336 个申万三级行业（v2.7.69 起；旧文档的"39 个大板块"已作废）</div></div>
+  <div class="row"><div class="k">关键</div><div class="v">板块标签是消息自带的，AI 不负责打标签</div></div>
+</div>
+
+<div class="card" style="border-left-color:#F59E0B">
+  <div class="chd"><div class="ico" style="background:#F59E0B">③</div><div class="ct">利空淘汰</div><span class="tag">关键词一票否决</span></div>
+  <div class="row"><div class="k">关键词</div><div class="v">NEG_PRE + NEGATIVE_KW，命中即淘汰</div></div>
+  <div class="row"><div class="k">为什么</div><div class="v">全链路唯一保留的关键词判断 —— 利空是客观事实不是预测；其余关键词逻辑 v2.7.70 全删</div></div>
+</div>
+
+<div class="card" style="border-left-color:#F59E0B">
+  <div class="chd"><div class="ico" style="background:#F59E0B">④</div><div class="ct">AI 初筛消息</div><span class="tag">AI 调用 · 约 ¥0.6/次（双跑取交集）</span><span class="tag new">v2.9.33~49</span></div>
+  <div class="row"><div class="k">入口硬拦</div><div class="v">C 级消息 + <code>cat:公司</code> 非大订单 —— 直接不进初筛（v2.9.33）</div></div>
+  <div class="row"><div class="k">做什么</div><div class="v">一次喂完所有候选，全局挑 top 60 真正对 A 股短线(1-3天)有影响的好消息（v2.9.35：不再"每批挑 N 条"）</div></div>
+  <div class="row"><div class="k">上限</div><div class="v">FILTER_LIMIT = 60；喂入量超 <b>_SINGLE_PASS_MAX = 700</b> 条时，按<b>档位 S&gt;A&gt;B 优先</b>截断（v2.9.49；原来只按 importance，长假后当日 S/A 会被截掉）</div></div>
+  <div class="row"><div class="k">源范围</div><div class="v">对<b>全部 5 个新闻源</b>初筛（v2.9.51 起；原来写死 cls/sina）</div></div>
+  <div class="row"><div class="k">缓存</div><div class="v">30 分钟（key=天+小时段），看板刷新 0 次 AI 调用</div></div>
+</div>
+
+<div class="stage"><span class="bar" style="background:#C2410C"></span>阶段二 · 消息深挖与传导<span class="note">（第 ⑤⑥ 步）</span></div>
+
+<div class="card" style="border-left-color:#C2410C">
+  <div class="chd"><div class="ico" style="background:#C2410C">⑤</div><div class="ct">消息精读</div><span class="tag">AI 调用 A</span></div>
+  <div class="row"><div class="k">读什么</div><div class="v">q1 改了啥 ／ q2 幅度 ／ q4 周期 ／ q6 漏洞（反推一遍）</div></div>
+  <div class="row"><div class="k">批次</div><div class="v">每批 6 条、max_tokens 8000（v2.7.93：原 20 条/4000 会被截断 → 实测丢一半消息）</div></div>
+  <div class="row"><div class="k">落地性</div><div class="v">landing = first 首次 ／ preview 预告 ／ landing 落地兑现 ／ routine 例行</div></div>
+  <div class="row"><div class="k">政策强度</div><div class="v">policy_level = national 国家级 → 传导股进 S ／ ministry 部委级 → 降 A</div></div>
+  <div class="row"><div class="k">判错代价</div><div class="v">判成 landing/routine → 受益链与板块被标空 → 这条消息一只票都推不出</div></div>
+  <div class="row"><div class="k">铁律</div><div class="v">成文时间 ≠ 公开时间（v2.7.89）：定价度只看「对外发布时间」，绝不用落款日期</div></div>
+</div>
+
+<div class="card" style="border-left-color:#C2410C">
+  <div class="chd"><div class="ico" style="background:#C2410C">⑥</div><div class="ct">受益链（消息 → 板块）</div><span class="tag">AI 调用 B</span></div>
+  <div class="row"><div class="k">做什么</div><div class="v">一条消息 → AI 推出受益链 → 对应申万三级行业</div></div>
+  <div class="row"><div class="k">上限</div><div class="v">每条消息最多 3 个三级行业、按受益强度降序（v2.7.93：原先无上限，一条能推 9 个）</div></div>
+  <div class="row"><div class="k">报废规则</div><div class="v">landing = 落地兑现 / routine → 受益链、板块标空</div></div>
+</div>
+
+<div class="stage"><span class="bar" style="background:#059669"></span>阶段三 · 股票侧<span class="note">（第 ⑦⑧⑨ 步）</span></div>
+
+<div class="card" style="border-left-color:#059669">
+  <div class="chd"><div class="ico" style="background:#059669">⑦</div><div class="ct">板块严选 + 粗筛直通</div><span class="tag">v2.9.42 改规则筛选</span><span class="tag new">不再 AI 挑股</span></div>
+  <div class="row"><div class="k">查表</div><div class="v">新浪申万 sw3 → 东财 BK 备用 → 本地兜底（不靠 AI 记忆，防编造）</div></div>
+  <div class="row"><div class="k">板块严选</div><div class="v">候选板块按「共振度=独立事件数」降序（同源重复报道去重），留 <b>前 5 个【有票】的板块</b>（v2.9.38 由 3 放宽，防候选池过小致空仓）</div></div>
+  <div class="row"><div class="k">粗筛直通</div><div class="v"><span class="hl">v2.9.42 起不再用 AI 挑股</span> —— 只排「明确利空 + 市值不在区间」，其余成员<b>全部</b>进下游六问深筛（左总：初筛只是把利空和市值不对的排除，深筛才是真筛）。实证：池子 14 只 → <b>248 只</b></div></div>
+  <div class="row"><div class="k">硬过滤 5 项</div><div class="v">① 主板代码 ② 市值 20-100 亿 ③ <b>回撤 dd &gt; 10%</b>（v2.9.44 起；<span class="hl">v2.9.52 由 25% 放宽</span>，票量 +144%，取不到回撤则放行）④ 当日明确利空 ⑤ <b>ST 剔除</b>（v2.9.45）</div></div>
+  <div class="row"><div class="k">连带</div><div class="v">六问上限 160 → <b>400 只</b>（max_batches 8 → 20）；回滚开关：<code>选股策略.yaml</code> 的 <code>挑股.模式</code></div></div>
+</div>
+
+<div class="card" style="border-left-color:#059669">
+  <div class="chd"><div class="ico" style="background:#059669">⑧</div><div class="ct">传导候选进候选池（唯一来源）</div><span class="tag">v2.7.72</span></div>
+  <div class="row"><div class="k">进池</div><div class="v"><b>板块传导挑出的票 = 候选池的全部</b> —— 不再有别的票可合</div></div>
+  <div class="row"><div class="k">已删除</div><div class="v"><span class="hl">路1「消息直接点名个股」整条下线</span>（v2.9.32；隔夜"标题点名"消息 5,981 条 → 真正前瞻驱动仅 8.9%）</div></div>
+  <div class="row"><div class="k">继承</div><div class="v"><span class="hl">已取消</span>（v2.10.37 档位制度作废）—— 传导票不再带档位，进池后统一按 ai_score 排序</div></div>
+</div>
+
+<div class="card" style="border-left-color:#059669">
+  <div class="chd"><div class="ico" style="background:#059669">⑨</div><div class="ct">AI 打分（六问）</div><span class="tag">AI 深筛股票</span><span class="tag new">只给分，不定档</span></div>
+  <div class="row"><div class="k">只回答</div><div class="v">"这条消息带动的利好，强度多大？" → score 0-100 + logic 推断链 + reason</div></div>
+  <div class="row"><div class="k">⚠️ 定档</div><div class="v"><span class="hl">已取消</span>（v2.10.37 档位制度作废）—— 六问<b>只给 ai_score</b>，不再定档（见 ⑩）</div></div>
+  <div class="row"><div class="k">不判断</div><div class="v">涨不涨 / 抢跑 / 落地性 / 关联强弱（只有明确利空才 skip）</div></div>
+  <div class="row"><div class="k">分数用途</div><div class="v">&lt; 40 不上榜（v2.7.86 从 30 提到 40）；<b>按分降序</b>（v2.10.37 起不再分档排序）</div></div>
+  <div class="row"><div class="k">定位</div><div class="v">三源兜底取 K 线（新浪 → 本地 stockdb → 腾讯，v2.9.47：腾讯 8/29 起被 WAF 拦 501）</div></div>
+</div>
+
+<div class="stage"><span class="bar" style="background:#DC2626"></span>阶段四 · 出口<span class="note">（第 ⑩⑪⑫ 步）</span></div>
+
+<div class="card" style="border-left-color:#DC2626">
+  <div class="chd"><div class="ico" style="background:#DC2626">⑩</div><div class="ct">定档（<span class="hl">已取消</span>）</div><span class="tag">v2.10.37 起作废</span></div>
+  <div class="row"><div class="k">现状</div><div class="v"><span class="hl">档位制度整体取消</span>（2026-10-17 左总"取消 SAB，只看分数"）—— 不再有 S/A/B，看板与推送均不显示；唯一依据 = <b>ai_score</b></div></div>
+  <div class="row"><div class="k">留档</div><div class="v">原理：档位曾是「消息性质」（政策→S／行业→A／其他→B），由消息 tier 继承而来、**不由 AI 分数决定**（v2.9.28 代码实证：55 分反而是 B 档）</div></div>
+  <div class="row"><div class="k">为什么废</div><div class="v">回测里"只买 A 档"虽有效（58.2%/+1.529%），但档位与分数无关、且 B 档占九成 ⇒ 收益主要来自「初筛 + 大盘择时」，档位只是噪音层</div></div>
+</div>
+
+<div class="card" style="border-left-color:#DC2626">
+  <div class="chd"><div class="ico" style="background:#DC2626">⑪</div><div class="ct">淘汰与安全网</div><span class="tag">规则层 · 保命</span><span class="tag new">v2.9.41</span></div>
+  <div class="row"><div class="k">八道网</div><div class="v">① 利空关键词 ② 平淡消息(boring) ③ 新股&lt;60天 ④ 3日涨幅&gt;15% 硬拦(含S级) ⑤ 补推窗口截止 9:00 ⑥ 涨停/跌停播报硬拦 ⑦ 分数&lt;40 不上榜 ⑧ <b>ST 剔除</b>(v2.9.45)</div></div>
+  <div class="row"><div class="k">排雷豁免</div><div class="v">AI 判 <code>no_risk=0</code> 原一律剔除；<b>v2.9.41 改</b>：低位(回撤≥25%)+A 档<b>豁免</b>不砍；全砍光时<b>兜底回捞 3 只</b>（起因：连续两天排雷全砍 → 0 票）</div></div>
+  <div class="row"><div class="k">时效</div><div class="v">只认晚于「上一交易日 15:00」的消息为新鲜；交易日判断统一走 <code>is_trading_day()</code>（v2.9.46，修中秋休市日照跑）</div></div>
+</div>
+
+<div class="card" style="border-left-color:#2563EB">
+  <div class="chd"><div class="ico" style="background:#2563EB">⑫</div><div class="ct">档位过滤 + 排序推送</div><span class="tag">v2.9.43 取消 B 补位</span></div>
+  <div class="row"><div class="k">档位过滤</div><div class="v"><b>只留 S/A</b>，<span class="hl">取消 B 档补位</span>（v2.9.43；原来 S/A&lt;6 只时用 B 补足）。代价：S/A=0 的日子看板 0 票 —— 左总已接受（宁可空仓）</div></div>
+  <div class="row"><div class="k">市值过滤</div><div class="v">只留 <b>20-100 亿</b>，<b>不兜底</b>（区间内几只算几只，v2.9.34）</div></div>
+  <div class="row"><div class="k">位置过滤</div><div class="v">已<b>前移到初筛</b>（v2.9.44，见 ⑦）—— 出口这道关闭，避免同一规则两处；依据：day3 均 +2.43% → +4.40%、胜率 61.9% → 73.1%</div></div>
+  <div class="row"><div class="k">排序</div><div class="v">档内按分数降序 → 按 S / A 推送（综合分 = 低位×0.5 + 业务正宗×0.2 + 有预期利好×0.2 + 小盘×0.1）</div></div>
+  <div class="row"><div class="k">窗口 / 节奏</div><div class="v">上一交易日 15:00 → 今天 9:00（自动跳过周末/节假日）；仅早盘推荐一次，到点必推</div></div>
+</div>
+
+<div class="stage"><span class="bar" style="background:#7C3AED"></span>新增机制 · 大盘环境预警<span class="note">（v2.7.98）</span></div>
+<div class="card" style="border-left-color:#7C3AED">
+  <div class="row"><div class="k">大盘涨幅</div><div class="v">vs 当天胜率 r = +0.625（强相关）—— 大盘是最大的单一杠杆（9/11 大盘 -1.18% → 胜率 14%）</div></div>
+  <div class="row"><div class="k">无效项</div><div class="v">昨日涨跌 → 今日涨跌 r = −0.114（无效）—— 昨日跌 &gt;0.3% 时今日仅 33% 再跌，反而常反弹</div></div>
+  <div class="row"><div class="k">有效项</div><div class="v">开盘缺口 → 当日涨跌 r = +0.572（有效）—— 低开 &gt;0.3% 的日子，当日收跌概率 74%</div></div>
+  <div class="row"><div class="k">结论</div><div class="v">大盘 <span class="hl">无法提前预判</span> → 择时只能做成「开盘后预警」，不能做成「9:00 停推」</div></div>
+  <div class="row"><div class="k">落地</div><div class="v">get_market_env()（新浪主 + 东财备份 双源）→ 看板今日追踪顶部显示预警条</div></div>
+</div>
+
+<div class="stage"><span class="bar" style="background:#0EA5E9"></span>八个体系文档<span class="note">（hello 文件夹下，按链路顺序编号）</span></div>
+<div class="dlist">
+  <div class="drow"><span class="no">00</span><span class="nm">选股链路总览</span><span class="st">全12步</span><span class="ds">核心原则、12步全景、关键词 vs AI 分工、回测结论</span></div>
+  <div class="drow"><span class="no">01</span><span class="nm">AI消息采集与分级体系</span><span class="st">①②</span><span class="ds">5 源抓取、打标签、SABC 分级、336 申万三级</span></div>
+  <div class="drow"><span class="no">02</span><span class="nm">AI初筛消息体系</span><span class="st">④</span><span class="ds">v6 标尺逐条浅读 + 双跑取交集、增量初筛、人工深筛入口、入口硬拦与缓存</span></div>
+  <div class="drow"><span class="no">03</span><span class="nm">AI深筛消息体系</span><span class="st">⑤</span><span class="ds">精读四问、批次6条、落地性、定价度铁律、政策强度</span></div>
+  <div class="drow"><span class="no">04</span><span class="nm">AI传导体系-消息到板块</span><span class="st">⑥</span><span class="ds">受益链（每条≤3行业）、板块六问、板块三统一</span></div>
+  <div class="drow"><span class="no">05</span><span class="nm">AI初筛股票体系</span><span class="st">⑦⑧</span><span class="ds">查成分股表、板块严选前5、粗筛直通、5 项硬过滤</span></div>
+  <div class="drow"><span class="no">06</span><span class="nm">AI深筛股票体系</span><span class="st">⑨</span><span class="ds">AI 打分（只给分不定档）+ 推断链 + 消息力度七维度</span></div>
+  <div class="drow"><span class="no">07</span><span class="nm">AI定档与安全网体系</span><span class="st">⑩⑪⑫</span><span class="ds">利空淘汰、定档（继承消息档）、八道安全网、只留 S/A</span></div>
+</div>
+
+<div class="two">
+  <div class="panel">
+    <h3>核心原则（最重要）</h3>
+    <div class="line">「利好不一定涨（庄家控股）。我们只判断消息是不是真利好，不判断必须涨。涨不涨交给市场 —— 今天不涨明天涨，明天不涨后天涨，总会涨或涨过。」</div>
+    <div class="line" style="margin-top:10px">→ AI 只判"利好多强"，不判涨跌<br>
+      → 利好就推、利空就淘汰、中间地带不管<br>
+      → 票多不是目的（B 档均涨仅 +0.92%，是稀释收益）</div>
+  </div>
+  <div class="panel">
+    <h3>胜负手：数据实证</h3>
+    <div class="line">当天口径 ≈ 大盘β（53.5%，510 笔）<br>
+      S/A/B 当天 52.9% / 52.3% / 54.0%（几乎无差异）<br>
+      但均涨差距巨大：S +5.66% / A +4.84% / B +0.92%<br><br>
+      滚动 1-3 天 ≈ 62.5%（当天 53.5%）<br>
+      → 结论：要在"当天"提升，唯一方向是大盘择时；要多赚，方向是压低 B 档（只推 S/A）。</div>
+  </div>
+</div>
+
+<div class="stage" style="margin-top:30px"><span class="bar" style="background:#334155"></span>五大主亏模式<span class="note">（复盘沉淀，复核时逐条对照）</span></div>
+<table>
+  <tr><th style="width:280px">模式</th><th style="width:300px">典型例子</th><th>应对锚点</th></tr>
+  <tr><td>高开 &gt;3% 追入</td><td>海峽股份、航发科技 -5.3%</td><td>开盘 &gt;3% 一律不追</td></tr>
+  <tr><td>旧闻 / 落地当新催化</td><td>森特股份 BIPV、登海种业</td><td>首次披露 + 前 5 日无炒作才碰</td></tr>
+  <tr><td>传闻无官方确认</td><td>合力科技、博云新材</td><td>等官方/盘中资金验证，宁可错过</td></tr>
+  <tr><td>板块联动误当独利</td><td>山东玻纤（跟风）、内蒙一机</td><td>只做核心直接受益，跟风/二线全弃</td></tr>
+  <tr><td>大盘央企低弹性</td><td>中国铁建、同方股份</td><td>无突发独家利好不参与</td></tr>
+</table>
+<div class="warn">结论：只碰 <b>「首次披露 + 未定价 + 开盘 0-3% + 核心直接受益」</b>的票，否则宁可空仓。</div>
+
+<div class="foot">项目真相源：短线AI/AGENTS.md　　配套文档：hello 下 00~07 八个体系文件　　本图 v2.9.56 · 2026-10-02</div>
+
+</body>
+</html>

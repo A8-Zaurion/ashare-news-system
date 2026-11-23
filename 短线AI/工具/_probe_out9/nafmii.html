@@ -1,0 +1,3816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script>localStorage.removeItem("iframe_status");
+!function(t,e){"object"==typeof exports&&"object"==typeof module?module.exports=e():"function"==typeof define&&define.amd?define([],e):"object"==typeof exports?exports.TestModule=e():t.TestModule=e()}(this,(function(){return function(){var t={203:function(t,e,n){function r(t){return r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},r(t)}var o=n(809).proxy,i=n(359),a={start:function(){o({onRequest:function(t,e){t.headers["wzws-api-verify"]=(new Date).getTime(),e.next(t)},onResponse:function(t,e){if(t.headers["wzws-api-verify"]){var n=null,o=t.response;if("object"===r(o)&&null!==o)n=o;else if("string"==typeof o&&""!==o.trim())try{n=JSON.parse(o)}catch(t){console.error("JSON 解析失败:",t,"原始字符串:",o),n={}}else n={};n.location?i.add(n.popup,n.location,(function(){!function(n){var r=n.url,o=n.method,i=n.headers,a=n.body,s=new XMLHttpRequest;if(s.onreadystatechange=function(){4===s.readyState&&200===s.status&&(t.response=s.responseText,e.next(t))},s.open(o,r),i)for(var u in i)i.hasOwnProperty(u)&&s.setRequestHeader(u,i[u]);a?s.send(a):s.send()}(t.config)})):e.next(t)}else e.next(t)}})}};t.exports=a},74:function(t,e,n){var r=n(359),o={ping_api:"/ICSMSG",ping_interval:15e3,send_beat:function(){var t=new XMLHttpRequest;t.onreadystatechange=function(){if(this.readyState===XMLHttpRequest.DONE&&200===this.status){var e;try{e=JSON.parse(t.responseText)}catch(t){e={}}e.location&&r.add(e.popup,e.location)}},t.open("POST",o.ping_api),t.send(JSON.stringify({id:"ping",version:1,value:Date.now()}))},start:function(){setInterval(this.send_beat,this.ping_interval)}};t.exports=o},809:function(t,e){function n(t){return n="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(t){return typeof t}:function(t){return t&&"function"==typeof Symbol&&t.constructor===Symbol&&t!==Symbol.prototype?"symbol":typeof t},n(t)}var r=["load","loadend","timeout","error","readystatechange","abort"],o="__origin_xhr";function i(t,e){var n={};for(var r in t)n[r]=t[r];return n.target=n.currentTarget=e,n}var a=r[0],s=r[1],u=r[2],f=r[3],c=r[4],l=r[5],d="prototype";function h(t){return t.watcher||(t.watcher=document.createElement("a"))}function p(t,e){var n,r=t.getProxy(),o="on"+e+"_",a=i({type:e},r);r[o]&&r[o](a),"function"==typeof Event?n=new Event(e,{bubbles:!1}):(n=document.createEvent("Event")).initEvent(e,!1,!0),h(t).dispatchEvent(n)}function v(t){this.xhr=t,this.xhrProxy=t.getProxy()}function y(t){function e(t){v.call(this,t)}return e[d]=Object.create(v[d]),e[d].next=t,e}e.proxy=function(t,e){return function(t,e){var a=t.onRequest,s=t.onResponse,d=t.onError;function v(t){var e=t.responseType;if(!e||"text"===e)return t.responseText;var n=t.response;if("json"===e&&!n)try{return JSON.parse(t.responseText)}catch(t){console.warn(t)}return n}function y(){return!0}function g(t){return function(e,n){return function(t,e,n,r){var o=new b(t);n={config:t.config,error:n,type:r},d?d(n,o):o.next(n)}(e,0,n,t),!0}}function x(t,e){return 4===t.readyState&&0!==t.status?function(t,e){var n=new m(t),r={response:v(e),status:e.status,statusText:e.statusText,config:t.config,headers:t.resHeader||t.getAllResponseHeaders().split("\r\n").reduce((function(t,e){if(""===e)return t;var n=e.split(":");return t[n.shift()]=function(t){return t.replace(/^\s+|\s+$/g,"")}(n.join(":")),t}),{})};if(!s)return n.resolve(r);s(r,n)}(t,e):4!==t.readyState&&p(t,c),!0}var w=function(t,e){var a=(e=e||window).XMLHttpRequest;function s(e){return function(){var n=this.hasOwnProperty(e+"_")?this[e+"_"]:this[o][e],r=(t[e]||{}).getter;return r&&r(n,this)||n}}function u(e){return function(n){var r=this[o],a=this,s=t[e];if("on"===e.substring(0,2))a[e+"_"]=n,r[e]=function(o){o=i(o,a),t[e]&&t[e].call(a,r,o)||n.call(a,o)};else{var u=(s||{}).setter;n=u&&u(n,a)||n,this[e+"_"]=n;try{r[e]=n}catch(t){}}}}function f(e){return function(){var n=[].slice.call(arguments);if(t[e]){var r=t[e].call(this,n,this[o]);if(r)return r}return this[o][e].apply(this[o],n)}}return e.XMLHttpRequest=function(){for(var t=new a,e=0;e<r.length;++e){var i="on"+r[e];void 0===t[i]&&(t[i]=null)}for(var c in t){var l="";try{l=n(t[c])}catch(t){}"function"===l?this[c]=f(c):c!==o&&Object.defineProperty(this,c,{get:s(c),set:u(c),enumerable:!0})}var d=this;t.getProxy=function(){return d},this[o]=t},Object.assign(e.XMLHttpRequest,{UNSENT:0,OPENED:1,HEADERS_RECEIVED:2,LOADING:3,DONE:4}),{originXhr:a,unHook:function(){e.XMLHttpRequest=a,a=void 0}}}({onload:y,onloadend:y,onerror:g(f),ontimeout:g(u),onabort:g(l),onreadystatechange:function(t){return x(t,this)},open:function(t,e){var n=this,r=e.config={headers:{}};r.method=t[0],r.url=t[1],r.async=t[2],r.user=t[3],r.password=t[4],r.xhr=e;var o="on"+c;if(e[o]||(e[o]=function(){return x(e,n)}),a)return!0},send:function(t,e){var n=e.config;if(n.withCredentials=e.withCredentials,n.body=t[0],a){var r=function(){a(n,new _(e))};return!1===n.async?r():setTimeout(r),!0}},setRequestHeader:function(t,e){if(e.config.headers[t[0].toLowerCase()]=t[1],a)return!0},addEventListener:function(t,e){var n=this;if(-1!==r.indexOf(t[0])){var o=t[1];return h(e).addEventListener(t[0],(function(e){var r=i(e,n);r.type=t[0],r.isTrusted=!0,o.call(n,r)})),!0}},getAllResponseHeaders:function(t,e){var n=e.resHeader;if(n){var r="";for(var o in n)r+=o+": "+n[o]+"\r\n";return r}},getResponseHeader:function(t,e){var n=e.resHeader;if(n)return n[(t[0]||"").toLowerCase()]}},e);return{originXhr:w.originXhr,unProxy:w.unHook}}(t,e=e||window)},v[d]=Object.create({resolve:function(t){var e=this.xhrProxy,n=this.xhr;e.readyState=4,n.resHeader=t.headers,e.response=e.responseText=t.response,e.statusText=t.statusText,e.status=t.status,p(n,c),p(n,a),p(n,s)},reject:function(t){this.xhrProxy.status=0,p(this.xhr,t.type),p(this.xhr,s)}});var _=y((function(t){var e=this.xhr;for(var n in t=t||e.config,e.withCredentials=t.withCredentials,e.open(t.method,t.url,!1!==t.async,t.user,t.password),t.headers)e.setRequestHeader(n,t.headers[n]);e.send(t.body)})),m=y((function(t){this.resolve(t)})),b=y((function(t){this.reject(t)}))},359:function(t){var e={has_init:!1,interval_id:null,iframe_queue:[],iframe_info_now:null,add:function(t,e){var n=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;window.addEventListener&&window.localStorage&&(this.has_init||(this.init(),this.has_init=!0),this.append_queue(t,e,n)&&!this.interval_id&&this.run())},init:function(){window.addEventListener("storage",this.listen_storage_iframeClose),window.onbeforeunload=this.listen_pageClose},listen_storage_iframeClose:function(t){"iframe_status"===t.key&&"off"===t.newValue&&this.del_iframe()},listen_pageClose:function(){this.del_iframe()},append_queue:function(t,e,n){var r=this.iframe_info_now;if(r&&r.location!==e&&(r=null),!r&&this.iframe_queue.length>0)for(var o in this.iframe_queue)if(o.location===e){r=o;break}return r?(n&&r.callbacks.push(n),!1):(this.iframe_queue.push({popup:t,location:e,callbacks:n?[n]:[]}),!0)},run:function(){var t=this;this.queue_interval_id=setInterval((function(){t.try_create_iframe()}),500)},try_create_iframe:function(){if(0===this.iframe_queue.length)return clearInterval(this.interval_id),void(this.queue_interval_id=null);if("on"!==localStorage.getItem("iframe_status")){var t=this.iframe_queue.shift();t&&(localStorage.setItem("iframe_status","on"),this.iframe_info_now=t,this.create_iframe(t))}},create_iframe:function(t){var e=this,n=document.createElement("iframe");n.style="position:fixed !important;top:0;bottom:0;left:0;right:0;margin:auto;z-index:9999;background:white;width:456px;height:360px",n.style.display=t.popup?"block":"none",n.setAttribute("id","iframe_box"),n.setAttribute("src",t.location),n.setAttribute("frameborder","0"),n.setAttribute("allowtransparency","no"),n.onload=function(){e.listen_textContent()},document.body.appendChild(n)},listen_textContent:function(){var t,e=document.getElementById("iframe_box").contentDocument.body;try{t=JSON.parse(e.textContent)}catch(e){t={}}if(t.verify_status){this.del_iframe();var n=this.iframe_info_now;if(n.callbacks.length>0)for(var r in n.callbacks)n.callbacks[r]();this.iframe_info_now=null,localStorage.setItem("iframe_status","off")}},del_iframe:function(){var t=window.document.getElementById("iframe_box");t&&t.parentNode.removeChild(t)}};t.exports=e}},e={};function n(r){var o=e[r];if(void 0!==o)return o.exports;var i=e[r]={exports:{}};return t[r](i,i.exports,n),i.exports}return function(){var t={heartbeat:"WZWS_HB_SW",api_verify:"true"},e={heartbeat:n(74),api_verify:n(203)};for(var r in t)if("true"===t[r]){var o=e[r];o&&o.start()}}(),{}}()}));</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="screen-orientation" content="portrait">
+    <meta name="renderer" content="webkit">
+    <meta name="SiteName" content="中国银行间市场交易商协会" />
+<meta name="SiteDomain" content="www.nafmii.org.cn" />
+<meta name="ColumnName" content="" />
+<meta name="ColumnType" content="" />
+<meta name="ColumnDescription" content="" />
+<meta name="ColumnKeywords" content=",中国银行间市场交易商协会" />
+    <title>中国银行间市场交易商协会</title>
+    <script type="text/javascript" src="./images/jquery-3.5.1.js"></script>
+    <script type="text/javascript" src="./images/mobile_v2020.js"></script>
+
+    <link class="stylefile" rel="stylesheet" type="text/css" href="./images/base_pc.css" />
+    <link class="stylefile" rel="stylesheet" type="text/css" href="./images/pc_v20251029.css">
+    
+    <!-- 飘红开始 start -->
+    <!-- <link class="stylefile" rel="stylesheet" type="text/css" href="./images/MEPC_index_pc_20da.css"> -->
+    <!-- 飘红开始 end -->
+
+    <link class="mobileStyle" rel="stylesheet" type="text/css" href="./images/base_mobile.css" />
+    <link class="mobileStyle" rel="stylesheet" type="text/css" href="./images/mobile_v2023.css">
+    <link class="mobileStyle" rel="stylesheet" type="text/css" href="./images/idangerous.swiper.css">
+    <!-- <link class="mobileStyle" rel="stylesheet" type="text/css" href="./images/MEPC_index_mobile_20da.css"> -->
+
+    <script type="text/javascript" src="./images/touch.min.js"></script>
+    <script type="text/javascript" src="./images/cat.touchjs.js"></script>
+    <script type="text/javascript" src="./images/jquery.SuperSlide.2.1.3.js"></script>
+    <script type="text/javascript" src="./images/idangerous.swiper.min.js"></script>
+    <script type="text/javascript" src="./images/respond.src.js"></script>
+    <!-- <script class="stylefile" type="text/javascript" src="./images/pc_v2021.js"></script> -->
+    <!--[if IE 9]>
+    <script src="./images/placeholder.js"></script>
+    <![endif]-->
+    <script type="text/javascript">
+        var isPC = IsPC(); //获取是否为PC端
+        var scrollTimer = null
+        $(window).on('scroll', function() {
+            clearTimeout(scrollTimer)
+        })
+        if (isPC) {
+            //如果是PC端加载PC的js和css
+            $(".mobileStyle").remove();
+            dynamicLoadJs("/images/base_pc.js")
+            dynamicLoadJs("/images/pc_v2021.js");
+            dynamicLoadJs("/images/yh1_pc_v2021.js");
+
+            $(document).ready(function () {
+                scrollTimer = setTimeout(function () {
+                    $("html,body").animate({ scrollTop: $(".indexscroll").offset().top - $(".header_logo").height() - 16 + "px" }, 3000);
+                }, 4000);
+            });
+        } else {
+            //如果是移动端加载移动端的js和css
+            $(".stylefile").remove();
+            dynamicLoadJs("/images/base_mobile.js")
+            dynamicLoadJs("/images/mobile_v2021.js");
+        }
+    </script>
+</head>
+
+<body class="sy">
+<!-- 飘红开始 start -->
+<!-- <div class="gcd20da">
+    <div class="gcd20da_box">
+    <a href="http://www.gov.cn/zhuanti/zggcddescqgdbdh/index.htm" target="_blank"><img class="mobileNone gcd20da_img" src="./images/20da_pc_btn.png" /></a>
+    <a href="http://www.gov.cn/zhuanti/zggcddescqgdbdh/index.htm" target="_blank"><img class="pcNone" src="./images/20da_mobile.jpg" style="width: 100%;" /></a> -->
+<!-- 飘红开始 end -->
+
+
+    <!-- header start -->
+    <div class="header">
+	<div class="header_top clear pcNone">
+		<div class="header_topL">
+			<div class="engLink"><a href="/englishnew/" target="_blank">English</a></div>
+		</div>
+		<div class="header_topR">
+			<div class="searchBox">
+				<input class="search_txt" type="text" placeholder="请输入关键字" />
+				<a href="javascript:;" class="searchBtn"></a>
+			</div>
+		</div>
+	</div>
+	<div class="header_logo clear">
+		<a class="header_logo1 fl" href="/"></a>
+        
+        <!-- pc端 -->
+        <div class="header_Nav_right fr mobileNone">
+            <div class="search_and_laguage">
+                <!-- 语言 -->
+                <div class="header_topL">
+                    <div class="engLink"><a href="/englishnew/" target="_blank">English</a></div>
+                </div>
+                <!-- 搜索 -->
+                <div class="searchBox">
+                    <input class="search_txt" type="text" placeholder="请输入关键字" />
+                    <a href="javascript:;" class="searchBtn"></a>
+                </div>
+            </div>
+            <div class="header_Nav ">
+                <ul class="clear">
+                    <li class="sub"><a class="active" href="/">首页</a></li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/ddjs/">要闻</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+
+                                    <div class="subMenuC col2 rt_active" style="margin: 20px 0;">
+                                    
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ddjs/zyjs/">时政要闻<span>>>></span></a></dt>
+                                            </dl>
+                                    
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ddjs/xhdj/">总行新闻<span>>>></span></a></dt>
+                                            </dl>
+                                    
+                                    </div>
+
+
+                                    <div class="subMenuC col2 rt_active" style="margin: 20px 0;">
+                                    
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ddjs/qtfc/">党建动态<span>>>></span></a></dt>
+                                            </dl>
+                                    
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ddjs/jjjc/">纪检工作<span>>>></span></a></dt>
+                                            </dl>
+                                    
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/hyfw/">会员</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col5">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/hyfw/hyfw/">会员服务</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyfw/fwzx/">服务资讯</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyfw/xssl/">新手入门</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyfw/hyjy/">会员建议</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyfw/yjbg_1463/">研究报告</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyfw/fwzn/">服务指南</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/hyfw/hjgl/">会籍管理</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hjgl/rh/">入会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hjgl/xxbg/">信息变更</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hjgl/th/">退会</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/hyfw/hyflmd/">会员名单</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/hyzmd/">会员总名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/hyflmd_701/">会员分类名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/ldjgmd/">领导机构名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/crmjysba/">CRM交易商名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/fjrqyzwrzgjcxjgmd/">非金融企业债务融资工具承销机构名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/zssmd/">做市商名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/pjjgmd/">评级机构名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/hyflmd/stgljgmd/">受托管理机构名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/hyfw/zywyh/">专业委员会</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/zjsczy/">债券市场专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/jryspzywyh/">金融衍生品专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/jbsczywyh/">金币市场专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/xypjzywyh/">信用评级专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/jyzywyh/">交易专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/flzywyh/">法律专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/hjzywyh/">会计专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/zczqhjjghrzzywyh/">资产证券化暨结构化融资专业委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/zywyh/cyrypxzjwyh/">从业人员培训专家委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/hyfw/tjzx/">纠纷调解</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/tjzx/djzxjs/">纠纷调解工作介绍</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/tjzx/djgz/">调解规则</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/tjzx/djymc/">调解员名册</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/tjzx/xgws/">相关文书</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/tjzx/tjdt/">调解动态</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/hyfw/tred/">投融e动</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/tred/wytw/">我要提问</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/hyfw/tred/qyzs/">企业之声</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/zlgl/">自律</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col5">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/zlgl/zlgz/">自律规则</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlgz/hygll/">会员管理类</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlgz/cpcxl_1058/">产品创新类</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlgz/zcfxl_1059/">注册发行类</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlgz/hxgll/">存续期管理</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlgz/jygfl/">交易规范类</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/zlgl/bzxy/">标准协议文本</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/bzxy/bzxywb/">标准协议文本</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/bzxy/xybamd/">协议备案名单</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/zlgl/zlgy/">自律公约</a></dt>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/zlgl/pjytb/">评价与通报</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/pjytb/scpj/">市场评价</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/pjytb/cxdcpg/">承销调查评估</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/pjytb/pjyw/">存续期管理</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/zlgl/zlcf/">自律处分</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlcf/zlcfgzdt/">自律处分工作动态</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlcf/zlcfgl/">自律处分概览</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/zlgl/zlcf/zlcfhyzjgl/">自律处分会议专家管理</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/cpxl/">产品</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col3">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/cpxl/zwrzgj/">债务融资工具</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/zwrzgj/zclc/" href="https://www.nafmii.org.cn/cpxl/zwrzgj/zclc/">注册流程</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/zwrzgj/ldjccp/" href="https://www.nafmii.org.cn/cpxl/zwrzgj/ldjccp/">基础产品</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/zwrzgj/bdffdxfcp/" href="https://www.nafmii.org.cn/cpxl/zwrzgj/bdffdxfcp/">专项产品</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/zwrzgj/dcmzcfxtzs/" href="https://www.nafmii.org.cn/cpxl/zwrzgj/dcmzcfxtzs/">DCM注册发行通知书</a>
+                                                        
+                                                    </dd>
+                                                
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/">信用风险缓释工具CRM</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/ywgz/" href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/ywgz/">业务规则</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/cpzy/" href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/cpzy/">产品指引及通知</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/jbsyysygz/" href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/jbsyysygz/">基本术语与适用规则</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/xysxjdjz/" href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/xysxjdjz/">信用事项决定机制</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/ywyyqk/" href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/ywyyqk/">业务运行情况</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://nafmii-academy.cfae.cn" href="https://nafmii-academy.cfae.cn">更多信用衍生品知识</a>
+                                                        
+                                                    </dd>
+                                                
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/cpxl/ywwd/">业务问答</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/ywwd/zcfxywwd/" href="https://www.nafmii.org.cn/cpxl/ywwd/zcfxywwd/">注册发行类</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a  class="znwd" data-href="https://www.nafmii.org.cn/cpxl/ywwd/cpcxl/" href="https://www.nafmii.org.cn/cpxl/ywwd/cpcxl/">产品创新类</a>
+                                                        
+                                                    </dd>
+                                                
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active xxplGo_btn" href="javascript:;" data-href="https://www.nafmii.org.cn/xxpl/">披露</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col2">
+                                        
+                                            <dl>
+                                                <dt>
+                                                    <a class="xxplGo_btn" data-href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/" href="javascript:;">
+                                                        债务融资工具信息披露
+                                                    </a>
+                                                </dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxwj/">发行披露</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxjg/">发行结果</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/xypj/">信用评级</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/cwbg/">财务报告</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/abndqbg/">ABN定期报告</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxdx/">付息兑付</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/zdsx/">重大事项及其他</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/cyrhy/">持有人会议</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/pjjgxgbg/">评级机构业务报告</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt>
+                                                    <a class="xxplGo_btn" data-href="https://www.nafmii.org.cn/xxpl/crmxxpl/" href="javascript:;">
+                                                        CRM信息披露
+                                                    </a>
+                                                </dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/crmxxpl/pzlcpcspl/">凭证类产品创设披露</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/crmxxpl/pzlcpxcqpl/">凭证类产品存续期披露</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/xxpl/crmxxpl/cdszspl/">CDS指数披露</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/sjtj/">数据</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col2 rt_active" style="margin: 20px 0;">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/sjtj/zcfltj/">主承分类统计<span>>>></span></a></dt>
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/sjtj/fx/">发行<span>>>></span></a></dt>
+                                            </dl>
+                                        
+                                    </div>
+                                    <div class="subMenuC col2 rt_active" style="margin: 20px 0;">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/sjtj/tg/">托管<span>>>></span></a></dt>
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/sjtj/cyrjg/">持有人结构<span>>>></span></a></dt>
+                                            </dl>
+                                        
+                                    </div>
+                                    <div class="subMenuC col2 rt_active" style="margin: 20px 0;">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/sjtj/zlcfcs/">自律处分措施<span>>>></span></a></dt>
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/sjtj/crmwct/">CRMW创设<span>>>></span></a></dt>
+                                            </dl>
+                                        
+                                    </div>
+
+                                    <div class="subMenuC col2 rt_active" style="margin: 20px 0;">
+                                        
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/px/">培训</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col2">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/px/pxdt/">培训动态</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/pxdt/pxtxjs/">培训体系介绍</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/pxdt/pxtz/">培训通知</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/pxdt/pxjc/">培训教材</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/pxdt/jlyd/">交流园地</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/pxdt/cjwt/">常见问题</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://nafmii-academy.cfae.cn">在线报名</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/px/nljs/">能力建设</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/nljs/nljsspcsjj/">能力建设水平测试简介</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/nljs/cjfb/">公告与通知</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/nljs/kscks/">考试参考书</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/px/nljs/cjwt/">常见问题</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/yj/">研究</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col2">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/yj/jrscyj/">《金融市场研究》</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yj/jrscyj/xswyh/">学术委员会</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yj/jrscyj/zylm/">主要栏目</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yj/jrscyj/zdxt/">征稿主题</a>
+                                                        
+                                                    </dd>
+                                                
+                                                <dd>
+                                                         <a href="https://www.nafmii.org.cn/yj/jrscyj/sy/zxzd/">在线征订</a>
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yj/jrscyj/xszx/">学术资讯</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yj/jrscyj/qk/">期刊</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/yj/scyjyfx/">市场研究与分析</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yj/scyjyfx/nafmiiyjjh/">NAFMII研究计划</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yj/scyjyfx/yjbg/">研究报告</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/kj/">科技</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col2">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/kj/kfjk/">开放接口</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/kfjk/kfjkjs/">开放接口服务介绍</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/kfjk/kjfkml/">开放接口服务目录</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/kfjk/kfjkglgc/">开放接口服务管理规程</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/kfjk/kjzccl/">技术支持材料</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/kfjk/lxfs/">联系方式</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/kj/ywbz/">业务标准</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzjj/">银行间市场业务标准工作组简介</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzzc/">银行间市场业务标准工作组章程</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzcydw/">银行间市场业务标准工作组成员单位</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzzjk/">银行间市场业务标准工作组专家库</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="sub"><a class="active" href="https://www.nafmii.org.cn/ljxh/">关于</a>
+                        <div class="subMenuBg mobileNone">
+                            <div class="subMenu">
+                                <div class="maincont">
+                                    <div class="subMenuC col3">
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ljxh/xhjs/">协会介绍</a></dt>
+                                                
+                                                    <dd>
+                                                        <a href="/ljxh/xhjs/index.html#js">协会概况</a>
+                                                    </dd>
+                                                
+                                                
+                                                    <dd>
+                                                        <a href="https://www.nafmii.org.cn/ljxh/xhjs/xhzc/">协会章程</a>
+                                                    </dd>
+                                                
+                                                
+                                                    <dd>
+                                                        <a href="/ljxh/xhjs/index.html#ld">协会现任领导</a>
+                                                    </dd>
+                                                
+                                                
+                                                    <dd>
+                                                        <a href="https://www.nafmii.org.cn/ljxh/xhjs/zzjgt/">组织机构图</a>
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        <a href="https://www.nafmii.org.cn/ljxh/xhjs/bmsz/">部门设置</a>
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        <a href="https://www.nafmii.org.cn/ljxh/xhjs/ssgs/">所属公司</a>
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        <a href="https://www.nafmii.org.cn/ljxh/xhjs/xhnb/">协会年报</a>
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ljxh/rczp/">人才招聘</a></dt>
+                                                
+                                            </dl>
+                                        
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ljxh/cggs/">采购公示</a></dt>
+                                                
+                                                    <dd>
+                                                        <a href="https://www.nafmii.org.cn/ljxh/cggs/cggg/">采购公告</a>
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        <a href="https://www.nafmii.org.cn/ljxh/cggs/cgjggs/">采购结果公示</a>
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                        
+                                            <dl>
+                                                <dt><a href="https://www.nafmii.org.cn/ljxh/lxwm/">联系我们</a></dt>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yjjy/hyrx/">会员热线</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yjjy/yjfk/">意见反馈</a>
+                                                        
+                                                    </dd>
+                                                
+                                                    <dd>
+                                                        
+                                                            <a href="https://www.nafmii.org.cn/yjjy/xfdhhdz/">信访电话和地址</a>
+                                                        
+                                                    </dd>
+                                                
+                                            </dl>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+		<a href="javascript:void(0)" class="headerLoadMore pcNone fr"></a>
+		<a href="javascript:void(0)" class="headerCloseMore pcNone fr"></a>
+	</div>
+
+    <!-- 移动端 -->
+	<div class="navListCont pcNone">
+		<ul class="navList">
+			<li>
+				<a class="itemTitle on" href="javascript:void(0);">首页</a>
+				<div class="itemMenu" style="display:block;">
+					<dl>
+						<dt><a href="/">返回首页</a></dt>
+					</dl>
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">要闻</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/ddjs/">要闻</a></div>
+					
+						<dl>
+							<dt>
+                                <a href="https://www.nafmii.org.cn/ddjs/zyjs/">
+                                    时政要闻
+                                </a>
+                                <a href="https://www.nafmii.org.cn/ddjs/zyjs/" class="more"></a>
+                            </dt>
+                            <!---->
+						</dl>
+					
+						<dl>
+							<dt>
+                                <a href="https://www.nafmii.org.cn/ddjs/xhdj/">
+                                    总行新闻
+                                </a>
+                                <a href="https://www.nafmii.org.cn/ddjs/xhdj/" class="more"></a>
+                            </dt>
+                            <!---->
+						</dl>
+					
+						<dl>
+							<dt>
+                                <a href="https://www.nafmii.org.cn/ddjs/qtfc/">
+                                    党建动态
+                                </a>
+                                <a href="https://www.nafmii.org.cn/ddjs/qtfc/" class="more"></a>
+                            </dt>
+                            <!---->
+						</dl>
+					
+						<dl>
+							<dt>
+                                <a href="https://www.nafmii.org.cn/ddjs/jjjc/">
+                                    纪检工作
+                                </a>
+                                <a href="https://www.nafmii.org.cn/ddjs/jjjc/" class="more"></a>
+                            </dt>
+                            <!--
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/gzdt/">
+                                            工作动态
+                                        </a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/jzzm/">
+                                            警钟长鸣
+                                        </a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/jyjl/">
+                                            经验交流
+                                        </a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/gzzd/">
+                                            规章制度
+                                        </a>
+									
+								</dd>
+							-->
+						</dl>
+					
+                    <!--
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    纪检工作
+                                </a>
+                                <a href="https://www.nafmii.org.cn/ddjs/jjjc/" class="more"></a>
+                            </dt>
+                            
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/gzdt/">
+                                            工作动态
+                                        </a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/jzzm/">
+                                            警钟长鸣
+                                        </a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/jyjl/">
+                                            经验交流
+                                        </a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/ddjs/jjjc/gzzd/">
+                                            规章制度
+                                        </a>
+									
+								</dd>
+							
+						</dl>
+					-->
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">会员</a>
+				<div class="itemMenu">
+					<div class="navName">
+                        <a href="https://www.nafmii.org.cn/hyfw/">
+                            会员
+                        </a>
+                    </div>
+					
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    会员服务</a>
+                                <a href="https://www.nafmii.org.cn/hyfw/hyfw/" class="more"></a>
+                            </dt>
+                            
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyfw/fwzx/">服务资讯</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyfw/xssl/">新手入门</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyfw/hyjy/">会员建议</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyfw/yjbg_1463/">研究报告</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyfw/fwzn/">服务指南</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    会籍管理</a>
+                                <a href="https://www.nafmii.org.cn/hyfw/hjgl/" class="more"></a>
+                            </dt>
+                            
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hjgl/rh/">入会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hjgl/xxbg/">信息变更</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hjgl/th/">退会</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    会员名单</a>
+                                <a href="https://www.nafmii.org.cn/hyfw/hyflmd/" class="more"></a>
+                            </dt>
+                            
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/hyzmd/">会员总名单</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/hyflmd_701/">会员分类名单</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/ldjgmd/">领导机构名单</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/crmjysba/">CRM交易商名单</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/fjrqyzwrzgjcxjgmd/">非金融企业债务融资工具承销机构名单</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/zssmd/">做市商名单</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/pjjgmd/">评级机构名单</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/hyflmd/stgljgmd/">受托管理机构名单</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    专业委员会</a>
+                                <a href="https://www.nafmii.org.cn/hyfw/zywyh/" class="more"></a>
+                            </dt>
+                            
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/zjsczy/">债券市场专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/jryspzywyh/">金融衍生品专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/jbsczywyh/">金币市场专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/xypjzywyh/">信用评级专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/jyzywyh/">交易专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/flzywyh/">法律专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/hjzywyh/">会计专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/zczqhjjghrzzywyh/">资产证券化暨结构化融资专业委员会</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/zywyh/cyrypxzjwyh/">从业人员培训专家委员会</a>
+									
+								</dd>
+							
+						</dl>
+					
+					
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    纠纷调解
+                                </a>
+                                <a href="https://www.nafmii.org.cn/hyfw/tjzx/" class="more"></a>
+                            </dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/tjzx/djzxjs/">纠纷调解工作介绍</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/tjzx/djgz/">调解规则</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/tjzx/djymc/">调解员名册</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/tjzx/xgws/">相关文书</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/tjzx/tjdt/">调解动态</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    投融e动
+                                </a>
+                                <a href="https://www.nafmii.org.cn/hyfw/tred/" class="more"></a>
+                            </dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/tred/wytw/">我要提问</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/hyfw/tred/qyzs/">企业之声</a>
+									
+								</dd>
+							
+						</dl>
+					
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">自律</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/zlgl/">自律</a></div>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">自律规则</a><a href="https://www.nafmii.org.cn/zlgl/zlgz/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlgz/hygll/">会员管理类</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlgz/cpcxl_1058/">产品创新类</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlgz/zcfxl_1059/">注册发行类</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlgz/hxgll/">存续期管理</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlgz/jygfl/">交易规范类</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">标准协议文本</a><a href="https://www.nafmii.org.cn/zlgl/bzxy/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/bzxy/bzxywb/">标准协议文本</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/bzxy/xybamd/">协议备案名单</a>
+									
+								</dd>
+							
+						</dl>
+					
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/zlgl/zlgy/">自律公约</a><a href="https://www.nafmii.org.cn/zlgl/zlgy/" class="more"></a></dt>
+						</dl>
+					
+					
+						<dl>
+							<dt><a href="javascript:void(0);">评价与通报</a><a href="https://www.nafmii.org.cn/zlgl/pjytb/" class="more"></a></dt>
+					
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/pjytb/scpj/">市场评价</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/pjytb/cxdcpg/">承销调查评估</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/pjytb/pjyw/">存续期管理</a>
+									
+								</dd>
+							
+						</dl>
+					
+					
+						<dl>
+							<dt><a href="javascript:void(0);">自律处分</a><a href="https://www.nafmii.org.cn/zlgl/zlcf/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlcf/zlcfgzdt/">自律处分工作动态</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlcf/zlcfgl/">自律处分概览</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/zlgl/zlcf/zlcfhyzjgl/">自律处分会议专家管理</a>
+									
+								</dd>
+							
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">产品</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/cpxl/">产品</a></div>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">债务融资工具</a><a href="https://www.nafmii.org.cn/cpxl/zwrzgj/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/zwrzgj/zclc/">注册流程</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/zwrzgj/ldjccp/">基础产品</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/zwrzgj/bdffdxfcp/">专项产品</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/zwrzgj/dcmzcfxtzs/">DCM注册发行通知书</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">信用风险缓释工具CRM</a><a href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/ywgz/">业务规则</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/cpzy/">产品指引及通知</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/jbsyysygz/">基本术语与适用规则</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/xysxjdjz/">信用事项决定机制</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/xyfxhsgjcrm/ywyyqk/">业务运行情况</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://nafmii-academy.cfae.cn">更多信用衍生品知识</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">业务问答</a><a href="https://www.nafmii.org.cn/cpxl/ywwd/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/ywwd/zcfxywwd/">注册发行类</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/cpxl/ywwd/cpcxl/">产品创新类</a>
+									
+								</dd>
+							
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">披露</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/xxpl/">披露</a></div>
+					
+						<dl>
+							<dt>
+                                <a href="javascript:void(0);">
+                                    债务融资工具信息披露
+                                </a>
+                                <a href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" class="more"></a>
+                            </dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxwj/">发行披露</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxjg/">发行结果</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/xypj/">信用评级</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/cwbg/">财务报告</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/abndqbg/">ABN定期报告</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxdx/">付息兑付</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/zdsx/">重大事项及其他</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/cyrhy/">持有人会议</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/pjjgxgbg/">评级机构业务报告</a>
+									
+								</dd>
+							
+						</dl>
+					
+                    
+						<dl>
+							<dt><a href="javascript:void(0);">CRM信息披露</a><a href="https://www.nafmii.org.cn/xxpl/crmxxpl/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/crmxxpl/pzlcpcspl/">凭证类产品创设披露</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/crmxxpl/pzlcpxcqpl/">凭证类产品存续期披露</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/xxpl/crmxxpl/cdszspl/">CDS指数披露</a>
+									
+								</dd>
+							
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">数据</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/sjtj/">数据</a></div>
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/sjtj/zcfltj/">主承分类统计</a><a href="https://www.nafmii.org.cn/sjtj/zcfltj/" class="more"></a></dt>
+						</dl>
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/sjtj/fx/">发行</a><a href="https://www.nafmii.org.cn/sjtj/fx/" class="more"></a></dt>
+						</dl>
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/sjtj/tg/">托管</a><a href="https://www.nafmii.org.cn/sjtj/tg/" class="more"></a></dt>
+						</dl>
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/sjtj/cyrjg/">持有人结构</a><a href="https://www.nafmii.org.cn/sjtj/cyrjg/" class="more"></a></dt>
+						</dl>
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/sjtj/zlcfcs/">自律处分措施</a><a href="https://www.nafmii.org.cn/sjtj/zlcfcs/" class="more"></a></dt>
+						</dl>
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/sjtj/crmwct/">CRMW创设</a><a href="https://www.nafmii.org.cn/sjtj/crmwct/" class="more"></a></dt>
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">培训</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/px/">培训</a></div>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">培训动态</a><a href="https://www.nafmii.org.cn/px/pxdt/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/pxdt/pxtxjs/">培训体系介绍</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/pxdt/pxtz/">培训通知</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/pxdt/pxjc/">培训教材</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/pxdt/jlyd/">交流园地</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/pxdt/cjwt/">常见问题</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://nafmii-academy.cfae.cn">在线报名</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">能力建设</a><a href="https://www.nafmii.org.cn/px/nljs/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/nljs/nljsspcsjj/">能力建设水平测试简介</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/nljs/cjfb/">公告与通知</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/nljs/kscks/">考试参考书</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/px/nljs/cjwt/">常见问题</a>
+									
+								</dd>
+							
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">研究</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/yj/">研究</a></div>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">《金融市场研究》</a><a href="https://www.nafmii.org.cn/yj/jrscyj/" class="more"></a></dt>
+
+                            
+                                <dd>
+                                    
+                                        <a href="https://www.nafmii.org.cn/yj/jrscyj/xswyh/">学术委员会</a>
+                                    
+                                </dd>
+                            
+                                <dd>
+                                    
+                                        <a href="https://www.nafmii.org.cn/yj/jrscyj/zylm/">主要栏目</a>
+                                    
+                                </dd>
+                            
+                                <dd>
+                                    
+                                        <a href="https://www.nafmii.org.cn/yj/jrscyj/zdxt/">征稿主题</a>
+                                    
+                                </dd>
+                            
+                            <dd>
+                                     <a href="https://www.nafmii.org.cn/yj/jrscyj/sy/zxzd/">在线征订</a>
+                                </dd>
+                            
+                                <dd>
+                                    
+                                        <a href="https://www.nafmii.org.cn/yj/jrscyj/xszx/">学术资讯</a>
+                                    
+                                </dd>
+                            
+                                <dd>
+                                    
+                                        <a href="https://www.nafmii.org.cn/yj/jrscyj/qk/">期刊</a>
+                                    
+                                </dd>
+                            
+						</dl>
+					
+                    
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/yj/scyjyfx/">市场研究与分析</a><a href="https://www.nafmii.org.cn/yj/scyjyfx/" class="more"></a></dt>
+							<!-- 
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/yj/scyjyfx/nafmiiyjjh/">NAFMII研究计划</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/yj/scyjyfx/yjbg/">研究报告</a>
+									
+								</dd>
+							 -->
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">科技</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/px/">培训</a></div>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">开放接口</a><a href="https://www.nafmii.org.cn/kj/kfjk/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/kfjk/kfjkjs/">开放接口服务介绍</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/kfjk/kjfkml/">开放接口服务目录</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/kfjk/kfjkglgc/">开放接口服务管理规程</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/kfjk/kjzccl/">技术支持材料</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/kfjk/lxfs/">联系方式</a>
+									
+								</dd>
+							
+						</dl>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">业务标准</a><a href="https://www.nafmii.org.cn/kj/ywbz/" class="more"></a></dt>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzjj/">银行间市场业务标准工作组简介</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzzc/">银行间市场业务标准工作组章程</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzcydw/">银行间市场业务标准工作组成员单位</a>
+									
+								</dd>
+							
+								<dd>
+									
+										<a href="https://www.nafmii.org.cn/kj/ywbz/yxjscywbzgzzzjk/">银行间市场业务标准工作组专家库</a>
+									
+								</dd>
+							
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle" href="javascript:void(0);">关于</a>
+				<div class="itemMenu">
+					<div class="navName"><a href="https://www.nafmii.org.cn/ljxh/">关于</a></div>
+					
+						<dl>
+							<dt><a href="javascript:void(0);">协会介绍</a><a href="https://www.nafmii.org.cn/ljxh/xhjs/" class="more"></a></dt>
+							
+								<dd>
+									<a href="/ljxh/xhjs/index.html#js">协会概况</a>
+								</dd>
+							
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/ljxh/xhjs/xhzc/">协会章程</a>
+								</dd>
+							
+							
+								<dd>
+									<a href="/ljxh/xhjs/index.html#ld">协会现任领导</a>
+								</dd>
+							
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/ljxh/xhjs/zzjgt/">组织机构图</a>
+								</dd>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/ljxh/xhjs/bmsz/">部门设置</a>
+								</dd>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/ljxh/xhjs/ssgs/">所属公司</a>
+								</dd>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/ljxh/xhjs/xhnb/">协会年报</a>
+								</dd>
+							
+						</dl>
+					
+					
+						<dl>
+							<dt><a href="https://www.nafmii.org.cn/ljxh/rczp/">人才招聘</a><a href="https://www.nafmii.org.cn/ljxh/rczp/" class="more"></a>
+							</dt>
+						</dl>
+					
+					
+						<dl>
+							<dt><a href="javascript:void(0);">采购公示</a><a href="https://www.nafmii.org.cn/ljxh/cggs/" class="more"></a>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/ljxh/cggs/cggg/">采购公告</a>
+								</dd>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/ljxh/cggs/cgjggs/">采购结果公示</a>
+								</dd>
+							
+							</dt>
+						</dl>
+					
+					
+						<dl>
+							<dt><a href="javascript:void(0);">联系我们</a><a href="https://www.nafmii.org.cn/ljxh/lxwm/" class="more"></a>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/yjjy/hyrx/">会员热线</a>
+								</dd>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/yjjy/yjfk/">意见反馈</a>
+								</dd>
+							
+								<dd>
+									<a href="https://www.nafmii.org.cn/yjjy/xfdhhdz/">信访电话和地址</a>
+								</dd>
+							
+							</dt>
+						</dl>
+					
+				</div>
+			</li>
+			<li>
+				<a class="itemTitle"></a>
+			</li>
+		</ul>
+	</div>
+</div>
+<script>
+    
+
+    // $('.subMenu').each(function(i, elm) {
+    //     $(elm).height(0)
+    // })
+    $('.sub').on('mouseover', function() {
+        // console.log( $(this).find('.subMenu').eq(0).height() )
+        var subMenuH = $(this).find('.subMenu').eq(0).outerHeight()
+        // $(this).find('.subMenu').eq().height()
+        $(this).find('.subMenuBg').eq(0).height(subMenuH)
+    })
+
+    $('.sub').on('mouseout', function() {
+        // console.log( $(this).find('.subMenu').eq(0).height() )
+        // var subMenuH = $(this).find('.subMenu').eq(0).outerHeight()
+        // $(this).find('.subMenu').eq().height()
+        $(this).find('.subMenuBg').eq(0).height(0)
+    })
+
+    
+
+    // 新窗口机器人 
+    $('.znwd').on('click', function() {
+        var xval = $(this).text();
+        if("智能问答" == xval){
+        $(this).prop("href","javascript:;");
+        var xcqglUrl = $(this).attr('data-href')
+        window.open (xcqglUrl, "newwindow", "height=600, width=350, top=0, left=0, toolbar=no, menubar=no, scrollbars=no, resizable=no,location=no, status=no")
+         }
+        
+    })
+
+	$('.searchBtn').on('click', function() {
+		toTatalSearchPage()
+	})
+	$('.search_txt').keydown(function(event) {
+		if (event.keyCode == 13) {
+			toTatalSearchPage()
+		}
+	})
+
+
+    // var xxplUrl = ''
+    $('.xxplGo_btn').on('mouseover', function() {
+        // console.log($.trim( $(this).text() ))
+        if ($.trim( $(this).text() ) != '债务融资工具信息披露' && $.trim( $(this).text() ) != '披露') {
+            $(this).attr('href', $(this).attr('data-href'))
+        }
+    })
+    // var xxplUrl = https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxwj/fxwj/
+    $('.xxplGo_btn').on('click', function() {
+        if ($.trim( $(this).text() ) == '债务融资工具信息披露' || $.trim( $(this).text() ) == '披露') {
+            window.location.href = '/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1'
+        }
+    })
+
+	function toTatalSearchPage() {
+        var searchWrod = ''
+
+        var isPC = IsPC(); //获取是否为PC端
+        if (isPC) {
+            //如果是PC端加载PC的js和css
+            searchWrod = encodeURIComponent($('.search_txt').eq(1).val()) || ''
+        } else {
+            //如果是移动端加载移动端的js和css
+            searchWrod = encodeURIComponent($('.search_txt').eq(0).val()) || ''
+        }
+		// alert('search')
+		// var searchWrod = encodeURIComponent($('.search_txt').eq(1).val()) || ''
+		// console.log('/search/?searchWord=' + decodeURIComponent(searchWrod))
+		window.location.href =　'/search/?searchWord=' + searchWrod
+		return false
+	}
+</script>
+    <!-- header end -->
+    <!-- content start -->
+    <div class="mainBannerSlide mobileNone">
+        <div class="hd" id="banner_id">
+            <ul>
+                <li class="on"></li>
+                <li class=""></li>
+                <li class=""></li>
+                <li class=""></li>
+                <li class=""></li>
+            </ul>
+        </div>
+        <div class="bd" id="banner">
+            
+                <a class="d1" href="http://www.nafmii.org.cn/ddjs/" target="_blank" style="background:url(./scrollimg/202511/W020251117521420835362.jpg) center top no-repeat;"></a>
+            
+                <a class="d1" href="https://mp.weixin.qq.com/s/b_1teCRr0CG093bFe-Icfg" target="_blank" style="background:url(./scrollimg/202608/W020260807647936649194.jpg) center top no-repeat;"></a>
+            
+                <a class="d1" href="https://mp.weixin.qq.com/s/W3qCcQTAK_-q2nj6TIVlkw" target="_blank" style="background:url(./scrollimg/202607/W020260730412002032845.jpg) center top no-repeat;"></a>
+            
+                <a class="d1" href="https://mp.weixin.qq.com/s/22kiwUYnGI3OwMamaU5ZIQ" target="_blank" style="background:url(./scrollimg/202608/W020260825358483315994.jpg) center top no-repeat;"></a>
+            
+                <a class="d1" href="https://mp.weixin.qq.com/s/MJhjRh896fWmbYDu26JPtA" target="_blank" style="background:url(./scrollimg/202607/W020260730642028553280.jpg) center top no-repeat;"></a>
+            
+        </div>
+    </div>
+    <div class="mainBannerSlide mainBannerSlide2 swiper-container pcNone">
+        <ul class="bd swiper-wrapper">
+            
+                <li class="swiper-slide">
+                    <a href="http://www.nafmii.org.cn/ddjs/" target="_blank" style="background:url(./scrollimg/202511/W020251117521422268116.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+                <li class="swiper-slide">
+                    <a href="https://mp.weixin.qq.com/s/b_1teCRr0CG093bFe-Icfg" target="_blank" style="background:url(./scrollimg/202608/W020260807647936979968.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+                <li class="swiper-slide">
+                    <a href="https://mp.weixin.qq.com/s/W3qCcQTAK_-q2nj6TIVlkw" target="_blank" style="background:url(./scrollimg/202607/W020260730412003503326.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+                <li class="swiper-slide">
+                    <a href="https://mp.weixin.qq.com/s/22kiwUYnGI3OwMamaU5ZIQ" target="_blank" style="background:url(./scrollimg/202608/W020260825358482408358.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+                <li class="swiper-slide">
+                    <a href="https://mp.weixin.qq.com/s/MJhjRh896fWmbYDu26JPtA" target="_blank" style="background:url(./scrollimg/202607/W020260730642030047700.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+        </ul>
+        <div class="hd swiper-pagination mainBannerSlide-pagination"></div>
+    </div>
+    <!-- <div class="banner_bottomdiv"></div> -->
+    <!-- <div class="mainBannerSlide mainBannerSlide2 swiper-container pcNone swiper-no-swiping">
+        <ul class="bd swiper-wrapper">
+            
+                <li class="swiper-slide">
+                    <a href="http://www.nafmii.org.cn/ddjs/" style="background:url(./scrollimg/202511/W020251117521422268116.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+                <li class="swiper-slide">
+                    <a href="https://mp.weixin.qq.com/s/b_1teCRr0CG093bFe-Icfg" style="background:url(./scrollimg/202608/W020260807647936979968.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+                <li class="swiper-slide">
+                    <a href="https://mp.weixin.qq.com/s/W3qCcQTAK_-q2nj6TIVlkw" style="background:url(./scrollimg/202607/W020260730412003503326.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+                <li class="swiper-slide">
+                    <a href="https://mp.weixin.qq.com/s/22kiwUYnGI3OwMamaU5ZIQ" style="background:url(./scrollimg/202608/W020260825358482408358.jpg) center top no-repeat;background-size:100% 100%;"></a>
+                </li>
+            
+        </ul>
+        <div style="display: none;" class="hd swiper-pagination mainBannerSlide-pagination"></div>
+    </div> -->
+    <div class="indexscroll">
+		<div class="txtMarquee-top">
+			<div class="bd JQ-content-box">
+				<ul class="infoList JQ-slide-content">
+					
+						<li><a href="./sjtj/crmwct/202609/P020260929646796770278.pdf" target="_blank">2026年1-8月信用风险缓释凭证创设统计</a></li>
+					
+						<li><a href="./xhdt/202609/t20260929_326687.html" target="_blank">《中国场外金融衍生品市场发展报告（2025年度）》正式发布</a></li>
+					
+					
+						<li><a href="./sjtj/crmwct/202609/P020260929646796770278.pdf" target="_blank">2026年1-8月信用风险缓释凭证创设统计</a></li>
+					
+						<li><a href="./xhdt/202609/t20260929_326687.html" target="_blank">《中国场外金融衍生品市场发展报告（2025年度）》正式发布</a></li>
+					
+						<li><a href="./xhdt/202609/P020260928631310847205.pdf" target="_blank">2026年8债务融资工具业务量统计</a></li>
+					
+						<li><a href="./sjtj/zcfltj/202609/P020260928630841530689.pdf" target="_blank">2026年1-8月债务融资工具主承分类统计</a></li>
+					
+						<li><a href="./ggtz/gg/202610/t20261014_326761.html" target="_blank">关于非金融企业债务融资工具2026年半年度报告披露情况的通报</a></li>
+					
+						<li><a href="./yj/scyjyfx/nafmiiyjjh/2025jh/202609/t20260924_326621.html" target="_blank">关于2025年“NAFMII研究计划”获奖名单的通报</a></li>
+					
+						<li><a href="./ggtz/tz/202609/t20260918_326617.html" target="_blank">关于银行间市场交易人员信息报送有关事项的通知</a></li>
+					
+						<li><a href="./ggtz/gg/202609/t20260917_326604.html" target="_blank">银行间市场数据报告库（上海）股份有限公司2026年度公开招聘公告（第二批）</a></li>
+					
+						<li><a href="https://mp.weixin.qq.com/s/ddsbydGQ5jl_XbyOQwAiMQ" target="_blank">第二十六届投洽会圆满收官 交易商协会展区精彩回顾</a></li>
+					
+						<li><a href="./xhdt/202609/t20260903_326508.html" target="_blank">《中国浮息债券市场发展报告（2025年）》发布</a></li>
+					
+					
+						<li><a href="./sjtj/crmwct/202609/P020260929646796770278.pdf" target="_blank">2026年1-8月信用风险缓释凭证创设统计</a></li>
+					
+						<li><a href="./xhdt/202609/t20260929_326687.html" target="_blank">《中国场外金融衍生品市场发展报告（2025年度）》正式发布</a></li>
+					
+						<li><a href="./xhdt/202609/P020260928631310847205.pdf" target="_blank">2026年8债务融资工具业务量统计</a></li>
+					
+						<li><a href="./sjtj/zcfltj/202609/P020260928630841530689.pdf" target="_blank">2026年1-8月债务融资工具主承分类统计</a></li>
+					
+						<li><a href="./ggtz/gg/202610/t20261014_326761.html" target="_blank">关于非金融企业债务融资工具2026年半年度报告披露情况的通报</a></li>
+					
+						<li><a href="./yj/scyjyfx/nafmiiyjjh/2025jh/202609/t20260924_326621.html" target="_blank">关于2025年“NAFMII研究计划”获奖名单的通报</a></li>
+					
+						<li><a href="./ggtz/tz/202609/t20260918_326617.html" target="_blank">关于银行间市场交易人员信息报送有关事项的通知</a></li>
+					
+						<li><a href="./ggtz/gg/202609/t20260917_326604.html" target="_blank">银行间市场数据报告库（上海）股份有限公司2026年度公开招聘公告（第二批）</a></li>
+					
+						<li><a href="https://mp.weixin.qq.com/s/ddsbydGQ5jl_XbyOQwAiMQ" target="_blank">第二十六届投洽会圆满收官 交易商协会展区精彩回顾</a></li>
+					
+						<li><a href="./xhdt/202609/t20260903_326508.html" target="_blank">《中国浮息债券市场发展报告（2025年）》发布</a></li>
+					
+					
+						<li><a href="./sjtj/crmwct/202609/P020260929646796770278.pdf" target="_blank">2026年1-8月信用风险缓释凭证创设统计</a></li>
+					
+						<li><a href="./xhdt/202609/t20260929_326687.html" target="_blank">《中国场外金融衍生品市场发展报告（2025年度）》正式发布</a></li>
+					
+						<li><a href="./xhdt/202609/P020260928631310847205.pdf" target="_blank">2026年8债务融资工具业务量统计</a></li>
+					
+						<li><a href="./sjtj/zcfltj/202609/P020260928630841530689.pdf" target="_blank">2026年1-8月债务融资工具主承分类统计</a></li>
+					
+						<li><a href="./ggtz/gg/202610/t20261014_326761.html" target="_blank">关于非金融企业债务融资工具2026年半年度报告披露情况的通报</a></li>
+					
+						<li><a href="./yj/scyjyfx/nafmiiyjjh/2025jh/202609/t20260924_326621.html" target="_blank">关于2025年“NAFMII研究计划”获奖名单的通报</a></li>
+					
+						<li><a href="./ggtz/tz/202609/t20260918_326617.html" target="_blank">关于银行间市场交易人员信息报送有关事项的通知</a></li>
+					
+						<li><a href="./ggtz/gg/202609/t20260917_326604.html" target="_blank">银行间市场数据报告库（上海）股份有限公司2026年度公开招聘公告（第二批）</a></li>
+					
+						<li><a href="https://mp.weixin.qq.com/s/ddsbydGQ5jl_XbyOQwAiMQ" target="_blank">第二十六届投洽会圆满收官 交易商协会展区精彩回顾</a></li>
+					
+						<li><a href="./xhdt/202609/t20260903_326508.html" target="_blank">《中国浮息债券市场发展报告（2025年）》发布</a></li>
+					
+					
+						<li><a href="./sjtj/crmwct/202609/P020260929646796770278.pdf" target="_blank">2026年1-8月信用风险缓释凭证创设统计</a></li>
+					
+						<li><a href="./xhdt/202609/t20260929_326687.html" target="_blank">《中国场外金融衍生品市场发展报告（2025年度）》正式发布</a></li>
+					
+						<li><a href="./xhdt/202609/P020260928631310847205.pdf" target="_blank">2026年8债务融资工具业务量统计</a></li>
+					
+						<li><a href="./sjtj/zcfltj/202609/P020260928630841530689.pdf" target="_blank">2026年1-8月债务融资工具主承分类统计</a></li>
+					
+						<li><a href="./ggtz/gg/202610/t20261014_326761.html" target="_blank">关于非金融企业债务融资工具2026年半年度报告披露情况的通报</a></li>
+					
+						<li><a href="./yj/scyjyfx/nafmiiyjjh/2025jh/202609/t20260924_326621.html" target="_blank">关于2025年“NAFMII研究计划”获奖名单的通报</a></li>
+					
+						<li><a href="./ggtz/tz/202609/t20260918_326617.html" target="_blank">关于银行间市场交易人员信息报送有关事项的通知</a></li>
+					
+						<li><a href="./ggtz/gg/202609/t20260917_326604.html" target="_blank">银行间市场数据报告库（上海）股份有限公司2026年度公开招聘公告（第二批）</a></li>
+					
+						<li><a href="https://mp.weixin.qq.com/s/ddsbydGQ5jl_XbyOQwAiMQ" target="_blank">第二十六届投洽会圆满收官 交易商协会展区精彩回顾</a></li>
+					
+						<li><a href="./xhdt/202609/t20260903_326508.html" target="_blank">《中国浮息债券市场发展报告（2025年）》发布</a></li>
+					
+				</ul>
+			</div>
+		</div>
+    </div>
+    <div class="indexbg">
+        <div class="maincont clear">
+            <div class="contLeft">
+                <div class="contTitle">
+                    <h1><a href="./xhdt/" target="_blank">工作动态</a></h1><a href="./xhdt/" target="_blank" class="more">查看更多</a>
+                </div>
+                <div class="contPicT">
+                    
+                        
+                            <a href="https://mp.weixin.qq.com/s/ddsbydGQ5jl_XbyOQwAiMQ" target="_blank" class="img" title="第二十六届投洽会圆满收官 交易商协会展区精彩回顾"><img src="./xhdt/202609/W020260915638288973613.jpg" alt="" /></a>
+                        
+                        <div class="contRightT">
+                            <a href="https://mp.weixin.qq.com/s/ddsbydGQ5jl_XbyOQwAiMQ" target="_blank" title="第二十六届投洽会圆满收官 交易商协会展区精彩回顾">第二十六届投洽会圆满收官 交易商协会展区精彩回顾</a>
+                            <p class="mobileNone">2026年9月11日，第二十六届中国国际投资贸易洽谈会（简称“投洽会”）在福建厦门圆满闭幕。本届投洽会吸引了来自129个国家和地区、30个国际组织的1...</p>
+                        </div>
+                    
+                </div>
+                <ul class="contTextList index_ggdt">
+                    
+                        <li><a href="./sjtj/crmwct/202609/P020260929646796770278.pdf" title="2026年1-8月信用风险缓释凭证创设统计" target="_blank">2026年1-8月信用风险缓释凭证创设统计</a><span class="time">2026-09-29</span></li>
+                    
+                        <li><a href="./xhdt/202609/t20260929_326687.html" title="《中国场外金融衍生品市场发展报告（2025年度）》正式发布" target="_blank">《中国场外金融衍生品市场发展报告（2025年度）》正式发布</a><span class="time">2026-09-29</span></li>
+                    
+                        <li><a href="./xhdt/202609/P020260928631310847205.pdf" title="2026年8债务融资工具业务量统计" target="_blank">2026年8债务融资工具业务量统计</a><span class="time">2026-09-28</span></li>
+                    
+                        <li><a href="./sjtj/zcfltj/202609/P020260928630841530689.pdf" title="2026年1-8月债务融资工具主承分类统计" target="_blank">2026年1-8月债务融资工具主承分类统计</a><span class="time">2026-09-28</span></li>
+                    
+                </ul>
+            </div>
+            <div class="contRight">
+                <div class="contRightC">
+                    <div class="contTitle contTitle2">
+                        <h1><a href="./ggtz/gg/" target="_blank" class="on" style="color: #000000;">公告与通知</a></h1><a href="./ggtz/gg/" target="_blank" class="more">查看更多</a>
+                    </div>
+                    <ul class="contTextList contTextList2">
+                        
+                            <li><a href="./ggtz/gg/202610/t20261014_326761.html" target="_blank" title="关于非金融企业债务融资工具2026年半年度报告披露情况的通报">关于非金融企业债务融资工具2026年半年度报告披露情况的通报</a></li>
+                        
+                            <li><a href="./yj/scyjyfx/nafmiiyjjh/2025jh/202609/t20260924_326621.html" target="_blank" title="关于2025年“NAFMII研究计划”获奖名单的通报">关于2025年“NAFMII研究计划”获奖名单的通报</a></li>
+                        
+                            <li><a href="./ggtz/tz/202609/t20260918_326617.html" target="_blank" title="关于银行间市场交易人员信息报送有关事项的通知">关于银行间市场交易人员信息报送有关事项的通知</a></li>
+                        
+                            <li><a href="./ggtz/gg/202609/t20260917_326604.html" target="_blank" title="银行间市场数据报告库（上海）股份有限公司2026年度公开招聘公告（第二批）">银行间市场数据报告库（上海）股份有限公司2026年度公开招聘公告（第二批）</a></li>
+                        
+                            <li><a href="./ggtz/tz/202608/t20260806_326262.html" target="_blank" title="关于提示做好2026年半年度报告披露工作的通知">关于提示做好2026年半年度报告披露工作的通知</a></li>
+                        
+                            <li><a href="./ggtz/tz/202607/t20260731_326260.html" target="_blank" title="关于《银行间市场交易人员信息登记管理规程（征求意见稿）》公开征求意见的通知">关于《银行间市场交易人员信息登记管理规程（征求意见稿）》公开征求意见的通知</a></li>
+                        
+                            <li><a href="./ggtz/gg/202607/t20260728_326177.html" target="_blank" title="关于发布《银行间市场信息服务业务自律指引（试行）》的公告">关于发布《银行间市场信息服务业务自律指引（试行）》的公告</a></li>
+                        
+                    </ul>
+                </div>
+                <!-- 
+                    <a href="/ddjs/" target="_blank" class="contRPic"><img src="./syzt/202112/W020220308648582540345.jpg" alt="" /></a>
+                 -->
+            </div>
+        </div>
+    </div>
+    <div class="index_hyzc">
+        <div class="maincont">
+            <div class="index_hyzc_title"><a href="javascript:;">会员之窗</a></div>
+            <ul>
+                
+                    
+                        <li class="index_hyzc_xsrm">
+                            <a href="/hyfw/hyfw/" target="_blank">
+                                <div class="img_normal"></div>
+                                <div class="img_hover"></div>
+                                会员服务
+                            </a>
+                        </li>
+                    
+                    
+                        <li class="index_hyzc_hyrx">
+                            <a href="/hyfw/hjgl/rh/" target="_blank">
+                                <div class="img_normal"></div>
+                                <div class="img_hover"></div>
+                                会籍管理
+                            </a>
+                        </li>
+                    
+                    
+                        <li class="index_hyzc_fxr">
+                            <a href="/hyfw/hyflmd/hyzmd/" target="_blank">
+                                <div class="img_normal"></div>
+                                <div class="img_hover"></div>
+                                会员名单
+                            </a>
+                        </li>
+                    
+                    
+                        <li class="index_hyzc_hymd">
+                            <a href="/yjjy/" target="_blank">
+                                <div class="img_normal"></div>
+                                <div class="img_hover"></div>
+                                意见建议
+                            </a>
+                        </li>
+                    
+                    
+                        <li class="index_hyzc_hjgl">
+                            <a href="/hyfw/tjzx/" target="_blank">
+                                <div class="img_normal"></div>
+                                <div class="img_hover"></div>
+                                纠纷调解
+                            </a>
+                        </li>
+                    
+                    
+                        <li class="index_hyzc_kqkp">
+                            <a href="http://zhuce.nafmii.org.cn/fans/publicQuery/manager" target="_blank">
+                                <div class="img_normal"></div>
+                                <div class="img_hover"></div>
+                                孔雀开屏
+                            </a>
+                        </li>
+                    
+                
+            </ul>
+        </div>
+    </div>
+    <div class="indexbg indexbg2">
+        <div class="maincont clear">
+            <div class="clear">
+                <div class="contLeft2">
+                    <div class="contTitleTab contTitleTab2 mobileNone">
+                        <a href="./cpxl/zwrzgj/dcmzcfxtzs/" target="_blank" class="on tit">注册通知书</a>
+                        <a href="./zlgl/bzxy/xybamd/" target="_blank" class="tit">协议备案名单</a>
+                        <div class="moreC moreC_pc">
+                            <a href="./cpxl/zwrzgj/dcmzcfxtzs/" class="more" target="_blank" style="display: block;">查看更多</a>
+                            <a target="_blank" href="./zlgl/bzxy/xybamd/" class="more">查看更多</a>
+                        </div>
+                    </div>
+                    <div class="contTitleTab contTitleTab2 pcNone">
+                        <a href="javascript:void(0);" class="on tit">注册通知书</a>
+                        <a href="javascript:void(0);" class="tit">协议备案名单</a>
+                        <div class="moreC moreC_m">
+                            <a target="_blank" href="./cpxl/zwrzgj/dcmzcfxtzs/" class="more" style="display: block;">查看更多</a>
+                            <a target="_blank" href="./zlgl/bzxy/xybamd/" class="more">查看更多</a>
+                        </div>
+                    </div>
+                    <div class="index_tabT">
+                        <ul class="contTextList contTextList3" style="display: block;">
+                            
+                                <li><a href="./cpxl/zwrzgj/dcmzcfxtzs/zcedbg/202610/P020261014397320760503.pdf" target="_blank" title="中市协函〔2026〕904号关于核减中海企业发展集团有限公司中期票据注册金额的函">中市协函〔2026〕904号关于核减中海企业发展集团有限公司中期票据注册金额的函</a></li>
+                            
+                                <li><a href="./cpxl/zwrzgj/dcmzcfxtzs/zcedbg/202610/P020261014397314547163.pdf" target="_blank" title="中市协函〔2026〕873号关于核减南京溧水产业投资控股集团有限公司2026-2028年度债务融资工具注册金额的函">中市协函〔2026〕873号关于核减南京溧水产业投资控股集团有限公司2026-2028年度债务融资工具注册金额的函</a></li>
+                            
+                                <li><a href="./cpxl/zwrzgj/dcmzcfxtzs/zcedbg/202610/P020261014397316173092.pdf" target="_blank" title="中市协函〔2026〕881号关于核减景德镇市城市建设投资集团有限责任公司短期融资券注册金额的函">中市协函〔2026〕881号关于核减景德镇市城市建设投资集团有限责任公司短期融资券注册金额的函</a></li>
+                            
+                                <li><a href="./cpxl/zwrzgj/dcmzcfxtzs/zcedbg/202610/P020261014397317686186.pdf" target="_blank" title="中市协函〔2026〕886号关于核减盐城高新区投资集团有限公司中期票据注册金额的函">中市协函〔2026〕886号关于核减盐城高新区投资集团有限公司中期票据注册金额的函</a></li>
+                            
+                                <li><a href="./cpxl/zwrzgj/dcmzcfxtzs/zcedbg/202610/P020261014397319231846.pdf" target="_blank" title="中市协函〔2026〕889号关于核减上海豫园旅游商城（集团）股份有限公司短期融资券注册金额的函">中市协函〔2026〕889号关于核减上海豫园旅游商城（集团）股份有限公司短期融资券注册金额的函</a></li>
+                            
+                                <li><a href="./cpxl/zwrzgj/dcmzcfxtzs/scp/202610/P020261014397070228970.pdf" target="_blank" title="接受注册通知书-中市协注〔2026〕SCP194号（厦门信达股份有限公司）">接受注册通知书-中市协注〔2026〕SCP194号（厦门信达股份有限公司）</a></li>
+                            
+                        </ul>
+                        <ul class="contTextList contTextList3">
+                            
+                                <li><a href="./zlgl/bzxy/xybamd/202206/t20220624_207866.html" target="_blank" title="远期利率协议内部操作规程和风险管理制度备案名单">远期利率协议内部操作规程和风险管理制度备案名单</a></li>
+                            
+                                <li><a href="./zlgl/bzxy/xybamd/202206/t20220624_207867.html" target="_blank" title="利率互换业务内部操作规程和风险管理制度备案名单">利率互换业务内部操作规程和风险管理制度备案名单</a></li>
+                            
+                                <li><a href="./zlgl/bzxy/xybamd/202108/t20210810_284213.html" target="_blank" title="《〈中国银行间市场金融衍生产品交易主协议（2009年版）〉IBOR后备机制标准补充协议》签署备案名单">《〈中国银行间市场金融衍生产品交易主协议（2009年版）〉IBOR后备机制标准补充协议》签署备案名单</a></li>
+                            
+                                <li><a href="./zlgl/bzxy/xybamd/201202/t20120226_289624.html" target="_blank" title="《中国银行间市场金融衍生产品交易主协议（凭证特别版）》签署备案名单">《中国银行间市场金融衍生产品交易主协议（凭证特别版）》签署备案名单</a></li>
+                            
+                                <li><a href="./zlgl/bzxy/xybamd/201305/t20130529_289626.html" target="_blank" title="《中国银行间市场债券回购交易主协议（2013年版）》签署备案名单">《中国银行间市场债券回购交易主协议（2013年版）》签署备案名单</a></li>
+                            
+                                <li><a href="./zlgl/bzxy/xybamd/201207/t20120706_289627.html" target="_blank" title="《中国银行间市场金融衍生产品交易主协议（2009年版）》签署备案情况">《中国银行间市场金融衍生产品交易主协议（2009年版）》签署备案情况</a></li>
+                            
+                        </ul>
+                    </div>
+                </div>
+                <div class="contRight2">
+                    <div class="contTitle">
+                        <!-- <h1><a href="./xxpl/" target="_blank">信息披露</a></h1> -->
+                        <h1><a href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" data-href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" target="_blank" class="xxplTitle">信息披露</a></h1>
+                        <a href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" target="_blank" class="more xxplMore">查看更多</a>
+                    </div>
+                    <!-- PC端 -->
+                    <ul class="contLeft_navLink mobileNone clear">
+                        <li><a href="./xxpl/crmxxpl/" data-num="0" target="_blank" class="contTitleS inftit">CRM信息披露</a></li>
+                        <div class="xxpl">
+                            <li><a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxwj/fxwj/" data-num="0" target="_blank" class="inftit on">发行文件</a></li>
+                            <li><a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/zdsx/" data-num="1" target="_blank" class="inftit">重大事项</a></li>
+                            <li><a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/cyrhy/" data-num="2" target="_blank" class="inftit">持有人会议</a></li>
+                            <li><a href="https://www.nafmii.org.cn/xxpl/zwrzgjxxpl/fxdx/" data-num="3" target="_blank" class="inftit">付息兑付</a></li>
+                            <!-- <li><a href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" data-num="0" target="_blank" class="inftit on">发行文件</a></li>
+                            <li><a href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" data-num="1" target="_blank" class="inftit">重大事项</a></li>
+                            <li><a href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" data-num="2" target="_blank" class="inftit">持有人会议</a></li>
+                            <li><a href="/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1" data-num="3" target="_blank" class="inftit">付息兑付</a></li> -->
+                        </div>
+                        <div class="crm" style="display: none;">
+                            <li><a href="./xxpl/crmxxpl/pzlcpcspl/" data-num="1" target="_blank" class="inftit">凭证类产品创设披露</a></li>
+                            <li><a href="./xxpl/crmxxpl/pzlcpxcqpl/" data-num="2" target="_blank" class="inftit">凭证类产品存续期披露</a></li>
+                            <li><a href="./xxpl/crmxxpl/cdszspl/" data-num="3" target="_blank" class="inftit">CDS指数披露</a></li>
+                        </div>
+                        
+                    </ul>
+                    <!-- 移动端 -->
+                    <ul class="contLeft_navLink pcNone clear">
+                        <li><a href="javascript:void(0);" data-href="./xxpl/crmxxpl/" data-num="0" class="contTitleS inftit">CRM信息披露</a></li>
+                        <!-- <li><a href="javascript:void(0);" class="inftit">发行文件</a></li>
+                        <li><a href="javascript:void(0);" class="inftit">重大事项</a></li>
+                        <li><a href="javascript:void(0);" class="inftit">持有人会议</a></li>
+                        <li><a href="javascript:void(0);" class="inftit">付息兑付</a></li> -->
+                        <div class="xxpl-M">
+                            <li><a href="javascript:void(0);" data-href="./xxpl/zwrzgjxxpl/fxwj/fxwj/" data-num="0" class="inftit on">发行文件</a></li>
+                            <li><a href="javascript:void(0);" data-href="./xxpl/zwrzgjxxpl/zdsx/" data-num="1" class="inftit">重大事项</a></li>
+                            <li><a href="javascript:void(0);" data-href="./xxpl/zwrzgjxxpl/cyrhy/" data-num="2" class="inftit">持有人会议</a></li>
+                            <li><a href="javascript:void(0);" data-href="./xxpl/zwrzgjxxpl/fxdx/" data-num="3" class="inftit">付息兑付</a></li>
+                        </div>
+                        <div class="crm-M" style="display: none;">
+                            <li><a href="javascript:void(0);" data-href="./xxpl/crmxxpl/pzlcpcspl/" data-num="1" class="inftit">凭证类产品创设披露</a></li>
+                            <li><a href="javascript:void(0);" data-href="./xxpl/crmxxpl/pzlcpxcqpl/" data-num="2" class="inftit">凭证类产品存续期披露</a></li>
+                            <li><a href="javascript:void(0);" data-href="./xxpl/crmxxpl/cdszspl/" data-num="3" class="inftit">CDS指数披露</a></li>
+                        </div>
+                    </ul>
+                    <!-- 信息披露 0 -->
+                    <div class="index_tabT2">
+                        <div class="loading" style="background: rgba(0,0,0,0); display: none;"></div>
+                        <ul class="contTextList contTextList2" data-name="发行文件">
+                            <!-- 
+                                <li><a href="./xxpl/zwrzgjxxpl/fxwj/fxwj/202207/t20220713_248199.html" target="_blank" title="细览-信披-预览页">细览-信披-预览页</a></li>
+                             -->
+                        </ul>
+                        <ul class="contTextList contTextList2" data-name="重大事项">
+                            <!-- 
+                                <li><a href="./xxpl/zwrzgjxxpl/zdsx/202202/t20220221_199441.html" target="_blank" title="细览-勿删">细览-勿删</a></li>
+                             -->
+                        </ul>
+                        <ul class="contTextList contTextList2" data-name="持有人会议">
+                            <!--  -->
+                        </ul>
+                        <ul class="contTextList contTextList2" data-name="付息兑付">
+                            <!--  -->
+                        </ul>
+                        
+                    </div>
+                    <!-- CRM信息披露 1 -->
+                    <!-- // 20241206新增 -->
+                    <div class="index_tabT2 index_tabT3" style="display: none;">
+                        <ul class="contTextList contTextList2 crm1" data-name="CRM信息披露">
+                            <!-- 
+                                <li>
+                                    <a href="./xxpl/crmxxpl/cdszspl/202512/P020251211348387996422.pdf" target="_blank" title="CFETS-SHCH-CBR科创CDS指数信息披露">
+                                        CFETS-SHCH-CBR科创CDS指数信息披露
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/cdszspl/202112/t20211209_97611.html" target="_blank" title="CFETS-SHCH-GTHT高等级CDS指数信息披露">
+                                        CFETS-SHCH-GTHT高等级CDS指数信息披露
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241204_320532.html" target="_blank" title="重庆银行股份有限公司2024年度第一期23万州经开PPN001信用风险缓释凭证创设文件">
+                                        重庆银行股份有限公司2024年度第一期23万州经开PPN001信用风险缓释凭证创设文件
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241203_320526.html" target="_blank" title="重庆农村商业银行股份有限公司2024年度第一期24千信集团SCP001信用风险缓释凭证创设文件">
+                                        重庆农村商业银行股份有限公司2024年度第一期24千信集团SCP001信用风险缓释凭证创设文件
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241203_320524.html" target="_blank" title="渤海银行股份有限公司2024年度第一期24美的置业MTN005信用风险缓释凭证创设情况公告">
+                                        渤海银行股份有限公司2024年度第一期24美的置业MTN005信用风险缓释凭证创设情况公告
+                                    </a>
+                                </li>
+                             -->
+                        </ul>
+                        <ul class="contTextList contTextList2 crm2" data-name="凭证类产品创设披露">
+                            <!-- 
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241204_320532.html" 
+                                        target="_blank" 
+                                        title="重庆银行股份有限公司2024年度第一期23万州经开PPN001信用风险缓释凭证创设文件">
+                                        重庆银行股份有限公司2024年度第一期23万州经开PPN001信用风险缓释凭证创设文件
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241203_320526.html" 
+                                        target="_blank" 
+                                        title="重庆农村商业银行股份有限公司2024年度第一期24千信集团SCP001信用风险缓释凭证创设文件">
+                                        重庆农村商业银行股份有限公司2024年度第一期24千信集团SCP001信用风险缓释凭证创设文件
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241203_320525.html" 
+                                        target="_blank" 
+                                        title="交通银行股份有限公司2024年第一期24美的置业MTN005信用风险缓释凭证创设情况公告">
+                                        交通银行股份有限公司2024年第一期24美的置业MTN005信用风险缓释凭证创设情况公告
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241203_320524.html" 
+                                        target="_blank" 
+                                        title="渤海银行股份有限公司2024年度第一期24美的置业MTN005信用风险缓释凭证创设情况公告">
+                                        渤海银行股份有限公司2024年度第一期24美的置业MTN005信用风险缓释凭证创设情况公告
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpcspl/202412/t20241203_320523.html" 
+                                        target="_blank" 
+                                        title="上海浦东发展银行股份有限公司2024年度第一期24美的置业MTN005信用风险缓释凭证创设情况公告">
+                                        上海浦东发展银行股份有限公司2024年度第一期24美的置业MTN005信用风险缓释凭证创设情况公告
+                                    </a>
+                                </li>
+                             -->
+                        </ul>
+                        <ul class="contTextList contTextList2 crm3" data-name="凭证类产品存续期披露new">
+                            <!-- 
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpxcqpl/202409/t20240903_319469.html" 
+                                        target="_blank" 
+                                        title="中国民生银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)">
+                                        中国民生银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpxcqpl/202409/t20240902_319466.html" 
+                                        target="_blank" 
+                                        title="华夏银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)">
+                                        华夏银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpxcqpl/202409/t20240902_319465.html" 
+                                        target="_blank" 
+                                        title="中国邮政储蓄银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)">
+                                        中国邮政储蓄银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpxcqpl/202408/t20240830_319464.html" 
+                                        target="_blank" 
+                                        title="招商银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年报)">
+                                        招商银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年报)
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a 
+                                        href="./xxpl/crmxxpl/pzlcpxcqpl/202408/t20240830_319460.html" 
+                                        target="_blank" 
+                                        title="上海银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)">
+                                        上海银行股份有限公司信用风险缓释凭证存续期披露材料(2024年半年度报告)
+                                    </a>
+                                </li>
+                             -->
+                        </ul>
+                        <ul class="contTextList contTextList2">
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/cdszspl/202512/P020251211348387996422.pdf" target="_blank"
+                                        title="CFETS-SHCH-CBR科创CDS指数信息披露">
+                                        CFETS-SHCH-CBR科创CDS指数信息披露
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/cdszspl/202112/P020211209637304528926.pdf" target="_blank"
+                                        title="CFETS-SHCH-CBR长三角区域CDS指数信息披露">
+                                        CFETS-SHCH-CBR长三角区域CDS指数信息披露
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/cdszspl/202112/t20211209_97611.html" target="_blank"
+                                        title="CFETS-SHCH-GTHT高等级CDS指数信息披露">
+                                        CFETS-SHCH-GTHT高等级CDS指数信息披露
+                                    </a>
+                                </li>
+                            
+                                <li>
+                                    <a href="./xxpl/crmxxpl/cdszspl/202112/P020211209637286643221.pdf" target="_blank"
+                                        title="CFETS-SHCH民企CDS指数信息披露">
+                                        CFETS-SHCH民企CDS指数信息披露
+                                    </a>
+                                </li>
+                            
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="index_ywzt">
+                <div class="contTitle">
+                    <h1><a class="ywztTitle">业务专题</a></h1>
+                    <!-- <a href="javascript:;" target="_blank" class="more ywztMore">查看更多</a> -->
+                </div>
+                <div class="ztSlide swiper-container swiper-no-swiping">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <ul>
+                                
+                                    <li class="swiperLi" data-href="/ztbd/lszqbzwyh/" >
+                                        <a 
+                                            data-num="1" 
+                                            href="/ztbd/lszqbzwyh/" 
+                                            target="_blank">
+                                            <img src="./ztbd/202112/W020251029512960141798.jpg" alt="" />
+                                        </a>
+                                    </li>
+                                
+                                
+                                    <li class="swiperLi" data-href="/ztbd/xmzygjjl/xmzsc/" >
+                                        <a 
+                                            data-num="1" 
+                                            href="/ztbd/xmzygjjl/xmzsc/" 
+                                            target="_blank">
+                                            <img src="./ztbd/202407/W020251029513046964386.jpg" alt="" />
+                                        </a>
+                                    </li>
+                                
+                                
+                                    <li class="swiperLi" data-href="https://mp.weixin.qq.com/s/7X7tpJC3WQW5eRs2QsVFxg" >
+                                        <a 
+                                            data-num="1" 
+                                            href="https://mp.weixin.qq.com/s/7X7tpJC3WQW5eRs2QsVFxg" 
+                                            target="_blank">
+                                            <img src="./ztbd/202301/W020251029513139262813.jpg" alt="" />
+                                        </a>
+                                    </li>
+                                
+                                
+                                    <li class="swiperLi" data-href="/ztbd/sylqx/" >
+                                        <a 
+                                            data-num="1" 
+                                            href="/ztbd/sylqx/" 
+                                            target="_blank">
+                                            <img src="./ztbd/202510/W020251029512712468908.jpg" alt="" />
+                                        </a>
+                                    </li>
+                                
+                            </ul>
+                        </div>
+                        <!-- <div class="swiper-slide">
+                            <ul>
+                                
+                                    <li class="swiperLi" data-href="/ztbd/wxt/" >
+                                        <a  data-num="1"
+                                            href="/ztbd/wxt/" 
+                                            target="_blank"
+                                            >
+                                                <img src="./ztbd/202208/W020220823638535960075.jpg" alt="" />
+                                        </a>
+                                    </li>
+                                
+                                    <li class="swiperLi" data-href="/ztbd/wjjcfz/" >
+                                        <a  data-num="2"
+                                            href="/ztbd/wjjcfz/" 
+                                            target="_blank"
+                                            >
+                                                <img src="./ztbd/202208/W020220819531295263668.jpg" alt="" />
+                                        </a>
+                                    </li>
+                                
+                                    <li class="swiperLi" data-href="/ztbd/zcfxxkt/" >
+                                        <a  data-num="3"
+                                            href="/ztbd/zcfxxkt/" 
+                                            target="_blank"
+                                            >
+                                                <img src="./ztbd/202112/W020220809687995562294.png" alt="" />
+                                        </a>
+                                    </li>
+                                
+                            </ul>
+                        </div> -->
+                    </div>
+                    <!-- <div class="swiper-pagination ztSlide-pagination"></div> -->
+                </div>
+            </div>
+
+            <div class="index_fastEnter">
+                <div class="contTitle">
+                    <h1>综合平台快速入口</h1>
+                </div>
+                <div class="zhptrk swiper-container swiper-no-swiping">
+                    <ul class="swiper-wrapper clear">
+                        
+                            <li class="swiper-slide xxfwxt">
+                                <div class="swiper-slideIn">
+                                    <div>
+                                        <a href="https://greenbond.nafmii.org.cn" target="_blank">
+                                            <span style="background: url(./zhptrk/202506/W020250624556231510212.png) no-repeat center; background-size: 62%" class="icon"></span>
+                                        </a>
+                                        <div class="info">
+                                            <h6><a href="https://greenbond.nafmii.org.cn" target="_blank">中国绿色债券信息服务平台</a></h6>
+                                            <p>提供多元维度的绿债数据可视化模块分析，助力把握全面且深度的绿债市场发展趋势。</p>
+                                            <a href="https://greenbond.nafmii.org.cn" target="_blank" class="detail">查看详细</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        
+                            <li class="swiper-slide xxfwxt">
+                                <div class="swiper-slideIn">
+                                    <div>
+                                        <a href="https://nafmii-filingservice.cfae.cn" target="_blank">
+                                            <span style="background: url(./zhptrk/202211/W020221128422868713778.png) no-repeat center; background-size: 62%" class="icon"></span>
+                                        </a>
+                                        <div class="info">
+                                            <h6><a href="https://nafmii-filingservice.cfae.cn" target="_blank">投资者备案服务系统</a></h6>
+                                            <p>提供主协议备案、非金融机构合格投资人入市备案、衍生品内部操作规程和风险管理制度备案等服务。</p>
+                                            <a href="https://nafmii-filingservice.cfae.cn" target="_blank" class="detail">查看详细</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        
+                            <li class="swiper-slide xxfwxt">
+                                <div class="swiper-slideIn">
+                                    <div>
+                                        <a href="https://nafmii-membership.cfae.cn" target="_blank">
+                                            <span style="background: url(./zhptrk/202112/W020221128425466601656.png) no-repeat center; background-size: 62%" class="icon"></span>
+                                        </a>
+                                        <div class="info">
+                                            <h6><a href="https://nafmii-membership.cfae.cn" target="_blank">会员管理系统</a></h6>
+                                            <p>办理入会退会、信息变更、会费交纳等会籍业务以及查阅会员服务资讯等。</p>
+                                            <a href="https://nafmii-membership.cfae.cn" target="_blank" class="detail">查看详细</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        
+                            <li class="swiper-slide xxfwxt">
+                                <div class="swiper-slideIn">
+                                    <div>
+                                        <a href="https://nafmii-academy.cfae.cn/" target="_blank">
+                                            <span style="background: url(./zhptrk/202112/W020221128425814246448.png) no-repeat center; background-size: 62%" class="icon"></span>
+                                        </a>
+                                        <div class="info">
+                                            <h6><a href="https://nafmii-academy.cfae.cn/" target="_blank">线上学习平台</a></h6>
+                                            <p>银行间市场线上知识平台，提供线上学习、特色研究、信息共享等服务。</p>
+                                            <a href="https://nafmii-academy.cfae.cn/" target="_blank" class="detail">查看详细</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        
+                            <li class="swiper-slide xxfwxt">
+                                <div class="swiper-slideIn">
+                                    <div>
+                                        <a href="http://info.nafmii.org.cn/NAFMII/" target="_blank">
+                                            <span style="background: url(./zhptrk/202112/W020221128424029088928.png) no-repeat center; background-size: 62%" class="icon"></span>
+                                        </a>
+                                        <div class="info">
+                                            <h6><a href="http://info.nafmii.org.cn/NAFMII/" target="_blank">信息服务系统</a></h6>
+                                            <p>提供以DCM和CRM为主的业务查询、数据统计和研究报告等信息服务。</p>
+                                            <a href="http://info.nafmii.org.cn/NAFMII/" target="_blank" class="detail">查看详细</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        
+                        
+                            <li class="swiper-slide xxfwxt">
+                                <div class="swiper-slideIn">
+                                    <div>
+                                        <a href="https://cxqfw.cfae.cn" target="_blank">
+                                            <span style="background: url(./zhptrk/202307/W020230706348140703834.png) no-repeat center; background-size: 60%" class="icon"></span>
+                                        </a>
+                                        <div class="info">
+                                            <h6><a href="https://cxqfw.cfae.cn" target="_blank">存续期服务系统</a></h6>
+                                            <p>存续期业务“一站式”办理和服务平台，提供公告查询、召集持有人会议、办理排查业务等服务。</p>
+                                            <a href="https://cxqfw.cfae.cn" target="_blank" class="detail">查看详细</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        
+                            <li class="swiper-slide xxfwxt">
+                                <div class="swiper-slideIn">
+                                    <div>
+                                        <a href="https://investorservice.nafmii.org.cn/tbif-client/#/login" target="_blank">
+                                            <span style="background: url(./zhptrk/202312/W020231208601209730869.png) no-repeat center; background-size: 60%" class="icon"></span>
+                                        </a>
+                                        <div class="info">
+                                            <h6><a href="https://investorservice.nafmii.org.cn/tbif-client/#/login" target="_blank">交易信息档案系统</a></h6>
+                                            <p>提供交易行为和从业人员相关信息的报送、查询及处理等业务。</p>
+                                            <a href="https://investorservice.nafmii.org.cn/tbif-client/#/login" target="_blank" class="detail">查看详细</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        
+                    </ul>
+                </div>
+                <div class="pagination pagination_zhptrk"></div>
+            </div>
+        </div>
+    </div>
+    <!-- content end -->
+
+<!-- 飘红结束 start -->
+    <!-- </div>
+</div> -->
+<!-- 飘红结束 end -->
+    
+    <!-- footer start -->
+    <div class="footer">
+	<div class="maincont footer_cont clear">
+		<div class="footer_contL">
+			<dl>
+				<dt>友情链接：</dt>
+				
+				<dd class="mobileNone">
+					<div class="links">
+						
+						<a href="https://www.ndrc.gov.cn/" target="_blank">中华人民共和国国家发展和改革委员会</a>
+						
+						<a href="http://www.cbicl.com.cn" target="_blank">中债信用增进投资股份有限公司</a>
+						
+					</div>
+				</dd>
+				
+				<dd class="mobileNone">
+					<div class="links">
+						
+						<a href="https://www.mca.gov.cn/" target="_blank">中华人民共和国民政部</a>
+						
+						<a href="https://www.chinaratings.com.cn" target="_blank">中债资信评估有限责任公司</a>
+						
+					</div>
+				</dd>
+				
+				<dd class="mobileNone">
+					<div class="links">
+						
+						<a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行</a>
+						
+						<a href="https://www.cfae.cn/" target="_blank">北京金融资产交易所</a>
+						
+					</div>
+				</dd>
+				
+                <dd class="pcNone">
+                    <div class="links">
+                        
+                            <a href="https://www.ndrc.gov.cn/" target="_blank">中华人民共和国国家发展和改革委员会</a>
+                        
+
+                        
+                            <a href="https://www.mca.gov.cn/" target="_blank">中华人民共和国民政部</a>
+                        
+                        
+                            <a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行</a>
+                        
+                        
+                        
+                        
+                            <a href="http://www.cbicl.com.cn" target="_blank">中债信用增进投资股份有限公司</a>
+                        
+                        
+                            <a href="https://www.chinaratings.com.cn" target="_blank">中债资信评估有限责任公司</a>
+                        
+                        
+                            <a href="https://www.cfae.cn/" target="_blank">北京金融资产交易所</a>
+                        
+                        
+                        
+                    </div>
+                </dd>
+			</dl>
+			<dl class="dl2">
+				<dt>快速链接：</dt>
+				<dd>
+					<div class="links1">
+						<a href="https://www.nafmii.org.cn/gywm/" target="_blank">关于我们</a>
+						<a href="https://www.nafmii.org.cn/ljxh/lxwm/" target="_blank">联系我们</a>
+						<a href="https://www.nafmii.org.cn/wzdh/" target="_blank">网站导航</a>
+                        <a href="https://www.nafmii.org.cn/yjjy/yjfk/" target="_blank">意见反馈</a>
+					</div>
+				</dd>
+			</dl>
+		</div>
+		<div class="footer_contR">
+			<ul class="footer_bot_ewm clear">
+			
+				<li>
+					<img src="https://www.nafmii.org.cn/ewm/202201/W020220105639430883864.jpg" alt='微信公众号' />
+					<p>微信公众号</p>
+				</li>
+			
+				<li>
+					<img src="https://www.nafmii.org.cn/ewm/202201/W020220105639949739287.jpg" alt='NAFMII之窗安卓版' />
+					<p>NAFMII之窗安卓版</p>
+				</li>
+			
+				<li>
+					<img src="https://www.nafmii.org.cn/ewm/202201/W020220105640442743056.jpg" alt='NAFMII之窗iOS版' />
+					<p>NAFMII之窗iOS版</p>
+				</li>
+			
+			</ul>
+		</div>
+	</div>
+	<div class="footer_down">
+		<div class="maincont">
+			<div class="footer_downL">版权所有&nbsp;&copy;&nbsp;中国银行间市场交易商协会&nbsp;&nbsp;&nbsp;&nbsp;未经允许&nbsp;请勿转载</div>
+			<div class="footer_downR">
+				<a href="https://beian.miit.gov.cn/" target="_blank">京ICP备 08009794号</a>
+				<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010202007637" target="_blank"><img src="/images/babs.png" />京公网安备 11010202007637号</a>
+			</div>
+		</div>
+	</div>
+    <style>
+        .underIE9 {
+            text-align: center;
+            padding: 5px 0;
+            background-color: #FFF;
+            font-size: 14px;
+            /* display: none; */
+        }
+    </style>
+    <div class="underIE9 mobileNone">本网站支持IPv6。请使用IE9及以上版本内核浏览器，或其它主流浏览器浏览。</div>
+</div>
+<div class="rightBar mobileNone">
+	<a href="javascript:void(0);" class="backTop"></a>
+</div>
+<div id="mask" class="pcNone"></div>
+<script>
+	$(document).ready(function(){
+
+        console.log(navigator.appName)
+        console.log(parseInt(navigator.appVersion.split( ";" )[1].replace(/[ ]/g,  "" ).replace( "MSIE" , "" )))
+        // if (navigator.appName ==  "Microsoft Internet Explorer" && parseInt(navigator.appVersion.split( ";" )[1].replace(/[ ]/g,  "" ).replace( "MSIE" , "" ))<=9){
+        //     // alert( "您的浏览器版本过低，请下载IE9及以上版本" );
+        //     $('.underIE9').show()
+        // } 
+
+        $('.footer_bot_ewm').find('img').each(function(i, elm) {
+            $(elm).attr('src', getRelativePath($(elm).attr('src')))
+        })
+
+        // 获取相对路径
+        function getRelativePath(str) {
+            var url = str.split('//')[1]
+            var index = url.indexOf('/')
+            return url.substr(index, url.length-1)
+        }
+
+		var NavUrl=window.location.pathname;
+		var NavStrs=new Array();
+		NavStrs=NavUrl.split("/");
+		var NavSecUrl=NavStrs[1];
+        console.log('NavSecUrl:',NavSecUrl)
+		switch (NavSecUrl)
+		{
+			case "ddjs":
+				$(".header_Nav li").eq(1).addClass("on");
+				$(".yh_subBanner_txt").addClass("colorWhite");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "hyfw":
+				$(".header_Nav li").eq(2).addClass("on");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "zlgl":
+				$(".header_Nav li").eq(3).addClass("on");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "cpxl":
+				$(".header_Nav li").eq(4).addClass("on");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "xxpl":
+				$(".header_Nav li").eq(5).addClass("on");
+				$(".yh_subBanner_txt").addClass("colorWhite");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "sjtj":
+				$(".header_Nav li").eq(6).addClass("on");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "px":
+				$(".header_Nav li").eq(7).addClass("on");
+				$(".yh_subBanner_txt").addClass("colorRed");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "yj":
+				$(".header_Nav li").eq(8).addClass("on");
+				$(".yh_subBanner_txt").addClass("colorRed");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "jjjc":
+				// $(".header_Nav li").eq(9).addClass("on");
+				// $(".yh_subBanner_txt").addClass("colorWhite");
+				// $(".yh_subBanner_txt span").text("");
+				// break;
+			case "kj":
+				$(".header_Nav li").eq(9).addClass("on");
+				break;
+			case "ljxh":
+				$(".header_Nav li").eq(10).addClass("on");
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "xhdt":
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "ggtz":
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "ztbd":
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "gywm":
+				$(".yh_subBanner_txt span").text("");
+				break;
+			case "wzdh":
+				$(".yh_subBanner_txt span").text("");
+				break;
+            case "search":
+				$(".yh_subBanner_txt span").text("");
+				break;
+            default: 
+                $(".header_Nav li").eq(0).addClass("on");
+				$(".yh_subBanner_txt").addClass("colorWhite");
+                break;
+		}
+	});
+</script>
+<!--访问统计-->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?508be7db52fd6da009f33b1d6a262bd3";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+    <!-- footer end -->
+    
+    
+
+
+
+    </body>
+</html>
+
+<script>
+
+
+    // var headerLogoH = $('.header_logo').outerHeight()
+    // var mainBannerSlideH = $('.mainBannerSlide').outerHeight()
+    // var headerTop = $('.header_top').outerHeight()
+
+
+    // $(window).on('scroll', function() {
+    //     // console.log($(window).scrollTop())
+    //     if ($(window).scrollTop() < mainBannerSlideH - headerLogoH - headerTop) {
+    //         // console.log('小于250')
+    //         // $('.mainBannerSlide').height(0)
+    //         // $('.banner_bottomdiv').height(headerLogoH)
+    //     } else {
+    //         // $('.mainBannerSlide').height(mainBannerSlideH)
+    //         // $('.banner_bottomdiv').height(0)
+    //     }
+
+    //     // console.log(wheelUpFn())
+    //     // if( $(window).scrollTop()<10) {
+    //     //     console.log( '已经到顶部， 并且向上滚动' )
+    //     // }
+    // })
+
+    // // function wheelUpFn() {
+    // //     $(window).on('mousewheel DOMMouseScroll', function(e) {
+    // //     var delta = (e.originalEvent.wheelDelta && (e.originalEvent.wheelDelta > 0 ? 1 : -1)) ||  // chrome & ie
+    // //             (e.originalEvent.detail && (e.originalEvent.detail > 0 ? -1 : 1));              // firefox
+    // //         if (delta > 0) {
+    // //             // 向上滚
+    // //             console.log("wheelup");
+    // //             return true
+
+    // //         } else if (delta < 0) {
+    // //             // 向下滚
+    // //             console.log("wheeldown");
+    // //             return false
+    // //         }
+    // //     })
+    // // }
+
+    // // $(window).on('mousewheel DOMMouseScroll', function(e) {
+    // //     var delta = (e.originalEvent.wheelDelta && (e.originalEvent.wheelDelta > 0 ? 1 : -1)) ||  // chrome & ie
+    // //             (e.originalEvent.detail && (e.originalEvent.detail > 0 ? -1 : 1));              // firefox
+    // //         if (delta > 0) {
+    // //             // 向上滚
+    // //             console.log("wheelup");
+    // //             if ($(window).scrollTop()<10) {
+    // //                 console.log( '已经到顶部， 并且向上滚动' )
+    // //                 $('.mainBannerSlide').height(mainBannerSlideH)
+    // //                 $('.banner_bottomdiv').height(0)
+    // //             }
+
+    // //         } else if (delta < 0) {
+    // //             // 向下滚
+    // //             console.log("wheeldown");
+                
+    // //         }
+    // //     })
+
+    
+
+    // 首页轮播图
+    var swiper = new Swiper('.mainBannerSlide2', {
+        pagination: '.mainBannerSlide-pagination',
+        paginationClickable: true,
+        // loop : false,
+        // autoplay : 4000
+    });
+
+    var isPC = IsPC(); //获取是否为PC端
+    if (!isPC) {
+
+        window.onresize = function() {
+            // swiper.init();
+            if (window.orientation == 90 || window.orientation == -90) {
+                swiperInit()
+                // alert('现在是横屏, 请切换到竖屏以获得最佳浏览体验！');
+            }
+            else if(window.orientation == 180 || window.orientation == 0) {
+                swiperInit()
+                // alert('现在是竖屏, 浏览效果最佳！');
+            }
+        }
+
+        $('.infoList li').bind('mouseover', function() {
+            return false
+        })
+    }
+    function swiperInit() {
+        setTimeout(function(){
+            swiper.init();
+        },500)
+    }
+
+    // $('.swiperLi').hover(function() {
+    //     $('.ywztMore').attr('href', $(this).attr('data-href'))
+    //     $('.ywztTitle').attr('href', $(this).attr('data-href'))
+    // })
+
+    // ------------------------------------------------------------------------------------------------------------
+
+    // var searchData = {
+    //     channelParentNameList: [],
+    //     channelParentName:"",
+    //     channelName:"",
+    //     searchList:[],
+    //     searchWord:"",
+    //     startTime:"",
+    //     endTime:"",
+    //     currPage:1,
+    //     pageSize:5,
+    //     type:""
+    // }
+    var searchData = {
+        channelParentName:"",
+        channelName:"",
+        channelParentNameList: [],
+        channelNameList: [],
+        keys:[],
+        bond_: '',
+        publishWay: 'DCM',
+        notice_type: [],
+        meet_type: [],
+        searchWord:"",
+        start_time:"",
+        end_time:"",
+        page:1,
+        rows:5,
+        type:"",
+    }
+
+    var selfData = {
+        xxplfxpl: {},
+        xxplzdsx: {},
+        xxplcyrhy: {},
+        xxplfxdf: {},
+
+        // 20241206新增
+        cpcspl: {},
+        cxqpl: {},
+    }
+    
+    var channelUrl = ''
+    var xxplChannelList = ['发行文件', '重大事项', '持有人会议', '付息兑付']
+
+    // var xxplfxpl = ["01001", "01002", "01003", "01004"] // 发行披露
+    var xxplfxpl = ["01001"] // 发行披露
+    var xxplzdsx = ["07001", "07003", "07002", "07004"] // 重大事项
+    var xxplcyrhy = ['0', '1', '2', '3', '4', '99'] // 持有人会议
+    var xxplfxdf = ["06001", "06002", "06003", "06004", "06005", "06006"] // 付息兑付
+
+    // var isPC = IsPC(); //获取是否为PC端
+    // if (isPC) {
+
+        // 首页 - 信息披露与Crm信息披露
+        var titleTimer = null
+        var tabsNum = 0
+
+        // 更改信息披露地址
+        var xxplUrl = '/xxpl/zwrzgjxxpl/fxwj/fxwj?fromParent=1'
+
+        $('.index_tabT2').eq(0).find('ul').eq(0).show();
+        $('.xxplTitle').hover(function() { // 信息披露
+            var _this = $(this)
+            titleTimer = setTimeout(function() {
+                $('.crm').hide()
+                $('.xxpl').show()
+                $('.index_tabT2').eq(0).show();
+                $('.index_tabT2').eq(1).hide();
+                $('.index_tabT2').find('ul').hide();
+                $('.xxpl').find('a').eq(0).addClass('on').parent().siblings().find('a').removeClass('on')
+                tabsNum = 0
+                $('.index_tabT2').eq(tabsNum).find('ul').eq(0).show();
+                $('.xxplMore').attr('href', xxplUrl)
+            },200)
+        }, function() {
+            clearTimeout(titleTimer)
+        })
+
+        $('.contTitleS').hover(function() { // crm信息披露
+            titleTimer = setTimeout(function() {
+                $('.crm').show()
+                $('.xxpl').hide()
+                $('.index_tabT2').eq(0).hide();
+                $('.index_tabT2').eq(1).show();
+                tabsNum = 1
+            },200)
+        }, function() {
+            clearTimeout(titleTimer)
+        })
+
+        $('.contTitle h1').hover(function() {
+            $('.contLeft_navLink li a').removeClass('on');
+        })
+
+        // var xxplfxpl = ["01001", "01002", "01004", "01003"] // 发行披露
+        // var xxplzdsx = ["07001", "07003", "07002", "07004"] // 重大事项
+        // var xxplcyrhy = ['0', '1', '2', '3', '4', '99'] // 持有人会议
+        // var xxplfxdf = ["06001", "06002", "06003", "06004", "06005", "06006"]
+
+        var tabTimer = null
+        $('.contLeft_navLink li .inftit').hover(function(){
+            var index2 = Number( $(this).attr('data-num') )
+            var _this = $(this)
+
+            console.log(_this.text())
+            changeSearchData(_this.text())
+
+            tabTimer = setTimeout(function() {
+                $('.inftit').removeClass('on');
+                _this.addClass('on');
+                console.log(index2)
+                $('.index_tabT2').eq(tabsNum).find('ul').hide()
+                $('.index_tabT2').eq(tabsNum).find('ul').eq(index2).show();
+
+                if (_this.parent().parent().attr('class') == 'xxpl') { // 如果是信息披露的才调用接口
+                    channelUrl = _this.attr('href')
+                    searchDataFn($('.index_tabT2').eq(tabsNum).find('ul').eq(index2), _this.text())
+                }
+
+                // if ( _this.hasClass('xxplTitle') || _this.hasClass('contTitleS')) { // 判断鼠标经过 债务融资工具信息披露 或者 CRM信息披露
+
+                //     if ( _this.attr('data-href') ) {
+                //         $('.xxplMore').attr('href', _this.attr('data-href'))  // 移动端
+                //     } else {
+                //         $('.xxplMore').attr('href', _this.attr('href'))  // pc端
+                //     }
+                // }
+
+                if ( _this.attr('data-href') ) {
+                    $('.xxplMore').attr('href', _this.attr('data-href'))  // 移动端
+                } else {
+                    $('.xxplMore').attr('href', _this.attr('href'))  // pc端
+                }
+
+            },200)
+        }, function() {
+            clearTimeout(tabTimer)
+        });
+    // }
+
+
+    $('.index_tabT2').eq(0).find('ul').each(function(i, elm) {
+        $('.loading').show()
+        huancunFn($(elm), $(elm).attr('data-name'), function(channelName) {
+
+            console.log('缓存执行后：', channelName)
+            changeSearchData(channelName)
+            searchDataFn($('.index_tabT2').eq(0).find('ul').eq(i), channelName)
+
+            // searchData.notice_type = xxplfxpl
+            // searchDataFn($('.index_tabT2').eq(0).find('ul').eq(0), '发行文件')
+        })
+    })
+
+    
+
+    function changeSearchData(str) {
+        // console.log('更改SearchData:', str)
+        if (str == xxplChannelList[0]) { // 发行披露
+            searchData.meet_type = []
+            searchData.notice_type = xxplfxpl
+        }
+        if (str == xxplChannelList[1]) { // 重大事项
+            searchData.meet_type = []
+            searchData.notice_type = xxplzdsx
+        }
+        if (str == xxplChannelList[2]) { // 持有人会议
+            searchData.meet_type = xxplcyrhy
+            searchData.notice_type = []
+        }
+        if (str == xxplChannelList[3]) { // 付息兑付
+            searchData.meet_type = []
+            searchData.notice_type = xxplfxdf
+        }
+        console.log(searchData)
+    }
+
+    function mapMenuType(name) {
+        obj = {
+            '发行文件':'fxwj',
+            '重大事项':'zdsx',
+            '持有人会议':'cyrhy',
+            '付息兑付':'fxdf'
+        }
+        return obj[name]
+    }
+    // huancunFn($('.index_tabT2').eq(0).find('ul'), '发行文件') // 先缓存后请求
+
+    // 缓存
+    function huancunFn(parent, channelName, fn) {
+        var type = mapMenuType(channelName)
+        
+        $.ajax({
+            url: '/xxpl/huancun/'+type+'.txt?num='+Math.random(),
+            'type': 'GET',
+            success: function(data) {
+                console.log('缓存name:', type)
+                console.log('缓存Data：', JSON.parse(data))
+                addHuanCunList(parent, JSON.parse(data)) // 加入缓存列表
+                if (typeof fn == 'function') {
+                    fn(channelName)
+                }
+            },
+            error: function() {
+                console.log('error')
+                if (typeof fn == 'function') {
+                    fn(channelName)
+                }
+            }
+        })
+    }
+
+    function addHuanCunList(parent, data){
+        var str = ""
+        for (var i=0; i<data.length; i++) {
+            var item = data[i]
+            str += '<li>'
+            str += '<a href="javascript:;">'+item.title+'</a>'
+            str += '</li>'
+        }
+        parent.empty().append(str);
+    }
+
+    
+
+    function mapChannelName(channelName) {
+        obj = {
+            '发行文件': 'xxplfxpl',
+            '重大事项':'xxplzdsx',
+            '持有人会议':'xxplcyrhy',
+            '付息兑付':'xxplfxdf',
+
+            // 20241206新增
+            'CRM信息披露': 'cpcspl',
+            '凭证类产品创设披露': 'cpcspl',
+            '凭证类产品存续期披露new': 'cxqpl',
+
+        }
+        return obj[channelName]
+    }
+
+
+    // searchDataFn($('.index_tabT2').eq(0).find('ul'),  '发行文件')
+    function searchDataFn(parent, channelName) {
+
+        $('.loading').show()
+        if (channelName == '发行文件') {
+            // searchData.channelParentName = '发行披露'
+            // searchData.channelName = channelName
+            searchData.channelParentNameList = ['发行披露']
+        } else {
+            // searchData.channelParentName = channelName
+            // searchData.channelName = ''
+            searchData.channelParentNameList = [channelName]
+        }
+
+        console.log('selfData[mapChannelName(channelName):', JSON.stringify(selfData[mapChannelName(channelName)]) )
+
+        if (JSON.stringify(selfData[mapChannelName(channelName)]) != '{}') { // 如果有本地缓存
+            console.log('本地缓存')
+            // console.log('selfData[mapChannelName(channelName):', selfData[mapChannelName(channelName)])
+            addSearchList(parent, selfData[mapChannelName(channelName)], function() {
+                console.log('遮罩层消失')
+                $('.loading').hide()
+            })
+        } else {
+            $.ajax({
+                url: '/query/noticeDataQuy',
+                'data': JSON.stringify(searchData),
+                'type': 'POST',
+                'processData': false,
+                'contentType': 'application/json',
+                success: function(data) {
+                    // console.log(JSON.stringify(data))
+                    console.log(data)
+                    if (data.code == '200') {
+                        addSearchList(parent, data, function() {
+                            $('.loading').hide()
+                        })
+
+                        // console.log('data.data.list[0].NOTICE_NAME1:', data.data.list[0].NOTICE_NAME1)
+                        if (channelName == '发行文件') {
+                            selfData.xxplfxpl = data
+                        }
+                        if (channelName == '重大事项') {
+                            selfData.xxplzdsx = data
+                        }
+                        if (channelName == '持有人会议') {
+                            selfData.xxplcyrhy = data
+                        }
+                        if (channelName == '付息兑付') {
+                            selfData.xxplfxdf = data
+                        }
+                    } else {
+                        console.log('异常')
+                    }
+                },
+                error: function() {
+                    console.log('error')
+                }
+            })
+        }
+    }
+
+    function addSearchList(parent, data, fn) {
+        
+        var str = ""
+        for (var i=0; i<data.data.list.length; i++) {
+            var item = data.data.list[i]
+            var noticeTitle = ''
+            // console.log(item.NOTICE_TITLE)
+            if (item.NOTICE_TITLE != null  && item.NOTICE_TITLE.indexOf('.pdf') != -1 ) {
+                noticeTitle = item.NOTICE_TITLE.replace(/.pdf/gi, '')
+            } else {
+                if ( item.NOTICE_TITLE ) {
+                    noticeTitle = item.NOTICE_TITLE
+                }
+            }
+            
+            str += '<li>'
+            str += '<a href="/xxpl/zwrzgjxxpl/fxwj/202202/t20220218_199440.html?FILE_MD5='+item.ID+'&PUBLISH_ID='+item.PUBLISH_ID+'" target="_blank" title="'+noticeTitle+'">'+noticeTitle+'</a>'
+            str += '</li>'
+        }
+        parent.empty().append(str);
+        if (typeof fn == 'function') {
+            fn()
+        }
+    }
+
+    // 20241206新增
+
+    $('.index_tabT3').eq(0).find('ul').each(function (i, elm) {
+        $('.loading').show()
+        if ($(elm).attr('data-name')) {
+            huancunFn2($(elm), $(elm).attr('data-name'), function (channelName) {
+
+                console.log('缓存执行后：', channelName)
+                getCrmDatas($('.index_tabT3').eq(0).find('ul').eq(i), channelName)
+
+            })
+        }
+
+    })
+
+    function mapMenuType2(name) {
+        obj = {
+            'CRM信息披露': 'cpcspl',
+            '凭证类产品创设披露': 'cpcspl',
+            '凭证类产品存续期披露new': 'cxqpl',
+        }
+        return obj[name]
+    }
+
+    function huancunFn2(parent, channelName, fn) {
+        var type = mapMenuType2(channelName)
+
+        $.ajax({
+            url: '/xxpl/huancun/' + type + '.txt?num=' + Math.random(),
+            'type': 'GET',
+            success: function (data) {
+                console.log('缓存name:', type)
+                console.log('缓存Data：', JSON.parse(data))
+                addHuanCunList(parent, JSON.parse(data)) // 加入缓存列表
+                if (typeof fn == 'function') {
+                    fn(channelName)
+                }
+            },
+            error: function () {
+                console.log('error')
+                if (typeof fn == 'function') {
+                    fn(channelName)
+                }
+            }
+        })
+    }
+
+    function getCrmDatas(parent, channelName) {
+
+        $('.loading').show()
+        // if (channelName == 'CRM信息披露') {
+        //     // searchData.channelParentName = '发行披露'
+        //     // searchData.channelName = channelName
+        //     searchData.channelParentNameList = ['凭证类产品创设披露']
+        // } else {
+        //     // searchData.channelParentName = channelName
+        //     // searchData.channelName = ''
+        //     searchData.channelParentNameList = [channelName]
+        // }
+
+        console.log('selfData[mapChannelName(channelName):', JSON.stringify(selfData[mapChannelName(channelName)]))
+
+        if (JSON.stringify(selfData[mapChannelName(channelName)]) != '{}') { // 如果有本地缓存
+            // addSearchList2(parent, selfData[mapChannelName(channelName)], function () {
+            //     console.log('遮罩层消失')
+            //     $('.loading').hide()
+            // })
+
+            // console.log('data.data.list[0].NOTICE_NAME1:', data.data.list[0].NOTICE_NAME1)
+            if (channelName == 'CRM信息披露') {
+                addSearchList2(parent, selfData[mapChannelName(channelName)], function () {
+                    $('.loading').hide()
+                })
+            }
+            if (channelName == '凭证类产品创设披露') {
+                addSearchList2(parent, selfData[mapChannelName(channelName)], function () {
+                    $('.loading').hide()
+                })
+            }
+            if (channelName == '凭证类产品存续期披露new') {
+                addSearchList3(parent, selfData[mapChannelName(channelName)], function () {
+                    $('.loading').hide()
+                })
+            }
+        } else {
+            $.ajax({
+                url: '/crm/getNotileList',
+                'data': JSON.stringify({
+                    noticeType: channelName == '凭证类产品存续期披露new' ? '32000' : '31000',
+                    page: 1,
+                    rows: 5
+                }),
+                'type': 'POST',
+                'processData': false,
+                'contentType': 'application/json',
+                success: function (data) {
+
+                    var addPageTime = new Date()
+
+                    // console.log(data)
+                    if (data.code === '200') {
+
+                        // console.log('data.data.list[0].NOTICE_NAME1:', data.data.list[0].NOTICE_NAME1)
+                        if (channelName == 'CRM信息披露') {
+                            selfData.cpcspl = data
+                            addSearchList2(parent, data, function () {
+                                $('.loading').hide()
+                            })
+                        }
+                        if (channelName == '凭证类产品创设披露') {
+                            selfData.cpcspl = data
+                            addSearchList2(parent, data, function () {
+                                $('.loading').hide()
+                            })
+                        }
+                        if (channelName == '凭证类产品存续期披露new') {
+                            selfData.cxqpl = data
+                            addSearchList3(parent, data, function () {
+                                $('.loading').hide()
+                            })
+                        }
+                    } else {
+
+                        console.log('异常')
+                        // isLoading = false
+                    }
+                },
+                error: function () {
+                    console.log('error:', data.msg)
+                    isLoading = false
+                }
+            })
+
+        }
+    }
+
+    function addSearchList2(parent, data, fn) {
+
+        var str = ""
+        for (var i = 0; i < data.data.list.length; i++) {
+            var item = data.data.list[i]
+            var noticeTitle = ''
+            // console.log(item.NOTICE_TITLE)
+            if (item.NOTICE_TITLE != null && item.NOTICE_TITLE.indexOf('.pdf') != -1) {
+                noticeTitle = item.NOTICE_TITLE.replace(/.pdf/gi, '')
+            } else {
+                if (item.NOTICE_TITLE) {
+                    noticeTitle = item.NOTICE_TITLE
+                }
+            }
+
+            str += '<li>'
+            str += '<a href="/xxpl/crmxxpl/pzlcpcspl/202412/t20241203_320528.html?id=' + item.ID + '&IS_NOTICE=1" target="_blank">' + noticeTitle + '</a>'
+            str += '</li>'
+        }
+        parent.empty().append(str);
+        if (typeof fn == 'function') {
+            fn()
+        }
+    }
+
+    function addSearchList3(parent, data, fn) {
+
+        var str = ""
+        for (var i = 0; i < data.data.list.length; i++) {
+            var item = data.data.list[i]
+            var noticeTitle = ''
+            // console.log(item.NOTICE_TITLE)
+            if (item.NOTICE_TITLE != null && item.NOTICE_TITLE.indexOf('.pdf') != -1) {
+                noticeTitle = item.NOTICE_TITLE.replace(/.pdf/gi, '')
+            } else {
+                if (item.NOTICE_TITLE) {
+                    noticeTitle = item.NOTICE_TITLE
+                }
+            }
+
+            str += '<li>'
+            str += '<a href="/xxpl/crmxxpl/pzlcpxcqpl/202412/t20241203_320529.html?id=' + item.ID + '&IS_NOTICE=1" target="_blank">' + noticeTitle + '</a>'
+            str += '</li>'
+        }
+        parent.empty().append(str);
+        if (typeof fn == 'function') {
+            fn()
+        }
+    }
+
+</script>

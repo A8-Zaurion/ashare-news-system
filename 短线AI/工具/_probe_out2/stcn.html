@@ -1,0 +1,2610 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1400,  user-scalable=no" />
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Cache-Control" content="no-transform">
+        <meta name="keywords" content="证券时报,证券时报网,证券时报快讯,时报快讯,证券时报电子版,信息披露,资本市场信息披露平台,今日股市,股市最新消息新闻,中国股市,实时股市">
+            <meta name="description" content="证券时报，证券时报网，由人民日报社主管主办，是证券市场权威信息披露媒体，也是中国资本市场的重要信息披露平台。提供全天候7*24小时财经证券类资讯，内容丰富，包括时报快讯、股市新闻、财经资讯、基金净值、债券、期货、上市公司公告等，为用户提供全方位、最新鲜的财经信息。打造了"信披168"综合服务专区，资本市场投教"星火计划"，是权威、全面的资本市场服务平台。">
+                    <title>证券时报官方网站-中国资本市场信息披露平台</title>
+        <link rel='icon' href='https://static-web.stcn.com/static/images/favicon.ico' type='image/x-icon'/>
+    <link rel="stylesheet" href="https://static-web.stcn.com/static/v3/styles/common.min.css?v=2026061801">
+                    <link rel="stylesheet" href="https://static-web.stcn.com/static/v3/styles/index.min.css?v=20260616">
+<link rel="stylesheet" href="https://static-web.stcn.com/static/styles/chuangtou.css" />
+<link rel="stylesheet" href="https://static-web.stcn.com/static/styles/clarify.css?v=20260330" />
+<meta name="csrf-param" content="_csrf-stcn_web">
+    <meta name="csrf-token" content="ikAc3PMaUaBz0vXCoUruJcPEWC2lxz3ebaxcJ3-ha_n2p6cnToa0DxuuhL5y4ufFhnQaq6PKU7dmpaOg2L6I9Q==">
+        <script src="https://static-web.stcn.com/static/v3/scripts/tailwindcss-3.4.17.min.js"></script>
+    <script>
+                window.IS_LOGIN = false;                var DOMAIN_CONFIG = {
+            pc: "https://www.stcn.com",
+            h5: "https://h5.stcn.com",
+            epaper: "https://epaper.stcn.com"
+        };
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#c7000b",
+                        primaryDark: "#960009",
+                        primaryLight: "#fbe9ea",
+                        accent: "#ff9900",
+                        mainText: "#1E2534",
+                    },
+                },
+            },
+            plugins: [
+                function ({ addComponents }) {
+                    addComponents({
+                        ".w-common": {
+                            width: "100%",
+                            maxWidth: "1400px",
+                        },
+                    });
+                },
+            ],
+        };
+    </script>
+    </head>
+<body class=" bg-[#fafafa]" >
+
+<!-- 移动端顶部切换栏 -->
+<div id="mobile-version-toggle" class="index-mobile-version-toggle hidden relative w-full h-[220px] bg-white z-[9999] items-center justify-center space-x-[80px]">
+    <div class="absolute top-0 left-0 w-full h-[100%] from-[#ffdbdc] to-transparent opacity-80 pointer-events-none"></div>
+    <a href="javascript:;" class="relative z-10 w-[340px] h-[90px] flex items-center justify-center rounded-full text-[46px] bg-[#fbe9ea] text-[#c7000b] tracking-widest font-medium">
+        移动版
+    </a>
+    <a href="javascript:void(0)" class="relative z-10 w-[340px] h-[90px] flex items-center justify-center rounded-full text-[46px] bg-[#c7000b] text-white tracking-widest font-medium">
+        网页版
+    </a>
+</div>
+
+
+
+<!-- 首页头部通栏广告 -->
+<div class="wide-add">
+    <div class="swiper-wrapper">
+                <a href="https://www.stcn.com/ad/track.html?id=186&amp;area=Web%2Chome_head&amp;goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20veGlucGkvaW5kZXguaHRtbA%3D%3D" target="_blank" class="swiper-slide" style="background: url('https://static-web.stcn.com/upload/2026/0401/16/69ccddf10fb103fa70e1.jpg') center center no-repeat;background-size: cover;"></a>
+            </div>
+</div>
+<!-- 首页顶部广告 -->
+
+<!-- 顶部信息栏 -->
+<!-- 顶部信息栏（结构与 views/article/index-v3.html 对齐） -->
+<div class="w-full h-[52px] bg-[#f2f2f2]">
+    <div class="w-common flex h-full m-auto space-x-2">
+        <div class="flex-1 h-full space-x-[8px] flex items-center">
+            <img src="https://static-web.stcn.com/static/v3/images/rmrb-icon.png" alt="" class="w-[11.1%] max-w-[80px] h-auto" />
+            <span class="text-mainText text-[12px]">主管主办</span>
+            <span class="text-mainText text-[12px] ml-[6px]">证券市场信息披露媒体</span>
+            <img src="https://static-web.stcn.com/static/v3/images/slogan.png" alt="" class="ml-[6px] w-[28.8%] max-w-[207px] h-auto" />
+        </div>
+        <div class="flex-1 h-full flex justify-end space-x-[12px]">
+            <div class="flex items-center relative w-[45.2%] max-w-[326px]">
+                <form action="/article/search.html" target="_blank" class="w-full">
+                    <input type="text" name="keyword" placeholder="股票代码 / 简称 / 关键词"
+                           class="w-full h-[24px] rounded-[12px] bg-white pl-3 pr-[40px] text-sm outline-none fs-[12px]" />
+                    <img src="https://static-web.stcn.com/static/v3/images/search-icon.png" alt="搜索"
+                         class="absolute right-[13px] top-1/2 -translate-y-1/2 w-[18px] h-[18px]"
+                         onclick="this.closest('form').submit();">
+                </form>
+            </div>
+            <div class="flex items-center text-mainText text-[14px] relative group/menu">
+                <!-- Mobile Menu Toggle（与 index-v3.html 一致：原型中始终隐藏） -->
+                <div class="hidden p-2 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </div>
+                <!-- Links Wrapper -->
+                <div class="whitespace-nowrap flex items-center/menu:flex">
+                    <a href="javascript:;" class="relative cursor-pointer group">
+                        公众号
+                        <div class="absolute top-full left-[50%] -translate-x-1/2 hidden group-hover:block w-[100px] h-[100px] z-50">
+                            <img src="https://static-web.stcn.com/static/images/qr.png" alt="" class="w-full h-full">
+                        </div>
+                    </a>
+                    <i class="w-px h-[16px] bg-current mx-4"></i>
+                    <a href="https://epaper.stcn.com/" target="_blank" class="relative cursor-pointer group">电子报</a>
+                    <i class="w-px h-[16px] bg-current mx-4"></i>
+                    <a href="/public/download.html" target="_blank" class="relative cursor-pointer group">客户端</a>
+                    <i class="w-px h-[16px] bg-current mx-4"></i>
+                    <!-- 登录信息（由 header_login_html_v3.php 动态输出） -->
+                      <!-- 登录信息（未登录） -->
+  <a login-btn class="cursor-pointer max-md:text-center">登录</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 顶部导航栏 -->
+<!-- 顶部导航栏 -->
+<div class="bg-white w-full h-[56px] shadow-[0_0_12px_rgba(0,0,0,0.03)]">
+    <div class="flex items-center justify-between space-x-24 w-common m-auto h-full">
+        <div class="flex items-center justify-between">
+            <a href="/" class="mr-[23px]">
+                <img src="https://static-web.stcn.com/static/images/zqsb.png" alt="" class="w-[42px] h-[42px]">
+            </a>
+            <a href="/">
+                <img src="https://static-web.stcn.com/static/images/stcn.png" alt="" class="w-[67px] h-[37px]">
+            </a>
+        </div>
+        <div class="main-nav-bar flex-1 flex items-center h-full text-[20px] text-mainText relative">
+                                                <!-- 无子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a） -->
+                    <div class="flex-1 relative z-2 active flex items-center justify-center block h-full">
+                        <a href="/" target="_blank" class="h-[40px] w-full flex items-center justify-center">
+                            首页                        </a>
+                    </div>
+                                                                <!-- 无子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full">
+                        <a href="/article/list/kx.html" target="_blank" class="h-[40px] w-full flex items-center justify-center">
+                            快讯                        </a>
+                    </div>
+                                                                <!-- 有子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a + drop 同级） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full group"
+                         data-items="要闻:%2Farticle%2Flist%2Fyw.html,金融:%2Farticle%2Flist%2Ffinance.html,评论:%2Farticle%2Flist%2Fcomment.html,产经:%2Farticle%2Flist%2Fcj.html,创投:%2Fchuangtou%2Findex.html,滚动:%2Farticle%2Flist%2Fgd.html"
+                         >
+                        <a href="/article/list/xw.html" target="_blank"
+                           class="h-[40px] w-full flex items-center justify-center">
+                            新闻                            <svg class="w-[9px] h-[5px] ml-[8px] transition-transform duration-300 group-hover:rotate-180"
+                                 viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                                                    <div class="drop"></div>
+                                            </div>
+                                                                <!-- 有子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a + drop 同级） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full group"
+                         data-items="视频:%2Flive%2Fvideo.html,直播:%2Flive%2Flist.html,路演:https%3A%2F%2Frs.stcn.com%2F"
+                         >
+                        <a href="/live/media.html" target="_blank"
+                           class="h-[40px] w-full flex items-center justify-center">
+                            视频                            <svg class="w-[9px] h-[5px] ml-[8px] transition-transform duration-300 group-hover:rotate-180"
+                                 viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                                                    <div class="drop"></div>
+                                            </div>
+                                                                <!-- 有子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a + drop 同级） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full group"
+                         data-items="A股:%2Farticle%2Flist%2Fa_stock.html,公司:%2Farticle%2Flist%2Fcompany.html,新股:%2Farticle%2Fxg.html,基金:%2Farticle%2Flist%2Ffund.html,港美股:%2Farticle%2Fgmg.html"
+                         >
+                        <a href="/article/list/investment.html" target="_blank"
+                           class="h-[40px] w-full flex items-center justify-center">
+                            投资                            <svg class="w-[9px] h-[5px] ml-[8px] transition-transform duration-300 group-hover:rotate-180"
+                                 viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                                                    <div class="drop"></div>
+                                            </div>
+                                                                <!-- 有子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a + drop 同级） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full group"
+                         data-items="数据资讯:%2Farticle%2Flist%2Fdjsj.html,盯盘面:%2Farticle%2Flist%2Fdpm.html,看资金:%2Farticle%2Flist%2Fkzj.html,追风向:%2Farticle%2Flist%2Fzfx.html,解财报:%2Farticle%2Flist%2Fjcb.html,淘新股:%2Farticle%2Flist%2Ftxg.html,再融资:%2Farticle%2Flist%2Fzrz.html,港股:%2Farticle%2Flist%2Fdata_hk.html,基金:%2Farticle%2Flist%2Fdata_fund.html,科创板:%2Farticle%2Flist%2Fsj_kcb.html"
+                         >
+                        <a href="/article/data.html" target="_blank"
+                           class="h-[40px] w-full flex items-center justify-center">
+                            数据                            <svg class="w-[9px] h-[5px] ml-[8px] transition-transform duration-300 group-hover:rotate-180"
+                                 viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                                                    <div class="drop"></div>
+                                            </div>
+                                                                <!-- 有子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a + drop 同级） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full group"
+                         data-items="全部:%2Fxinpi%2Freport.html,沪市主板:%2Fxinpi%2Flist.html%3Ftype%3Dsse,深市主板:%2Fxinpi%2Flist.html%3Ftype%3Dszse,科创板:%2Fxinpi%2Flist.html%3Ftype%3Dkcb,创业板:%2Fxinpi%2Flist.html%3Ftype%3Dcyb,北交所:%2Fxinpi%2Flist.html%3Ftype%3Dbse,新三板:%2Fxinpi%2Flist.html%3Ftype%3Dxsb,深股通:%2Fxinpi%2Flist.html%3Ftype%3Dsgt,沪股通:%2Fxinpi%2Flist.html%3Ftype%3Dhgt"
+                         >
+                        <a href="/xinpi/index.html" target="_blank"
+                           class="h-[40px] w-full flex items-center justify-center">
+                            信披+                            <svg class="w-[9px] h-[5px] ml-[8px] transition-transform duration-300 group-hover:rotate-180"
+                                 viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                                                    <div class="drop"></div>
+                                            </div>
+                                                                <!-- 无子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full">
+                        <a href="/article/list/zt.html" target="_blank" class="h-[40px] w-full flex items-center justify-center">
+                            专题                        </a>
+                    </div>
+                                                                <!-- 有子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a + drop 同级） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full group"
+                         data-items="京:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E4%BA%AC,津:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%B4%A5,冀:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E5%86%80,晋:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%99%8B,蒙:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E8%92%99,辽:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E8%BE%BD,吉:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E5%90%89,黑:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%BB%91,沪:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%B2%AA,苏:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E8%8B%8F,浙:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%B5%99,皖:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E7%9A%96,闽:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%97%BD,赣:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E8%B5%A3,鲁:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%B2%81,豫:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E8%B1%AB,鄂:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%84%82,湘:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%B9%98,粤:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E7%B2%A4,桂:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%A1%82,琼:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E7%90%BC,渝:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%B8%9D,川:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E5%B7%9D,黔:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%BB%94,滇:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%BB%87,藏:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E8%97%8F,陕:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%99%95,甘:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E7%94%98,青:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%9D%92,宁:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E5%AE%81,新:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E6%96%B0,鹏:%2Farticle%2Flist%2Farea.html%3FsubType%3D%E9%B9%8F"
+                                                      data-type="province"
+                         >
+                        <a href="/article/list/area.html?subType=%E7%B2%A4" target="_blank"
+                           class="h-[40px] w-full flex items-center justify-center">
+                            地方                            <svg class="w-[9px] h-[5px] ml-[8px] transition-transform duration-300 group-hover:rotate-180"
+                                 viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                                                    <div class="drop !right-[-117px] !gap-[23px]"></div>
+                                            </div>
+                                                                <!-- 有子菜单的导航项（结构与 views/article/index-v3.html 对齐：外层容器 + 内层 a + drop 同级） -->
+                    <div class="flex-1 relative z-2  flex items-center justify-center block h-full group"
+                         data-items="人民鉴真:%2Farticle%2Fcq.html,投关服务:%2Fservice%2Fir.html,投教服务:%2Fedu%2Findex.html,其他服务:%2Farticle%2Fservice.html%23qtfw"
+                         >
+                        <a href="/article/service.html" target="_blank"
+                           class="h-[40px] w-full flex items-center justify-center">
+                            服务                            <svg class="w-[9px] h-[5px] ml-[8px] transition-transform duration-300 group-hover:rotate-180"
+                                 viewBox="0 0 9 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                                                    <div class="drop !right-[-50px]"></div>
+                                            </div>
+                                    </div>
+    </div>
+</div>
+<!-- 导航栏下拉弹窗（用于特殊样式，如地方省份的大网格） -->
+<div class="main-nav-bar-popup">
+    <div class="main-nav-bar-popup-inner"></div>
+</div>
+
+<!-- 大头条 -->
+<!-- 大头条（结构与 views/article/index-v3.html 对齐：桌面字号与横向三列，无 max-md 断点） -->
+    <!-- 大头条（结构与 views/article/index-v3.html 对齐：桌面字号与横向三列，无 max-md 断点） -->
+    <div class="mainText text-center w-common m-auto mt-[22px] leading-[69px] text-[44px] big-title">
+    <a href="/article/detail/4217695.html" target="_blank" class="">习近平向第140届中国进出口商品交易会致贺信</a>
+</div>
+
+<!-- 新设计：主要焦点区域（Hero Section） -->
+<!-- 轮播区（结构与 views/article/index-v3.html 对齐：桌面固定栅格，无 max-md 断行） -->
+<div class="flex w-common m-auto mt-[30px]">
+    <div class="index-top-left-swiper flex flex-col w-[700px] bg-white shadow-[0px_0px_15px_0px_rgba(0,0,0,0.05)] rounded-[8px]">
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                                <a href="https://www.stcn.com/ad/track.html?id=347&area=Web%2Chome_banner&goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vdG9waWMvZGV0YWlsLzYyMS5odG1s" target="_blank" class="swiper-slide" data-title="记者提前探营：多项“首次”亮相丨广交会专题">
+                    <img src="https://static-web.stcn.com/upload/2026/1014/15/6acf302c80fc714659b7.png?x-oss-process=image/resize,m_fill,w_676,h_380" alt="记者提前探营：多项“首次”亮相丨广交会专题" />
+                </a>
+                                <a href="https://www.stcn.com/ad/track.html?id=345&area=Web%2Chome_banner&goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vYXJ0aWNsZS9kZXRhaWwvNDIxNTI0MS5odG1s" target="_blank" class="swiper-slide" data-title="数说“十五五”投资新机遇：九大板块绘就产业新图景">
+                    <img src="https://static-web.stcn.com/upload/2026/1014/08/6aced06d3d319459efa6.png?x-oss-process=image/resize,m_fill,w_676,h_380" alt="数说“十五五”投资新机遇：九大板块绘就产业新图景" />
+                </a>
+                                <a href="https://www.stcn.com/ad/track.html?id=316&area=Web%2Chome_banner&goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vdG9waWMvZGV0YWlsLzYyMC5odG1s" target="_blank" class="swiper-slide" data-title="专题丨聚焦2026金融街论坛年会">
+                    <img src="https://static-web.stcn.com/upload/2026/1013/14/6acdc97800d211b7d9ae.png?x-oss-process=image/resize,m_fill,w_676,h_380" alt="专题丨聚焦2026金融街论坛年会" />
+                </a>
+                                <a href="https://www.stcn.com/ad/track.html?id=312&area=Web%2Chome_banner&goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vdG9waWMvZGV0YWlsLzU4OS5odG1s" target="_blank" class="swiper-slide" data-title="主动下沉对接政企 南京证券当好地方“产业参谋”">
+                    <img src="https://static-web.stcn.com/upload/2026/1012/16/6acc9c9c36069abfc6e0.png?x-oss-process=image/resize,m_fill,w_676,h_380" alt="主动下沉对接政企 南京证券当好地方“产业参谋”" />
+                </a>
+                            </div>
+        </div>
+        <div class="swiper-bottom flex items-center justify-between">
+            <div class="swiper-title text-[20px]"></div>
+            <div class="swiper-pagination">
+                                <span class="active"></span>
+                                <span class=""></span>
+                                <span class=""></span>
+                                <span class=""></span>
+                            </div>
+        </div>
+    </div>
+    <div class="flex flex-1 space-x-[39px] ml-[40px]">
+        <ul class="flex flex-col flex-grow space-y-[31px] pt-[20px] text-[#000] text-[20px] leading-[28px]">
+                        <li class="h-[55px] ellipsis-2">
+                <a href="/article/detail/4218463.html" target="_blank">年内累计发行130只新股，共募资2242.73亿元</a>
+            </li>
+                        <li class="h-[55px] ellipsis-2">
+                <a href="/article/detail/4218603.html" target="_blank">恒生指数公司出手！茶百道遭多个指数剔除</a>
+            </li>
+                        <li class="h-[55px] ellipsis-2">
+                <a href="/article/detail/4218610.html" target="_blank">央行，最新发布！前三季度社融增量超27万亿元，债券、股票融资加快</a>
+            </li>
+                        <li class="h-[55px] ellipsis-2">
+                <a href="/article/detail/4218142.html" target="_blank">A股“股王”，再度易位</a>
+            </li>
+                        <li class="h-[55px] ellipsis-2">
+                <a href="/article/detail/4218145.html" target="_blank">港股收评：​恒指跌0.13% 恒生科技指数涨0.91%</a>
+            </li>
+                    </ul>
+        <div class="flex-[0_0_228px] h-[448px]">
+            <ul class="flex flex-col space-y-[26px]">
+                                                <li class="relative w-[228px] h-[122px]">
+                                        <div class="swiper w-full h-full overflow-hidden index-top-right-swiper-1">
+                        <div class="swiper-wrapper">
+                                                                                            <a href="https://www.stcn.com/ad/track.html?id=302&amp;area=Web%2Chome_right_one&amp;goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vdG9waWMvZGV0YWlsLzU2Ni5odG1s" target="_blank" class="swiper-slide">
+                                    <img src="https://static-web.stcn.com/upload/2026/0707/11/6a4c75449d85082d14a6.jpg?x-oss-process=image/resize,m_fill,w_228,h_122" alt="" class="w-full h-full object-cover rounded-[3px]" />
+                                </a>
+                                                                <a href="https://www.stcn.com/ad/track.html?id=298&amp;area=Web%2Chome_right_one&amp;goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vdG9waWMvZGV0YWlsLzYxOS5odG1s" target="_blank" class="swiper-slide">
+                                    <img src="https://static-web.stcn.com/upload/2026/1009/14/6ac8856c7204f0de12c7.jpg?x-oss-process=image/resize,m_fill,w_228,h_122" alt="" class="w-full h-full object-cover rounded-[3px]" />
+                                </a>
+                                                                                    </div>
+                    </div>
+                </li>
+                                                <li class="relative w-[228px] h-[122px]">
+                                        <div class="swiper w-full h-full overflow-hidden index-top-right-swiper-2">
+                        <div class="swiper-wrapper">
+                                                                                            <a href="https://www.stcn.com/topic/detail/553.html" target="_blank" class="swiper-slide">
+                                    <img src="https://static-web.stcn.com/upload/2026/0407/15/69d4b1b3721f5072e581.png?x-oss-process=image/resize,m_fill,w_228,h_122" alt="" class="w-full h-full object-cover rounded-[3px]" />
+                                </a>
+                                                                <a href="https://www.stcn.com/topic/detail/562.html" target="_blank" class="swiper-slide">
+                                    <img src="https://static-web.stcn.com/upload/2026/0330/21/69ca75682c47b5ad7048.jpg?x-oss-process=image/resize,m_fill,w_228,h_122" alt="" class="w-full h-full object-cover rounded-[3px]" />
+                                </a>
+                                                                                    </div>
+                    </div>
+                </li>
+                                                <li class="relative w-[228px] h-[122px]">
+                                        <div class="swiper w-full h-full overflow-hidden index-top-right-swiper-3">
+                        <div class="swiper-wrapper">
+                                                                                            <a href="https://www.stcn.com/ad/track.html?id=294&amp;area=Web%2Chome_right_three&amp;goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vbGl2ZS92aWRlby5odG1sP2NhdGU9Ng%3D%3D" target="_blank" class="swiper-slide">
+                                    <img src="https://static-web.stcn.com/upload/2026/0706/14/6a4b483a03f69ad6b4c2.jpg?x-oss-process=image/resize,m_fill,w_228,h_122" alt="" class="w-full h-full object-cover rounded-[3px]" />
+                                </a>
+                                                                <a href="https://www.stcn.com/ad/track.html?id=293&amp;area=Web%2Chome_right_three&amp;goto=aHR0cHM6Ly93d3cuc3Rjbi5jb20vZWR1L3piLmh0bWw%3D" target="_blank" class="swiper-slide">
+                                    <img src="https://static-web.stcn.com/upload/2026/0330/21/69ca758e63b46da528e0.jpg?x-oss-process=image/resize,m_fill,w_228,h_122" alt="" class="w-full h-full object-cover rounded-[3px]" />
+                                </a>
+                                                                                    </div>
+                    </div>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+<!-- 轮播区 -->
+
+<!-- 第一块 -->
+<div class="w-common m-auto mt-[40px] pb-[41px]">
+    <div class="block-1 flex space-x-[40px]">
+        <div class="w-[968px]">
+            <!-- 指数区域-->
+            <!-- 指数区域-->
+<div class="stock-swiper mb-[30px] w-[968px] h-[95px] bg-white rounded-[8px] shadow-[0px_0px_15px_0px_rgba(0,0,0,0.05)]">
+    <div class="swiper charts-box" id="hq-charts" url="/candlestick/index-time-trend.html">
+        <div class="swiper-wrapper">
+                        <div class="swiper-slide charts-box-item">
+                                <a href="/quotes/index/sh000001.html" target="_blank">
+                    <div class="charts-box-item-name" data-name>上证指数</div>
+                    <div class="charts-box-item-info">
+                        <div class="charts-box-item-left">
+                            <div class="charts-box-item-left-num" data-num></div>
+                            <div class="charts-box-item-left-ratio" data-ratio></div>
+                        </div>
+                        <div class="charts-box-item-right" data-code="sh000001"></div>
+                    </div>
+                </a>
+                            </div>
+                        <div class="swiper-slide charts-box-item">
+                                <a href="/quotes/index/sz399001.html" target="_blank">
+                    <div class="charts-box-item-name" data-name>深证成指</div>
+                    <div class="charts-box-item-info">
+                        <div class="charts-box-item-left">
+                            <div class="charts-box-item-left-num" data-num></div>
+                            <div class="charts-box-item-left-ratio" data-ratio></div>
+                        </div>
+                        <div class="charts-box-item-right" data-code="sz399001"></div>
+                    </div>
+                </a>
+                            </div>
+                        <div class="swiper-slide charts-box-item">
+                                <a href="/quotes/index/sh000680.html" target="_blank">
+                    <div class="charts-box-item-name" data-name>科创综指</div>
+                    <div class="charts-box-item-info">
+                        <div class="charts-box-item-left">
+                            <div class="charts-box-item-left-num" data-num></div>
+                            <div class="charts-box-item-left-ratio" data-ratio></div>
+                        </div>
+                        <div class="charts-box-item-right" data-code="sh000680"></div>
+                    </div>
+                </a>
+                            </div>
+                        <div class="swiper-slide charts-box-item">
+                                <a href="/quotes/index/sz399006.html" target="_blank">
+                    <div class="charts-box-item-name" data-name>创业板指</div>
+                    <div class="charts-box-item-info">
+                        <div class="charts-box-item-left">
+                            <div class="charts-box-item-left-num" data-num></div>
+                            <div class="charts-box-item-left-ratio" data-ratio></div>
+                        </div>
+                        <div class="charts-box-item-right" data-code="sz399006"></div>
+                    </div>
+                </a>
+                            </div>
+                        <div class="swiper-slide charts-box-item">
+                                <a href="/quotes/index/sh000905.html" target="_blank">
+                    <div class="charts-box-item-name" data-name>中证500</div>
+                    <div class="charts-box-item-info">
+                        <div class="charts-box-item-left">
+                            <div class="charts-box-item-left-num" data-num></div>
+                            <div class="charts-box-item-left-ratio" data-ratio></div>
+                        </div>
+                        <div class="charts-box-item-right" data-code="sh000905"></div>
+                    </div>
+                </a>
+                            </div>
+                        <div class="swiper-slide charts-box-item">
+                                <a href="/quotes/index/bj899050.html" target="_blank">
+                    <div class="charts-box-item-name" data-name>北证50</div>
+                    <div class="charts-box-item-info">
+                        <div class="charts-box-item-left">
+                            <div class="charts-box-item-left-num" data-num></div>
+                            <div class="charts-box-item-left-ratio" data-ratio></div>
+                        </div>
+                        <div class="charts-box-item-right" data-code="bj899050"></div>
+                    </div>
+                </a>
+                            </div>
+                        <div class="swiper-slide charts-box-item">
+                                <div class="charts-box-item-name" data-name>恒生指数</div>
+                <div class="charts-box-item-info">
+                    <div class="charts-box-item-left">
+                        <div class="charts-box-item-left-num" data-num></div>
+                        <div class="charts-box-item-left-ratio" data-ratio></div>
+                    </div>
+                    <div class="charts-box-item-right" data-code="hangseng"></div>
+                </div>
+                            </div>
+                        <div class="swiper-slide charts-box-item">
+                                <div class="charts-box-item-name" data-name>证券时报价值100</div>
+                <div class="charts-box-item-info">
+                    <div class="charts-box-item-left">
+                        <div class="charts-box-item-left-num" data-num></div>
+                        <div class="charts-box-item-left-ratio" data-ratio></div>
+                    </div>
+                    <div class="charts-box-item-right" data-code="931687"></div>
+                </div>
+                            </div>
+                    </div>
+    </div>
+</div>
+<!-- 指数区域-->
+            <!-- 指数区域-->
+            <div class="flex space-x-[25px]">
+                <!-- 要闻头条（原版 IndexRecommendWidget 推荐流逻辑）-->
+                <!-- 要闻头条-->
+<div class="w-[472px]">
+    <div class="bbox">
+        <div class="box-title">
+            <div class="box-title-icon">要闻推荐</div>
+        </div>
+        <div class="box-content">
+            <div class="cc-list fs-18">
+                <ul class="under-line">
+                                                                    <li class="top">
+                                                        <a href="/article/detail/4218402.html" target="_blank" title="多城现房销售细则落地 房企拿地趋于理性">多城现房销售细则落地 房企拿地趋于理性</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4218511.html" target="_blank" title="也门胡塞武装称袭击沙特机场和石油设施并引发火灾">也门胡塞武装称袭击沙特机场和石油设施并引发火灾</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4218382.html" target="_blank" title="权威专家：金融体系将继续保持对实体经济高质量发展的有力支持">权威专家：金融体系将继续保持对实体经济高质量发展的有力支持</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4218367.html" target="_blank" title="央行：​债券和股票融资在社会融资增量占比超过贷款约7个百分点">央行：​债券和股票融资在社会融资增量占比超过贷款约7个百分点</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4218209.html" target="_blank" title="比亚迪、吉利、奇瑞，集体声明">比亚迪、吉利、奇瑞，集体声明</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4218167.html" target="_blank" title="广汽集团发布声明">广汽集团发布声明</a>
+                        </li>
+                                                            </ul>
+            </div>
+            <div class="cc-list fs-18">
+                <ul class="under-line">
+                                                                    <li class="top">
+                                                        <a href="/article/detail/4217547.html" target="_blank" title="美联储加息，大消息！今夜，重磅数据来袭！">美联储加息，大消息！今夜，重磅数据来袭！</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4217421.html" target="_blank" title="电子布龙头早盘大跌！牛散葛卫东刚重金入局，浮亏超9%">电子布龙头早盘大跌！牛散葛卫东刚重金入局，浮亏超9%</a>
+                        </li>
+                                                <li class="">
+                                                            <a class="tag-link" href="/article/list/kx.html" target="_blank"><span>快讯</span><i> | </i></a>
+                                                        <a href="/article/detail/4217311.html" target="_blank" title="9月份我国货物贸易进出口首破5万亿元 增长27.5%">9月份我国货物贸易进出口首破5万亿元 增长27.5%</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4217287.html" target="_blank" title="国家统计局：AI、算电协同等带动部分行业价格上涨">国家统计局：AI、算电协同等带动部分行业价格上涨</a>
+                        </li>
+                                                <li class="">
+                                                            <a class="tag-link" href="/article/list/yw.html" target="_blank"><span>要闻</span><i> | </i></a>
+                                                        <a href="/article/detail/4217256.html" target="_blank" title="突发！全球最大石油生产商沙特阿美遭袭！">突发！全球最大石油生产商沙特阿美遭袭！</a>
+                        </li>
+                                                <li class="">
+                                                        <a href="/article/detail/4217145.html" target="_blank" title="个人信息出境须评估！中证协：规范券商风险数据管理">个人信息出境须评估！中证协：规范券商风险数据管理</a>
+                        </li>
+                                                            </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- 要闻头条-->
+                <!-- 要闻头条-->
+                <!-- 决策参考-->
+                <!-- 决策参考-->
+<div class="w-[472px]">
+    <div class="bbox">
+        <div class="box-title">
+            <div class="box-title-icon">决策参考</div>
+        </div>
+        <div class="box-content">
+            <div class="cc-list fs-18">
+                                <div class="poster-tt clearfix">
+                    <a href="/article/detail/4218642.html" target="_blank">
+                                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf5f1ef06b5.png?x-oss-process=image/resize,m_fill,w_88,h_68" alt="" />
+                                        </a>
+                    <div class="l ellipsis-2">
+                        <a href="/article/detail/4218642.html" target="_blank" title="最火爆基金集体逼近历史新高！现在追，是“吃息”还是“站岗”？">最火爆基金集体逼近历史新高！现在追，是“吃息”还是“站岗”？</a>
+                    </div>
+                </div>
+                <ul class="under-line">
+                                        <li>
+                        <a href="/article/detail/4218621.html" target="_blank" title="主力资金 | 尾盘主力逆市抢筹这些股">主力资金 | 尾盘主力逆市抢筹这些股</a>
+                    </li>
+                                        <li>
+                        <a href="/article/detail/4218622.html" target="_blank" title="揭秘涨停 | 11股封单资金超1亿元">揭秘涨停 | 11股封单资金超1亿元</a>
+                    </li>
+                                        <li>
+                        <a href="/article/detail/4218617.html" target="_blank" title="PCB龙头，业绩大增！行业首条，吉瓦时级全固态电池产线投产，产业化元年渐近">PCB龙头，业绩大增！行业首条，吉瓦时级全固态电池产线投产，产业化元年渐近</a>
+                    </li>
+                                        <li>
+                        <a href="/article/detail/4218613.html" target="_blank" title="缩量磨底！A股存量博弈，机构：四季度暗藏三大惊喜">缩量磨底！A股存量博弈，机构：四季度暗藏三大惊喜</a>
+                    </li>
+                                    </ul>
+                            </div>
+            <div class="cc-list fs-18">
+                                <div class="poster-tt clearfix">
+                    <a href="/article/detail/4218366.html" target="_blank">
+                                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf463deadc5.png?x-oss-process=image/resize,m_fill,w_88,h_68" alt="" />
+                                        </a>
+                    <div class="l ellipsis-2">
+                        <a href="/article/detail/4218366.html" target="_blank" title="688388，业绩最高预增超3300%">688388，业绩最高预增超3300%</a>
+                    </div>
+                </div>
+                <ul class="under-line">
+                                        <li>
+                        <a href="/article/detail/4217517.html" target="_blank" title="20%涨停！刚刚，资金突然涌入！A股这一板块，彻底爆发">20%涨停！刚刚，资金突然涌入！A股这一板块，彻底爆发</a>
+                    </li>
+                                        <li>
+                        <a href="/article/detail/4217417.html" target="_blank" title="利好突现！满坤科技20%涨停！回购价上限调涨近80%">利好突现！满坤科技20%涨停！回购价上限调涨近80%</a>
+                    </li>
+                                        <li>
+                        <a href="/article/detail/4217161.html" target="_blank" title="利好！日韩股市反弹，存储巨头直线拉升">利好！日韩股市反弹，存储巨头直线拉升</a>
+                    </li>
+                                        <li>
+                        <a href="/article/detail/4217142.html" target="_blank" title="Visa获批入场，这些个股有望受益">Visa获批入场，这些个股有望受益</a>
+                    </li>
+                                    </ul>
+                            </div>
+        </div>
+    </div>
+</div>
+<!-- 决策参考-->
+                <!-- 决策参考-->
+            </div>
+            <!-- 信披平台-->
+            <!-- 信披平台-->
+<div class="flex flex-col xinpi-box">
+    <div class="xinpi-box-top flex justify-between items-center">
+        <img src="https://static-web.stcn.com/static/v3/images/xinpi-box-title.png" alt="" class="w-[362px] h-[48px]" />
+        <form action="/xinpi/report.html" target="_blank" class="relative w-[325px]">
+            <input type="text" name="stockshow" placeholder="股票代码 / 简称 " class="w-full h-[28px] rounded-[14px] bg-white pl-3 pr-[40px] text-sm outline-none" />
+            <img src="https://static-web.stcn.com/static/v3/images/search-icon.png" alt="搜索" class="absolute right-[13px] top-1/2 -translate-y-1/2 w-[18px] h-[18px]" onclick="this.closest('form').submit();" />
+        </form>
+    </div>
+    <div class="flex flex-1 items-start justify-between space-x-[12px] p-[0_12px]">
+        <div class="flex-[0_1_50%] p-[22px_15px] h-full bg-white rounded-[8px] overflow-hidden">
+            <div class="xinpi-box-tag">热门公告</div>
+            <ul class="flex flex-col space-y-[14px] mt-[18px] text-[16px] text-[#1D3151]">
+                                <li class="overflow-hidden text-ellipsis">
+                    <a href="http://xp.stcn.com/index/pdf?id=1261608761&stock_code=002463&type=rm" class="overflow-hidden whitespace-nowrap" target="_blank" title="沪电股份：2026年前三季度业绩预告">
+                        沪电股份：2026年前三季度业绩预告                    </a>
+                </li>
+                                <li class="overflow-hidden text-ellipsis">
+                    <a href="http://xp.stcn.com/index/pdf?id=1261603172&stock_code=002167&type=rm" class="overflow-hidden whitespace-nowrap" target="_blank" title="东方锆业：2026年前三季度业绩预告">
+                        东方锆业：2026年前三季度业绩预告                    </a>
+                </li>
+                                <li class="overflow-hidden text-ellipsis">
+                    <a href="http://xp.stcn.com/index/pdf?id=1261366923&stock_code=000157&type=rm" class="overflow-hidden whitespace-nowrap" target="_blank" title="中联重科：关于出售深圳市路畅科技股份有限公司控股权的公告">
+                        中联重科：关于出售深圳市路畅科技股份有限公司控股权的公告                    </a>
+                </li>
+                                <li class="overflow-hidden text-ellipsis">
+                    <a href="http://xp.stcn.com/index/pdf?id=1261361292&stock_code=002812&type=rm" class="overflow-hidden whitespace-nowrap" target="_blank" title="恩捷股份：2026年半年度权益分派实施公告">
+                        恩捷股份：2026年半年度权益分派实施公告                    </a>
+                </li>
+                                <li class="overflow-hidden text-ellipsis">
+                    <a href="http://xp.stcn.com/index/pdf?id=1261333085&stock_code=301680&type=rm" class="overflow-hidden whitespace-nowrap" target="_blank" title="固德电材：2026年前三季度业绩预告">
+                        固德电材：2026年前三季度业绩预告                    </a>
+                </li>
+                                <li class="overflow-hidden text-ellipsis">
+                    <a href="http://xp.stcn.com/index/pdf?id=1261331132&stock_code=300177&type=rm" class="overflow-hidden whitespace-nowrap" target="_blank" title="中海达：关于公司出售全资子公司股权的公告">
+                        中海达：关于公司出售全资子公司股权的公告                    </a>
+                </li>
+                            </ul>
+        </div>
+        <div class="flex-[0_1_50%] p-[22px_15px] h-full bg-white rounded-[8px]">
+            <div class="xinpi-box-tag">公告分类</div>
+            <div class="flex justify-between flex-wrap mt-[18px] mb-[18px] -mb-[20px] text-[#1D3151] text-[16px] font-semibold">
+                <a href="/xinpi/report.html?classify=9" target="_blank" class="mb-[20px]">业绩报告</a>
+                <a href="/xinpi/report.html?classify=1" target="_blank" class="mb-[20px]">年报</a>
+                <a href="/xinpi/report.html?classify=2" target="_blank" class="mb-[20px]">一季报</a>
+                <a href="/xinpi/report.html?classify=3" target="_blank" class="mb-[20px]">半年报</a>
+                <a href="/xinpi/report.html?classify=4" target="_blank" class="mb-[20px]">三季报</a>
+                <a href="/xinpi/report.html?classify=13" target="_blank" class="mb-[20px]">股权变动</a>
+                <a href="/xinpi/report.html?classify=12" target="_blank" class="mb-[20px]">权益分派与限售股上市</a>
+                <a href="/xinpi/report.html?classify=15" target="_blank" class="mb-[20px]">可转债</a>
+                <a href="/xinpi/report.html?classify=10" target="_blank" class="mb-[20px]">澄清与风险提示</a>
+            </div>
+            <div class="xinpi-box-tag">投关主页</div>
+            <div class="flex flex-wrap mt-[18px] -mr-[6px] -mb-[6px]">
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sh603259" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">药明康德</div>
+                    <div class="text-[#999] text-[12px]">603259</div>
+                </a>
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sh601899" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">紫金矿业</div>
+                    <div class="text-[#999] text-[12px]">601899</div>
+                </a>
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sh600036" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">招商银行</div>
+                    <div class="text-[#999] text-[12px]">600036</div>
+                </a>
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sz000333" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">美的集团</div>
+                    <div class="text-[#999] text-[12px]">000333</div>
+                </a>
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sh601318" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">中国平安</div>
+                    <div class="text-[#999] text-[12px]">601318</div>
+                </a>
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sz000001" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">平安银行</div>
+                    <div class="text-[#999] text-[12px]">000001</div>
+                </a>
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sh601398" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">工商银行</div>
+                    <div class="text-[#999] text-[12px]">601398</div>
+                </a>
+                                <a class="flex flex-col items-center justify-center w-[104px] h-[44px] bg-[#fafafa] mr-[6px] mb-[6px]" href="/quotes/index.html?stock_code=sh600519" target="_blank">
+                    <div class="text-[#1D3151] text-[16px]">贵州茅台</div>
+                    <div class="text-[#999] text-[12px]">600519</div>
+                </a>
+                            </div>
+        </div>
+    </div>
+</div>
+<!-- 信披平台-->
+            <!-- 信披平台-->
+        </div>
+        <div class="w-[392px]">
+            <!-- 人民财讯-->
+            <!-- 人民财讯-->
+<div class="bbox">
+    <div class="box-title no-prefix">
+        <div class="box-title-icon rmcx-icon">
+            <img src="https://static-web.stcn.com/static/v3/images/rmcx-icon.png" alt="" />
+        </div>
+        <a href="/article/list/kx.html" target="_blank">更多</a>
+    </div>
+    <div class="box-content">
+        <div class="index-quick-news-list-wrapper">
+            <ul class="index-quick-news-list">
+                                <li>
+                    <span>19:06</span>
+                    <a class="ellipsis-2" href="/article/detail/4218723.html" target="_blank" title="建投能源：前三季度净利润同比预降约55.79%">建投能源：前三季度净利润同比预降约55.79%</a>
+                </li>
+                                <li>
+                    <span>19:06</span>
+                    <a class="ellipsis-2" href="/article/detail/4218721.html" target="_blank" title="阿尔特：年产60万台电磁离合器模块产线投产">阿尔特：年产60万台电磁离合器模块产线投产</a>
+                </li>
+                                <li>
+                    <span>19:03</span>
+                    <a class="ellipsis-2" href="/article/detail/4218693.html" target="_blank" title="深圳市人民政府与南开大学签署战略合作协议">深圳市人民政府与南开大学签署战略合作协议</a>
+                </li>
+                                <li>
+                    <span>18:56</span>
+                    <a class="ellipsis-2" href="/article/detail/4218640.html" target="_blank" title="广东明珠：前三季度净利润同比预降58.41%—65.97%">广东明珠：前三季度净利润同比预降58.41%—65.97%</a>
+                </li>
+                                <li>
+                    <span>18:56</span>
+                    <a class="ellipsis-2" href="/article/detail/4218638.html" target="_blank" title="通达股份：前三季度归母净利润同比预降58.85%—71.96%">通达股份：前三季度归母净利润同比预降58.85%—71.96%</a>
+                </li>
+                                <li>
+                    <span>18:56</span>
+                    <a class="ellipsis-2" href="/article/detail/4218637.html" target="_blank" title="第九届进博会首批空运展品入境通关">第九届进博会首批空运展品入境通关</a>
+                </li>
+                                <li>
+                    <span>18:53</span>
+                    <a class="ellipsis-2" href="/article/detail/4218634.html" target="_blank" title="微芯生物：CS23546片临床试验申请获得受理">微芯生物：CS23546片临床试验申请获得受理</a>
+                </li>
+                                <li>
+                    <span>18:52</span>
+                    <a class="ellipsis-2" href="/article/detail/4218632.html" target="_blank" title="安凯微：前三季度预盈6500万元—7000万元 同比扭亏">安凯微：前三季度预盈6500万元—7000万元 同比扭亏</a>
+                </li>
+                                <li>
+                    <span>18:43</span>
+                    <a class="ellipsis-2" href="/article/detail/4218611.html" target="_blank" title="恒星科技：前三季度净利润同比预增58.87%—138.31%">恒星科技：前三季度净利润同比预增58.87%—138.31%</a>
+                </li>
+                                <li>
+                    <span>18:42</span>
+                    <a class="ellipsis-2" href="/article/detail/4218608.html" target="_blank" title="杰普特：定增申请获上交所审核通过">杰普特：定增申请获上交所审核通过</a>
+                </li>
+                                <li>
+                    <span>18:42</span>
+                    <a class="ellipsis-2" href="/article/detail/4218606.html" target="_blank" title="莱美药业：纳米炭铁联合放疗仍处于II期临床试验阶段">莱美药业：纳米炭铁联合放疗仍处于II期临床试验阶段</a>
+                </li>
+                                <li>
+                    <span>18:34</span>
+                    <a class="ellipsis-2" href="/article/detail/4218597.html" target="_blank" title="山东：加大政府投资基金对数据产业项目的支持力度">山东：加大政府投资基金对数据产业项目的支持力度</a>
+                </li>
+                                <li>
+                    <span>18:33</span>
+                    <a class="ellipsis-2" href="/article/detail/4218595.html" target="_blank" title="山东：到2027年在科学研究、医疗健康等16个重点领域建成50个以上行业高质量数据集">山东：到2027年在科学研究、医疗健康等16个重点领域建成50个以上行业高质量数据集</a>
+                </li>
+                                <li>
+                    <span>18:29</span>
+                    <a class="ellipsis-2" href="/article/detail/4218584.html" target="_blank" title="易事特：拟挂牌转让控股子公司爱申特51%股权">易事特：拟挂牌转让控股子公司爱申特51%股权</a>
+                </li>
+                                <li>
+                    <span>18:28</span>
+                    <a class="ellipsis-2" href="/article/detail/4218581.html" target="_blank" title="山东：到2028年全省数据企业数量超过2.5万家">山东：到2028年全省数据企业数量超过2.5万家</a>
+                </li>
+                                <li>
+                    <span>18:23</span>
+                    <a class="ellipsis-2" href="/article/detail/4218574.html" target="_blank" title="中建西部建设与浙江交通资源集团签署战略合作协议">中建西部建设与浙江交通资源集团签署战略合作协议</a>
+                </li>
+                                <li>
+                    <span>18:21</span>
+                    <a class="ellipsis-2" href="/article/detail/4218570.html" target="_blank" title="渤海汽车：子公司在泰国投资设立下属公司">渤海汽车：子公司在泰国投资设立下属公司</a>
+                </li>
+                                <li>
+                    <span>18:18</span>
+                    <a class="ellipsis-2" href="/article/detail/4218564.html" target="_blank" title="华侨城A：9月合同销售金额7.3亿元">华侨城A：9月合同销售金额7.3亿元</a>
+                </li>
+                                <li>
+                    <span>18:16</span>
+                    <a class="ellipsis-2" href="/article/detail/4218561.html" target="_blank" title="远大控股：前三季度净利润同比预增890%—1018%">远大控股：前三季度净利润同比预增890%—1018%</a>
+                </li>
+                                <li>
+                    <span>18:14</span>
+                    <a class="ellipsis-2" href="/article/detail/4218559.html" target="_blank" title="新城控股：9月份商业运营总收入约12.26亿元 同比增4.52%">新城控股：9月份商业运营总收入约12.26亿元 同比增4.52%</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+<!-- 人民财讯-->
+            <!-- 人民财讯-->
+            <!-- 人民鉴真-->
+            <!-- 人民鉴真-->
+<div class="rmjz-box">
+    <a href="/article/cq.html" target="_blank"><div class="rmjz-box-title"></div></a>
+    <div class="py-[28px] px-[22px]">
+        <ul class="flex flex-col space-y-[35px] text-[#1D3151] text-[16px] font-semibold">
+                        <li class="hide-icon">
+                <a href="/article/detail/4206865.html" target="_blank" class="ellipsis-2">人民鉴真183期丨宏景科技：关于公司经营活动的相关报道不实</a>
+            </li>
+                        <li class="hide-icon">
+                <a href="/article/detail/4206543.html" target="_blank" class="ellipsis-2">人民鉴真182期丨粤万年青：东航“空姐下跪”涉事乘客非公司员工，已就相关谣言报警</a>
+            </li>
+                    </ul>
+        <div class="jz-btn flex">
+            <a href="javascript:;" class="flex-1 want-clarify-btn"></a>
+            <a href="javascript:;" class="flex-1 want-prove-btn"></a>
+        </div>
+        <div class="mt-[10px] text-center text-[#d70000] text-[16px]">
+            鉴 真 热 线：0755-83506465
+        </div>
+    </div>
+</div>
+<!-- 人民鉴真-->
+            <!-- 人民鉴真-->
+        </div>
+    </div>
+</div>
+<!-- 第一块 -->
+
+<!-- 视频区域 -->
+<!-- 视频区域（结构与 views/article/index-v3.html 对齐） -->
+<div class="w-full bg-[#f0f0f0]">
+    <div class="flex space-x-[40px] w-common m-auto pt-[33px]">
+        <div class="w-[968px]">
+            <div class="bbox">
+                <div class="box-title">
+                    <div class="box-title-icon switch-tab">
+                        <span data-extra-visible="true" class="active">视频</span>
+                        <span data-extra-visible="true">直播</span>
+                    </div>
+                    <div class="box-tab-more switch-tab-extra-item">
+                        <a href="/live/video.html?cate=1" target="_blank">独家视频 </a>
+                        <a href="/live/video.html?cate=6" target="_blank">主播有约 </a>
+                        <a href="/live/video.html?cate=2" target="_blank">投教视频 </a>
+                        <a href="/live/video.html?cate=3" target="_blank">创投视频 </a>
+                        <a href="/live/video.html?cate=4" target="_blank">港美股视频 </a>
+                    </div>
+                    <div class="box-tab-more switch-tab-extra-item">
+                        <a href="/live/list.html?cate=1" target="_blank">时报会客厅 </a>
+                        <a href="/live/list.html?cate=6" target="_blank">投教活动 </a>
+                        <a href="/live/list.html?cate=8" target="_blank">创投活动 </a>
+                    </div>
+                    <a href="/live/video.html" target="_blank" class="box-tab-extra-more">更多</a>
+                    <a href="/live/list.html" target="_blank" class="box-tab-extra-more">更多</a>
+                </div>
+                <div class="box-content clearfix">
+                    <!-- 视频 -->
+                    <ul class="live-video-list switch-tab-content active clearfix video">
+                                                <li class="min-w-0 h-[404px]">
+                            <a href="/live/video-detail/26077.html" target="_blank" title="今年最“抗揍”基金长啥样？ 25只低回撤兼高收益双料选手，国泰基金郑有为占三席">
+                                <div class="live-video-list-poster">
+                                    <img class="poster" src="https://static-web.stcn.com/upload/2026/1013/19/6ace15e2f18e510dfb8a.png?x-oss-process=image/resize,w_285" alt="今年最“抗揍”基金长啥样？ 25只低回撤兼高收益双料选手，国泰基金郑有为占三席" />
+                                    <div class="play-btn"></div>
+                                </div>
+                                <div class="live-video-list-info">
+                                    <div class="live-video-list-title ellipsis-2">今年最“抗揍”基金长啥样？ 25只低回撤兼高收益双料选手，国泰基金郑有为占三席</div>
+                                    <div class="live-video-list-bottom clearfix">
+                                        <div class="name">10-14 14:21</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                                                <li class="min-w-0 h-[404px]">
+                            <a href="/live/video-detail/26078.html" target="_blank" title="香港证监会独家回应：针对严重失当行为采取有效行动，有助巩固市场信心">
+                                <div class="live-video-list-poster">
+                                    <img class="poster" src="https://static-web.stcn.com/upload/2026/1013/19/6ace177b1f7469a3b4d2.png?x-oss-process=image/resize,w_285" alt="香港证监会独家回应：针对严重失当行为采取有效行动，有助巩固市场信心" />
+                                    <div class="play-btn"></div>
+                                </div>
+                                <div class="live-video-list-info">
+                                    <div class="live-video-list-title ellipsis-2">香港证监会独家回应：针对严重失当行为采取有效行动，有助巩固市场信心</div>
+                                    <div class="live-video-list-bottom clearfix">
+                                        <div class="name">10-14 14:21</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                                                <li class="min-w-0 h-[404px]">
+                            <a href="/live/video-detail/26079.html" target="_blank" title="小登看数据：三季报预增潮来了 “股王”净利暴增近20倍">
+                                <div class="live-video-list-poster">
+                                    <img class="poster" src="https://static-web.stcn.com/upload/2026/1013/21/6ace388a157581d5e0c6.png?x-oss-process=image/resize,w_285" alt="小登看数据：三季报预增潮来了 “股王”净利暴增近20倍" />
+                                    <div class="play-btn"></div>
+                                </div>
+                                <div class="live-video-list-info">
+                                    <div class="live-video-list-title ellipsis-2">小登看数据：三季报预增潮来了 “股王”净利暴增近20倍</div>
+                                    <div class="live-video-list-bottom clearfix">
+                                        <div class="name">10-14 14:21</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                                                <li class="min-w-0 h-[404px]">
+                            <a href="/live/video-detail/26083.html" target="_blank" title="国家统计局：9月CPI同比上涨0.9% PPI同比上涨5%">
+                                <div class="live-video-list-poster">
+                                    <img class="poster" src="https://static-web.stcn.com/upload/2026/1014/10/6acee70cc2102c2b06a9.png?x-oss-process=image/resize,w_285" alt="国家统计局：9月CPI同比上涨0.9% PPI同比上涨5%" />
+                                    <div class="play-btn"></div>
+                                </div>
+                                <div class="live-video-list-info">
+                                    <div class="live-video-list-title ellipsis-2">国家统计局：9月CPI同比上涨0.9% PPI同比上涨5%</div>
+                                    <div class="live-video-list-bottom clearfix">
+                                        <div class="name">10-14 14:21</div>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                                            </ul>
+                    <!-- 直播 -->
+                    <div class="switch-tab-content">
+                        <ul class="mb-20 live-video-list active clearfix">
+                                                        <li class="min-w-0">
+                                <div class="live-video-list-poster h-[174px]">
+                                    <a href="/live/detail/1560.html" target="_blank">
+                                        <img src="https://static-web.stcn.com/upload/2026/1014/12/6acf03ade3fbec948760.jpg?x-oss-process=image/resize,m_fill,w_309,h_174" alt="国新办举行新闻发布会 介绍长春2027第33届世界大学生冬季运动会筹备情况" />
+                                    </a>
+                                                                                                                        <div class="media-state end"></div>
+                                                                                                            </div>
+                                <div class="live-video-list-title">
+                                    <a class="ellipsis-3" href="/live/detail/1560.html" target="_blank">国新办举行新闻发布会 介绍长春2027第33届世界大学生冬季运动会筹备情况</a>
+                                </div>
+                                <div class="live-video-list-bottom clearfix">
+                                    <div class="name">其它直播 10-14 15:00</div>
+                                    <div class="focus-btn " data-id="1560" data-url="/live/focus-live.html"></div>                                </div>
+                            </li>
+                                                        <li class="min-w-0">
+                                <div class="live-video-list-poster h-[174px]">
+                                    <a href="/live/detail/1559.html" target="_blank">
+                                        <img src="https://static-web.stcn.com/upload/2026/1013/15/6acddb76e23d72541983.jpg?x-oss-process=image/resize,m_fill,w_309,h_174" alt="国新办举行新闻发布会 介绍2026年前三季度进出口情况" />
+                                    </a>
+                                                                                                                        <div class="media-state replay"></div>
+                                                                                                            </div>
+                                <div class="live-video-list-title">
+                                    <a class="ellipsis-3" href="/live/detail/1559.html" target="_blank">国新办举行新闻发布会 介绍2026年前三季度进出口情况</a>
+                                </div>
+                                <div class="live-video-list-bottom clearfix">
+                                    <div class="name">其它直播 10-14 10:00</div>
+                                    <div class="focus-btn " data-id="1559" data-url="/live/focus-live.html"></div>                                </div>
+                            </li>
+                                                        <li class="min-w-0">
+                                <div class="live-video-list-poster h-[174px]">
+                                    <a href="/live/detail/1558.html" target="_blank">
+                                        <img src="https://static-web.stcn.com/upload/2026/1009/16/6ac8a2e67f6ad5bc30ef.jpg?x-oss-process=image/resize,m_fill,w_309,h_174" alt="国新办举行“开局起步‘十五五’”系列主题新闻发布会 介绍“十五五”时期推进就业和社会保障高质量发展有关情况" />
+                                    </a>
+                                                                                                                        <div class="media-state replay"></div>
+                                                                                                            </div>
+                                <div class="live-video-list-title">
+                                    <a class="ellipsis-3" href="/live/detail/1558.html" target="_blank">国新办举行“开局起步‘十五五’”系列主题新闻发布会 介绍“十五五”时期推进就业和社会保障高质量发展有关情况</a>
+                                </div>
+                                <div class="live-video-list-bottom clearfix">
+                                    <div class="name">其它直播 10-10 10:00</div>
+                                    <div class="focus-btn " data-id="1558" data-url="/live/focus-live.html"></div>                                </div>
+                            </li>
+                                                    </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 时报热榜-->
+        <!-- 时报热榜-->
+<div class="w-[392px]">
+    <div class="flex justify-between items-center">
+        <div class="sbrb-tt">
+            <img src="https://static-web.stcn.com/static/v3/images/sbrb.png" alt="" />
+        </div>
+        <span class="sbrb-refresh-btn" data-refresh="refresh-list" data-target-list="index-hot-list" data-refresh-url="/article/index-hot-list.html">换一换</span>
+    </div>
+    <div class="sbrb-list">
+        <ul id="index-hot-list">
+            <!-- 热榜数据通过JavaScript动态加载 -->
+            <li>
+                <a href=""><div class="list-icon first">1</div>加载中...</a>
+            </li>
+        </ul>
+    </div>
+</div>
+<!-- 时报热榜-->
+    </div>
+</div>
+<!-- 视频区域 -->
+<!-- 视频区域 -->
+
+<!-- 热门板块、股票情报、工具箱、专题策划 -->
+<div class="flex space-x-[40px] w-common m-auto pt-[42px]">
+    <div class="flex space-x-[30px] w-[968px]">
+        <div class="w-[469px]">
+            <!-- 热门板板-->
+            <!-- 热门板板-->
+<div class="bbox">
+    <div class="box-title">
+        <div class="box-title-icon">热门板块</div>
+    </div>
+    <div class="box-content" id="hot-block-wrapper">
+
+    </div>
+</div>
+<!-- 热门板板-->
+            <!-- 热门板板-->
+            <!-- 自选股-->
+            <!-- 自选股-->
+<div class="bbox">
+    <div class="box-title">
+        <div class="box-title-icon">自选股</div>
+        <a href="/user-center/my-stocks.html" target="_blank" class="need-login-link">更多</a>
+    </div>
+    <div class="box-content" id="self-stock-wrapper"></div>
+    <div class="add-self-stock-btn" data-url="">一键添加自选</div>
+</div>
+<!-- 自选股-->
+            <!-- 自选股-->
+            <!-- 工具箱 -->
+            <!-- 工具箱 -->
+<div class="bbox">
+    <div class="box-title">
+        <div class="box-title-icon">工具箱</div>
+    </div>
+    <div class="box-content">
+        <div class="index-tools-box">
+                        <a href="/dc/jcgj.html" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/hushengangzijin.png" alt="沪深港资金" />
+                沪深港资金            </a>
+                        <a href="/dc/jcgj.html?tabIndex=1" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/rongzhizhuiji.png" alt="融资追击" />
+                融资追击            </a>
+                        <a href="/dc/jcgj.html?tabIndex=2" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/longhubangdan.png" alt="龙虎榜单" />
+                龙虎榜单            </a>
+                        <a href="/dc/jcgj.html?tabIndex=3" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/choumadongxiang.png" alt="筹码动向" />
+                筹码动向            </a>
+                        <a href="/dc/xgzj.html" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/xinguzhiji.png" alt="新股直击" />
+                新股直击            </a>
+                        <a href="/dc/zrz.html" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/hangqingzongmao.png" alt="再融资" />
+                再融资            </a>
+                        <a href="/dc/jyyd.html?type=mbcj_hsag" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/meibijiaoyi.png" alt="每笔成交" />
+                每笔成交            </a>
+                        <a href="/dc/jzxj.html" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/jingzhixuanji.png" alt="净值选基" />
+                净值选基            </a>
+                        <a href="/dc/yjld.html" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/chigudongxiang.png" alt="持股动向" />
+                持股动向            </a>
+                        <a href="/dc/yjld.html?type=xsgjj" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/xianshougujiejin.png" alt="限售股解禁" />
+                限售股解禁            </a>
+                        <a href="/dc/yjld.html?type=gqzy" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/guquanzhiya.png" alt="股权质押" />
+                股权质押            </a>
+                        <a href="/dc/jyyd.html?type=dzjy" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/dazongjiaoyi.png" alt="大宗交易" />
+                大宗交易            </a>
+                        <a href="/dc/sdcb.html?type=fhsz" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/fenhongsongzhuan.png" alt="分红送转" />
+                分红送转            </a>
+                        <a href="/dc/jgfx.html" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/jigoudiaoyan.png" alt="机构调研" />
+                机构调研            </a>
+                        <a href="/dc/sdcb.html?type=yjyg" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/yingliyuce.png" alt="业绩预告" />
+                业绩预告            </a>
+                        <a href="/dc/sdcb.html" target="_blank">
+                <img src="https://static-web.stcn.com/static/v3/images/tool-box/shuducaibao.png" alt="数读财报" />
+                数读财报            </a>
+                    </div>
+    </div>
+</div>
+<!-- 工具箱 -->
+            <!-- 工具箱 -->
+        </div>
+        <!-- 股票情报 -->
+        <!-- 股票情报 -->
+<div class="w-[469px]">
+    <div class="bbox">
+        <div class="box-title">
+            <div class="box-title-icon">股票情报</div>
+            <a href="/article/list/investment.html" target="_blank">更多</a>
+        </div>
+        <div class="box-content">
+                        <div class="img-card">
+                <a href="/article/detail/4218615.html" target="_blank">
+                    <img src="https://static-web.stcn.com/upload/2026/1014/18/6acf4ae84024d0c42abe.png?x-oss-process=image/resize,m_fill,w_469,h_354" alt="兑吧股价暴涨超37% 预计AI短剧业务连续多月盈利" />
+                </a>
+                <a class="img-card-title" href="/article/detail/4218615.html" target="_blank" title="兑吧股价暴涨超37% 预计AI短剧业务连续多月盈利">
+                    <span class="ellipsis-2">兑吧股价暴涨超37% 预计AI短剧业务连续多月盈利</span>
+                </a>
+            </div>
+                        <div class="flex space-x-[8px]">
+                                <a class="flex-1 flex flex-col" href="/article/detail/4218514.html" target="_blank" title="*ST华西拿到10亿元10年期低息贷款 实控人无偿提供连带责任担保">
+                    <img src="https://static-web.stcn.com/upload/2026/1014/18/6acf454350a948bca741.png?x-oss-process=image/resize,m_fill,w_151,h_114" alt="*ST华西拿到10亿元10年期低息贷款 实控人无偿提供连带责任担保" class="w-full h-[114px] rounded-[8px]" />
+                    <span class="mt-[8px] mainText text-[14px] font-semibold ellipsis-3 lh-[20px]">*ST华西拿到10亿元10年期低息贷款 实控人无偿提供连带责任担保</span>
+                    <span class="mt-[10px] text-[#a5a5a5] text-[12px]">10-14 18:03</span>
+                </a>
+                                <a class="flex-1 flex flex-col" href="/article/detail/4218492.html" target="_blank" title="2026年重庆地区香港资本市场战略研讨会举行 助力渝企对接国际资本市场">
+                    <img src="https://static-web.stcn.com/upload/2026/1014/18/6acf4435d1fccafb6c9e.png?x-oss-process=image/resize,m_fill,w_151,h_114" alt="2026年重庆地区香港资本市场战略研讨会举行 助力渝企对接国际资本市场" class="w-full h-[114px] rounded-[8px]" />
+                    <span class="mt-[8px] mainText text-[14px] font-semibold ellipsis-3 lh-[20px]">2026年重庆地区香港资本市场战略研讨会举行 助力渝企对接国际资本市场</span>
+                    <span class="mt-[10px] text-[#a5a5a5] text-[12px]">10-14 17:59</span>
+                </a>
+                                <a class="flex-1 flex flex-col" href="/article/detail/4218345.html" target="_blank" title="金三塔品牌首登上海时装周 母公司嘉欣丝绸锚定真丝主业、布局多元增量">
+                    <img src="https://static-web.stcn.com/upload/2026/1014/17/6acf33f799750305bcfa.jpg?x-oss-process=image/resize,m_fill,w_151,h_114" alt="金三塔品牌首登上海时装周 母公司嘉欣丝绸锚定真丝主业、布局多元增量" class="w-full h-[114px] rounded-[8px]" />
+                    <span class="mt-[8px] mainText text-[14px] font-semibold ellipsis-3 lh-[20px]">金三塔品牌首登上海时装周 母公司嘉欣丝绸锚定真丝主业、布局多元增量</span>
+                    <span class="mt-[10px] text-[#a5a5a5] text-[12px]">10-14 17:04</span>
+                </a>
+                            </div>
+            <div class="m-[26px_0] w-full h-[1px] bg-[#ebebeb]"></div>
+            <ul class="stock-intelligence">
+                                <li>
+                    <a href="/article/detail/4218600.html" target="_blank" title="天士力再获1.1类中药创新药临床试验批件">天士力再获1.1类中药创新药临床试验批件</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218526.html" target="_blank" title="北元化工在CO₂加氢制航空煤油领域获国家发明专利授权">北元化工在CO₂加氢制航空煤油领域获国家发明专利授权</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218372.html" target="_blank" title="与卓越者同行 资本赋能湾区，鹏华基金以专业投研助力粤港澳企业高质量发展">与卓越者同行 资本赋能湾区，鹏华基金以专业投研助力粤港澳企业高质量发展</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218443.html" target="_blank" title="四会富仕定增获证监会注册批复 9.3亿元加码高端PCB">四会富仕定增获证监会注册批复 9.3亿元加码高端PCB</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218344.html" target="_blank" title="52.784公里高速拟作底层资产 北新路桥启动兵团首单基础设施REITs">52.784公里高速拟作底层资产 北新路桥启动兵团首单基础设施REITs</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218416.html" target="_blank" title="鼎阳科技发布67GHz矢量网络分析仪 自研射频前端芯片组再突破">鼎阳科技发布67GHz矢量网络分析仪 自研射频前端芯片组再突破</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218127.html" target="_blank" title="龙行天下冲刺沪市主板 年销5175万双 58亿元营收背后的全球化成长路径">龙行天下冲刺沪市主板 年销5175万双 58亿元营收背后的全球化成长路径</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218169.html" target="_blank" title="【e公司观察】茶百道被停牌 警惕IPO“人造繁荣”陷阱">【e公司观察】茶百道被停牌 警惕IPO“人造繁荣”陷阱</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218118.html" target="_blank" title="第三季度全球智能手机出货量创14年新低">第三季度全球智能手机出货量创14年新低</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4217663.html" target="_blank" title="屹唐股份北京工厂第1000台机台发车 交付能力迈上新台阶">屹唐股份北京工厂第1000台机台发车 交付能力迈上新台阶</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4217577.html" target="_blank" title="大商所期货市场服务“三农”专题培训班（新疆站）在乌鲁木齐开班：用好期货工具 管控价格风险">大商所期货市场服务“三农”专题培训班（新疆站）在乌鲁木齐开班：用好期货工具 管控价格风险</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4217578.html" target="_blank" title="大商所期货衍生品市场服务新疆产业高质量发展专题培训班开班：产融协同聚合力 赋能产业促发展">大商所期货衍生品市场服务新疆产业高质量发展专题培训班开班：产融协同聚合力 赋能产业促发展</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4217538.html" target="_blank" title="覆铜板与黄金“双引擎”驱动业绩爆发 宝鼎科技2026年前三季度净利预增536.88%至614.07%">覆铜板与黄金“双引擎”驱动业绩爆发 宝鼎科技2026年前三季度净利预增536.88%至614.07%</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4217539.html" target="_blank" title="博力威：半固态电池组首次交付头部摩托车品牌">博力威：半固态电池组首次交付头部摩托车品牌</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4217403.html" target="_blank" title="金台圆桌：从“会说”到“会做”，探寻AI赋能零售业转型路径">金台圆桌：从“会说”到“会做”，探寻AI赋能零售业转型路径</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+<!-- 股票情报 -->
+        <!-- 股票情报 -->
+    </div>
+    <div class="w-[392px]">
+        <!-- 新股申购 -->
+        <!-- 新股申购 -->
+<div class="xingudongtai-table-wrapper">
+    <div class="xingudongtai-table-title">
+        <img src="https://static-web.stcn.com/static/v3/images/xingudongtai-table-title-text.png" alt="" class="tt" />
+        <span class="mr-auto text-[14px] text-[#999]">（2026-10-14 周三）</span>
+        <a href="/article/xgsg.html" target="_blank">
+            <img src="https://static-web.stcn.com/static/images/arrow.png" alt="" class="w-[8px] h-[16px]" />
+        </a>
+    </div>
+    <div class="xingudongtai-table-scroll">
+        <div class="xingudongtai-table">
+                        <div class="xingudongtai-table-item">
+                <div class="xingudongtai-table-item-left">
+                    <span>申购</span>
+                </div>
+                <div class="xingudongtai-table-item-right">
+                                        <div>
+                                                <span>
+                            远大健科 920285                        </span>
+                                                <span>
+                            --                        </span>
+                                            </div>
+                                    </div>
+            </div>
+                                    <div class="xingudongtai-table-item">
+                <div class="xingudongtai-table-item-left">
+                    <span>上市</span>
+                </div>
+                <div class="xingudongtai-table-item-right">
+                                        <div>
+                                                <span>
+                                                        --                                                    </span>
+                                                <span>
+                                                        --                                                    </span>
+                                            </div>
+                                    </div>
+            </div>
+                                    <div class="xingudongtai-table-item">
+                <div class="xingudongtai-table-item-left">
+                    <span>公布<br />中签结果</span>
+                </div>
+                <div class="xingudongtai-table-item-right">
+                                        <div>
+                                                <span>
+                            --                        </span>
+                                                <span>
+                            --                        </span>
+                                            </div>
+                                    </div>
+            </div>
+                    </div>
+    </div>
+</div>
+<!-- 新股申购 -->
+        <!-- 新股申购 -->
+        <!-- 报眼 -->
+        <!-- 报眼 -->
+<div class="baoyan-box clearfix mt-[16px]">
+    <div class="baoyan-box-gallery l">
+        <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                <a href="https://www.stcn.com/article/xp168.html?from=xingu" target="_blank">
+                    <img src="https://static-web.stcn.com/upload/2023/0324/17/641d7385e459ec8ad250.jpg?x-oss-process=image/resize,m_fill,w_301,h_482" alt="" />
+                </a>
+            </div>
+                    </div>
+    </div>
+    <div class="baoyan-box-thumbs r">
+        <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                <img src="https://static-web.stcn.com/upload/2023/0324/17/641d7385e459ec8ad250.jpg?x-oss-process=image/resize,m_fill,w_74,h_118" alt="" />
+            </div>
+                    </div>
+    </div>
+</div>
+<!-- 报眼 -->
+        <!-- 报眼 -->
+        <!-- 电子报广告位 -->
+        <a href="https://epaper.stcn.com/" target="_blank">
+            <img src="https://static-web.stcn.com/static/images/index-digital-paper-1.png" alt="" class="mt-[20px] w-full  rounded-[8px]" />
+        </a>
+        <!-- 专题策划 -->
+        <!-- 专题策划（结构与 views/article/index-v3.html 对齐；多条数据仍 foreach） -->
+<div class="zhuanticehua-box mt-[20px]">
+    <div class="zhuanticehua-box-title">
+        <img src="https://static-web.stcn.com/static/v3/images/zhuanticehua-titlte-text.png" alt="" class="tt" />
+        <a href="/article/list/zt.html">
+            <img src="https://static-web.stcn.com/static/images/arrow.png" alt="" class="w-[8px] h-[16px]" />
+        </a>
+    </div>
+        <a href="/topic/detail/603.html">
+        <img src="https://static-web.stcn.com/upload/2026/0805/11/6a72a90d6d92c839a76c.png?x-oss-process=image/resize,m_fill,w_395,h_101" alt="" class="w-[395px] h-[101px]" />
+    </a>
+        <div class="w-full p-[10px]">
+        <div class="p-[0_16px] text-left w-full text-[#353b50] text-[20px] font-semibold zhuanticehua-top-title">
+            <a href="/topic/detail/603.html">专题丨深化改革 提升资本市场韧性和信心</a>
+        </div>
+                <div class="m-[6px_0_8px_0] w-full h-[1px] bg-[#f4f4f4]"></div>
+        <ul class="flex flex-col space-y-[8px] text-[#333] text-[16px] text-left">
+                        <li class="p-[0_16px] overflow-hidden whitespace-nowrap text-ellipsis">
+                <a href="/article/detail/4062603.html">推动中长期资金稳步入市 建设常态化稳市机制</a>
+            </li>
+                        <li class="p-[0_16px] overflow-hidden whitespace-nowrap text-ellipsis">
+                <a href="/article/detail/4060595.html">并购重组助力新旧动能转换 加速上市公司“新陈代谢”</a>
+            </li>
+                        <li class="p-[0_16px] overflow-hidden whitespace-nowrap text-ellipsis">
+                <a href="/article/detail/4058594.html">稳资金稳投资稳机制 引导短期交易转向长期配置</a>
+            </li>
+                        <li class="p-[0_16px] overflow-hidden whitespace-nowrap text-ellipsis">
+                <a href="/article/detail/4056481.html">融资端改革持续优化 护航科创企业成长</a>
+            </li>
+                    </ul>
+            </div>
+</div>
+<!-- 专题策划 -->
+        <!-- 专题策划 -->
+        <!-- 辟谣专区入口 -->
+        <a href="/article/list/py.html" target="_blank">
+            <img src="https://static-web.stcn.com/static/v3/images/py.png" alt="" class="mt-[20px] w-full rounded-[8px]"/>
+        </a>
+    </div>
+</div>
+<!-- 热门板块、股票情报、工具箱、专题策划 -->
+
+<!-- 各频道栏目 -->
+<div class="w-common m-auto pb-[42px]">
+    <div class="channel-list">
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>要闻</div>
+        <a href="/article/list/yw.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4215226.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/2026/1014/07/6acec44220ffa3416987.png?x-oss-process=image/resize,m_fill,w_335,h_250" alt="解析“十五五”专项规划里的投资密码—— 强国建设工笔重彩 九大板块绘就产业新图景" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4215226.html" target="_blank" title="解析“十五五”专项规划里的投资密码—— 强国建设工笔重彩 九大板块绘就产业新图景">解析“十五五”专项规划里的投资密码—— 强国建设工笔重彩 九大板块绘就产业新图景</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4217668.html" target="_blank" title="从基础设施到先进制造，中非经贸合作迎来新机遇">从基础设施到先进制造，中非经贸合作迎来新机遇</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217071.html" target="_blank" title="9月中国电商物流指数环比回升 各区域呈梯度回升态势">9月中国电商物流指数环比回升 各区域呈梯度回升态势</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217029.html" target="_blank" title="IMF小幅上调全球增长预期 AI投资支撑经济韧性">IMF小幅上调全球增长预期 AI投资支撑经济韧性</a>
+        </li>
+            </ul>
+    </div>
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>数据</div>
+        <a href="/article/data.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4218583.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf56dfaef18.png?x-oss-process=image/resize,m_fill,w_335,h_250" alt="PCB龙头，业绩大增！行业首条，吉瓦时级全固态电池产线投产，产业化元年渐近" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4218583.html" target="_blank" title="PCB龙头，业绩大增！行业首条，吉瓦时级全固态电池产线投产，产业化元年渐近">PCB龙头，业绩大增！行业首条，吉瓦时级全固态电池产线投产，产业化元年渐近</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4217497.html" target="_blank" title="科技+科技，21股上榜，哪些并购被看好？机构大手笔增持股揭秘（附名单）">科技+科技，21股上榜，哪些并购被看好？机构大手笔增持股揭秘（附名单）</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217124.html" target="_blank" title="硬科技股，谁可能被“错杀”（附股）">硬科技股，谁可能被“错杀”（附股）</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217117.html" target="_blank" title="业绩预增超1300%，605189股价先行上涨！Visa获批入场，这些个股有望受益">业绩预增超1300%，605189股价先行上涨！Visa获批入场，这些个股有望受益</a>
+        </li>
+            </ul>
+    </div>
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>基金</div>
+        <a href="/article/list/fund.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4216996.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/2026/1014/08/6aced1c76e4f8b38076f.png?x-oss-process=image/resize,m_fill,w_335,h_250" alt="新模式浮动费率产品扩围 中型基金公司迎“窗口期”" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4216996.html" target="_blank" title="新模式浮动费率产品扩围 中型基金公司迎“窗口期”">新模式浮动费率产品扩围 中型基金公司迎“窗口期”</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4218129.html" target="_blank" title="全市场首批！把握固态电池升级红利！">全市场首批！把握固态电池升级红利！</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217689.html" target="_blank" title="赋能华中一线市场 南方基金武汉分公司正式开业">赋能华中一线市场 南方基金武汉分公司正式开业</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217056.html" target="_blank" title="深挖产业机遇 多家头部公募调研动向曝光">深挖产业机遇 多家头部公募调研动向曝光</a>
+        </li>
+            </ul>
+    </div>
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>金融</div>
+        <a href="/article/list/finance.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4215239.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/2026/1014/06/6aceb41cd7fc2c9bf703.jpg?x-oss-process=image/resize,m_fill,w_335,h_250" alt="银行卡清算机构扩容 Visa获批筹备独资公司" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4215239.html" target="_blank" title="银行卡清算机构扩容 Visa获批筹备独资公司">银行卡清算机构扩容 Visa获批筹备独资公司</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4217554.html" target="_blank" title="重庆发布优化金融营商环境实践范例">重庆发布优化金融营商环境实践范例</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217061.html" target="_blank" title="支付严监管持续 前三季度持牌支付机构罚单超40张">支付严监管持续 前三季度持牌支付机构罚单超40张</a>
+        </li>
+                <li>
+            <a href="/article/detail/4217054.html" target="_blank" title="10月资金面或延续平稳偏宽状态">10月资金面或延续平稳偏宽状态</a>
+        </li>
+            </ul>
+    </div>
+    </div>
+    <div class="mt-[30px] channel-list">
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>评论</div>
+        <a href="/article/list/pl.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4218162.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/2026/1014/16/6acf3318c5f6d7b20cdf.jpg?x-oss-process=image/resize,m_fill,w_335,h_250" alt="【e公司观察】检测机构如何守住“第三方”的公信力" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4218162.html" target="_blank" title="【e公司观察】检测机构如何守住“第三方”的公信力">【e公司观察】检测机构如何守住“第三方”的公信力</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4217069.html" target="_blank" title="从“有房住”到“住好房”">从“有房住”到“住好房”</a>
+        </li>
+                <li>
+            <a href="/article/detail/4213599.html" target="_blank" title="这里有群科创“陪跑人”（前沿观察·关注人才体制机制改革）">这里有群科创“陪跑人”（前沿观察·关注人才体制机制改革）</a>
+        </li>
+                <li>
+            <a href="/article/detail/4213583.html" target="_blank" title="探索更加适配创新型中小企业的制度和实践">探索更加适配创新型中小企业的制度和实践</a>
+        </li>
+            </ul>
+    </div>
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>产经</div>
+        <a href="/article/list/cj.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4217628.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/2026/1014/14/6acf2794a3176461d789.png?x-oss-process=image/resize,m_fill,w_335,h_250" alt="超话车｜爱丽舍宫的晚宴名单，决定不了欧洲汽车市场的最终座次" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4217628.html" target="_blank" title="超话车｜爱丽舍宫的晚宴名单，决定不了欧洲汽车市场的最终座次">超话车｜爱丽舍宫的晚宴名单，决定不了欧洲汽车市场的最终座次</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4218509.html" target="_blank" title="链动上下游比邻而居 这座小镇打造高端装备智造生态">链动上下游比邻而居 这座小镇打造高端装备智造生态</a>
+        </li>
+                <li>
+            <a href="/article/detail/4218403.html" target="_blank" title="从设备升级到系统协同 智慧口岸产业加速演进">从设备升级到系统协同 智慧口岸产业加速演进</a>
+        </li>
+                <li>
+            <a href="/article/detail/4218402.html" target="_blank" title="多城现房销售细则落地 房企拿地趋于理性">多城现房销售细则落地 房企拿地趋于理性</a>
+        </li>
+            </ul>
+    </div>
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>创投</div>
+        <a href="/chuangtou/index.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4214081.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/2026/1013/14/6acdd1514f529b2f054c.png?x-oss-process=image/resize,m_fill,w_335,h_250" alt="​AI4S、具身智能、算力芯片，人工智能哪类项目最受市场青睐？" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4214081.html" target="_blank" title="​AI4S、具身智能、算力芯片，人工智能哪类项目最受市场青睐？">​AI4S、具身智能、算力芯片，人工智能哪类项目最受市场青睐？</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4211530.html" target="_blank" title="与科技企业成长同频 创投界热议新质生产力顶层方案">与科技企业成长同频 创投界热议新质生产力顶层方案</a>
+        </li>
+                <li>
+            <a href="/article/detail/4210624.html" target="_blank" title="雾凇资本王少华：加仓A股 聚焦人工智能产业链">雾凇资本王少华：加仓A股 聚焦人工智能产业链</a>
+        </li>
+                <li>
+            <a href="/article/detail/4203233.html" target="_blank" title="消费企业扎堆下场做投资 跨界布局高成长赛道">消费企业扎堆下场做投资 跨界布局高成长赛道</a>
+        </li>
+            </ul>
+    </div>
+        <div class="channel-list-item">
+    <div class="channel-list-item-title">
+        <div>ESG</div>
+        <a href="/article/list/zk.html" target="_blank"></a>
+    </div>
+        <div class="channel-list-item-top-li">
+        <a href="/article/detail/4211587.html" target="_blank">
+            <img src="https://static-web.stcn.com/upload/2026/1012/10/6acc41eb794c86cd81e7.jpg?x-oss-process=image/resize,m_fill,w_335,h_250" alt="企业“气候账本”怎么算 配套指南有望给出“操作说明书”" />
+        </a>
+        <div class="channel-list-item-top-li-title">
+            <a class="ellipsis-2" href="/article/detail/4211587.html" target="_blank" title="企业“气候账本”怎么算 配套指南有望给出“操作说明书”">企业“气候账本”怎么算 配套指南有望给出“操作说明书”</a>
+        </div>
+    </div>
+    <ul>
+                <li>
+            <a href="/article/detail/4211591.html" target="_blank" title="中信信托连续五年发布ESG报告 回答ESG如何真正融入发展逻辑">中信信托连续五年发布ESG报告 回答ESG如何真正融入发展逻辑</a>
+        </li>
+                <li>
+            <a href="/article/detail/4211589.html" target="_blank" title="碳中和发展力五地领跑全国 区域差距收敛">碳中和发展力五地领跑全国 区域差距收敛</a>
+        </li>
+                <li>
+            <a href="/article/detail/4209039.html" target="_blank" title="绿色工厂进阶： AI成零碳转型钥匙">绿色工厂进阶： AI成零碳转型钥匙</a>
+        </li>
+            </ul>
+    </div>
+    </div>
+</div>
+<!-- 各频道栏目 -->
+
+<!-- 证券时报数字媒体集群 -->
+<div class="jq">
+    <div class="jq-title"></div>
+    <div class="flex w-common m-auto mt-[40px] space-x-[47px]">
+        <div class="w-[435.3333px]">
+            <!--券商中国-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/qszg.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/qszg.png" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/qszg-text.png" alt="" />
+            </div>
+            <a href="/article/wx/qszg.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4218624.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf4df7df1a6.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218624.html" target="_blank" title="直线拉升！刚刚，超级大反转！光刻机巨头，发生了什么？">直线拉升！刚刚，超级大反转！光刻机巨头，发生了什么？</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218613.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf4e15321a9.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218613.html" target="_blank" title="缩量磨底！A股存量博弈，机构：四季度暗藏三大惊喜">缩量磨底！A股存量博弈，机构：四季度暗藏三大惊喜</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218610.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf4e06a021b.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218610.html" target="_blank" title="央行，最新发布！前三季度社融增量超27万亿元，债券、股票融资加快">央行，最新发布！前三季度社融增量超27万亿元，债券、股票融资加快</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+            <!--数据宝-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/sjb.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/sjb.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/sjb-text.png" alt="" />
+            </div>
+            <a href="/article/wx/sjb.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4218621.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf56fe02a2c.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218621.html" target="_blank" title="主力资金 | 尾盘主力逆市抢筹这些股">主力资金 | 尾盘主力逆市抢筹这些股</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218622.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf571b0cb5b.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218622.html" target="_blank" title="揭秘涨停 | 11股封单资金超1亿元">揭秘涨停 | 11股封单资金超1亿元</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218620.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/2026/1014/19/6acf621cc0b75067da41.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218620.html" target="_blank" title="数说“十五五”投资新机遇：强国建设工笔重彩，九大板块绘就产业新图景">数说“十五五”投资新机遇：强国建设工笔重彩，九大板块绘就产业新图景</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+            <!--创业资本汇-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/cyzbh.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/cyzbh.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/cyzbh-text.png" alt="" />
+            </div>
+            <a href="/article/wx/cyzbh.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4214135.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/2026/1013/15/6acdd747741315e49236.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4214135.html" target="_blank" title="梁文锋，拟再投一家机器人公司">梁文锋，拟再投一家机器人公司</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4213036.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261012/6acca8660d7f5.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4213036.html" target="_blank" title="再融23亿元！清华系独角兽，刷新国内AI Infra赛道融资纪录">再融23亿元！清华系独角兽，刷新国内AI Infra赛道融资纪录</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4211807.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261012/6acc39c30270a.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4211807.html" target="_blank" title="鼓励与规范两手抓！创投界热议新质生产力顶层方案">鼓励与规范两手抓！创投界热议新质生产力顶层方案</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+        <div class="w-[435.3333px]">
+            <!--e公司-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/egs.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/egs.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/egs-text.png" alt="" />
+            </div>
+            <a href="/article/wx/egs.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4218602.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/2026/1014/18/6acf4d4399774.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218602.html" target="_blank" title="603833，回购注销！最高2亿元">603833，回购注销！最高2亿元</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218346.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/2026/1014/17/6acf427bb0048.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218346.html" target="_blank" title="业绩利好！688388，净利最高预增超1300%">业绩利好！688388，净利最高预增超1300%</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218256.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/2026/1014/16/6acf391bb7714.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218256.html" target="_blank" title="煤炭板块，逆市大涨！600408，涨停！">煤炭板块，逆市大涨！600408，涨停！</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+            <!--国际金融报-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/gjjrb.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/gjjrb.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/gjjrb-text.png" alt="" />
+            </div>
+            <a href="/article/wx/gjjrb.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4218614.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf55b339362.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218614.html" target="_blank" title="大一就开始“卷”简历？英国企业实习岗竞争加剧">大一就开始“卷”简历？英国企业实习岗竞争加剧</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218359.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf44d41e664.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218359.html" target="_blank" title="沙特阿美遭袭，全球石油供应雪上加霜">沙特阿美遭袭，全球石油供应雪上加霜</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218149.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf2d27f3c91.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218149.html" target="_blank" title="比亚迪、吉利、奇瑞，集体发布声明">比亚迪、吉利、奇瑞，集体发布声明</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+            <!--期货日报-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/qhrb.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/qhrb.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/qhrb-text.png" alt="" />
+            </div>
+            <a href="/article/wx/qhrb.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4218242.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf3d8f100fa.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218242.html" target="_blank" title="午后，集体跳水！外围突传利空→">午后，集体跳水！外围突传利空→</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4218230.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261014/6acf3d95d6bac.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4218230.html" target="_blank" title="苹果期价大跌近7%！原因是？">苹果期价大跌近7%！原因是？</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4215172.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261013/6ace35a767fdc.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4215172.html" target="_blank" title="衍生品赋能化工产业稳链强链，“中国价格”影响力持续升级">衍生品赋能化工产业稳链强链，“中国价格”影响力持续升级</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+        <div class="w-[435.3333px]">
+            <!--北证资讯-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/bzzx.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/bzzx.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/bzzx-text.png" alt="" />
+            </div>
+            <a href="/article/wx/bzzx.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4215138.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261013/6ace2c58e3c15.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4215138.html" target="_blank" title="北证市场投资者机构化加速！长线资金或重塑市场定价">北证市场投资者机构化加速！长线资金或重塑市场定价</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4204671.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20260930/6abd06e75deb5.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4204671.html" target="_blank" title="北证公司前三季表现一览：戈碧迦等多股翻倍，62只新股首日平均涨幅214%">北证公司前三季表现一览：戈碧迦等多股翻倍，62只新股首日平均涨幅214%</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4203169.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20260929/6abbc3ef7efa8.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4203169.html" target="_blank" title="社保基金首次现身北交所新股战略配售，南方乳业获“国家队”加持">社保基金首次现身北交所新股战略配售，南方乳业获“国家队”加持</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+            <!--全景网-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/qj.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/qj.png" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/qj-text.png" alt="" />
+            </div>
+            <a href="/article/wx/qj.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4213251.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20261012/6acccdaf08afd.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4213251.html" target="_blank" title="Meta引爆AI眼镜超级入口，国产供应链迎来黄金窗口">Meta引爆AI眼镜超级入口，国产供应链迎来黄金窗口</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4051356.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20260730/6a6b4704a4fa2.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4051356.html" target="_blank" title="万亿“新三样”出海、生态法典8月落地、碳市场扩容……“十五五”绿色周期，企业必须看清的10个信号 | 晓琼ESGTalk">万亿“新三样”出海、生态法典8月落地、碳市场扩容……“十五五”绿色周期，企业必须看清的10个信号 | 晓琼ESGTalk</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4048082.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20260729/6a69e5b5795cc.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4048082.html" target="_blank" title="百亿美金赛道启幕：MASH的“从0到1”与“从1到10”丨黄金眼">百亿美金赛道启幕：MASH的“从0到1”与“从1到10”丨黄金眼</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+            <!--新财富-->
+            <div class="bbox">
+    <div class="box-title logo-title">
+        <div class="box-title-logo-icon">
+            <img src="https://static-web.stcn.com/static/images/logos/xcf.png" alt="" />
+            <div class="popup">
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/saoyisao.png" alt="" class="sys" />
+                </div>
+                <div>
+                    <img src="https://static-web.stcn.com/static/images/guanzhuwomen.png" alt="" class="gzwm" />
+                </div>
+                <div class="popup-qr">
+                    <img src="https://static-web.stcn.com/static/images/wx_qr_code/xcf.jpg" alt="" />
+                </div>
+            </div>
+        </div>
+        <div class="logo-title-right">
+            <div>
+                <img src="https://static-web.stcn.com/static/v3/images/logos/xcf-text.png" alt="" />
+            </div>
+            <a href="/article/wx/xcf.html" target="_blank">更多</a>
+        </div>
+    </div>
+    <div class="box-content">
+        <div class="jq-news-list">
+            <ul>
+                                <li>
+                    <a href="/article/detail/4199882.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20260927/6ab8f3b38f67b.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4199882.html" target="_blank" title="账面盈利全靠理财？全球蜂窝芯片出货王赴港上市，三年亏15.9亿，阿里已套现17亿">账面盈利全靠理财？全球蜂窝芯片出货王赴港上市，三年亏15.9亿，阿里已套现17亿</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4191347.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20260918/6aad0733988e2.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4191347.html" target="_blank" title="“2026新财富杂志最佳董秘、港股最佳IR”结果官宣！">“2026新财富杂志最佳董秘、港股最佳IR”结果官宣！</a>
+                </li>
+                                <li>
+                    <a href="/article/detail/4191342.html" target="_blank">
+                        <img src="https://static-web.stcn.com/upload/wechat/20260918/6aad073a95813.png?x-oss-process=image/resize,m_fill,w_114,h_88" alt="" />
+                    </a>
+                    <a href="/article/detail/4191342.html" target="_blank" title="“最佳董秘”群像，透见A股价值创造新范式">“最佳董秘”群像，透见A股价值创造新范式</a>
+                </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+</div>
+<!-- 证券时报数字媒体集群 -->
+
+<!-- 中间广告 -->
+<div class="w-common m-auto" style="margin-bottom: 40px">
+        <a href="http://www.stcn.com/xinpi/index.html" target="_blank" class="add">
+        <img src="https://static-web.stcn.com/upload/2022/1001/22/633853ba1055b3107cae.png" alt="" width="100%" />
+    </a>
+</div>
+<!-- 中间广告 -->
+
+<!-- 交易所 -->
+<div class="flex w-common m-auto mt-[40px] space-x-[47px]">
+    <!--左边公告-->
+    <div class="w-[435.3333px]">
+    <div class="bbox">
+        <div class="box-title">
+            <div class="box-title-icon">深市</div>
+            <a href="/xinpi/list.html?type=szse" target="_blank">更多</a>
+        </div>
+        <div class="box-content">
+            <div class="cc-list fs-18">
+                <ul>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261608761&stock_code=002463&type=rm" target="_blank" title="沪电股份：2026年前三季度业绩预告">沪电股份：2026年前三季度业绩预告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261603172&stock_code=002167&type=rm" target="_blank" title="东方锆业：2026年前三季度业绩预告">东方锆业：2026年前三季度业绩预告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261366923&stock_code=000157&type=rm" target="_blank" title="中联重科：关于出售深圳市路畅科技股份有限公司控股权的公告">中联重科：关于出售深圳市路畅科技股份有限公司控股权的公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261361292&stock_code=002812&type=rm" target="_blank" title="恩捷股份：2026年半年度权益分派实施公告">恩捷股份：2026年半年度权益分派实施公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261333085&stock_code=301680&type=rm" target="_blank" title="固德电材：2026年前三季度业绩预告">固德电材：2026年前三季度业绩预告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261331132&stock_code=300177&type=rm" target="_blank" title="中海达：关于公司出售全资子公司股权的公告">中海达：关于公司出售全资子公司股权的公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261318143&stock_code=000792&type=rm" target="_blank" title="盐湖股份：2026年前三季度业绩预告">盐湖股份：2026年前三季度业绩预告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261308206&stock_code=000977&type=rm" target="_blank" title="浪潮信息：2026年前三季度业绩预告">浪潮信息：2026年前三季度业绩预告</a>
+                    </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</div>
+    <!--中间公告-->
+    <div class="w-[435.3333px]">
+    <div class="bbox">
+        <div class="box-title">
+            <div class="box-title-icon">沪市</div>
+            <a href="/xinpi/list.html?type=sse" target="_blank">更多</a>
+        </div>
+        <div class="box-content">
+            <div class="cc-list fs-18">
+                <ul>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1261327289&stock_code=688578&type=rm" target="_blank" title="艾力斯：上海艾力斯医药科技股份有限公司关于以集中竞价交易方式回购股份方案的公告">艾力斯：上海艾力斯医药科技股份有限公司关于以集中竞价交易方式回购股份方案的公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1260929254&stock_code=688498&type=rm" target="_blank" title="源杰科技：陕西源杰半导体科技股份有限公司2026年第三季度业绩预告的自愿性披露公告">源杰科技：陕西源杰半导体科技股份有限公司2026年第三季度业绩预告的自愿性披露公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1260927962&stock_code=688808&type=rm" target="_blank" title="联讯仪器：2026年前三季业绩预告的自愿性披露公告">联讯仪器：2026年前三季业绩预告的自愿性披露公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259746681&stock_code=600010&type=rm" target="_blank" title="包钢股份：包钢股份关于2026年第四季度稀土精矿关联交易价格调整的提示性公告">包钢股份：包钢股份关于2026年第四季度稀土精矿关联交易价格调整的提示性公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259746680&stock_code=605138&type=rm" target="_blank" title="盛泰集团：盛泰智造集团股份有限公司5%以上股东减持股份结果公告">盛泰集团：盛泰智造集团股份有限公司5%以上股东减持股份结果公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259743812&stock_code=600267&type=rm" target="_blank" title="海正药业：浙江海正药业股份有限公司关于子公司获得兽药产品批准文号批件的公告">海正药业：浙江海正药业股份有限公司关于子公司获得兽药产品批准文号批件的公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259741500&stock_code=603519&type=rm" target="_blank" title="立霸股份：关于控股股东一致行动人权益变动触及1%刻度的提示性公告">立霸股份：关于控股股东一致行动人权益变动触及1%刻度的提示性公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259739427&stock_code=603858&type=rm" target="_blank" title="步长制药：山东步长制药股份有限公司关于公司获得药品注册证书的公告">步长制药：山东步长制药股份有限公司关于公司获得药品注册证书的公告</a>
+                    </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</div>
+    <!--右边公告-->
+    <div class="w-[435.3333px]">
+    <div class="bbox">
+        <div class="box-title">
+            <div class="box-title-icon">北交所</div>
+            <a href="/xinpi/list.html?type=bse" target="_blank">更多</a>
+        </div>
+        <div class="box-content">
+            <div class="cc-list fs-18">
+                <ul>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259783978&stock_code=920161&type=rm" target="_blank" title="龙辰科技:关于取得实用新型专利证书的公告">龙辰科技:关于取得实用新型专利证书的公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259777785&stock_code=920247&type=rm" target="_blank" title="华密新材:股东拟减持股份的预披露公告">华密新材:股东拟减持股份的预披露公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259760853&stock_code=920110&type=rm" target="_blank" title="雷特科技:第四届董事会第十六次会议决议公告">雷特科技:第四届董事会第十六次会议决议公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259753179&stock_code=920547&type=rm" target="_blank" title="无锡晶海:关于控股股东增持公司股份的进展公告">无锡晶海:关于控股股东增持公司股份的进展公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259753178&stock_code=920367&type=rm" target="_blank" title="新赣江:关于控股股东、实际控制人及其一致行动人权益变动触及1%整倍数的提示性公告">新赣江:关于控股股东、实际控制人及其一致行动人权益变动触及1%整倍数的提示性公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259753176&stock_code=920810&type=rm" target="_blank" title="春光智能:关于取得发明专利证书的公告">春光智能:关于取得发明专利证书的公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259748130&stock_code=920289&type=rm" target="_blank" title="华汇智能:广东华汇智能装备股份有限公司超额配售选择权实施结果公告">华汇智能:广东华汇智能装备股份有限公司超额配售选择权实施结果公告</a>
+                    </li>
+                                        <li>
+                        <a href="https://xp.stcn.com/index/pdf?id=1259721488&stock_code=920269&type=rm" target="_blank" title="杰锋动力:杰锋汽车动力系统股份有限公司关于超额配售选择权实施结果的公告">杰锋动力:杰锋汽车动力系统股份有限公司关于超额配售选择权实施结果的公告</a>
+                    </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<!-- 交易所 -->
+
+<!-- 活动 -->
+<div class="w-common m-auto">
+    <!--活动-->
+<div class="bbox">
+    <div class="box-title">
+        <div class="box-title-icon">活动</div>
+                <a href="/article/activity-list.html" target="_blank">更多</a>
+            </div>
+    <div class="box-content">
+        <div class="brand-swiper clearfix">
+                        <div class="swiper-slide brand-swiper-item">
+                <a href="https://www.stcn.com/topic/activity515.html" target="_blank">
+                    <div class="item-poster">
+                        <img src="https://static-web.stcn.com/website/images/topic_515.png?x-oss-process=image/resize,m_fill,h_276,w_490/quality,Q_90" alt="2026年资本市场投教“星火计划”5·15特别策划" />
+                    </div>
+                    <div class="item-title ellipsis-2">2026年资本市场投教“星火计划”5·15特别策划</div>
+                    <div class="item-link">
+                        <span>查看活动</span>
+                    </div>
+                </a>
+            </div>
+                        <div class="swiper-slide brand-swiper-item">
+                <a href="https://ewap.stcn.com/ct2026/index" target="_blank">
+                    <div class="item-poster">
+                        <img src="https://static-web.stcn.com/website/images/cytzdh.jpg?x-oss-process=image/resize,m_fill,h_276,w_490/quality,Q_90" alt="证券时报第十四届创业投资大会" />
+                    </div>
+                    <div class="item-title ellipsis-2">证券时报第十四届创业投资大会</div>
+                    <div class="item-link">
+                        <span>查看活动</span>
+                    </div>
+                </a>
+            </div>
+                        <div class="swiper-slide brand-swiper-item">
+                <a href="https://www.stcn.com/topic/detail/534.html" target="_blank">
+                    <div class="item-poster">
+                        <img src="https://static-web.stcn.com/website/activity/3.jpg?x-oss-process=image/resize,m_fill,h_276,w_490/quality,Q_90" alt="专题丨2026债券市场年度论坛" />
+                    </div>
+                    <div class="item-title ellipsis-2">专题丨2026债券市场年度论坛</div>
+                    <div class="item-link">
+                        <span>查看活动</span>
+                    </div>
+                </a>
+            </div>
+                        <div class="swiper-slide brand-swiper-item">
+                <a href="https://www.stcn.com/topic/detail/525.html" target="_blank">
+                    <div class="item-poster">
+                        <img src="https://static-web.stcn.com/website/images/value2025.jpg?x-oss-process=image/resize,m_fill,h_276,w_490/quality,Q_90" alt="第十九届中国上市公司价值论坛暨2025新质生产力巡礼宜宾行" />
+                    </div>
+                    <div class="item-title ellipsis-2">第十九届中国上市公司价值论坛暨2025新质生产力巡礼宜宾行</div>
+                    <div class="item-link">
+                        <span>查看活动</span>
+                    </div>
+                </a>
+            </div>
+                    </div>
+    </div>
+</div>
+<!--活动-->
+    <!--产品-->
+    <!--产品-->
+<div class="bbox">
+    <div class="box-title">
+        <div class="box-title-icon">产品</div>
+    </div>
+    <div class="box-content">
+        <div class="production-list-wrapper">
+            <ul class="production-list clearfix swiper-wrapper">
+                                <li class="swiper-slide">
+                                        <a href="https://qzs.stcn.com/" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/图片4.png" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://qzs.stcn.com/" target="_blank">
+                        <div>及时专业财经快讯，深度独家访谈直播</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a href="https://www.egsea.com/public/download.html" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/图片5.png" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://www.egsea.com/public/download.html" target="_blank">
+                        <div>e公司是证券时报旗下专注上市公司资讯的新媒体平台，7x24小时提供标准化快讯。侧重上市公司非公告投资机会解读，深度挖掘有价值信息。</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a href="https://www.stcn.com/xinpi/index.html" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/xp_168.jpg" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://www.stcn.com/xinpi/index.html" target="_blank">
+                        <div>信披168综合服务专区：一站式的信披服务解决方案，六大支持平台，八大增值服务功能</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a href="https://www.stcn.com/edu/starfire.html" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/tj_xhjh.jpg" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://www.stcn.com/edu/starfire.html" target="_blank">
+                        <div>资本市场投教&quot;星火计划&quot;是由深交所、上交所、北交所、投服中心作为指导单位，深圳证监局作为特别支持单位，证券时报作为发起单位的多位一体投资者教育平台。</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a href="https://www.egsea.com/super-secretary/index" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/图片6.png" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://www.egsea.com/super-secretary/index" target="_blank">
+                        <div>e公司《超级董秘》，让上市公司董秘一键发布企业资讯，舆情信息分级精准提醒，可视化财报自定义，帮上市公司随时做好投资者关系管理。</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a href="https://rs.p5w.net/" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/图片7.png" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://rs.p5w.net/" target="_blank">
+                        <div>帮助客户随时随地开启路演直播，实现投融资对接，提升投资者关系管理价值，全方位、零距离展示企业形象，提高证券发行和融资效率。</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a href="https://www.p5w.net/special/202203/qj2022/index.html" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/product-qj.jpg" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://www.p5w.net/special/202203/qj2022/index.html" target="_blank">
+                        <div>全景25周年——全新升级的新版全景服务平台-董办云正式发布。&quot;四大解决方案+三大全新功能&quot;，助力上市公司在资本市场蓝海征途中行稳致远。</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a href="https://www.p5w.net/special/202203/publiccize/" target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/图片9.png" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" href="https://www.p5w.net/special/202203/publiccize/" target="_blank">
+                        <div>满足不同层次和类型的业绩说明会的需求，以智慧服务开启新时代高质量投资者关系管理新范式，搭建传递公司投资价值的全新展台。</div>
+                    </a>
+                                    </li>
+                                <li class="swiper-slide">
+                                        <a target="_blank">
+                        <img src="https://static-web.stcn.com/static/images/index-product-imgs/tupian12.png" alt="" />
+                    </a>
+                    <div class="text-bg"></div>
+                    <a class="text" target="_blank">
+                        <div>新财富杂志社是人民日报社主管主办的证券时报控股企业，定位于以评价和研究引领的财经媒体平台，数据库覆盖机构管理的资产超过90万亿元。</div>
+                    </a>
+                                    </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+<!--产品-->
+</div>
+<!-- 活动 -->
+
+<div class="page-footer">
+    <div class="w1400 m-auto">
+        <div class="footer-top clearfix">
+            <div class="productions-services">
+                <div class="tt">
+                    <img src="https://static-web.stcn.com/static/images/block-icon.png" alt="">产品矩阵
+                </div>
+                <div class="clearfix">
+                    <ul>
+                        <li>
+                            <a href="https://www.stcn.com/" target="_blank">证券时报</a>
+                            <a href="https://qzs.stcn.com/" target="_blank">券商中国</a>
+                        </li>
+                        <li>
+                            <a href="https://www.egsea.com/" target="_blank">e公司</a>
+                            <a href="javascript:;">数据宝</a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">北证资讯</a>
+                            <a href="javascript:;">创业资本汇</a>
+                            <!--              <a href="javascript:;">信托百佬汇</a>-->
+                        </li>
+                        <li>
+                            <a href="https://www.p5w.net/" target="_blank">全景财经</a>
+                            <a href="https://www.xcfmgz.com/index.html" target="_blank">新财富杂志</a>
+                            <!--              <a href="https://qzs.stcn.com/" target="_blank">券中社</a>-->
+                            <!--              <a href="http://www.ifnews.com/" target="_blank">国际金融报</a>-->
+                        </li>
+                        <li>
+                            <a href="http://www.ifnews.com/" target="_blank">国际金融报</a>
+                            <a href="http://www.qhrb.com.cn/" target="_blank">期货日报</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="friend-links">
+                <div class="tt">
+                    <img src="https://static-web.stcn.com/static/images/link-icon.png" alt="">友情链接
+                </div>
+                <div class="clearfix">
+                    <ul>
+                        <li>
+                            <a href="http://www.pbc.gov.cn/" target="_blank">中国人民银行</a>
+                        </li>
+                        <li>
+                            <a href="http://www.csrc.gov.cn/" target="_blank">中国证券监督管理委员会</a>
+                        </li>
+                        <li>
+                            <a href="http://www.cbirc.gov.cn/cn/view/pages/index/index.html" target="_blank">国家金融监督管理总局</a>
+                        </li>
+                        <li>
+                            <a href="https://www.sac.net.cn/" target="_blank">中国证券业协会</a>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li>
+                            <a href="http://www.sse.com.cn/" target="_blank">上海证券交易所</a>
+                        </li>
+                        <li>
+                            <a href="http://www.szse.cn/" target="_blank">深圳证券交易所</a>
+                        </li>
+                        <li>
+                            <a href="http://www.bse.cn/" target="_blank">北京证券交易所</a>
+                        </li>
+                        <li>
+                            <a href="http://www.cffex.com.cn/" target="_blank">中国金融期货交易所</a>
+                        </li>
+                        <li>
+                            <a href="https://www.shfe.com.cn/" target="_blank">上海期货交易所</a>
+                        </li>
+                        <li>
+                            <a href="https://www.csindex.com.cn/" target="_blank">中证指数有限公司</a>
+                        </li>
+                        <li>
+                            <a href="http://www.chinaclear.cn/" target="_blank">中国证券登记结算有限责任公司</a>
+                        </li>
+                        <li>
+                            <a href="https://www.qhee.com/?qhqd=zqsb" target="_blank">深圳前海股权交易中心</a>
+                        </li>
+
+                        <!--            <li>-->
+                        <!--              <a href="https://www.chnfund.com/" target="_blank">中国基金报</a>-->
+                        <!--            </li>-->
+                    </ul>
+                    <ul>
+                        <li>
+                            <a href="http://www.people.cn/" target="_blank">人民网</a>
+                        </li>
+                        <li>
+                            <a href="https://www.p5w.net/" target="_blank">全景网</a>
+                        </li>
+                        <li>
+                            <a href="https://www.xcfmgz.com/index.html" target="_blank">新财富杂志</a>
+                        </li>
+                        <li>
+                            <a href="http://www.ifnews.com/" target="_blank">国际金融报网</a>
+                        </li>
+                        <li>
+                            <a href="http://www.qhrb.com.cn/" target="_blank">期货日报网</a>
+                        </li>
+                        <li>
+                            <a href="https://www.caixin.com/" target="_blank">财新网</a>
+                        </li>
+                        <li>
+                            <a href="https://new.qq.com/ch/finance/" target="_blank">腾讯财经</a>
+                        </li>
+                        <li>
+                            <a href="https://www.hexun.com/" target="_blank">和讯网</a>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li>
+                            <a href="https://www.eastmoney.com/" target="_blank">东方财富网</a>
+                        </li>
+                        <li>
+                            <a href="https://finance.sina.com.cn/" target="_blank">新浪财经</a>
+                        </li>
+                        <li>
+                            <a href="https://money.163.com/" target="_blank">网易财经</a>
+                        </li>
+                        <li>
+                            <a href="http://www.jrj.com.cn/" target="_blank">金融界</a>
+                        </li>
+                        <li>
+                            <a href="https://cnfol.com/" target="_blank">中金在线</a>
+                        </li>
+                        <li>
+                            <a href="http://www.hongzhoukan.com/" target="_blank">证券市场红周刊</a>
+                        </li>
+                        <li>
+                            <a href="http://www.jwview.com/" target="_blank">中新经纬</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="qr">
+                <div class="tt">
+                    <img src="https://static-web.stcn.com/static/images/qr-icon.png" alt="">
+                    扫码关注我们
+                </div>
+                <div>
+                    <div class="qr-img"><img src="https://static-web.stcn.com/static/images/qr.png" alt=""><div>证券时报公众号</div></div>
+                    <div class="qr-img"><img src="https://static-web.stcn.com/static/images/app-download-qr.png" alt=""><div>证券时报App</div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copyright">
+                                            <div>
+    <div><a href="/public/about-us.html" target="_blank">关于我们</a><span>|</span><a href="/public/service.html" target="_blank">服务条例</a><span>|</span><a href="/public/contact.html" target="_blank">联系我们</a><span>|</span><a href="/public/copyright.html" target="_blank">版权声明</a><span>|</span><a href="/public/site-map.html" target="_blank">网站地图</a><span>|</span><a href="/public/clue.html" data-is-login="false" target="_blank" class="index-jump-clue">线索提交</a></div>
+    <div>备案号：<a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank">粤ICP备09109218号</a><span>|</span><a href="/public/license_2.html" target="_blank">增值电信业务经营许可证：粤B2-20080118</a><span>|</span><a href="/public/license_1.html" target="_blank">互联网新闻信息服务许可证10120170066</a><span>|</span><a href="https://beian.mps.gov.cn/#/query/webSearch?code=44030002008846" target="_blank">粤公网安备44030002008846号</a></div>
+<!--    <div><a href="/public/license_3.html" target="_blank">广播电视节目制作经营许可证：（粤）字第01703号</a><span>|</span><a href="/public/license_4.html" target="_blank">信息网络传播视听节目许可证1908317</a></div>-->
+    <div>违法和不良信息举报电话：0755-83514034 邮箱：<a href="mailto:0">bwb@stcn.com</a> <img src="https://static-web.stcn.com/static/images/wxb-icon.png" width="19" height="17" alt=""><a href="https://www.12377.cn/" target="_blank">中央网信办违法和不良信息举报中心</a><span login-btn>|</span><a href="/user-center/tip-off.html" data-is-login="false"  class="index-jump-report">证券时报网举报中心</a></div>
+    <div>本网站提供之资料或信息，仅供投资者参考，不构成投资建议。</div>
+    <div>深圳证券时报社有限公司版权所有，未经书面授权禁止转载及各种形式的软件开发。</div>
+    <div>Copyright © 2008-2026 Shenzhen Securities Times Co., Ltd. All Rights Reserved</div>
+</div>            </div>
+</div>
+<div class="fixed-tool">
+    <a href="/" class="go-home"></a>
+    <div class="go-top"></div>
+    <a href="/public/download.html" class="go-download"></a>
+</div>
+<div class="mask"></div>
+<div class="window-wrapper">
+    <div class="chuangtou-pop-window join-window clarify-form-bg clarify v3" style="width: 612px; height: 760px;">
+        <div class="close"></div>
+        <div class="tt">
+            <div>我&nbsp;要&nbsp;澄&nbsp;清</div>
+            <div class="line"></div>
+        </div>
+        <div class="clarify-form-wrapper">
+        <form action="/public/clarify.html">
+            <label>
+                <span class="input-label">联系人姓名<span>*</span></span>
+                <input name="user_name" required/>
+            </label>
+            <div class="input-info"></div>
+
+            <label>
+                <span class="input-label">公司/单位/个人<span>*</span></span>
+                <input name="company_name" required></input>
+            </label>
+            <div class="input-info"></div>
+
+            <label>
+                <span class="input-label">联系人职务<span>*</span></span>
+                <input name="job" required/>
+            </label>
+            <div class="input-info required"></div>
+
+            <label>
+                <span class="input-label">澄清内容<span>*</span></span>
+                <textarea name="remark" placeholder="1000字以内" required></textarea>
+            </label>
+            <div class="input-info required"></div>
+
+            <div class="upload-img-label">
+                <span class="input-label">上传图片</span>
+                <div class="upload-img clearfix">
+                    <div class="img-box">
+                        <img src="https://static-web.stcn.com/static/images/clarify/select_img_plus.png" alt="" width="30" height="30">
+                        <input type="file" name="file" multiple accept="image/jpeg,image/jpg,image/png" class="file" />
+                        <div class="result">
+                            <img src="" alt="" class="img">
+                            <div class="remove">
+                                <div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="img-tips">
+                * 请选择图片（最大不超过5M，数量不超过9个）
+            </div>
+            <div class="form-btn">提交</div>
+        </form>
+        </div>
+    </div>
+    <div class="chuangtou-pop-window cooperation-window clarify-form-bg prove"  style="width: 612px; height: 760px;">
+        <div class="close"></div>
+        <div class="tt">
+            <div>我 要 求 证</div>
+            <div class="line"></div>
+        </div>
+        <div class="clarify-form-wrapper">
+        <form action="/public/proof.html">
+            <label>
+                <span class="input-label">传闻内容<span>*</span></span>
+                <textarea name="remark" placeholder="1000字以内" required></textarea>
+            </label>
+            <div class="input-info"></div>
+            <label>
+                <span class="input-label">传闻来源<span>*</span></span>
+                <input name="source" required/>
+            </label>
+            <div class="input-info"></div>
+
+            <div class="upload-img-label">
+                <span class="input-label">上传图片</span>
+                <div class="upload-img clearfix">
+                    <div class="img-box">
+                        <img src="https://static-web.stcn.com/static/images/clarify/select_img_plus.png" alt="" width="30" height="30">
+
+                        <input type="file" name="file" multiple accept="image/jpeg,image/jpg,image/png" class="file" />
+                        <div class="result">
+                            <img src="" alt="" class="img">
+                            <div class="remove">
+                                <div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="img-tips">
+                * 请选择图片（最大不超过5M，数量不超过9个）
+            </div>
+            <div class="form-btn">提交</div>
+        </form>
+        </div>
+    </div>
+</div><link rel="stylesheet" href="https://static-web.stcn.com/static/styles/login.css?v=20260330">
+<script type="text/html" class="pop-window-login">
+    <div class="pop-window login-pop-window">
+        <div class="close"></div>
+        <div class="pwd-form-wrapper">
+            <div class="pop-window-title">
+                <img src="https://static-web.stcn.com/static/images/login-logo.png" alt="">
+            </div>
+            <div class="pop-window-body pwd-login-form">
+                <div class="switch-login-type-tab">
+                    <span class="active">密码登录</span>
+                    <span>验证码登录</span>
+                </div>
+                <div class="pop-window-form">
+                    <div class="different-form">
+                        <form data-ali-captch="true" action="/public/login.html" class="pop-window-login-pwd-form">
+                            <input name="phone" type="number" placeholder="请输入手机号码">
+                            <div class="pwd-input">
+                                <input name="pwd" type="password" placeholder="请输入密码">
+                                <div class="forget-pwd-btn">忘记密码</div>
+                            </div>
+                            <div class=verify-image-code-input>
+                                <input name="verifyImgCode" type="text" placeholder="请输入图形验证码">
+                                <img class="verify-img-code" src="/site/captcha.html?v=6405440170e48"/>
+                            </div>
+                            <button class="sub-btn">登录</button>
+                            <div class="sub-btn-tip">
+                              <input type="checkbox" checked="checked" name="privacyChecked" value="1"/>
+                              未注册手机验证后自动登录，注册即代表同意<a href="/public/agreement.html" target="_blank">《用户协议》</a>、<a href="/public/privacy.html" target="_blank">《隐私保护指引》</a>
+                            </div>
+                        </form>
+                        <form data-ali-captch="false" action="/public/login.html" class="pop-window-login-phone-form">
+                            <input name="phone" type="number" placeholder="请输入手机号码" class="login-phone-code-in">
+                            <div class="phone-code-input">
+                                <input name="phoneVerifyCode" placeholder="请输入验证码">
+                                <button type="button" data-ali-captch="true" class="login-send-phone-code-btn send-phone-code-btn" data-url="/public/send-code.html">发送验证码</button>
+                            </div>
+                            <div class=verify-image-code-input>
+                                <input name="verifyImgCode" type="text" placeholder="请输入图形验证码">
+                                <img class="verify-img-code" src="/site/captcha.html?v=6405440170e48"/>
+                            </div>
+                            <button class="sub-btn">登录</button>
+                            <div class="sub-btn-tip">
+                              <input type="checkbox" checked="checked" name="privacyChecked" value="1"/>
+                              未注册手机验证后自动登录，注册即代表同意<a href="/public/agreement.html" target="_blank">《用户协议》</a>、<a href="/public/privacy.html" target="_blank">《隐私保护指引》</a></div>
+                        </form>
+                    </div>
+                </div>
+                <!--<div class="third-account text-center">
+                    <div class="tt"><span>第三方账户登录</span></div>
+                    <a href="javascript:;" class="wb"></a>
+                    <a href="javascript:;" class="qq"></a>
+                    <a href="javascript:;" class="wx"></a>
+                </div>-->
+            </div>
+            <div class="pop-window-body pwd-forget-form" style="display: none">
+                <div class="switch-login-type-tab">
+                    <span class="active">忘记密码</span>
+                </div>
+                <div class="pop-window-form">
+                    <form data-no-privacy-validate="true" data-ali-captch="false" action="/public/reset-pwd.html" class="pop-window-login-phone-form">
+                        <input name="phone" type="number" placeholder="请输入手机号码" class="forget-phone-code-in">
+                        <div class="phone-code-input">
+                            <input name="phoneVerifyCode" placeholder="请输入验证码">
+                            <button data-ali-captch="true" type="button" class="forget-send-phone-code-btn send-phone-code-btn" data-url="/public/send-code.html">发送验证码</button>
+                        </div>
+                        <div class=verify-image-code-input>
+                            <input name="verifyImgCode" type="text" placeholder="请输入图形验证码">
+                            <img class="verify-img-code" src="/site/captcha.html?v=6405440170e48"/>
+                        </div>
+                        <input name="password" type="password" placeholder="请设置密码">
+                        <button class="sub-btn">确定</button>
+                        <div class="sub-btn-tip text-center pwd-form-back-text">返回登录</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="wx-login-wrapper" style="display: none">
+            <div class="wx-qr">
+                <div class="text-center">
+                    <img src="https://static-web.stcn.com/static/images/wx-login-logo.png" alt="" class="wx-login-logo">
+                </div>
+                <div class="tt">
+                    <span>使用微信扫一扫登录</span>
+                </div>
+                <div class="text-center qr">
+                    <img src="https://static-web.stcn.com/static/images/qr.png" alt="">
+                </div>
+                <div class="text-center qr-text">证券时报官网</div>
+                <div class="back-text text-center">返回</div>
+            </div>
+        </div>
+    </div>
+</script><div id="captcha-element"></div>
+<div style="display: none">
+    <button id="ali-captcha-verifycode-btn" data-url="/public/captcha-verify.html"></button>
+</div>
+<script src="https://static-web.stcn.com/static/scripts/jquery.min.js"></script>
+<script src="https://static-web.stcn.com/static/scripts/jquery-migrate.min.js"></script>
+<script src="https://static-web.stcn.com/static/scripts/jsencrypt.min.js"></script>
+<script src="https://static-web.stcn.com/static/scripts/lodash.min.js?v=20260318"></script>
+<script src="https://static-web.stcn.com/static/scripts/layer/layer.js"></script>
+<link rel="stylesheet" href="https://static-web.stcn.com/static/scripts/swiper/swiper-bundle.min.css">
+<script src="https://static-web.stcn.com/static/scripts/swiper/swiper-bundle.min.js"></script>
+<script src="https://static-web.stcn.com/static/scripts/echarts-index.min.js"></script>
+<script src="https://static-web.stcn.com/static/scripts/fancybox/fancybox.umd.js"></script>
+<link rel="stylesheet" href="https://static-web.stcn.com/static/scripts/fancybox/fancybox.css">
+<script src="https://static-web.stcn.com/static/scripts/dayjs.min.js"></script>
+<script src="https://static-web.stcn.com/static/v3/scripts/common.js?v=20260817"></script>
+<script>
+    window.API = {
+        XINPI_HQ: "/public/hq.html",
+        HOT_BLOCK: "/article/hot-plate.html",
+        SELF_STOCK: "/article/my-stocks.html",
+    };
+</script>
+<script src="https://static-web.stcn.com/static/scripts/xinpi.js?v=20260817"></script>
+<script src="https://static-web.stcn.com/static/v3/scripts/index.js?v=20260616"></script>
+<script src="https://static-web.stcn.com/static/scripts/clarify.js?v=20260817"></script>
+    <script type="text/javascript">document.write(unescape("%3Cspan style='display:none;' id='cnzz_stat_icon_1281191046'%3E%3C/span%3E%3Cscript src='https://v1.cnzz.com/z_stat.php%3Fid%3D1281191046' type='text/javascript'%3E%3C/script%3E"));</script>
+<script type="text/javascript">document.write(unescape("%3Cspan style='display:none;' id='cnzz_stat_icon_1281265122'%3E%3C/span%3E%3Cscript src='https://v1.cnzz.com/z_stat.php%3Fid%3D1281265122' type='text/javascript'%3E%3C/script%3E"));</script>
+<script type="text/javascript" src="https://o.alicdn.com/captcha-frontend/aliyunCaptcha/AliyunCaptcha.js"></script>
+<script type="text/javascript">document.write(unescape("%3Cspan style='display:none;' id='cnzz_stat_icon_1281169049'%3E%3C/span%3E%3Cscript src='https://s9.cnzz.com/z_stat.php%3Fid%3D1281169049' type='text/javascript'%3E%3C/script%3E"));</script>
+<script type="text/javascript">document.write(unescape("%3Cspan style='display:none;' id='cnzz_stat_icon_1281264856'%3E%3C/span%3E%3Cscript src='https://s4.cnzz.com/z_stat.php%3Fid%3D1281264856' type='text/javascript'%3E%3C/script%3E"));</script>
+</body>
+</html>
+

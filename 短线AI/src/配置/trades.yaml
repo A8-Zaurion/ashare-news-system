@@ -1,0 +1,16 @@
+# 交易记录 — 每笔买卖记这里，系统自动统计胜率
+# 代码:
+#   buy_date: 买入日期
+#   buy_price: 买入价
+#   sell_date: 卖出日期
+#   sell_price: 卖出价
+#   reason: 买入原因（哪条消息驱动的）
+
+trades:
+  # 示例:
+  # - code: "300750"
+  #   buy_date: "2026-07-25"
+  #   buy_price: 205.50
+  #   sell_date: "2026-07-28"
+  #   sell_price: 218.00
+  #   reason: "特斯拉财报不及预期，国产电池替代逻辑"

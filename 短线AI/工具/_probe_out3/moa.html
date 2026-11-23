@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+<meta name="viewport" content="width=device-width,height=device-height, user-scalable=no,initial-scale=1, minimum-scale=1, maximum-scale=1,target-densitydpi=device-dpi"> 
+
+<meta name="SiteName" content="农业农村部网站" />
+<meta name="SiteDomain" content="www.moa.gov.cn"  />
+<meta name="SiteIDCode" content="bm21000007" />
+<!--天润首页meta start-->
+<meta name="filetype" content="0"> 
+<meta name="publishedtype" content="1"> 
+<meta name="pagetype" content="2"> 
+<meta  name="catalogs"  content="S122"> 
+<meta name="uctk" content="enabled">
+
+<!--天润meta end--> 
+<title>中华人民共和国农业农村部</title>
+<script type="text/javascript" src="./images/jquery-1.12.3.min.js"></script>
+<script type="text/javascript">
+<!--头部导航点击添加class效果-->
+jQuery(function($){ 
+    function nav_nav(){
+		 var src="";
+                if(src.indexOf("/jg/")!==-1){
+                   if(src.indexOf("yjgl")!==-1){
+		    $(".nav ul li:eq(3)").addClass("nav-active").siblings().removeClass("nav-active");
+		     }else { $(".nav ul li:eq(1)").addClass("nav-active").siblings().removeClass("nav-active");
+                            }
+                     }
+   	         else if(src.indexOf("xw")!==-1)
+		  { if(src.indexOf("lxwm")!==-1){}else{
+
+$(".nav ul li:eq(2)").addClass("nav-active").siblings().removeClass("nav-active");}
+                     
+		  }else if(src.indexOf("gk")!==-1){
+		   $(".nav ul li:eq(3)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else if(src.indexOf("govpublic")!==-1){
+		   $(".nav ul li:eq(3)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else if(src.indexOf("nybgb")!==-1){
+		   $(".nav ul li:eq(3)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else if(src.indexOf("fw")!==-1){
+		   $(".nav ul li:eq(4)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else if(src.indexOf("zt")!==-1){
+		   $(".nav ul li:eq(5)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else if(src.indexOf("/hd/")!==-1){
+		   $(".nav ul li:eq(6)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else if(src.indexOf("sj")!==-1){
+		   $(".nav ul li:eq(7)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else if(src.indexOf("yw")!==-1){
+		   $(".nav ul li:eq(8)").addClass("nav-active").siblings().removeClass("nav-active");  
+		  }else{
+		   $(".nav ul li:eq(0)").addClass("nav-active").siblings().removeClass("nav-active");
+   	          }
+		 }nav_nav();
+  });	   
+</script> 
+<script src="./images/yidongduan.js"></script>
+<script src="./images/jquery.hwSlider.min.js"></script>
+
+<link class="mobileStyle" type="text/css" rel="stylesheet" href="./images/base_yidong.css">
+<link class="mobileStyle" type="text/css" rel="stylesheet" href="./images/swiper.min.css">
+<link class="mobileStyle" type="text/css" rel="stylesheet" href="./images/index_yidong.css">
+
+
+<script class="stylefile" type="text/javascript" src="./images/loopscl0801.js"></script>
+<link class="stylefile" type="text/css" rel="stylesheet" href="./images/base0809.css">
+<link class="stylefile" type="text/css" rel="stylesheet" href="./images/index0801.css">
+  <link href="./images/ztabs_index0210.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="./images/respond.src.js"></script>
+<script>
+
+    var isPC=IsPC();//获取是否为PC端
+    if(isPC){//如果是PC端加载PC的js和css
+       $(".mobileStyle").remove();
+       var rootpath='/';
+       dynamicLoadJs(rootpath+'images/loopscl0801.js')
+       dynamicLoadJs(rootpath+'images/common0209.js')
+    }else{//如果是移动端加载移动端的js和css
+		$(".stylefile").remove();
+		var rootpath='/';
+                dynamicLoadJs(rootpath+'images/swiper.min.js')	
+		dynamicLoadJs(rootpath+'images/common_yidong.js')
+		dynamicLoadJs(rootpath+'images/yidong_zhengwu_zhengwufuwu.js')
+	}
+
+
+function IsPC() {//获取设备是否为PC的方法
+    var userAgentInfo = navigator.userAgent;
+    var Agents = ["Android", "iPhone",
+                "SymbianOS", "Windows Phone",
+                "iPad", "iPod"];
+    var flag = true;
+    for (var v = 0; v < Agents.length; v++) {
+        if (userAgentInfo.indexOf(Agents[v]) >= 0) {
+            flag = false;
+            break;
+        }
+    }
+    return flag;
+};
+
+function dynamicLoadCss(url) {//加载css方法
+    var head = document.getElementsByTagName('head')[0];
+    var link = document.createElement('link');
+    link.type='text/css';
+    link.rel = 'stylesheet';
+    link.href = url;
+    head.appendChild(link);
+}
+function dynamicLoadJs(url, callback) {//加载js方法
+    var head = document.getElementsByTagName('head')[0];
+    var script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.src = url;
+    if(typeof(callback)=='function'){
+        script.onload = script.onreadystatechange = function () {
+            if (!this.readyState || this.readyState === "loaded" || this.readyState === "complete"){
+                callback();
+                script.onload = script.onreadystatechange = null;
+            }
+        };
+    }
+    head.appendChild(script);
+}
+
+//onload="ifa();"
+</script>
+
+</head>
+<body>
+
+	
+
+
+
+<!--公告begin-->
+<style>
+
+
+
+.nyb_notice{position:fixed;top:280px;left:0px;z-index:1;width:200px;/*background:#DCDCDD;*/padding:5px 5px;}/*top:270px;*/
+.nyb_notice h2{font-size:16px;text-align:center;padding:0 0 5px;color:#C40001;font-weight:bold;}
+.nyb_notice a p{line-height:24px;font-weight:bold;color:#fff;}
+.nyb_notice_close{position:absolute;right:0px;top:-12px;width:50px;height:30px;background:url(/images/closegg1000.png) no-repeat;/*background:url(/images/nyb_notice_close.png) no-repeat;*/cursor:pointer;}
+.nyb_notice a img{width:200px;height:auto;}
+
+.div2 {width:auto;height:auto;float:left;overflow:hidden;}
+
+
+.pz2 {position:fixed;top:365px;left:0px;z-index:1;width:200px;padding:5px 5px;/*background:#fffcee;*/}
+.pz2_close{position:absolute;right:0px;top:-12px;width:50px;height:30px;background:url(/images/closegg1000.png) no-repeat;/*background:url(/images/nyb_notice_close.png) no-repeat;*/cursor:pointer;}
+.pz2 h2{font-size:16px;text-align:center;padding:0 0 5px;color:#C40001;font-weight:bold;}
+.pz2 a p{line-height:24px;font-weight:bold;color:#fff;}
+.pz2 a img{width:200px;height:auto;}
+.year2021_100{
+height:150px;
+    background: url(/images/top100year_2021.png) no-repeat top center;
+}
+.pz3 {position:fixed;top:470px;left:0px;z-index:1;width:200px;padding:5px 5px;/*background:#fffcee;*/}
+.pz3_close{position:absolute;right:0px;top:-22px;width:50px;height:30px;background:url(/images/closegg1000.png) no-repeat;/*background:url(/images/nyb_notice_close.png) no-repeat;*/cursor:pointer;}
+.pz3 h2{font-size:14px;text-align:center;padding:0 0 5px;color:#000000;font-weight:bold;}
+.pz3 a p{line-height:24px;font-weight:bold;color:#fff;}
+.pz3  img{width:200px;height:auto;}
+
+.pz4 {position:fixed;top:610px;left:0px;z-index:1;width:200px;padding:5px 5px;/*background:#fffcee;*/}/*top:570px;*/
+.pz4_close{position:absolute;right:0px;top:-22px;width:50px;height:30px;background:url(/images/closegg1000.png) no-repeat;/*background:url(/images/nyb_notice_close.png) no-repeat;*/cursor:pointer;}
+.pz4 h2{font-size:14px;text-align:center;padding:0 0 5px;color:#000000;font-weight:bold;}
+.pz4 a p{line-height:24px;font-weight:bold;color:#fff;}
+.pz4  img{width:200px;height:auto;}
+
+       .banner231025{ background: url(/images/sy_zwfwzxdh20260122.png) no-repeat center 0; width: 350px; height: 114px; position: relative; box-sizing:border-box;padding:0; margin-top: 16px;    margin-right: 0px;    margin-bottom: 0px;    margin-left: 0px;background-size: 350px;}
+        .link-div a{ display: inline-block;    background: #4f8bc7;    color: #fff;    border-radius: 5px;    height: 42px;    font-size: 14px;    text-decoration: none;    box-sizing: border-box;}
+        .link-div a:first-child{ margin: 0 4px 0 0;    padding: 5px 5px 0 5px;    font-size: 13px;}
+        .link-div a:nth-child(2){ line-height: 44px; padding:0 12px; font-size: 13px;}
+        .link-div a:hover{background: #fff; color: #015293;}
+        .link-div{ position: absolute; top:60px; left: 20%; display: flex;}
+       .linkadc{ background: url(/images/sy_zwfwzxdh20260122.png) no-repeat center 0;background-size: 350px;}
+
+
+
+@media  screen and (min-width:1440px ) {
+.nyb_notice {width:200px}
+.nyb_notice a img{width:200px;height:auto;}
+.nyb_notice_close{position:absolute;right:-5px;top:-16px;width:70px;height:42px;/*background:url(/images/closegg1200.png)*/ }
+.pz2_close{position:absolute;right:-5px;top:-16px;width:70px;height:42px;cursor:pointer;}
+.pz2 {position:fixed;top:385px;}
+.pz2   img{width:200px;height:auto;}
+.pz2 {width:200px}
+.year2021_100{
+     background: url(/images/top100year_2021.png) no-repeat top center;
+}
+.pz3_close{position:absolute;right:-5px;top:-26px;width:70px;height:42px;cursor:pointer;}
+.pz3 {position:fixed;top:500px;}
+.pz3  a img{width:200px;height:auto;}
+.pz3 {width:200px}
+
+.pz4_close{position:absolute;right:-5px;top:-26px;width:70px;height:42px;cursor:pointer;}
+.pz4 {position:fixed;top:610px;}/*top:590px;*/
+.pz4  a img{width:200px;height:auto;}
+.pz4 {width:200px}
+
+
+        .banner231025{  width: 430px; height: 139px; position: relative; box-sizing:border-box;padding:0; margin-top: 16px;    margin-right: 0px;    margin-bottom: 0px;    margin-left: 0px;}
+        .link-div a{ display: inline-block; background: #4f8bc7; color: #fff; border-radius: 5px; height: 55px;font-size: 14px;text-decoration:none;box-sizing:border-box;margin:0;padding:0;}
+        .link-div a:first-child{ margin: 0 10px 0 0; padding: 10px 10px 0 10px;font-size: 13px;}
+        .link-div a:nth-child(2){ line-height: 55px; padding:0 30px; font-size: 16px;}
+        .link-div a:hover{background: #fff; color: #015293;}
+        .link-div{ position: absolute; top:70px; left: 18%; display: flex;}
+.linkadc{background: url(/images/sy_zwfwzxdh20260122.png) no-repeat center 0; }
+.nyb_xiaochengxiu img{height:137px;}
+
+}
+
+@media  screen and (max-width:750px ) {
+.nyb_notice{top:80px;width:200px;}
+.pz2{top:180px;width:200px;}/*top:230px;*/
+.pz3{top:290px;width:200px;
+
+}/*top:370px;*/
+.pz4{top:400px;width:200px;
+
+}/*top:450px;*/
+.year2021_100{
+ background: url(/images/top100year_2021.png) no-repeat top center;
+    background-size: 250% auto;
+height:1.1rem
+}
+
+.banner231025{width:100%; height: 2.3rem;}
+
+
+
+}
+
+/* 固定*/
+.ztleft{overflow: hidden;display: block; width:100%;height: 100px;}
+.ztleftones{width: 238px;height: 80px;float: left;margin: 25px 8px 25px 0;}
+.ztleftones  img{width: 100%;    height: 100%;}
+.ztleftones a{width: 100%;    height: 100%; display:block;}
+.main-banner{width: 730px;height: 83px;margin: 25px 0;overflow: hidden;float: left; position: relative;}
+.indexzt-hidden a{width: 100%;    height: 100%; display:block;}
+.indexzt-hidden img{width: 100%;    height: 100%; display:block;}
+
+
+.main-banner .arr{
+	top: 0px;
+	display: block;
+}
+
+@media  screen and (min-width:1440px ) {
+/* 固定*/
+.main-banner {width: 895px;height:100px;}
+.ztleftones{width: 293px;height: 100px;margin: 25px 9px 25px 0;}
+
+.main-banner .arr{
+	top: 6px;
+}
+}
+
+
+@media  screen and (max-width:1000px ) {
+/* 固定*/
+.main-banner{width:100%;height: 1.9rem;position: relative;margin: 0; margin-top: 0.46rem;overflow: hidden;padding-bottom:0.8rem; float: none; }
+}
+
+</style>
+<div class="nyb_notice " style="display:none">
+	<h2></h2>
+      <a href="http://www.moa.gov.cn/ztzl/2023cg/" target="_blank"><img src="./images/20230307cg.png" width="400" height="132" border="0" alt="" />
+
+    </a> 
+    <span class="nyb_notice_close"></span>
+</div>
+
+<div class="pz2" style="display:none">
+	<h2></h2>
+      <a href="/xw/zwdt/202204/t20220415_6396548.htm" target="_blank"><img src="./images/rxdh_20220415.png" width="400" height="132" border="0" alt="" />
+
+    </a> 
+    <span class="pz2_close"></span>
+</div>
+
+<div class=" pz3 "  style="display:none">
+	<!--<h2>公  告</h2>
+     <p style="text-indent: 2em;"></p>-->
+       <a href="http://gjzwfw.www.gov.cn" target="_blank"><img src="./images/gjzwfwpt_20200305.png" width="400" height="132" border="0" alt="" />
+
+    </a>    
+    <span class="pz3_close"></span>
+</div>
+
+
+<div class="pz3" style="display:none">
+
+	
+<a href="/" target="_blank"><img src="./ggxtdz/26425/images/P020201201407156814894.gif" width="400" height="132" border="0" alt="" /></a>
+   <span class="pz3_close"></span>
+</div>
+
+
+<div class="pz4"  style="display:none">
+
+	
+<a href="http://xnzb.moa.gov.cn/" target="_blank"><img src="./images/xxnyjyztxdztc.png" width="400" height="132" border="0" alt="" /></a>
+   <span class="pz4_close"></span>
+</div>
+
+
+
+<script>
+$(function(){
+	$('.nyb_notice_close').click(function(){
+		$('.nyb_notice').hide();
+	});
+          $('.pz2_close ').click(function(){
+		$('.pz2').hide();
+	});
+          $('.pz3_close ').click(function(){
+		$('.pz3').hide();
+	});
+        $('.pz4_close ').click(function(){
+		$('.pz4').hide();
+	});		
+        $("#hwslider").hover(function(){
+             $(this).addClass("hover");
+        },function(){
+              $(this).removeClass("hover");
+        })
+})
+</script>
+<!--公告end-->
+<!--100周年-->
+<!--<div class='year2021_100'>
+
+</div>-->
+<div class="top mobile_none">
+		    <div class="top_con">
+		    
+		        <div class="top_left"><a id="StranLink" style="color:#ed1b06;"><strong>中文</strong></a><a href="https://english.moa.gov.cn/" target="_blank">English</a><button id="toolbarSwitch" style="background: none;border: none;color: #555;margin-left: 10px;cursor: pointer; outline:none;font-size:14px;">无障碍</button></div>
+		        <div class="calendar "><script src="/images/nyb_calendar_2026.js"></script></div>
+		        <div class="top_right"><a href="https://mail.agri.gov.cn" target="_blank" class="tool_mail" style="margin-right: 30px;">农业农村部邮箱</a><a href="https://www.agri.cn/" target="_blank" class="aglink">中国农业农村信息网</a></div>
+<style>
+.aglink{
+
+    background: url(/images/agri_link.png) no-repeat left center;
+    padding: 0 0 0 25px;
+    color:#CE751D;
+    background-size: 22px 19px;
+    font-weight: bold;
+    
+}
+</style>
+		    </div>
+		</div>
+		<div class="top pc_none"><a href="https://www.agri.cn/" class="agri_link" style="font-weight: 600;">中国农业农村信息网</a></div>
+
+		<div class="header">
+			<div class="logo">
+				<div class="logoBox">
+					<a href="/"><div class="logo-china"></div></a>
+					<form  action="https://www.moa.gov.cn/so/s?qt=" method="get"  onsubmit="return submitSearchnew();" target='_blank'>
+					<label for="" class=''>
+						<input type='text' name='qt' id="loginname" value="请输入关键字" />
+						<!--<input type="hidden" name="channelid" value="233424" />
+						<input type="hidden" name="prepage" value="10" />
+						<input type="submit" value="搜索" id="search_btn" />
+                                                <input type="hidden" name="orderby" value="-DOCRELTIME" />-->
+
+						<button id="search_btn" >搜索</button>
+					</label>
+					</form>
+				</div>
+			</div>
+			<div class="nav">
+				<ul>
+					<li class="nav-active"><a href="https://www.moa.gov.cn/">首页</a></li>
+					<li><a href="https://www.moa.gov.cn/jg/">机构</a></li>
+					<li><a href="https://www.moa.gov.cn/xw/">新闻</a></li>
+					<li><a href="https://www.moa.gov.cn/gk/" target="_blank">公开</a></li>
+					<li class="cx_shezhifts2"><a href="https://zwfw.moa.gov.cn" target="_blank">政务服务</a></li>
+					<li><a href="https://www.moa.gov.cn/zt/">专题</a></li>
+					<li><a href="https://www.moa.gov.cn/hd/">互动</a></li>
+					<li ><a href="https://data.moa.gov.cn/" >数据</a></li>
+					<li class="cx_shezhifts2"><a href="https://ywglmh.moa.gov.cn">业务管理</a></li>
+				</ul>
+			</div>
+		</div>
+<script>
+$(function(){
+	
+	$(".logoBox input").focus(function(){
+		var val=$(this).val();
+		if(val==="请输入关键字"){
+			$(this).val("");
+		}
+	})
+	$(".logoBox input").blur(function(){
+		var val=$(this).val();
+		if(val===""){
+			$(this).val("请输入关键字");
+		}
+	})
+})
+
+
+   function submitSearchnew(){
+$("#loginname").val($("#loginname").val().replace(/[\-\_\,\!\|\~\`\(\)\#\$\%\^\&\*\{\}\:\;\"\L\<\>\?]/g, ''));
+        var search_input = document.getElementById("loginname").value;         
+        if(search_input == "请输入关键字" || search_input == "" )
+        {
+          alert("请输入检索词！");
+          return false;
+        }
+      }
+
+</script>
+
+		<div class="main">
+			<script language="javascript" type="text/javascript">
+    var s,s2,s3,s4,timer;
+    function init(){
+        s=getid("div1");
+        s2=getid("div2");
+        s3=getid("div3");
+        s4=getid("scroll");
+        s4.style.width=(s2.offsetWidth*2+100)+"px";
+        s3.innerHTML=s2.innerHTML;
+        timer=setInterval(mar,20)
+    }
+    function mar(){
+        if(s2.offsetWidth<=s.scrollLeft){
+            s.scrollLeft-=s2.offsetWidth;
+        }else{s.scrollLeft++;}
+    }
+    function getid(id){
+        return document.getElementById(id);
+    }
+    
+
+    var g_bMoveLeft=true;
+var g_oTimer=null;
+var g_oTimerOut=null;
+
+var g_iSpeed=1;
+
+window.onload=function ()
+{
+	var oDivss=document.getElementById('rollss');
+	var oUlss=oDivss.getElementsByTagName('ul')[0];
+	var aLiss=oUlss.getElementsByTagName('li');
+	
+	var i=0;
+	
+	var str=oUlss.innerHTML+oUlss.innerHTML;
+	
+	oUlss.innerHTML=str;
+
+	var sumss = 10;
+    $(".wrapss ul li").each(function(){
+      sumss = sumss + parseInt($(this).width());
+    });
+
+	
+	oUlss.style.width=sumss+'px';
+
+
+	
+	for(i=0;i<aLiss.length;i++)
+	{
+		aLiss[i].onmouseover=function ()
+		{
+			stopMove();
+		};
+		
+		aLiss[i].onmouseout=function ()
+		{
+			startMove(g_bMoveLeft);
+		};
+	}
+	
+	startMove(true);
+
+	init(); //移动端滚动初始化加载
+};
+
+function startMove(bLeft)
+{
+	g_bMoveLeft=bLeft;
+	
+	if(g_oTimer)
+	{
+		clearInterval(g_oTimer);
+	}
+	g_oTimer=setInterval(doMove, 20);
+}
+
+function stopMove()
+{
+	clearInterval(g_oTimer);
+	g_oTimer=null;
+}
+
+function doMove()
+{
+	var oDivss=document.getElementById('rollss');
+	var oUlss=oDivss.getElementsByTagName('ul')[0];
+	var aLiss=oUlss.getElementsByTagName('li');
+	
+	var l=oUlss.offsetLeft;
+	
+	if(g_bMoveLeft)
+	{
+		l-=g_iSpeed;
+		if(l<=-oUlss.offsetWidth/2)
+		{
+			l+=oUlss.offsetWidth/2;
+		}
+	}
+	else
+	{
+		l+=g_iSpeed;
+		if(l>=0)
+		{
+			l-=oUlss.offsetWidth/2;
+		}
+	}
+	
+	oUlss.style.left=l+'px';
+}
+</script>	
+<div class="rollssBox">
+<div class="marqueebox" id="div1" onmouseover="clearInterval(timer)" onmouseout="timer=setInterval(mar,20)">
+         <div class="scroll" id="scroll">
+		<div class="div2" id="div2">
+				<ul class="marquee">
+
+					<li><a href='./xw/zxfb/202610/t20261014_6488601.htm' target="_blank" title='10月14日：“农产品批发价格200指数”比昨天下降0.45个点'> <img src="./images/logo-small.png" />10月14日：“农产品批发价格200指数”比昨天下降0.45个点</a><a href='./ztzl/szcpxx/scxxfb/202610/t20261012_6488524.htm' target="_blank" title='10月第2周生猪和猪肉价格有所下跌'> <img src="./images/logo-small.png" />10月第2周生猪和猪肉价格有所下跌</a><a href='./xw/zxfb/202610/t20261008_6488385.htm' target="_blank" title='关于举办2026中国农学会年会暨第十三届中国现代农业发展论坛的通知（第二轮）'> <img src="./images/logo-small.png" />关于举办2026中国农学会年会暨第十三届中国现代农业发展论坛的通知（第二轮）</a><a href='./xw/zxfb/202609/t20260924_6488137.htm' target="_blank" title='关于征集2027年农业农村数据领域标准项目立项建议和开展“揭榜挂帅”工作的通知'> <img src="./images/logo-small.png" />关于征集2027年农业农村数据领域标准项目立项建议和开展“揭榜挂帅”工作的通知</a><a href='./xw/zxfb/202609/t20260923_6488078.htm' target="_blank" title='关于征集2027年智慧农业国家和行业标准制修订项目立项建议的通知'> <img src="./images/logo-small.png" />关于征集2027年智慧农业国家和行业标准制修订项目立项建议的通知</a><a href='./xw/zxfb/202609/t20260922_6487988.htm' target="_blank" title='中国乡村振兴发展中心网站开通上线'> <img src="./images/logo-small.png" />中国乡村振兴发展中心网站开通上线</a><a href='./ztzl/szcpxx/scxxfb/202609/t20260921_6487922.htm' target="_blank" title='9月第3周生猪和猪肉价格窄幅波动'> <img src="./images/logo-small.png" />9月第3周生猪和猪肉价格窄幅波动</a></li>
+
+				</ul>
+			</div>
+		<div id="div3" class="div2" style="display:none"></div>
+	</div>
+			</div>
+
+<div class="rollss" id="rollss">
+    <div class="wrapss">
+        <ul>
+			
+			            <li><a href="./xw/zxfb/202610/t20261014_6488601.htm" target="_blank" title='10月14日：“农产品批发价格200指数”比昨天下降0.45个点'>10月14日：“农产品批发价格200指数”比昨天下降0.45个点</a></li>
+			
+			            <li><a href="./ztzl/szcpxx/scxxfb/202610/t20261012_6488524.htm" target="_blank" title='10月第2周生猪和猪肉价格有所下跌'>10月第2周生猪和猪肉价格有所下跌</a></li>
+			
+			            <li><a href="./xw/zxfb/202610/t20261008_6488385.htm" target="_blank" title='关于举办2026中国农学会年会暨第十三届中国现代农业发展论坛的通知（第二轮）'>关于举办2026中国农学会年会暨第十三届中国现代农业发展论坛的通知（第二轮）</a></li>
+			
+			            <li><a href="./xw/zxfb/202609/t20260924_6488137.htm" target="_blank" title='关于征集2027年农业农村数据领域标准项目立项建议和开展“揭榜挂帅”工作的通知'>关于征集2027年农业农村数据领域标准项目立项建议和开展“揭榜挂帅”工作的通知</a></li>
+			
+			            <li><a href="./xw/zxfb/202609/t20260923_6488078.htm" target="_blank" title='关于征集2027年智慧农业国家和行业标准制修订项目立项建议的通知'>关于征集2027年智慧农业国家和行业标准制修订项目立项建议的通知</a></li>
+			
+			            <li><a href="./xw/zxfb/202609/t20260922_6487988.htm" target="_blank" title='中国乡村振兴发展中心网站开通上线'>中国乡村振兴发展中心网站开通上线</a></li>
+			
+			            <li><a href="./ztzl/szcpxx/scxxfb/202609/t20260921_6487922.htm" target="_blank" title='9月第3周生猪和猪肉价格窄幅波动'>9月第3周生猪和猪肉价格窄幅波动</a></li>
+			
+        </ul>
+    </div>
+</div>
+<a class="rollssMore" href="./xw/zxfb/"  target="_blank">更多>></a>
+</div>
+
+			<div class="main-news">
+				<div class="swiper-container"><!--swiper容器[可以随意更改该容器的样式-->
+					<div class="swiper-wrapper">
+						
+						<div class="swiper-slide"><a href="./xw/zwdt/202610/t20261010_6488493.htm"><div class="heisetouming"></div><img src="./xw/zwdt/202610/W020261010787405109770.jpg" /><span>张柱会见阿塞拜疆农业部部长...</span></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="./xw/zwdt/202609/t20260907_6487361.htm"><div class="heisetouming"></div><img src="./xw/zwdt/202609/W020260907740270281767.jpg" /><span>张柱会见南非农业部部长奥坎普</span></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="./xw/zwdt/202608/t20260828_6487123.htm"><div class="heisetouming"></div><img src="./xw/zwdt/202608/W020260828648220734648.jpg" /><span>农业农村部召开树立和践行正...</span></a>  </div>
+						
+						 
+					</div>
+					<div class="swiper-pagination2" ></div><!--分页器-->
+				   
+				</div>
+				<div class="banner">
+		            <div id="hwslider" class="hwslider">
+		                <ul>
+
+		                   
+
+		                    <li><a href="./xw/zwdt/202610/t20261010_6488493.htm" target="_blank" title="张柱会见阿塞拜疆农业部部长马马多夫">
+							<img src="./xw/zwdt/202610/W020261010787405109770.jpg" /><span>张柱会见阿塞拜疆农业部部长马马多夫</span></a></li>
+		                   
+
+		                    <li><a href="./xw/zwdt/202609/t20260907_6487361.htm" target="_blank" title="张柱会见南非农业部部长奥坎普">
+							<img src="./xw/zwdt/202609/W020260907740270281767.jpg" /><span>张柱会见南非农业部部长奥坎普</span></a></li>
+		                   
+
+		                    <li><a href="./xw/zwdt/202608/t20260828_6487123.htm" target="_blank" title="农业农村部召开树立和践行正确政绩观学习教育总结会议">
+							<img src="./xw/zwdt/202608/W020260828648220734648.jpg" /><span>农业农村部召开树立和践行正确政绩观学习教育...</span></a></li>
+		                   
+
+		                </ul>
+		            </div>
+				</div>
+				
+				
+		        <div class="public-news " id="news-gwy">
+		        	<ul  class="news-top mobile_none">
+		        		
+		        		<li><a >时政要闻</a></li>
+		        		<li><a href="http://www.gov.cn/" target="_blank">国务院信息</a></li>
+		        		<li class="news-active"><a href="./xw/zwdt/">农业农村部动态</a></li>
+		        		<li><a href="./xw/qg/">全国信息联播</a></li>
+		        	</ul> 
+		        	<div class="news_top_mobileBox pc_none">
+						<div class="swiper-container1">
+							<ul class="news-top swiper-wrapper">
+								 <li class="swiper-slide"><a href="javascript:void(0)">时政要闻</a></li>
+				        		<li class="swiper-slide"><a href="javascript:void(0)">国务院信息</a></li>
+				        		<li class="swiper-slide news-active"><a href="javascript:void(0)">农业农村部动态</a></li>
+				        		<li class="swiper-slide"><a href="javascript:void(0)">全国信息联播</a></li>
+							</ul>
+						 </div> 
+					</div>	
+		        	<!-- <ul  class="news-top pc_none">
+		        	    <li><a href="javascript:void(0)">时政要闻</a></li>
+		        		<li><a href="javascript:void(0)">国务院信息</a></li>
+		        		<li class="news-active"><a href="javascript:void(0)">农业农村部动态</a></li>
+		        		<li><a href="javascript:void(0)">全国信息联播</a></li>
+		        	</ul> -->
+		        	<div class="news-box">
+		        	    <ul class="none" id="szywUl">
+		        			
+					
+		        		</ul>
+		        		<ul class="none" id="testUl">
+		        			
+					
+		        		</ul>
+		        		<ul class="none block ">
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261014_6488582.htm' target="_blank" title='农业农村部与宁夏回族自治区党委政府举行工作会谈'><span class="news-left">农业农村部与宁夏回族自治区党委政府举行...</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261014_6488607.htm' target="_blank" title='高原地区居民膳食营养与健康改善研讨会举办'><span class="news-left">高原地区居民膳食营养与健康改善研讨会举办</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261014_6488570.htm' target="_blank" title='农业农村部与海南省委省政府举行工作会谈'><span class="news-left">农业农村部与海南省委省政府举行工作会谈</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261013_6488563.htm' target="_blank" title='农业农村部召开全国农垦推进农业现代化工作会议'><span class="news-left">农业农村部召开全国农垦推进农业现代化工...</span><span class="news-right">10-13</span></a></li>
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261013_6488551.htm' target="_blank" title='张治礼出席第47届世界葡萄与葡萄酒大会暨OIV成员国代表大会'><span class="news-left">张治礼出席第47届世界葡萄与葡萄酒大会暨O...</span><span class="news-right">10-13</span></a></li>
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261013_6488541.htm' target="_blank" title='农业农村部公布中国首个布氏鲸重要栖息地'><span class="news-left">农业农村部公布中国首个布氏鲸重要栖息地</span><span class="news-right">10-13</span></a></li>
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261011_6488496.htm' target="_blank" title='农业农村部与山西省政府举行工作会谈'><span class="news-left">农业农村部与山西省政府举行工作会谈</span><span class="news-right">10-11</span></a></li>
+		        			
+
+		        			<li><a href='./xw/zwdt/202610/t20261010_6488495.htm' target="_blank" title='农业农村部与内蒙古自治区政府举行工作会谈'><span class="news-left">农业农村部与内蒙古自治区政府举行工作会谈</span><span class="news-right">10-10</span></a></li>
+		        			
+<div class="button-box-phone pc_none">
+						<a href="./xw/zwdt/" type="button">查看更多</a>
+					</div>
+		        		</ul>
+		        		<ul class="none">
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261013_6488595.htm' target="_blank" title='兵团压茬推进秋收秋种工作 冬小麦播种进度过六成'><span class="news-left">[新疆生产建设兵团]兵团压茬推进秋收秋种工作 冬小...</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261013_6488594.htm' target="_blank" title='辽宁选育水稻品种年度推广面积全国第七'><span class="news-left">[辽宁]辽宁选育水稻品种年度推广面积...</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261013_6488593.htm' target="_blank" title='“十五五”天津发展新图景 严守红线夯实粮食安全根基 耕地保有量不低于467.46万亩'><span class="news-left">[天津]“十五五”天津发展新图景 严守...</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261013_6488592.htm' target="_blank" title='甘肃首笔畜禽活体确权抵押融资业务落地甘南'><span class="news-left">[甘肃]甘肃首笔畜禽活体确权抵押融资...</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261012_6488591.htm' target="_blank" title='丘陵旱作区“吨粮田”示范玉米再高产'><span class="news-left">[四川]丘陵旱作区“吨粮田”示范玉米...</span><span class="news-right">10-14</span></a></li>
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261012_6488539.htm' target="_blank" title='云南蔗糖产业两个重点项目启动实施'><span class="news-left">[云南]云南蔗糖产业两个重点项目启动实施</span><span class="news-right">10-13</span></a></li>
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261012_6488538.htm' target="_blank" title='晒秋“晒”出好日子'><span class="news-left">[江西]晒秋“晒”出好日子</span><span class="news-right">10-13</span></a></li>
+		        			
+
+		        			<li><a href='./xw/qg/202610/t20261012_6488536.htm' target="_blank" title='今秋出口量及货值均创历史新高 京产鲜切菊花“绽放”海外'><span class="news-left">[北京]今秋出口量及货值均创历史新高 ...</span><span class="news-right">10-13</span></a></li>
+		        			
+<div class="button-box-phone pc_none">
+						<a href="./xw/qg/" type="button">查看更多</a>
+					</div>
+		        		</ul>
+					</div>
+	
+                               
+                                  
+
+
+					
+		        </div>
+			</div>
+			<div class="mobile_none ztleft">
+			<!--/* 固定丰收节ztleftone*  ztleft/-->
+                     <div class="ztleftones">
+                        
+						<div><a href="https://www.moa.gov.cn/ztzl/zjgxxjy/" target="_blank" title="树立和践行正确政绩观学习教育"><img src='./zt/rdzt_1/202603/W020260306630493516483.jpg' /></a></div>
+						
+                     </div>
+				<div class="main-banner" id="indexzt">
+					<div class="arr prev"></div>
+					<div class="arr next"></div>
+					<div class="indexzt-hidden">
+						
+						<div><a href="https://nmfsj.moa.gov.cn" target="_blank" title="中国农民丰收节"><img src='./zt/zxgz/202002/W020200218378251387737.jpg' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/2026lhnyjj/" target="_blank" title="2026年全国两会“三农”聚焦"><img src='./zt/rdzt_1/202603/W020260306358941125460.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/jj2026nzyyhwj/" target="_blank" title="聚焦2026年中央一号文件"><img src='./zt/rdzt_1/202602/W020260204563942699229.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/nsyzhzz/" target="_blank" title="进一步规范农药兽药生产经营使用综合整治行动"><img src='./zt/rdzt_1/202608/W020260827372218225462.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/zhnyzxd/" target="_blank" title="智慧农业在行动"><img src='./zt/rdzt_1/202501/W020250116516362074720.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/2025tpgj/" target="_blank" title="2025年度巩固拓展脱贫攻坚成果同乡村振兴有效衔接考核评估发现典型经验做法"><img src='./zt/rdzt_1/202607/W020260724331985545945.png' /></a></div>
+					
+						
+						<div><a href="http://www.ngx.net.cn/zxjyn/nkjt/index.html" target="_blank" title="农广在线-网络大讲堂"><img src='./sy_23468/ljtp/201712/W020250318512566261890.jpg' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/cjncpxfzxxd/" target="_blank" title="促进农产品消费专项行动"><img src='./zt/rdzt_1/202601/W020260114583975839765.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/szcpxx/" target="_blank" title="生猪产品信息"><img src='./zt/zxgz/202105/W020230105519886487795.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/dscqgtrpc/" target="_blank" title="第三次全国土壤普查"><img src='./sy_23468/ljtp/202204/W020220803400409551578.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/ymksn/" target="_blank" title="央媒看“三农”"><img src='./zt/rdzt_1/202106/W020260325414019667586.png' /></a></div>
+					
+						
+						<div><a href="./xw/zwdt/202204/t20220415_6396548.htm" target="_blank" title="农业农村部开通热线电话"><img src='./xw/zwdt/202204/W020230419342482441494.png' /></a></div>
+					
+						
+						<div><a href="https://www.moa.gov.cn/ztzl/zzxszywjcjf/" target="_blank" title="整治形式主义为基层减负"><img src='./sy_23468/ljtp/202411/W020241114534697480528.png' /></a></div>
+					
+						
+					</div>
+				</div>
+				<ul class="main-bannner-list">
+					<li class="main-banner-active"></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<li></li>
+					<!--<li></li>--><!--/* 固定丰收节*/-->
+				</ul>
+			</div>
+			<div class="pc_none">
+				<div class="main-banner"><!--swiper容器[可以随意更改该容器的样式-->
+					<div class="swiper-wrapper">
+						
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/zjgxxjy/"><img src="./zt/rdzt_1/202603/W020260306630493516483.jpg" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://nmfsj.moa.gov.cn"><img src="./zt/zxgz/202002/W020200218378251387737.jpg" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/2026lhnyjj/"><img src="./zt/rdzt_1/202603/W020260306358941125460.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/jj2026nzyyhwj/"><img src="./zt/rdzt_1/202602/W020260204563942699229.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/nsyzhzz/"><img src="./zt/rdzt_1/202608/W020260827372218225462.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/zhnyzxd/"><img src="./zt/rdzt_1/202501/W020250116516362074720.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/2025tpgj/"><img src="./zt/rdzt_1/202607/W020260724331985545945.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="http://www.ngx.net.cn/zxjyn/nkjt/index.html"><img src="./sy_23468/ljtp/201712/W020250318512566261890.jpg" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/cjncpxfzxxd/"><img src="./zt/rdzt_1/202601/W020260114583975839765.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/szcpxx/"><img src="./zt/zxgz/202105/W020230105519886487795.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/dscqgtrpc/"><img src="./sy_23468/ljtp/202204/W020220803400409551578.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/ymksn/"><img src="./zt/rdzt_1/202106/W020260325414019667586.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="./xw/zwdt/202204/t20220415_6396548.htm"><img src="./xw/zwdt/202204/W020230419342482441494.png" /></a>  </div>
+						
+						 
+						<div class="swiper-slide"><a href="https://www.moa.gov.cn/ztzl/zzxszywjcjf/"><img src="./sy_23468/ljtp/202411/W020241114534697480528.png" /></a>  </div>
+						
+						 
+					</div>
+					<div class="swiper-pagination" ></div> <!--分页器-->
+				   
+				</div>
+			</div>
+			<div class="main-zwdt"><a ></a></div>
+			<div class="main-gongkai">
+				<div class="main-gkleft">
+					<ul class="public-mulu">
+						<li class="line"></li>
+						<li class="text"><a href="./gk/" TARGET="_blank">公开</a></li>
+						<li class="btn"><a href="./govpublic/" TARGET="_blank">目录</a></li>
+						<li class="btn"><a href="http://www.moa.gov.cn/ysqgk/zxbs01/sqxz.jsp" TARGET="_blank">申请</a></li>
+						<li class="btn"><a href="http://www.moa.gov.cn/so/s?&siteCode=bm21000007&qt=&tab=gk&advancedSearchType=1" TARGET="_blank">查询</a></li>
+						<li class="more"><a href="./gk/" TARGET="_blank">更多</a></li>
+					</ul>
+					<div class="public-news" id="news-zwdt" >
+			        	<ul  class="news-top  news-topBorder mobile_none">
+			        		<li><a href='https://www.moa.gov.cn/gk/zcfg/' TARGET="_blank">政策法规</a></li>
+			        		<li class="news-active"><a href='https://www.moa.gov.cn/gk/tzgg_1/' TARGET="_blank">通知公告</a></li>
+			        		<li><a href='https://www.moa.gov.cn/gk/cwgk_1/' TARGET="_blank">财务公开</a></li>
+			        		<li><a href='https://www.moa.gov.cn/gk/rsxx_1/' TARGET="_blank">人事信息</a></li>
+			        		<li><a href='https://www.moa.gov.cn/gk/jyta/' TARGET="_blank">建议提案</a></li>
+			        		<li><a href='https://www.moa.gov.cn/gk/ghjh_1/' TARGET="_blank">规划计划</a></li>
+
+			        	</ul>
+			        	<ul  class="news-top  news-topBorder pc_none">
+			        		<li><a href="javascript:void(0)">政策法规</a></li>
+			        		<li class="news-active"><a href="javascript:void(0)">通知公告</a></li>
+			        		<li><a href="javascript:void(0)">财务公开</a></li>
+			        		<li><a href="javascript:void(0)">人事信息</a></li>
+			        		<li><a href="javascript:void(0)">建议提案</a></li>
+			        		<li><a href="javascript:void(0)">规划计划</a></li>
+
+			        	</ul>
+
+
+			        	<div class="news-box">
+			        		<ul class="none zcfgi"><!--政策法规&解读-->
+			        			<!--<li><a href="javascript:void(0)"><span class="news-left">汪洋出席首届新农民技术创业创新大会并讲1获奖者汪洋出席首届新农民技术创业创新</span><span class="news-right lg-none">05-24</span></a></li>-->
+
+
+    <li>
+       <a href="./govpublic/nybzzj1/202609/t20260930_6488331.htm" target="_blank" title="中华人民共和国农业农村部令 2026年第3号">
+           <span class="news-left">中华人民共和国农业农村部令 2026年第3号</span><span class="news-right lg-none">09-30</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6488331" class="jd" id="doc6488331" target="_blank"></a>-->
+    </li>
+
+    <li>
+       <a href="./govpublic/nybzzj1/202609/t20260930_6488320.htm" target="_blank" title="中华人民共和国农业农村部令 2026年第2号">
+           <span class="news-left">中华人民共和国农业农村部令 2026年第2号</span><span class="news-right lg-none">09-30</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6488320" class="jd" id="doc6488320" target="_blank"></a>-->
+    </li>
+
+    <li>
+       <a href="./govpublic/nybzzj1/202609/t20260930_6488324.htm" target="_blank" title="中华人民共和国农业农村部令 2026年第1号">
+           <span class="news-left">中华人民共和国农业农村部令 2026年第1号</span><span class="news-right lg-none">09-30</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6488324" class="jd" id="doc6488324" target="_blank"></a>-->
+    </li>
+
+    <li>
+       <a href="./govpublic/zcggs/202609/t20260930_6488295.htm" target="_blank" title="中华人民共和国农业农村部令 2026年第5号">
+           <span class="news-left">中华人民共和国农业农村部令 2026年第5号</span><span class="news-right lg-none">09-28</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6488295" class="jd" id="doc6488295" target="_blank"></a>-->
+    </li>
+
+    <li>
+       <a href="./govpublic/zcggs/202609/t20260930_6488275.htm" target="_blank" title="中华人民共和国农业农村部令 2026年第4号">
+           <span class="news-left">中华人民共和国农业农村部令 2026年第4号</span><span class="news-right lg-none">09-28</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6488275" class="jd" id="doc6488275" target="_blank"></a>-->
+    </li>
+
+    <li>
+       <a href="./govpublic/CWS/202609/t20260915_6487680.htm" target="_blank" title="关于印发《关于加快农业保险高质量发展的实施方案》的通知">
+           <span class="news-left">关于印发《关于加快农业保险高质量发展的实施方案》的通知</span><span class="news-right lg-none">09-08</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6487680" class="jd" id="doc6487680" target="_blank"></a>-->
+    </li>
+
+    <li>
+       <a href="./govpublic/CWS/202609/t20260907_6487329.htm" target="_blank" title="农业农村部 中央农办 国家发展改革委 财政部 中国人民银行 金融监管总局关于印发《坚持农业农村优先发展 完善乡村振兴投入机制实施方案》的通知">
+           <span class="news-left">农业农村部 中央农办 国家发展改革委 财政部 中国人民银行 金融监管总局...</span><span class="news-right lg-none">09-07</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6487329" class="jd" id="doc6487329" target="_blank"></a>-->
+    </li>
+
+    <li>
+       <a href="./govpublic/KJJYS/202604/t20260429_6483775.htm" target="_blank" title="农业农村部办公厅 科技部办公厅 中国科协办公厅关于加强农业科普工作的意见">
+           <span class="news-left">农业农村部办公厅 科技部办公厅 中国科协办公厅关于加强农业科普工作的意见</span><span class="news-right lg-none">05-07</span>
+       </a>
+      <!-- <a href="./sy_23468/syzcfgjd/?docid=6483775" class="jd" id="doc6483775" target="_blank"></a>-->
+    </li>
+
+<!--2018-08-14 -->
+<style>
+ .news-box ul li a.jd{padding:0;}
+ .news-box ul li a.jd span{padding:0 20px 0 0;}
+</style>
+<!--2018-08-14 -->
+<script>
+//文字库指定栏目5条新闻，包含相关文档，则显示“解读”；资源库指定栏目5条新闻，包含相关新闻，则显示“解读”；
+
+/*资源库站点-首页政策法规--23545*/
+
+var jdtxt="解读";
+var datalist1="#doc6488320";
+/*6488447预先载入xgxw字段*/
+
+$(datalist1).html("<span>"+jdtxt+"</span>");
+
+
+
+
+
+
+var datalist2="#doc6488324";
+/*6488447预先载入xgxw字段*/
+
+$(datalist2).html("<span>"+jdtxt+"</span>");
+
+
+
+var datalist3="#doc6488331";
+/*6488447预先载入xgxw字段*/
+
+$(datalist3).html("<span>"+jdtxt+"</span>");
+
+
+
+var datalist4="#doc6488275";
+/*6488463预先载入xgxw字段*/
+
+$(datalist4).html("<span>"+jdtxt+"</span>");
+
+
+
+var datalist5="#doc6488295";
+/*6488464预先载入xgxw字段*/
+
+$(datalist5).html("<span>"+jdtxt+"</span>");
+
+
+
+
+/*文字库站点-首页政策法规--23703*/
+
+var doclist1="#doc6135170";
+
+$(doclist1).html("<span>"+jdtxt+"</span>");
+
+
+
+
+
+
+</script>		        				
+
+
+					<div class="button-box-phone-1 pc_none">
+						<a href='https://www.moa.gov.cn/gk/zcfg/' type="button">查看更多</a>
+					</div>
+			        		</ul>
+			        		<ul class="none block ">
+			        			
+			        			<li><a href='./govpublic/YYJ/202610/t20261013_6488543.htm' target="_blank" title='中华人民共和国农业农村部公告 第1070号'><span class="news-left">中华人民共和国农业农村部公告 第1070号</span><span class="news-right lg-none">10-13</span></a></li>
+		        				
+			        			<li><a href='./govpublic/nybzzj1/202609/t20260930_6488320.htm' target="_blank" title='中华人民共和国农业农村部令 2026年第2号'><span class="news-left">中华人民共和国农业农村部令 2026年第2号</span><span class="news-right lg-none">09-30</span></a></li>
+		        				
+			        			<li><a href='./govpublic/nybzzj1/202609/t20260930_6488324.htm' target="_blank" title='中华人民共和国农业农村部令 2026年第1号'><span class="news-left">中华人民共和国农业农村部令 2026年第1号</span><span class="news-right lg-none">09-30</span></a></li>
+		        				
+			        			<li><a href='./govpublic/nybzzj1/202609/t20260930_6488331.htm' target="_blank" title='中华人民共和国农业农村部令 2026年第3号'><span class="news-left">中华人民共和国农业农村部令 2026年第3号</span><span class="news-right lg-none">09-30</span></a></li>
+		        				
+			        			<li><a href='./govpublic/ncshsycjs/202610/t20261012_6488523.htm' target="_blank" title='农业农村部关于公布第八批中国重要农业文化遗产名单的通知'><span class="news-left">农业农村部关于公布第八批中国重要农业文化遗产名单的通知</span><span class="news-right lg-none">09-30</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260929_6488194.htm' target="_blank" title='中华人民共和国农业农村部公告 第1069号'><span class="news-left">中华人民共和国农业农村部公告 第1069号</span><span class="news-right lg-none">09-29</span></a></li>
+		        				
+			        			<li><a href='./govpublic/zcggs/202609/t20260930_6488275.htm' target="_blank" title='中华人民共和国农业农村部令 2026年第4号'><span class="news-left">中华人民共和国农业农村部令 2026年第4号</span><span class="news-right lg-none">09-28</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260930_6488293.htm' target="_blank" title='中华人民共和国农业农村部公告 第1067号'><span class="news-left">中华人民共和国农业农村部公告 第1067号</span><span class="news-right lg-none">09-28</span></a></li>
+		        				
+					<div class="button-box-phone-1 pc_none">
+						<a href='https://www.moa.gov.cn/gk/tzgg_1/' type="button">查看更多</a>
+					</div>
+			        		</ul>
+			        		<ul class="none">
+			        			
+			        			
+			        			<li><a href='./govpublic/CWS/202609/t20260921_6487958.htm' target="_blank" title='对十四届全国人大四次会议第3619号建议的答复摘要'><span class="news-left">对十四届全国人大四次会议第3619号建议的答复摘要</span><span class="news-right lg-none">09-14</span></a></li>
+		        				
+			        			<li><a href='./govpublic/CWS/202609/t20260915_6487680.htm' target="_blank" title='关于印发《关于加快农业保险高质量发展的实施方案》的通知'><span class="news-left">关于印发《关于加快农业保险高质量发展的实施方案》的通知</span><span class="news-right lg-none">09-08</span></a></li>
+		        				
+			        			<li><a href='./govpublic/CWS/202609/t20260907_6487329.htm' target="_blank" title='农业农村部 中央农办 国家发展改革委 财政部 中国人民银行 金融监管总局关于印发《坚持农业农村优先发展 完善乡村振兴投入机制实施方案》的通知'><span class="news-left">农业农村部 中央农办 国家发展改革委 财政部 中国人民银行 金融监管总局...</span><span class="news-right lg-none">09-07</span></a></li>
+		        				
+			        			<li><a href='./govpublic/CWS/202607/t20260728_6486281.htm' target="_blank" title='对十四届全国人大四次会议第1626号建议的答复'><span class="news-left">对十四届全国人大四次会议第1626号建议的答复</span><span class="news-right lg-none">07-28</span></a></li>
+		        				
+			        			<li><a href='./gk/cwgk_1/ysjs/202607/P020260723421724099528.pdf' target="_blank" title='农业农村部2025年度部门决算'><span class="news-left">农业农村部2025年度部门决算</span><span class="news-right lg-none">07-23</span></a></li>
+		        				
+			        			<li><a href='./govpublic/CWS/202607/t20260723_6486102.htm' target="_blank" title='对十四届全国人大四次会议第7780号建议的答复'><span class="news-left">对十四届全国人大四次会议第7780号建议的答复</span><span class="news-right lg-none">07-23</span></a></li>
+		        				
+			        			<li><a href='./govpublic/CWS/202607/t20260723_6486105.htm' target="_blank" title='对十四届全国人大四次会议第4532号建议的答复摘要'><span class="news-left">对十四届全国人大四次会议第4532号建议的答复摘要</span><span class="news-right lg-none">07-23</span></a></li>
+		        				
+			        			<li><a href='./govpublic/CWS/202607/t20260707_6485613.htm' target="_blank" title='对十四届全国人大四次会议第1107号建议的答复摘要'><span class="news-left">对十四届全国人大四次会议第1107号建议的答复摘要</span><span class="news-right lg-none">07-03</span></a></li>
+		        				
+		        				
+					<div class="button-box-phone-1 pc_none">
+						<a href='https://www.moa.gov.cn/gk/cwgk_1/' type="button">查看更多</a>
+					</div>
+			        		</ul>
+			        		<ul class="none">
+			        			
+			        			<li><a href='./gk/rsxx_1/202604/t20260424_6483647.htm' target="_blank" title='农业农村部办公厅关于利用全国农业农村远程教育平台开展2026年农业农村科技人员知识更新培训的通知'><span class="news-left">农业农村部办公厅关于利用全国农业农村远程教育平台开展2026年农业农村...</span><span class="news-right lg-none">04-24</span></a></li>
+			        			
+			        			<li><a href='./gk/rsxx_1/202512/t20251219_6480000.htm' target="_blank" title='农业农村部办公厅关于开展第八届中华农业英才奖人选推荐工作的通知'><span class="news-left">农业农村部办公厅关于开展第八届中华农业英才奖人选推荐工作的通知</span><span class="news-right lg-none">12-19</span></a></li>
+			        			
+			        			<li><a href='./gk/rsxx_1/202512/t20251209_6479581.htm' target="_blank" title='农业农村部 人力资源社会保障部 中华全国总工会&nbsp;关于举办2026年全国行业职业技能竞赛&nbsp;——第七届全国农业行业职业技能大赛的通知'><span class="news-left">农业农村部 人力资源社会保障部 中华全国总工会 关于举办2026年全国行业...</span><span class="news-right lg-none">12-09</span></a></li>
+			        			
+			        			<li><a href='./gk/rsxx_1/202509/t20250924_6477729.htm' target="_blank" title='农业农村部办公厅关于公布2025年“全国十佳农民”&nbsp; 宣传选树项目人选的通知'><span class="news-left">农业农村部办公厅关于公布2025年“全国十佳农民”  宣传选树项目人选的通知</span><span class="news-right lg-none">09-24</span></a></li>
+			        			
+			        			<li><a href='./gk/rsxx_1/202504/t20250422_6473444.htm' target="_blank" title='农业农村部办公厅关于利用全国农业农村远程教育平台开展2025年农业农村科技人员知识更新培训的通知'><span class="news-left">农业农村部办公厅关于利用全国农业农村远程教育平台开展2025年农业农村...</span><span class="news-right lg-none">04-22</span></a></li>
+			        			
+			        			<li><a href='./govpublic/xmsyj/202501/t20250103_6468856.htm' target="_blank" title='全国执业兽医资格考试委员会公告 农医考公告第35号'><span class="news-left">全国执业兽医资格考试委员会公告 农医考公告第35号</span><span class="news-right lg-none">01-03</span></a></li>
+			        			
+			        			<li><a href='./gk/rsxx_1/202412/t20241226_6468552.htm' target="_blank" title='2024年农业农村部社会组织管理工作培训班在京举办'><span class="news-left">2024年农业农村部社会组织管理工作培训班在京举办</span><span class="news-right lg-none">12-26</span></a></li>
+			        			
+			        			<li><a href='./gk/rsxx_1/202408/t20240827_6461304.htm' target="_blank" title='农业农村部 人力资源社会保障部 中华全国总工会关于举办2024年全国行业职业技能竞赛——第六届全国农业行业职业技能大赛的通知'><span class="news-left">农业农村部 人力资源社会保障部 中华全国总工会关于举办2024年全国行业...</span><span class="news-right lg-none">08-27</span></a></li>
+			        			
+					<div class="button-box-phone-1 pc_none">
+						<a href='https://www.moa.gov.cn/gk/rsxx_1/' type="button">查看更多</a>
+					</div>
+			        		</ul>
+			        		<ul class="none">
+			        			
+			        			<li><a href='./govpublic/xmsyj/202609/t20260914_6487651.htm' target="_blank" title='关于政协第十四届全国委员会第四次会议第00051号（农业水利类004号）提案答复的函摘要'><span class="news-left">关于政协第十四届全国委员会第四次会议第00051号（农业水利类004号）提...</span><span class="news-right lg-none">09-14</span></a></li>
+		        				
+			        			<li><a href='./govpublic/CWS/202609/t20260921_6487958.htm' target="_blank" title='对十四届全国人大四次会议第3619号建议的答复摘要'><span class="news-left">对十四届全国人大四次会议第3619号建议的答复摘要</span><span class="news-right lg-none">09-14</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260914_6487649.htm' target="_blank" title='关于政协第十四届全国委员会第四次会议第04538号（农业水利类337号）提案答复的函摘要'><span class="news-left">关于政协第十四届全国委员会第四次会议第04538号（农业水利类337号）提...</span><span class="news-right lg-none">09-14</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260914_6487650.htm' target="_blank" title='关于政协第十四届全国委员会第四次会议第02195号（农业水利类158号）提案答复的函摘要'><span class="news-left">关于政协第十四届全国委员会第四次会议第02195号（农业水利类158号）提...</span><span class="news-right lg-none">09-14</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260910_6487535.htm' target="_blank" title='关于政协第十四届全国委员会第四次会议第03245号（农业水利类231号）提案答复的函摘要'><span class="news-left">关于政协第十四届全国委员会第四次会议第03245号（农业水利类231号）提...</span><span class="news-right lg-none">09-10</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260910_6487533.htm' target="_blank" title='关于政协第十四届全国委员会第四次会议第02526号（农业水利类182号）提案答复的函摘要'><span class="news-left">关于政协第十四届全国委员会第四次会议第02526号（农业水利类182号）提...</span><span class="news-right lg-none">09-10</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260910_6487532.htm' target="_blank" title='关于政协第十四届全国委员会第四次会议第00236号（农业水利类018号）提案答复的函'><span class="news-left">关于政协第十四届全国委员会第四次会议第00236号（农业水利类018号）提...</span><span class="news-right lg-none">09-10</span></a></li>
+		        				
+			        			<li><a href='./govpublic/xmsyj/202609/t20260904_6487321.htm' target="_blank" title='关于政协第十四届全国委员会第四次会议第03319号（农业水利类238号）提案答复的函'><span class="news-left">关于政协第十四届全国委员会第四次会议第03319号（农业水利类238号）提...</span><span class="news-right lg-none">09-04</span></a></li>
+		        				
+
+					<div class="button-box-phone-1 pc_none">
+						<a href="./gk/jyta/" type="button">查看更多</a>
+					</div>
+			        		</ul>
+			        		<ul class="none">
+			        			
+			        			<li><a href='./govpublic/FZJHS/202610/t20261013_6488567.htm' target="_blank" title='中国国际减贫中心综合楼综合节能降碳改造等6个项目建议书公示'><span class="news-left">中国国际减贫中心综合楼综合节能降碳改造等6个项目建议书公示</span><span class="news-right lg-none">10-13</span></a></li>			        			
+			        			<li><a href='./govpublic/FZJHS/202609/t20260911_6487613.htm' target="_blank" title='农业农村部管理干部学院职工住宅1、2号楼综合整治项目立项公示'><span class="news-left">农业农村部管理干部学院职工住宅1、2号楼综合整治项目立项公示</span><span class="news-right lg-none">09-11</span></a></li>			        			
+			        			<li><a href='./govpublic/NYJXHGLS/202609/t20260918_6487838.htm' target="_blank" title='农业农村部 工业和信息化部关于印发《全国农业机械化发展“十五五”规划》的通知'><span class="news-left">农业农村部 工业和信息化部关于印发《全国农业机械化发展“十五五”规划...</span><span class="news-right lg-none">09-10</span></a></li>			        			
+			        			<li><a href='./govpublic/YYJ/202609/t20260908_6487395.htm' target="_blank" title='农业农村部关于印发《全国渔业发展“十五五”规划》的通知'><span class="news-left">农业农村部关于印发《全国渔业发展“十五五”规划》的通知</span><span class="news-right lg-none">09-08</span></a></li>			        			
+			        			<li><a href='./govpublic/ZZYGLS/202609/t20260915_6487694.htm' target="_blank" title='农业农村部关于印发《全国种植业发展“十五五”规划》的通知'><span class="news-left">农业农村部关于印发《全国种植业发展“十五五”规划》的通知</span><span class="news-right lg-none">09-07</span></a></li>			        			
+			        			<li><a href='./govpublic/FZJHS/202608/t20260814_6486665.htm' target="_blank" title='对十四届全国人大四次会议第6724号建议的答复摘要'><span class="news-left">对十四届全国人大四次会议第6724号建议的答复摘要</span><span class="news-right lg-none">08-14</span></a></li>			        			
+			        			<li><a href='./govpublic/FZJHS/202608/t20260813_6486645.htm' target="_blank" title='对十四届全国人大四次会议第7851号建议的答复摘要'><span class="news-left">对十四届全国人大四次会议第7851号建议的答复摘要</span><span class="news-right lg-none">08-13</span></a></li>			        			
+			        			<li><a href='./govpublic/FZJHS/202608/t20260813_6486643.htm' target="_blank" title='对十四届全国人大四次会议第6265号建议的答复摘要'><span class="news-left">对十四届全国人大四次会议第6265号建议的答复摘要</span><span class="news-right lg-none">08-13</span></a></li>			        					        				
+
+					<div class="button-box-phone-1 pc_none">
+						<a href="./gk/ghjh_1/" type="button">查看更多</a>
+					</div>
+			        		</ul>
+			        	</div>
+					</div>
+                                                  <div class="nybgb2020"><a href='./nybgb/' target="_blank"><img src="./images/nngb_bannerI_v2020.jpg" /></a></span>
+                                                  </div>
+					
+		      	  	<!--<form class="main-forms" name="searchform" id="searchform"  action="https://www.moa.gov.cn/was5/web/search" method="get">
+						<div>
+							<img src="./images/date.png" width="23" height="22" border="0" />
+							<span class="lg-gb"><a href='./nybgb/'>公报</a></span>
+							<div class="input-textBox">
+						    	<input type="text" class="input-text" name="DOCTITLE" />
+						    	<input class="btn" type="submit" value="" />
+						    	
+						    </div>	
+							<input type="radio" name="timetype" checked="checked" value="3" /><span class="yidong-text">&nbsp;全部</span> 
+							<input type="radio" name="timetype" value="1" /><span class="yidong-text">&nbsp;过去一周</span> 
+							<input type="radio" name="timetype" value="2" /><span class="yidong-text">&nbsp;过去一月</span>
+							<input type="hidden" name="channelid" value="214456" />
+							<input type="hidden" name="perpage" value="10" />
+	
+						</div>
+						<button type="submit">搜索</button>
+					</form>-->
+				</div>
+				<div class="main-gkright">
+					<ul class='main-zzfw'>
+						<li class="line"></li>
+						<li class="main-zztext"><a href='https://zwfw.moa.gov.cn/' target="_blank">政务服务</a></li>
+						<!--<li class="main-zzmulu"><a href='./fw/syzwfwml/'>目录</a></li>-->
+					</ul>
+					<ul class="main-zzimg">
+
+                                                <a href='https://zwfw.moa.gov.cn/nyzw/#/serviceList?taskType=234^01'><li class="xzxk2019"> 行政许可</li></a>
+						<a href='https://zwfw.moa.gov.cn/nyzw/#/serviceList?taskType=234^07'><li class="xzqr"> 行政确认</li></a>
+						<a href='https://zwfw.moa.gov.cn/nyzw/#/serviceList?taskType=234^10'><li class="qtxzql"> 其他行政权力</li></a>
+						<a href='https://zwfw.moa.gov.cn/nyzw/#/serviceList?taskType=234^20'><li class="ggfw"> 公共服务</li></a>
+
+						<!--<a href='https://www.moa.gov.cn/fw/xzsp/'><li class="xzxk"> 行政许可</li></a>
+						<a href='https://www.moa.gov.cn/fw/pzgl/'><li class="pzgl"> 品种管理</li></a>
+						<a href='https://www.moa.gov.cn/fw/jckfw/'><li class="jckfw"> 进出口服务</li></a>
+						<a href='https://www.moa.gov.cn/fw/jdrz/'><li class="jdrz"> 鉴定认证</li></a>
+						<a href='https://www.moa.gov.cn/fw/qtsx/'><li class="qtsx"> 其他事项</li></a>-->
+					</ul>
+					<ul class="main-zzdatebox">
+						<li class="main-zzdata"><a href='https://data.moa.gov.cn/nyb/pc/index.jsp'  target="_blank">数据</a></li>
+						<li  class="main-zzchaxun"><a href='https://data.moa.gov.cn/nyb/pc/index.jsp#keyword' target="_blank">查询</a></li>
+					</ul>
+					<div class=" banner231025 nyb_xiaochengxiu" >
+                                           <a class="linkadc" href="https://zwfw.moa.gov.cn/#/home/zxdh" target="_blank" ><img src="./images/sy_zwfwzxdh20260122.png" /></a>
+                                           <div class="link-div">
+                                            
+                                           </div>
+					</div>
+				</div>
+			</div>
+			<div class="main-hudong">
+				<div class="main-hudong-left">
+					<ul class="public-mulu">
+						<li class="line"></li>
+						<li class="text"><a href='https://www.moa.gov.cn/hd/'>互动</a></li>
+						<li class="hudong-btn btn-active"><a href='https://www.moa.gov.cn/hd/zbft_news/'>直播访谈</a></li>
+						<li class="hudong-btn-a "><a href='https://www.moa.gov.cn/wsxfbzxx/xfwy/ministerMailBox.html'>部长信箱·网上信访</a> </li>
+						<li class="more"><a href='https://www.moa.gov.cn/hd/'>更多</a></li>
+					</ul>
+					<div class="img-news">
+
+						
+						<a href='https://www.moa.gov.cn/hd/zbft_news/gxbkjqbsww/' title='国新办举行新闻发布会 介绍“十五五”时期加快农业农村现代化、扎实推进乡村全面振兴有关情况' target="_blank">
+							 <img src="./hd/zbft_news/202609/W020260929392188020748.png" alt="W020260929387696997977.png"/>
+							<div class="img-news-text">
+								<p><span class="zhuti">主题：</span><span class="jiabin-content">国新办举行新闻发布会 介绍“十五五”时期加快农业农村现代化、扎实推进乡村全面振兴有关情况</span></p>
+								<p><span class="jiabin">嘉宾：</span><span class="zhuti-content">张柱   麦尔丹·木盖提   陈邦勋   周建设等</span></p>
+								<p><span class="time">时间：</span><span class="time-content">2026年09月29日</span></p>
+							</div>
+						</a>
+						
+					</div>
+					<div class="news-box">
+						<ul >
+						
+							<li><a href="https://www.moa.gov.cn/hd/zbft_news/2026fsjaptcqk/" target="_blank" title='农业农村部举行新闻发布会 介绍2026年中国农民丰收节总体安排和筹备情况'><span class="news-left">农业农村部举行新闻发布会 介绍2026年中国农民丰收节总体安排...</span><span class="news-right lg-none">09-09</span></a></li>
+
+						
+							<li><a href="https://www.moa.gov.cn/hd/zbft_news/jspspzap/" target="_blank" title='农业农村部举行新闻发布会 介绍实质性派生品种制度实施安排及种业知识产权保护工作进展情况'><span class="news-left">农业农村部举行新闻发布会 介绍实质性派生品种制度实施安排及...</span><span class="news-right lg-none">07-27</span></a></li>
+
+						
+							<li><a href="https://www.moa.gov.cn/hd/zbft_news/js2026jjyxqk/" target="_blank" title='国新办举行新闻发布会 介绍2026年上半年农业农村经济运行情况'><span class="news-left">国新办举行新闻发布会 介绍2026年上半年农业农村经济运行情况</span><span class="news-right lg-none">07-24</span></a></li>
+
+						
+							<li><a href="https://www.moa.gov.cn/hd/zbft_news/jsdxbxzgzjz/" target="_blank" title='国新办举行新闻发布会 介绍东西部协作工作进展成效'><span class="news-left">国新办举行新闻发布会 介绍东西部协作工作进展成效</span><span class="news-right lg-none">06-11</span></a></li>
+
+						
+							<li><a href="https://www.moa.gov.cn/hd/zbft_news/2026dyjdjjyxqifbh/" target="_blank" title='国新办举行新闻发布会 介绍2026年一季度农业农村经济运行情况'><span class="news-left">国新办举行新闻发布会 介绍2026年一季度农业农村经济运行情况</span><span class="news-right lg-none">04-23</span></a></li>
+
+						
+							<li><a href="https://www.moa.gov.cn/xw/shipin/202603/t20260309_6482053.htm" target="_blank" title='部长通道：农业农村部部长韩俊回答人民日报记者提问'><span class="news-left">部长通道：农业农村部部长韩俊回答人民日报记者提问</span><span class="news-right lg-none">03-09</span></a></li>
+
+						
+							<li><a href="https://www.moa.gov.cn/xw/shipin/202603/t20260309_6482054.htm" target="_blank" title='部长通道：农业农村部部长韩俊回答农民日报全媒体记者提问'><span class="news-left">部长通道：农业农村部部长韩俊回答农民日报全媒体记者提问</span><span class="news-right lg-none">03-09</span></a></li>
+
+						
+						</ul>
+					</div>
+					<div class="button-box-phone pc_none" style="padding:0px 0.3rem;">
+						<a href='https://www.moa.gov.cn/hd/zbft_news/' type="button">查看更多</a>
+					</div>
+				</div>
+				<div class="main-hudong-right" >
+					<ul class="public-mulu">
+						<li class="line"></li>
+						<!--<li class="text"><a href='https://ywglmh.moa.gov.cn/'>业务管理</a></li>-->
+                                                <li class="text"><a href='javascript:void(0)'>业务管理</a></li>
+					</ul>
+					<ul class="main-hudong-list">
+                                                <li><a href="https://ywglmh.moa.gov.cn" target="_blank" class="zzy">种植业</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn" target="_blank" class="xmsy">畜牧兽医</a></li>
+						<li><a href="https://ywglmh.moa.gov.cn" target="_blank" class="yyyz">渔业渔政</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn" target="_blank" class="jdgl">监督管理</a></li>
+						<li><a href="https://ywglmh.moa.gov.cn" target="_blank" class="kjst">科技教育</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn" target="_blank" class="yjgl">资源环境</a></li>
+						<li><a href="https://ywglmh.moa.gov.cn" target="_blank" class="gjjl">国际合作</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn" target="_blank" class="zwgl">政务管理</a></li>
+
+						
+						<li class=""><a href="https://ywglmh.moa.gov.cn" target="_blank" class="gxpt">农村事业</a></li>
+
+						<!--<li><a href="http://ywgl.moa.gov.cn/ibs/portal/login.jsf" target="_blank" class="zxtb">在线填报</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn" target="_blank"class="gxpt">农村事业</a></li>-->
+
+						
+                                             <!-- <li><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="zzy">种植业</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="xmsy">畜牧兽医</a></li>
+						<li><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="yyyz">渔业渔政</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="jdgl">监督管理</a></li>
+						<li><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="kjst">科技教育</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="yjgl">资源环境</a></li>
+						<li><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="gjjl">国际合作</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn/" target="_blank" class="zwgl">政务管理</a></li>
+						<li><a href="http://ywgl.moa.gov.cn/ibs/portal/login.jsf" target="_blank" class="zxtb">在线填报</a></li>
+						<li class="marginRight"><a href="https://ywglmh.moa.gov.cn/" target="_blank"class="gxpt">共享平台</a></li>
+
+                                               <li class="zzy"><a href="javascript:void(0)" target="_blank" class="zzy">种植业</a></li>
+						<li class="marginRight"><a href="javascript:void(0)" target="_blank" class="xmsy">畜牧兽医</a></li>
+						<li><a href="javascript:void(0)" target="_blank" class="yyyz">渔业渔政</a></li>
+						<li class="marginRight"><a href="javascript:void(0)" target="_blank" class="jdgl">监督管理</a></li>
+						<li><a href="javascript:void(0)" target="_blank" class="kjst">科技教育</a></li>
+						<li class="marginRight"><a href="javascript:void(0)" target="_blank" class="yjgl">资源环境</a></li>
+						<li><a href="javascript:void(0)" target="_blank" class="gjjl">国际合作</a></li>
+						<li class="marginRight"><a href="javascript:void(0)" target="_blank" class="zwgl">政务管理</a></li>
+						<li><a href="https://www.moa.gov.cn/yw/zxtb/" target="_blank" class="zxtb">在线填报</a></li>
+						<li class="marginRight"><a href="javascript:void(0)" target="_blank"class="gxpt">共享平台</a></li>-->
+
+					</ul>
+				</div>
+			</div>
+		</div>
+		<!-- 底部 -->
+		<div class="footer">
+			<div class="main footer-box">
+				<ul>
+					<li class="gov-link gov-jgzz"> <a>机关子站<img src="/images/gov-links-arrow-icon1_03.png" /></a></li>
+					<li class="gov-link gov-zsdwwz"> <a>直属单位网站<img src="/images/gov-links-arrow-icon1_03.png" /></a></li>
+					<li class="gov-link-2"> <a href="https://www.gov.cn/"> <img src="/images/gov-links-pic_1_03.png" /></a></li>
+					
+					<li class="gov-link-1 gov-gwy"><a>国务院各部门网站<img src="/images/gov-links-arrow-icon1_03.png" /></a> </li>
+					<li class="gov-link-1 gov-df"><a>地方农业管理部门网站<img src="/images/gov-links-arrow-icon1_03.png" /></a></li>
+				</ul>
+				<div class="gov-list-box  none" id="gov-jgzz">
+					<div class="gov-list ">
+						<ol>
+							
+							<li><a href='https://bgt.moa.gov.cn' title='办公厅（对台湾农业事务办公室）' target="_blank">办公厅（对台湾农业事务办公室）</a></li>
+							
+							<li><a href='https://rss.moa.gov.cn' title='人事司（党组巡视工作领导小组办公室）' target="_blank">人事司（党组巡视工作领导小组办公室）</a></li>
+							
+							<li><a href='https://fgs.moa.gov.cn' title='法规司' target="_blank">法规司</a></li>
+							
+							<li><a href='https://zcggs.moa.gov.cn' title='政策与改革司' target="_blank">政策与改革司</a></li>
+							
+							<li><a href='https://jhs.moa.gov.cn' title='发展规划司' target="_blank">发展规划司</a></li>
+							
+							<li><a href='https://jcs.moa.gov.cn' title='计划财务司' target="_blank">计划财务司</a></li>
+							
+							<li><a href='https://zzys.moa.gov.cn' title='种植业管理司（农药管理司）' target="_blank">种植业管理司（农药管理司）</a></li>
+							
+							<li><a href='https://xmsyj.moa.gov.cn' title='畜牧兽医局' target="_blank">畜牧兽医局</a></li>
+							
+							<li><a href='https://yyj.moa.gov.cn' title='渔业渔政管理局' target="_blank">渔业渔政管理局</a></li>
+							
+							<li><a href='https://xccys.moa.gov.cn/' title='乡村产业发展司（农产品加工指导司）' target="_blank">乡村产业发展司（农产品加工指导司）</a></li>
+							
+							<li><a href='javascript:void(0)' title='乡村建设促进司' target="_blank">乡村建设促进司</a></li>
+							
+							<li><a href='https://shsys.moa.gov.cn/' title='农村社会事业促进司' target="_blank">农村社会事业促进司</a></li>
+							
+							<li><a href='https://hzjjs.moa.gov.cn' title='农村合作经济指导司' target="_blank">农村合作经济指导司</a></li>
+							
+							<li><a href='https://bfs.moa.gov.cn/' title='帮扶司' target="_blank">帮扶司</a></li>
+							
+							<li><a href='https://qys.moa.gov.cn' title='区域协作促进司（革命老区工作办公室）' target="_blank">区域协作促进司（革命老区工作办公室）</a></li>
+							
+							<li><a href='https://jdjcs.moa.gov.cn/' title='监督检查司' target="_blank">监督检查司</a></li>
+							
+							<li><a href='https://scs.moa.gov.cn' title='市场与信息化司' target="_blank">市场与信息化司</a></li>
+							
+							<li><a href='https://gjs.moa.gov.cn' title='国际合作司' target="_blank">国际合作司</a></li>
+							
+							<li><a href='https://kjs.moa.gov.cn' title='科学技术司（农业转基因生物安全管理办公室）' target="_blank">科学技术司（农业转基因生物安全管理办公室）</a></li>
+							
+							<li><a href='https://jgs.moa.gov.cn' title='农产品质量安全监管司' target="_blank">农产品质量安全监管司</a></li>
+							
+							<li><a href='https://nkj.moa.gov.cn/' title='农垦局' target="_blank">农垦局</a></li>
+							
+							<li><a href='https://zys.moa.gov.cn' title='种业管理司' target="_blank">种业管理司</a></li>
+							
+							<li><a href='https://njhs.moa.gov.cn' title='农业机械化管理司' target="_blank">农业机械化管理司</a></li>
+							
+							<li><a href='https://ntjss.moa.gov.cn/' title='农田建设管理司' target="_blank">农田建设管理司</a></li>
+							
+							<li><a href='https://dangwei.moa.gov.cn' title='机关党委' target="_blank">机关党委</a></li>
+							
+							<li><a href='https://ltxgbj.moa.gov.cn' title='离退休干部局' target="_blank">离退休干部局</a></li>
+							
+							<li><a href='https://cjyzbgs.moa.gov.cn' title='长江流域渔政监督管理办公室' target="_blank">长江流域渔政监督管理办公室</a></li>
+							
+
+
+						</ol>	
+					</div>
+				</div>
+				<div class="gov-list-box  none" id="gov-zsdwwz">
+					<div class="gov-list">
+						<ol>
+
+							
+							<li><a href='http://www.jgfwj.agri.cn/' title='农业农村部机关服务中心( 农业农村部机关服务局 )' target="_blank">农业农村部机关服务中心( 农业农村部机关服务局 )</a></li>															
+							<li><a href='https://www.caas.cn/' title='中国农业科学院' target="_blank">中国农业科学院</a></li>															
+							<li><a href='https://www.cafs.ac.cn/' title='中国水产科学研究院' target="_blank">中国水产科学研究院</a></li>															
+							<li><a href='https://www.catas.cn/' title='中国热带农业科学院' target="_blank">中国热带农业科学院</a></li>															
+							<li><a href='http://www.ciae.com.cn/' title='全国农业展览馆（中国农业博物馆）' target="_blank">全国农业展览馆（中国农业博物馆）</a></li>															
+							<li><a href='http://www.ntv.cn/' title='中国农业电影电视中心' target="_blank">中国农业电影电视中心</a></li>															
+							<li><a href='https://www.farmer.com.cn/' title='农民日报社' target="_blank">农民日报社</a></li>															
+							<li><a href='http://www.ccap.com.cn/' title='中国农业出版社有限公司（农村读物出版社）' target="_blank">中国农业出版社有限公司（农村读物出版社）</a></li>															
+							<li><a href='https://www.crnews.net/' title='中国农村杂志社' target="_blank">中国农村杂志社</a></li>															
+							<li><a href='https://npecrr.agri.cn/' title='全国乡村振兴宣传教育中心' target="_blank">全国乡村振兴宣传教育中心</a></li>															
+							<li><a href='http://www.gbxy.agri.cn/' title='中央农业干部教育培训中心（农业农村部管理干部学院、中国共产党农业农村部党校）' target="_blank">中央农业干部教育培训中心（农业农村部管理干部学院、中国共产党农业农村部党校）</a></li>															
+							<li><a href='https://www.rlzy.moahr.cn' title='农业农村部人力资源开发中心、中国农学会' target="_blank">农业农村部人力资源开发中心、中国农学会</a></li>															
+							<li><a href='http://www.rcre.agri.cn/' title='农业农村部农村经济研究中心' target="_blank">农业农村部农村经济研究中心</a></li>															
+							<li><a href='https://www.agri.cn/' title='农业农村部信息中心' target="_blank">农业农村部信息中心</a></li>															
+							<li><a href='http://www.aqsc.agri.cn/' title='农业农村部农产品质量安全中心' target="_blank">农业农村部农产品质量安全中心</a></li>															
+							<li><a href='http://www.greenfood.agri.cn/' title='中国绿色食品发展中心' target="_blank">中国绿色食品发展中心</a></li>															
+							<li><a href='http://www.aape.org.cn' title='农业农村部规划设计研究院' target="_blank">农业农村部规划设计研究院</a></li>															
+							<li><a href='https://xczx.agri.cn' title='中国乡村振兴发展中心' target="_blank">中国乡村振兴发展中心</a></li>															
+							<li><a href='http://www.abdc.agri.cn/' title='农业农村部大数据发展中心' target="_blank">农业农村部大数据发展中心</a></li>															
+							<li><a href='http://www.gczx.agri.cn/' title='农业农村部工程建设服务中心' target="_blank">农业农村部工程建设服务中心</a></li>															
+							<li><a href='http://www.ckzx.agri.cn/' title='农业农村部财会服务中心、中华农业科教基金会' target="_blank">农业农村部财会服务中心、中华农业科教基金会</a></li>															
+							<li><a href='http://www.fecc.agri.cn/' title='农业农村部对外经济合作中心（中国-欧洲联盟农业技术中心）' target="_blank">农业农村部对外经济合作中心（中国-欧洲联盟农业技术中心）</a></li>															
+							<li><a href='http://www.mczx.agri.cn/' title='农业农村部农业贸易促进中心(中国国际贸易促进委员会农业行业分会、中国国际商会农业行业商会)' target="_blank">农业农村部农业贸易促进中心(中国国际贸易促进委员会农业行业分会、中国国际商会农业行业商会)</a></li>															
+							<li><a href='https://www.iprcc.org.cn/' title='中国国际减贫中心' target="_blank">中国国际减贫中心</a></li>															
+							<li><a href='http://www.cicos.agri.cn/' title='农业农村部国际交流服务中心' target="_blank">农业农村部国际交流服务中心</a></li>															
+							<li><a href='https://www.ngx.net.cn' title='中央农业广播电视学校(农业农村部农民科技教育培训中心)、中国农民体育协会' target="_blank">中央农业广播电视学校(农业农村部农民科技教育培训中心)、中国农民体育协会</a></li>															
+							<li><a href='https://www.nybkjfzzx.cn/' title='农业农村部科技发展中心' target="_blank">农业农村部科技发展中心</a></li>															
+							<li><a href='http://www.reea.agri.cn/' title='农业农村部农业生态与资源保护总站' target="_blank">农业农村部农业生态与资源保护总站</a></li>															
+							<li><a href='http://www.crtdc.org.cn/cms/web/index.html' title='中国农村技术开发中心' target="_blank">中国农村技术开发中心</a></li>															
+							<li><a href='http://www.natesc.org.cn/' title='全国农业技术推广服务中心' target="_blank">全国农业技术推广服务中心</a></li>															
+							<li><a href='http://www.chinapesticide.org.cn/' title='农业农村部农药检定所（国际食品法典农药残留委员会秘书处）' target="_blank">农业农村部农药检定所（国际食品法典农药残留委员会秘书处）</a></li>															
+							<li><a href='http://www.gdzl.agri.cn/' title='农业农村部耕地质量和农田工程监督保护中心' target="_blank">农业农村部耕地质量和农田工程监督保护中心</a></li>															
+							<li><a href='http://www.amic.agri.cn' title='农业农村部农业机械化总站' target="_blank">农业农村部农业机械化总站</a></li>															
+							<li><a href='https://www.nahs.org.cn/' title='全国畜牧总站' target="_blank">全国畜牧总站</a></li>															
+							<li><a href='http://www.cadc.net.cn' title='中国动物疫病预防控制中心（农业农村部屠宰技术中心）' target="_blank">中国动物疫病预防控制中心（农业农村部屠宰技术中心）</a></li>															
+							<li><a href='http://www.ivdc.org.cn/' title='中国兽医药品监察所（农业农村部兽药评审中心）' target="_blank">中国兽医药品监察所（农业农村部兽药评审中心）</a></li>															
+							<li><a href='http://www.cahec.cn/' title='中国动物卫生与流行病学中心' target="_blank">中国动物卫生与流行病学中心</a></li>															
+							<li><a href='http://www.farmchina.org.cn/' title='中国农垦经济发展中心（农业农村部南亚热带作物中心）' target="_blank">中国农垦经济发展中心（农业农村部南亚热带作物中心）</a></li>															
+							<li><a href='http://www.shsyzx.agri.cn/' title='农业农村部农村社会事业发展中心（农业农村部乡镇企业发展中心）' target="_blank">农业农村部农村社会事业发展中心（农业农村部乡镇企业发展中心）</a></li>															
+							<li><a href='javascript:void(0)' title='农业农村部乡村振兴监测中心' target="_blank">农业农村部乡村振兴监测中心</a></li>															
+							<li><a href='http://www.nftec.agri.cn/' title='全国水产技术推广总站、中国水产学会' target="_blank">全国水产技术推广总站、中国水产学会</a></li>															
+							<li><a href='http://www.yzbzzx.agri.cn/' title='农业农村部渔政保障中心' target="_blank">农业农村部渔政保障中心</a></li>															
+						</ol>
+					</div>
+				</div>
+				<div class="gov-list-box none" id="gov-gwy">
+					<div class="gov-list ">
+						<dl>
+							
+							<dd><a href='https://www.fmprc.gov.cn/web/' title='外交部' target="_blank">外交部</a></dd>
+							
+							<dd><a href='http://www.mod.gov.cn/' title='国防部' target="_blank">国防部</a></dd>
+							
+							<dd><a href='https://www.ndrc.gov.cn' title='国家发展和改革委员会' target="_blank">国家发展和改革委员会</a></dd>
+							
+							<dd><a href='http://www.moe.gov.cn' title='教育部' target="_blank">教育部</a></dd>
+							
+							<dd><a href='https://www.most.gov.cn' title='科学技术部' target="_blank">科学技术部</a></dd>
+							
+							<dd><a href='https://www.miit.gov.cn/' title='工业和信息化部' target="_blank">工业和信息化部</a></dd>
+							
+							<dd><a href='https://www.neac.gov.cn/' title='国家民族事务委员会' target="_blank">国家民族事务委员会</a></dd>
+							
+							<dd><a href='https://www.mps.gov.cn' title='公安部' target="_blank">公安部</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='国家安全部' target="_blank">国家安全部</a></dd>
+							
+							<dd><a href='https://www.mca.gov.cn' title='民政部' target="_blank">民政部</a></dd>
+							
+							<dd><a href='http://www.moj.gov.cn/' title='司法部' target="_blank">司法部</a></dd>
+							
+							<dd><a href='http://www.mof.gov.cn' title='财政部' target="_blank">财政部</a></dd>
+							
+							<dd><a href='http://www.mohrss.gov.cn/' title='人力资源和社会保障部' target="_blank">人力资源和社会保障部</a></dd>
+							
+							<dd><a href='https://www.mnr.gov.cn/' title='自然资源部' target="_blank">自然资源部</a></dd>
+							
+							<dd><a href='https://www.mee.gov.cn/' title='生态环境部' target="_blank">生态环境部</a></dd>
+							
+							<dd><a href='https://www.mohurd.gov.cn/' title='住房和城乡建设部' target="_blank">住房和城乡建设部</a></dd>
+							
+							<dd><a href='https://www.mot.gov.cn/' title='交通运输部' target="_blank">交通运输部</a></dd>
+							
+							<dd><a href='http://www.mwr.gov.cn/' title='水利部' target="_blank">水利部</a></dd>
+							
+							<dd><a href='http://www.moa.gov.cn' title='农业农村部' target="_blank">农业农村部</a></dd>
+							
+							<dd><a href='http://www.mofcom.gov.cn/' title='商务部' target="_blank">商务部</a></dd>
+							
+							<dd><a href='https://www.mct.gov.cn/' title='文化和旅游部' target="_blank">文化和旅游部</a></dd>
+							
+							<dd><a href='http://www.nhc.gov.cn/' title='国家卫生健康委员会' target="_blank">国家卫生健康委员会</a></dd>
+							
+							<dd><a href='http://www.mva.gov.cn/' title='退役军人事务部' target="_blank">退役军人事务部</a></dd>
+							
+							<dd><a href='https://www.mem.gov.cn/' title='应急管理部' target="_blank">应急管理部</a></dd>
+							
+							<dd><a href='http://www.pbc.gov.cn/' title='中国人民银行' target="_blank">中国人民银行</a></dd>
+							
+							<dd><a href='https://www.audit.gov.cn/' title='审计署' target="_blank">审计署</a></dd>
+							
+							<dd><a href='http://www.moe.gov.cn/jyb_sy/China_Language/' title='国家语言文字工作委员会' target="_blank">国家语言文字工作委员会</a></dd>
+							
+							<dd><a href='https://www.cnsa.gov.cn/' title='国家航天局' target="_blank">国家航天局</a></dd>
+							
+							<dd><a href='https://www.caea.gov.cn/' title='国家原子能机构' target="_blank">国家原子能机构</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='国家外国专家局' target="_blank">国家外国专家局</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='国家海洋局' target="_blank">国家海洋局</a></dd>
+							
+							<dd><a href='https://nnsa.mee.gov.cn/' title='国家核安全局' target="_blank">国家核安全局</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='国家乡村振兴局' target="_blank">国家乡村振兴局</a></dd>
+							
+							<dd><a href='http://www.sasac.gov.cn/' title='国务院国有资产监督管理委员会' target="_blank">国务院国有资产监督管理委员会</a></dd>
+							
+							<dd><a href='http://www.customs.gov.cn/' title='海关总署' target="_blank">海关总署</a></dd>
+							
+							<dd><a href='http://www.chinatax.gov.cn/' title='国家税务总局' target="_blank">国家税务总局</a></dd>
+							
+							<dd><a href='https://www.samr.gov.cn/' title='国家市场监督管理总局' target="_blank">国家市场监督管理总局</a></dd>
+							
+							<dd><a href='https://www.nfra.gov.cn/' title='国家金融监督管理总局' target="_blank">国家金融监督管理总局</a></dd>
+							
+							<dd><a href='http://www.csrc.gov.cn/' title='中国证券监督管理委员会' target="_blank">中国证券监督管理委员会</a></dd>
+							
+							<dd><a href='http://www.nrta.gov.cn/' title='国家广播电视总局' target="_blank">国家广播电视总局</a></dd>
+							
+							<dd><a href='https://www.sport.gov.cn/' title='国家体育总局' target="_blank">国家体育总局</a></dd>
+							
+							<dd><a href='https://www.gjxfj.gov.cn/gjxfj/index.htm' title='国家信访局' target="_blank">国家信访局</a></dd>
+							
+							<dd><a href='http://www.stats.gov.cn/' title='国家统计局' target="_blank">国家统计局</a></dd>
+							
+							<dd><a href='https://www.cnipa.gov.cn' title='国家知识产权局' target="_blank">国家知识产权局</a></dd>
+							
+							<dd><a href='http://www.cidca.gov.cn/' title='国家国际发展合作署' target="_blank">国家国际发展合作署</a></dd>
+							
+							<dd><a href='http://www.nhsa.gov.cn/' title='国家医疗保障局' target="_blank">国家医疗保障局</a></dd>
+							
+							<dd><a href='http://www.counsellor.gov.cn/' title='国务院参事室' target="_blank">国务院参事室</a></dd>
+							
+							<dd><a href='http://www.ggj.gov.cn/' title='国家机关事务管理局' target="_blank">国家机关事务管理局</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='国家反垄断局' target="_blank">国家反垄断局</a></dd>
+							
+							<dd><a href='http://www.cnca.gov.cn/' title='国家认证认可监督管理委员会' target="_blank">国家认证认可监督管理委员会</a></dd>
+							
+							<dd><a href='http://www.sac.gov.cn/' title='国家标准化管理委员会' target="_blank">国家标准化管理委员会</a></dd>
+							
+							<dd><a href='https://www.ncac.gov.cn/' title='国家新闻出版署（国家版权局）' target="_blank">国家新闻出版署（国家版权局）</a></dd>
+							
+							<dd><a href='https://www.sara.gov.cn/' title='国家宗教事务局' target="_blank">国家宗教事务局</a></dd>
+							
+							<dd><a href='https://www.gov.cn/guoqing/2018-06/22/content_5300522.htm' title='国务院研究室' target="_blank">国务院研究室</a></dd>
+							
+							<dd><a href='https://www.gqb.gov.cn/' title='国务院侨务办公室' target="_blank">国务院侨务办公室</a></dd>
+							
+							<dd><a href='https://www.hmo.gov.cn/' title='国务院港澳事务办公室' target="_blank">国务院港澳事务办公室</a></dd>
+							
+							<dd><a href='http://www.gwytb.gov.cn/' title='国务院台湾事务办公室' target="_blank">国务院台湾事务办公室</a></dd>
+							
+							<dd><a href='http://www.cac.gov.cn/' title='国家互联网信息办公室' target="_blank">国家互联网信息办公室</a></dd>
+							
+							<dd><a href='http://www.scio.gov.cn/index.htm' title='国务院新闻办公室' target="_blank">国务院新闻办公室</a></dd>
+							
+							<dd><a href='https://www.news.cn/xinhuashe/' title='新华通讯社' target="_blank">新华通讯社</a></dd>
+							
+							<dd><a href='https://www.cas.cn/' title='中国科学院' target="_blank">中国科学院</a></dd>
+							
+							<dd><a href='http://www.cass.cn/' title='中国社会科学院' target="_blank">中国社会科学院</a></dd>
+							
+							<dd><a href='https://www.cae.cn/' title='中国工程院' target="_blank">中国工程院</a></dd>
+							
+							<dd><a href='https://www.drc.gov.cn/default.aspx' title='国务院发展研究中心' target="_blank">国务院发展研究中心</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='中央广播电视总台' target="_blank">中央广播电视总台</a></dd>
+							
+							<dd><a href='https://www.cma.gov.cn/' title='中国气象局' target="_blank">中国气象局</a></dd>
+							
+							<dd><a href='https://www.ccps.gov.cn/' title='国家行政学院' target="_blank">国家行政学院</a></dd>
+							
+							<dd><a href='http://www.lswz.gov.cn/' title='国家粮食和物资储备局' target="_blank">国家粮食和物资储备局</a></dd>
+							
+							<dd><a href='http://www.nea.gov.cn/' title='国家能源局' target="_blank">国家能源局</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='国家数据局' target="_blank">国家数据局</a></dd>
+							
+							<dd><a href='https://www.sastind.gov.cn/' title='国家国防科技工业局' target="_blank">国家国防科技工业局</a></dd>
+							
+							<dd><a href='http://www.tobacco.gov.cn/gjyc/index.shtml' title='国家烟草专卖局' target="_blank">国家烟草专卖局</a></dd>
+							
+							<dd><a href='https://www.nia.gov.cn/' title='国家移民管理局' target="_blank">国家移民管理局</a></dd>
+							
+							<dd><a href='http://www.forestry.gov.cn/' title='国家林业和草原局' target="_blank">国家林业和草原局</a></dd>
+							
+							<dd><a href='http://www.nra.gov.cn/' title='国家铁路局' target="_blank">国家铁路局</a></dd>
+							
+							<dd><a href='http://www.caac.gov.cn/index.html' title='中国民用航空局' target="_blank">中国民用航空局</a></dd>
+							
+							<dd><a href='https://www.spb.gov.cn/' title='国家邮政局' target="_blank">国家邮政局</a></dd>
+							
+							<dd><a href='http://www.ncha.gov.cn/' title='国家文物局' target="_blank">国家文物局</a></dd>
+							
+							<dd><a href='http://www.natcm.gov.cn/' title='国家中医药管理局' target="_blank">国家中医药管理局</a></dd>
+							
+							<dd><a href='javascript:void(0)' title='国家疾病预防控制局' target="_blank">国家疾病预防控制局</a></dd>
+							
+							<dd><a href='https://www.chinamine-safety.gov.cn/' title='国家矿山安全监察局' target="_blank">国家矿山安全监察局</a></dd>
+							
+							<dd><a href='https://www.119.gov.cn/' title='国家消防救援局' target="_blank">国家消防救援局</a></dd>
+							
+							<dd><a href='http://www.safe.gov.cn/' title='国家外汇管理局' target="_blank">国家外汇管理局</a></dd>
+							
+							<dd><a href='https://www.nmpa.gov.cn/' title='国家药品监督管理局' target="_blank">国家药品监督管理局</a></dd>
+							
+						</dl>	
+					</div>
+				</div>
+				<div class="gov-list-box none" id="gov-df">
+					<div class="gov-list">
+						<dl>
+							
+							<dd><a href='http://nyncj.beijing.gov.cn' title='北京农业农村局' target="_blank">北京农业农村局</a></dd>							
+							<dd><a href='http://nync.tj.gov.cn/' title='天津农业农村委' target="_blank">天津农业农村委</a></dd>							
+							<dd><a href='http://nync.hebei.gov.cn' title='河北农业农村厅' target="_blank">河北农业农村厅</a></dd>							
+							<dd><a href='http://nynct.shanxi.gov.cn/' title='山西农业农村厅' target="_blank">山西农业农村厅</a></dd>							
+							<dd><a href='http://nmt.nmg.gov.cn' title='内蒙古农牧厅' target="_blank">内蒙古农牧厅</a></dd>							
+							<dd><a href='http://nync.ln.gov.cn/' title='辽宁农业农村厅' target="_blank">辽宁农业农村厅</a></dd>							
+							<dd><a href='http://agri.jl.gov.cn' title='吉林农业农村厅' target="_blank">吉林农业农村厅</a></dd>							
+							<dd><a href='http://xmy.jl.gov.cn/' title='吉林畜牧业管理局' target="_blank">吉林畜牧业管理局</a></dd>							
+							<dd><a href='http://nynct.hlj.gov.cn' title='黑龙江农业农村厅' target="_blank">黑龙江农业农村厅</a></dd>							
+							<dd><a href='https://nyncw.sh.gov.cn' title='上海农业农村委' target="_blank">上海农业农村委</a></dd>							
+							<dd><a href='http://nynct.jiangsu.gov.cn/' title='江苏农业农村厅' target="_blank">江苏农业农村厅</a></dd>							
+							<dd><a href='http://nynct.zj.gov.cn/' title='浙江农业农村厅' target="_blank">浙江农业农村厅</a></dd>							
+							<dd><a href='http://nync.ah.gov.cn/' title='安徽农业农村厅' target="_blank">安徽农业农村厅</a></dd>							
+							<dd><a href='http://nynct.fujian.gov.cn/' title='福建农业农村厅' target="_blank">福建农业农村厅</a></dd>							
+							<dd><a href='http://nync.jiangxi.gov.cn/' title='江西农业农村厅' target="_blank">江西农业农村厅</a></dd>							
+							<dd><a href='http://nync.shandong.gov.cn/' title='山东农业农村厅' target="_blank">山东农业农村厅</a></dd>							
+							<dd><a href='https://nynct.henan.gov.cn/' title='河南农业农村厅' target="_blank">河南农业农村厅</a></dd>							
+							<dd><a href='http://nyt.hubei.gov.cn/' title='湖北农业农村厅' target="_blank">湖北农业农村厅</a></dd>							
+							<dd><a href='http://agri.hunan.gov.cn/?tdsourcetag=s_pcqq_aiomsg' title='湖南农业农村厅' target="_blank">湖南农业农村厅</a></dd>							
+							<dd><a href='http://dara.gd.gov.cn/' title='广东农业农村厅' target="_blank">广东农业农村厅</a></dd>							
+							<dd><a href='http://nynct.gxzf.gov.cn/' title='广西农业农村厅' target="_blank">广西农业农村厅</a></dd>							
+							<dd><a href='http://agri.hainan.gov.cn/hnsnyt/' title='海南农业农村厅' target="_blank">海南农业农村厅</a></dd>							
+							<dd><a href='http://nyncw.cq.gov.cn/' title='重庆农业农村委' target="_blank">重庆农业农村委</a></dd>							
+							<dd><a href='http://nynct.sc.gov.cn/' title='四川农业农村厅' target="_blank">四川农业农村厅</a></dd>							
+							<dd><a href='http://nynct.guizhou.gov.cn/' title='贵州农业农村厅' target="_blank">贵州农业农村厅</a></dd>							
+							<dd><a href='https://nync.yn.gov.cn/' title='云南农业农村厅' target="_blank">云南农业农村厅</a></dd>							
+							<dd><a href='http://nynct.xizang.gov.cn' title='西藏农业农村厅' target="_blank">西藏农业农村厅</a></dd>							
+							<dd><a href='http://nynct.shaanxi.gov.cn/' title='陕西农业农村厅' target="_blank">陕西农业农村厅</a></dd>							
+							<dd><a href='http://nync.gansu.gov.cn' title='甘肃农业农村厅' target="_blank">甘肃农业农村厅</a></dd>							
+							<dd><a href='http://nynct.qinghai.gov.cn/' title='青海农业农村厅' target="_blank">青海农业农村厅</a></dd>							
+							<dd><a href='http://nynct.nx.gov.cn/' title='宁夏农业农村厅' target="_blank">宁夏农业农村厅</a></dd>							
+							<dd><a href='http://nynct.xinjiang.gov.cn/' title='新疆农业农村厅' target="_blank">新疆农业农村厅</a></dd>							
+							<dd><a href='http://nyj.xjbt.gov.cn/' title='新疆兵团农业农村局' target="_blank">新疆兵团农业农村局</a></dd>							
+						</dl>
+					</div>
+				</div>
+			</div>
+			<div class="footer-line"></div>
+			<div class="yidon_ft_xinxi">
+				<p>主办单位：中华人民共和国农业农村部</p>
+				<p>承办单位：农业农村部信息中心</p>
+				<p>网站识别码bm21000007&nbsp;<a target="_blank" href="https://beian.miit.gov.cn/">京ICP备05039419号-2</a></p>
+				<p><a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010502037559" target="_blank"><img src="/images/bajgwa.png" width="20" height="20" border="0" />京公网安备 11010502037559号</a></p>
+			</div>
+			<div class="footer-copy main">
+				<a class="footer-left" href='https://bszs.conac.cn/sitename?method=show&id=0BDDDA8ABE7648E9E053022819ACD6BC' target="_blank">
+					<!--<script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript   src='https://dcs.conac.cn/js/33/000/0000/60427385/CA330000000604273850002.js' type='text/javascript'%3E%3C/script%3E"));</script>-->
+                                                <img src='/images/red.png' />
+				</a>
+				<div class="footer-middle">
+					<ul>
+						<li><a href="/sy_23468/homeinfo/gybz/" target="_blank">关于我们</a></li>
+						<li>|</li>
+						<li><a href="/sy_23468/homeinfo/wzsm/" target="_blank">网站声明</a></li>
+						<li>|</li>
+						<li><a href="/sy_23468/homeinfo/wzdt/" target="_blank">网站地图</a></li>
+						<li>|</li>
+						<li class="marginRight"><a href="/sy_23468/homeinfo/lxwm/" target="_blank">联系我们</a></li>
+						<li>|</li>
+						<li class="marginRight"><a href="https://report.moa.gov.cn/report/index.html" target="_blank">访问分析</a></li>
+					</ul>
+					<p>主办单位：中华人民共和国农业农村部&nbsp;&nbsp;&nbsp;&nbsp; 承办单位：<a href="https://www.agri.cn/" target="_blank" style="color:#000">农业农村部信息中心</a></p>
+					<p>网站识别码bm21000007&nbsp;&nbsp;&nbsp;&nbsp;<a target="_blank" href="https://beian.miit.gov.cn/">京ICP备05039419号-2</a><span class="zuijialiulan">&nbsp;&nbsp;&nbsp;&nbsp;<a target="_blank" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010502037559" style="display: inline-block;text-decoration: none;height: 20px;line-height: 20px;">京公网安备 11010502037559号<img class="jh" style="float: left;" src="/images/bajgwa.png" border="0" /></a></span></p>
+					
+					<p class="zuijialiuxilaa">网站保留所有权，未经允许不得复制镜像</p>
+					
+				</div>
+				<a class="footer-right" href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=bm21000007&url=https%3A%2F%2Fwww.moa.gov.cn%2F" target="_blank">
+					<img src="/images/jiucuo.png" />
+				</a>
+			</div>
+		</div>
+
+
+<script>
+$(function(){
+
+$(function () { $("[href='javascript:void(0)']").removeAttr("href"); });
+
+$(".gov-jgzz").on("mouseenter",function(){
+		$("#gov-jgzz").toggleClass("none");
+                $("#num").hide();
+		$("#gov-jgzz").on("mouseenter",function(){
+			$(this).removeClass("none");
+		}).on("mouseleave",function(){
+			$(this).addClass("none");
+		})
+	}).on("mouseleave",function(){
+		$("#gov-jgzz").addClass("none");
+                $("#num").show();
+	})
+	$(".gov-zsdwwz").on("mouseenter",function(){
+		$("#gov-zsdwwz").toggleClass("none");
+$("#num").hide();
+		$("#gov-zsdwwz").on("mouseenter",function(){
+			$(this).removeClass("none");
+		}).on("mouseleave",function(){
+			$(this).addClass("none");
+		})
+	}).on("mouseleave",function(){
+		$("#gov-zsdwwz").addClass("none");
+$("#num").show();
+	})
+	$(".gov-gwy").on("mouseenter",function(){
+		$("#gov-gwy").toggleClass("none");
+$("#num").hide();
+		$("#gov-gwy").on("mouseenter",function(){
+			$(this).removeClass("none");
+		}).on("mouseleave",function(){
+			$(this).addClass("none");
+		})
+	}).on("mouseleave",function(){
+		$("#gov-gwy").addClass("none");
+$("#num").show();
+	})
+	$(".gov-df").on("mouseenter",function(){
+		$("#gov-df").toggleClass("none");
+$("#num").hide();
+		$("#gov-df").on("mouseenter",function(){
+			$(this).removeClass("none");
+		}).on("mouseleave",function(){
+			$(this).addClass("none");
+		})
+	}).on("mouseleave",function(){
+		$("#gov-df").addClass("none");
+$("#num").show();
+	})
+});
+</script>
+
+<script type="text/javascript">
+$(document).ready(function(){
+    $('a[href="javascript:void(0)"]').removeAttr('href target');
+});
+</script>
+
+<!--无障碍-->
+<script src="/images/esdToolsInit.js" type="text/javascript"></script>
+<style>
+#pop{display:none;}
+#pop_goNotGov_bg2{position:absolute;top:0;left:0;width:100%; height:3000px; z-index:300; background-color:#cccccc;  filter:alpha(Opacity=50);-moz-opacity:0.5;opacity: 0.5;}
+#pop_goNotGov{position:fixed; width:100%; top:150px; z-index:9999;}
+.pop_main{width:360px;margin:0 auto;}
+.pop_main .pop_tit{height:25px;line-height:25px;background:#c40001;color:#ffff00;font-weight:bold;font-size:14px;padding:0 0 0 10px;}
+.pop_main .pop_tit img{float:right;cursor:pointer;}
+.pop_main .pop_txt{font-size:16px;/*line-height:40px;*/background:url(/images/pop_ico.png) no-repeat 15px center;font-weight:bold;padding:0 0 0 55px;}
+.pop_main .pop_con{height:120px;background:url(/images/body_goNotGov.jpg) no-repeat;padding:55px 0 0;}
+.pop_main .pop_btn{text-align:center;padding:35px 0 0;overflow:hidden;}
+.pop_main .pop_btn span{display:inline-block;width:60px;height:30px;line-height:30px;text-align:center;background:#c40001;border:1px solid #7d0000;color:#fff;font-size:14px;margin:0 20px;cursor:pointer;}
+.pop_main .pop_btn span:hover{background:#ffff00;color:#000;}
+</style>
+
+<div id="pop" style="display:none">
+    <div id="pop_goNotGov_bg2" style="height:2278px;"></div>
+	<div id="pop_goNotGov">
+        <div class="pop_main">
+            <div class="pop_tit"><img src="./images/X_goNotGov.jpg" onclick="hide('pop');" />提示信息</div>
+            <div class="pop_con">
+
+                <div class="pop_txt">您即将离开农业农村部门户网站，是否继续？</div>
+                <div class="pop_btn"><span onclick="go()">确&nbsp;定</span><span onclick="hide('pop')">取&nbsp;消</span></div>
+            </div>
+        </div>
+	</div>
+</div>
+
+		<!--行为分析-->
+
+<script src="./images/webdig.js" language="javascript" type="text/javascript" async></script><!--天润-->
+<script>
+		 $('.public-mulu li.btn').mouseenter(function(){
+		 	 $(this).addClass('btn-active').siblings('.btn').removeClass('btn-active')
+		 	 
+		 }).mouseleave(function(){
+		 	 $(this).removeClass('btn-active')
+		 })
+		 
+		 $('.main-zzmulu').mouseenter(function(){
+		 	 $(this).addClass('btn-active') 
+		 }).mouseleave(function(){
+		 	 $(this).removeClass('btn-active')
+		 })
+	</script>
+
+
+<script type="text/javascript">
+// ===================== 时政要闻 =====================
+var retryTimes = 0;
+var MAX_RETRY = 2;
+function loadNews() {
+    // 发起前清空全局回调
+    if (window.pushInfoJsonpCallBack) delete window.pushInfoJsonpCallBack;
+
+    // 绑定专属渲染回调
+    window.pushInfoJsonpCallBack = function(data) {
+        $("#szywUl").empty();
+        for (var i = 0; i < 8; i++) {
+            if (!data[i]) break; // 数据不足终止循环，IE不报错
+            var pubdate = data[i].pubDate;
+            pubdate = pubdate.substr(5, 5);
+            var title = data[i].title;
+            if (title.length > 20) {
+                title = title.substring(0, 20) + "...";
+            }
+            $("#szywUl").append('<li><a href="' + data[i].link + '" target="_blank" title="' + (data[i].description || "") + '"><span class="news-left">' + title + '</span><span class="news-right">' + pubdate + '</span></a></li>');
+
+ //           if (i == 7) {
+ //               $("#szywUl").append('<div class="button-box-phone pc_none"><a href="https://www.farmer.com.cn/xbpd/xw/ttxw_938/list.shtml">查看更多</a></div>');
+  //          }
+        }
+        // 用完立刻删除全局回调
+        delete window.pushInfoJsonpCallBack;
+        loadNewsGwy();
+        // 延时检测无li自动重试
+        setTimeout(function () {
+            var liNum = $("#szywUl li").length;
+            // console.log("时政要闻li数量：" + liNum + "，重试次数：" + retryTimes);
+            if (liNum === 0 && retryTimes < MAX_RETRY) {
+                retryTimes++;
+                loadNews();
+            }
+        }, 1000);
+    };
+
+    // 动态创建script标签发起请求
+    var script = document.createElement('script');
+    script.src = "https://www.farmer.com.cn/farmer/xw/ttxw_938/toutiao.jsonp";
+    script.charset = "UTF-8";
+    // 脚本加载失败回调
+    script.onerror = function () {
+        console.error("时政要闻接口加载失败");
+        delete window.pushInfoJsonpCallBack;
+        loadNewsGwy();
+        setTimeout(function () {
+            var liNum = $("#szywUl li").length;
+            if (liNum === 0 && retryTimes < MAX_RETRY) {
+                retryTimes++;
+                loadNews();
+            }
+        }, 1000);
+    };
+    document.head.appendChild(script);
+}
+
+// ===================== 国务院信息 =====================
+var retryTimesGwy = 0;
+var MAX_RETRYGwy = 2;
+function loadNewsGwy() {
+    if (window.pushInfoJsonpCallBack) delete window.pushInfoJsonpCallBack;
+
+    window.pushInfoJsonpCallBack = function(data) {
+        $("#testUl").empty();
+        for (var i = 0; i < 8; i++) {
+            if (!data[i]) break;
+            var pubdate = data[i].pubDate;
+            pubdate = pubdate.substr(5, 10);
+            var title = data[i].title;
+            if (title.length > 20) {
+                title = title.substring(0, 20) + "...";
+            }
+            $("#testUl").append('<li><a href="'+data[i].link+'" target="_blank" title="'+(data[i].description || '')+'"><span class="news-left">'+title+'</span><span class="news-right">'+pubdate+'</span></a></li>');
+
+            if (i == 7) {
+                $("#testUl").append('<div class="button-box-phone pc_none"><a href="http://www.gov.cn/">查看更多</a></div>');
+            }
+        }
+        delete window.pushInfoJsonpCallBack;
+
+        setTimeout(function () {
+            var liNum = $("#testUl li").length;
+            // console.log("国务院信息li数量：" + liNum + "，重试次数：" + retryTimesGwy);
+            if (liNum === 0 && retryTimesGwy < MAX_RETRYGwy) {
+                retryTimesGwy++;
+                loadNewsGwy();
+            }
+        }, 1000);
+    };
+
+    var script = document.createElement('script');
+    script.src = "https://www.gov.cn/pushinfo/v150203/pushinfo.jsonp";
+    script.charset = "UTF-8";
+    script.onerror = function () {
+        console.error("国务院信息接口加载失败");
+        delete window.pushInfoJsonpCallBack;
+
+        setTimeout(function () {
+            var liNum = $("#testUl li").length;
+            if (liNum === 0 && retryTimesGwy < MAX_RETRYGwy) {
+                retryTimesGwy++;
+                loadNewsGwy();
+            }
+        }, 1000);
+    };
+    document.head.appendChild(script);
+}
+$(function(){
+	loadNews();
+})
+</script>
+
+
+
+<script>
+
+var href;
+$(function(){
+    setTimeout(function(){ //判断提示ifa()
+            ifa()
+      },1000)
+})
+function ifa(){ 
+	bindOnclick(document);
+
+	var fs= document.getElementsByTagName("iframe")
+	for(var j=0;j<fs.length ;j++ ){
+		var doc= fs[j].contentWindow.document;
+		bindOnclick(doc);
+
+	}
+	
+	function bindOnclick(doc){
+		var as= doc.getElementsByTagName("a"); 
+		for(var i=0;i<as.length;i++){ 
+			as[i].onclick=function(){ 
+				if(this.href.match(/^http.*$/)){ 
+				//	if(this.href.indexOf('.gov.')==-1&&this.href.indexOf('http://202.127.45')==-1&&this.href.indexOf('http://pfsc.agri.cn')==-1){ 
+					if(this.href.indexOf('.moa.gov.')==-1&&this.href.indexOf('agri.gov.cn')==-1&&this.href.indexOf('www.gov.cn')==-1&&this.href.indexOf('www.farmer.com.cn/')==-1&&this.href.indexOf('xnzb.org.cn')==-1){ 
+                                            //国务院信息和时政要闻及农业部邮箱不提示
+						href=this.href; 
+						show('pop'); 
+						return false; 
+					} 
+				return true; 
+				} 
+			} 
+		} 
+	}
+	function ifPop(){
+	}
+
+} 
+function show(pop){ 
+	var o = document.getElementById(pop); 
+	o.style.display="block";
+	//o.setAttribute("style","display:block"); 
+	return false; 
+} 
+function go(){ 
+	window.open(href); 
+	//window.location.href=href; 
+	document.getElementById("pop").style.display="none";
+} 
+function hide(pop){ 
+	var o = document.getElementById(pop); 
+	document.getElementById("pop").style.display="none";
+	//o.setAttribute("style","display:none"); 
+	return false; 
+} 	
+//var bodyH = $('body').height();
+//	$('#pop_goNotGov_bg2').height(bodyH+137);
+
+//政策法规隐藏8个之外的
+for (var i=8;i<$('.zcfgi').children().length;i++)
+{
+$('.zcfgi').find('li').eq(i).css("display","none");
+
+
+}
+
+</script>
+
+
+
+
+  
+  
+  
+ 
+
+
+
+
+
+	</body>
+	
+
+</html>

@@ -1,0 +1,28 @@
+# 趋势分析配置 — 独立模块，不与新闻管线耦合
+# 运行方式: python run_trend.py <股票代码>
+# 后续合体时: from src.analysis.trend import check_trend
+
+# ── 均线周期 ──
+ma_periods: [5, 10, 20, 60]
+lookback_days: 60          # 回看K线天数
+
+# ── 评分权重 (总分100) ──
+weights:
+  ma_alignment: 40         # 均线排列方向
+  price_position: 30       # 价格相对均线位置
+  volume_trend: 20         # 量价配合关系
+  momentum: 10             # 短期动量(5日涨跌幅)
+
+# ── 趋势分级 ──
+tiers:
+  bullish: 70              # ≥70 多头趋势 — 可以进场
+  neutral_bullish: 50      # 50-69 偏多 — 谨慎进场
+  neutral: 30              # 30-49 震荡 — 观望
+  bearish: 10              # 10-29 偏空 — 不进场
+                            # <10 强空 — 回避
+
+# 未来合体时: 趋势分 < 30 的股票自动过滤
+hard_filter_threshold: 30
+
+# ── K线数据缓存 ──
+cache_ttl_minutes: 15      # 缓存有效期，减少重复拉取

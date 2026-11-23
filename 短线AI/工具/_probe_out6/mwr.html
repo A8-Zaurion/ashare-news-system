@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta name="viewport" content="width=1200"/> 
+<meta name="uctk" content="enabled">
+<meta name="SiteName" content="水利部网站" />
+<meta name="SiteDomain" content="www.mwr.gov.cn"  />
+<meta name="SiteIDCode" content="bm20000001" />
+<title>中华人民共和国水利部</title>
+<link href="/favicon.ico" rel="shortcut icon" type="image/x-icon">
+
+<link href="./images_index/jquery.mCustomScrollbar.css" rel="stylesheet" type="text/css">
+<link href="./images_index/common.css" rel="stylesheet" type="text/css">
+<link href="./images_index/style190603.css" rel="stylesheet" type="text/css">
+
+
+<style>
+/*.hp_news_bottom_right li {height: 44px;line-height: 44px;}*/
+.hp_news_bottom_right li {height: 61px;line-height: 61px;}
+
+.nav ul .navmenu {width:48px; padding: 0 20px 0 28px;}
+.nav ul .navtext3{width:68px}
+.nav ul .navtext4{width:88px;}
+.nav ul .navtext4>a{background:none; }
+.nav ul .navindex { padding: 0 10px 0 20px;  }
+
+.sjtran1{left:188px; }
+.sjtran2{left:283px; }
+.sjtran3{left:380px; }
+.sjtran4{left:612px; }
+.sjtran5{left:706px; }
+.sjtran6{left:805px; }
+.sjtran7{left:910px; }
+
+#p1{margin-left:108px; }
+#p2{margin-left:126px; }
+#p3{margin-left:72px; }
+#p4{margin-left:238px; }
+#p5{margin-left:512px; }
+#p6{margin-left:725px; }
+#p7{margin-left:478px; }
+
+.hp_zw_con_right h6 a.first{ margin-left:0px;}
+.hp_zw_con_right h6 a{ margin-left:11px; _margin-left:10px}
+.hp_zw_con_left{ width:159px;}
+.hp_zw_con_right{ width:612px;}
+
+.footr p{height:auto; margin-left:0;}
+.footr div{text-align:center;}
+.footr{width: 250px;padding:20px 0 0 0;}
+
+.hp_news_bottom_right ul{ padding: 13px 0 22px 0;}
+
+#gzzx {height: 127px}
+#gzzx li a{
+   width: 350px;
+   text-overflow:ellipsis;
+   overflow: hidden;
+   white-space: nowrap;
+}
+.padding0204 {
+    padding: 0 0px 0 0px!important;
+}
+
+.table_hp_fw td {
+    height: 28px;
+    line-height: 28px;
+    font-size:14px;
+}
+
+.hp_bottom_right .hp_mzyt {
+    padding-bottom: 20px;
+}
+
+.hp_xzttp {
+    padding: 20px 10px 10px 10px;
+}
+#vertical-ticker {    
+    margin-bottom: 10px; 
+	position: relative;
+    overflow: inherit;
+}
+
+.nav_tszl {
+    margin-bottom: 5px;
+}
+
+ /*表格增加滚动条*/
+.iscroll {width: 612px;}
+.iscroll thead,.iscroll tbody {display: block;}
+.iscroll tbody {height: 261px;}
+.iscroll tr {display: table;table-layout: fixed;width: 100%;}
+.iscroll .first {width: 290px;}
+.iscroll thead tr th:nth-child(2),.iscroll tbody tr td:nth-child(2) {width: 60px;}
+.iscroll thead tr th:nth-child(3),.iscroll tbody tr td:nth-child(3) {width: 72px;}
+.iscroll thead tr th:nth-child(4),.iscroll tbody tr td:nth-child(4) {width: 60px;}
+.iscroll tbody tr td:nth-child(5) {font-size: 14px;}
+/*滚动插件样式*/
+.mCSB_container {margin-right: 5px;}
+.mCSB_scrollTools .mCSB_dragger .mCSB_dragger_bar,.mCustomScrollBox>.mCSB_scrollTools,.mCSB_scrollTools .mCSB_draggerRail {width: 8px;border-radius: 0px;}
+.mCSB_scrollTools .mCSB_draggerRail {background: #DFE9F2}
+.mCSB_scrollTools .mCSB_dragger:hover .mCSB_dragger_bar {background: #3583C5}
+.scroll {
+  position: absolute;
+  height: 261px;
+  width: 612px;
+  overflow: hidden;
+}
+</style>
+
+
+<!--[if lt IE 9]>
+<style type="text/css">
+  .banner{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="./images_index/organization.jpg", sizingMethod="scale");}
+</style>
+<![endif]-->
+
+<script type="text/javascript">
+function uaredirect(f){try{if(document.getElementById("bdmark")!=null){return}var b=false;if(arguments[1]){var e=window.location.host;var a=window.location.href;if(isSubdomain(arguments[1],e)==1){f=f+"/#m/"+a;b=true}else{if(isSubdomain(arguments[1],e)==2){f=f+"/#m/"+a;b=true}else{f=a;b=false}}}else{b=true}if(b){var c=window.location.hash;if(!c.match("fromapp")){if((navigator.userAgent.match(/(iPhone|iPod|Android|ios)/i))){location.replace(f)}}}}catch(d){}}function isSubdomain(c,d){this.getdomain=function(f){var e=f.indexOf("://");if(e>0){var h=f.substr(e+3)}else{var h=f}var g=/^www\./;if(g.test(h)){h=h.substr(4)}return h};if(c==d){return 1}else{var c=this.getdomain(c);var b=this.getdomain(d);if(c==b){return 1}else{c=c.replace(".","\\.");var a=new RegExp("\\."+c+"$");if(b.match(a)){return 2}else{return 0}}}};
+
+function getRequest(id){var url=location.search,Request=new Object();if(url.indexOf("?")!=-1){var str=url.substr(1);strs=str.split("&");for(var i=0;i<strs.length;i++){Request[strs[i].split("=")[0]]=unescape(strs[i].split("=")[1])}}return Request[id]};
+if (getRequest('from') != 'pc') {
+  uaredirect('http://m.mwr.gov.cn/')
+}
+</script>
+
+<base target="_blank" />
+
+</head>
+
+<body>
+
+
+<div id="container">
+
+
+<!--头部start-->
+<div class="banner">
+<div class="top" id="area_top">
+     <div class="topc">
+      <div class="fl"><span id="welcome">欢迎您来到水利部网站！</span><span id="time"></span></div>
+        
+    <div class="fr">
+    
+    <span class="padding0204"><a target="_blank" href="/english/">EN</a></span>
+    <span>|</span>
+
+    <span class="padding0204"><a href="javascript:;" target="_self" onClick-d="toggleToolBar();" id="toolbarSwitch">无障碍阅读</a></span>　
+
+    <span class="padding0204"  id="yhkjlogin" style="display:none; font-weight:bold;"><a style="color:#85d5f8;" target="_self" href="http://qrqw.mwr.gov.cn/index.jsp">登录个人中心</a></span>
+    <span class="padding0204"  id="yhkjuser" style="display:none; font-weight:bold;"><a style="color:#85d5f8;" target="_self" href="http://qrqw.mwr.gov.cn/index.jsp">登录个人中心</a></span>
+    
+    <a href="/qt/sjbwz/" target="_self"><img style="padding-top: 4px;" src="./images_index/mob_20170512.jpg" /></a>
+    <a href="/?from=pc" target="_self"><img style="padding-top: 2px;" src="./images_index/pc_20170512.jpg" /></a>
+    
+    </div>
+    
+    
+    
+        <div class="fr">
+          <form name="MailForm" method="post" action="http://mail.mwr.gov.cn/login.ahtml" target="_blank" autocomplete="off">
+					<input type="hidden" name="for_web" value="1" />
+                    <input type="hidden" name="F_domain" value="mwr.gov.cn" />
+                    <input type="hidden" name="F_tm" value="1216972901" />
+                    <input autocomplete="off" type="text" name="F_email" value placeholder="水利部邮箱用户名" />
+                    <input autocomplete="off" type="password" name="F_password" value placeholder="请输入密码" />
+               <button type="submit">登录</button>
+            </form>
+        </div>
+     </div>
+    </div>
+      <div class="search" id="area_search">
+      <input name="code" type="hidden" value="18703928938" />
+      <input name="dataTypeId" type="hidden" value="26264" />
+      <input type="submit" value="确定" id="searchconfirm" onclick="esou()" />
+        <div class="searchconfirm1"><a href="http://jsearch.mwr.gov.cn/irs-c-web/search.shtml?code=18703928938&dataTypeId=26264"><img src="./images_index/search_03.png" width="112" height="36" alt="水利易搜" /></a></div>
+      <div class="input" id="searchbox">
+        <div id="searctitle">欢迎使用水利部<font color="#F0981D">智能搜索</font></div>
+
+        <input type="text" value autocomplete="off" name="searchWord" id="searchword" onkeydown="if(event.keyCode===13){esou()}" />
+      </div>
+     </div>
+        <div class="guohuilogo"><img src="./images_index/guohui20190411.png" width="596" height="107" alt="中华人民共和国水利部" /></div> 
+</div>
+<!--头部end-->
+
+<!--导航start-->
+<div class="nav" id="area_nav">
+      <ul>
+      <li class="navmenu navindex"><a href="./" class="navmenua1"><img src="./images_index/guowuyuan.png" width="57" height="28" /></a>
+      <li class="navmenu"><a href="/jg/" class="navmenua">机构</a>
+        <ul class="subnav">
+        <div class="sjtran sjtran1" ><img src="./images_index/sjbl.gif" width="20" height="20" /></div>
+        <p id="p1">
+          <a href="/jg/zzjg/">组织机构</a>
+          <a href="/jg/bzzc/">水利部领导</a>
+          <span><a href="/jg/bzzc/liguoying/">李国英</a></span>
+		  <span><a href="/jg/bzzc/zlm/">祖雷鸣</a></span>
+          <span><a href="/jg/bzzc/cm/">陈敏</a></span>
+		  <span><a href="/jg/bzzc/lds/">刘冬顺</a></span>
+          <span><a href="/jg/bzzc/wbe/">王宝恩</a></span>
+		  <span><a href="/jg/bzzc/szy/">孙志禹</a></span>
+          </p>
+        </ul>
+      </li>
+      <li class="navmenu"><a href="/xw/" class="navmenua">新闻</a>
+        <ul class="subnav">
+        <div class="sjtran sjtran2"><img src="./images_index/sjbl.gif" width="20" height="20" /></div>
+          <p id="p2"><a href="/xw/szyw/">时政要闻</a>
+          <a href="/xw/slyw/">水利要闻</a>
+          <a href="/xw/xwfbh/">新闻发布会</a>
+          <a href="/xw/sjzs/">司局直属</a>
+          <a href="/xw/dfss/">地方水事</a>
+          <a href="/xw/mtzs/">媒体之声</a>
+          <a href="/xw/ztbd/">专题报道</a>
+          <a href="/xw/wszt/">网上展厅</a>
+          <a href="http://vod.mwr.gov.cn/" target="_blank">视频库</a>
+          </p>
+        </ul>
+      </li>
+      <li class="navmenu"><a href="/zw/" class="navmenua">政务</a>
+        <ul class="subnav">
+        <div class="sjtran sjtran3"><img src="./images_index/sjbl.gif" width="20" height="20" /></div>
+          <p id="p3"><a href="/zw/zgzygwywj/">中共中央国务院文件</a>
+          <a href="/zw/zwxxgkzl/">政府信息公开</a>
+          <a href="/zw/tzgg/">通知公告</a>
+          <a href="/zw/slbgb/">水利部公报</a>
+          <a href="/zw/zdhyxx/">重大会议信息</a>
+          <a href="/zw/ghjh/">规划计划</a>
+          <a href="/zw/zcfg/">政策法规</a>
+          <a href="/zw/zcjd/">政策解读</a>
+          <a href="/zw/rsxx/">人事信息</a>
+          <a href="/zw/cwxx/">财务信息</a>
+          <a href="http://gjkj.mwr.gov.cn/jsjd1/bzcx/" target="_blank">技术标准</a>
+          <a href="/zw/qzqd/">权责清单</a></p>
+        </ul>
+      </li>
+	  <li class="navmenu navtext4"><a href="http://dflz.mwr.gov.cn/" class="navmenua">党风廉政</a></li>
+      <li class="navmenu"><a href="/fw/" class="navmenua">服务</a>
+        <ul class="subnav">
+        <div class="sjtran sjtran4"><img src="./images_index/sjbl.gif" width="20" height="20" /></div>
+          <p id="p4">
+          <a href="https://spjc.mwr.gov.cn/spjc/userlogin.do?ltype=nmLogin" target="_blank">审批服务大厅</a>
+          <a href="/fw/#xzspsx">行政审批事项</a>
+          <a href="/fw/spgg/">审批公告</a>
+          <a href="/fw/slgs/">受理公示</a>
+          <a href="/fw/slxf/">水利信访</a>
+          <a href="http://hfc.mwr.cn/" target="_blank">水情预警</a>
+          <a href="http://xxfb.mwr.cn/" target="_blank">实时水情</a>
+          <a href="/fw/fwxt/">服务系统</a>
+          <a href="http://jsearch.mwr.gov.cn/irs-c-web/search.shtml?code=18703928938&dataTypeId=26264" target="_blank">水利易sou</a>
+          <a href="/fw/cjwt/" target="_blank">常见问题</a>
+          </p>
+        </ul>
+      </li>
+      <li class="navmenu"><a href="/hd/" class="navmenua">互动</a>
+        <ul class="subnav">
+        <div class="sjtran sjtran5" ><img src="./images_index/sjbl.gif" width="20" height="20" /></div>
+          <p id="p5">
+          <a href="/hd/zxft/">在线访谈</a>
+          <a href="/hd/gzzx/">公众咨询</a>
+          <a href="/hd/zqyj/">征求意见</a>
+          <a href="/hd/wsdt/">网上答题</a>
+          <a href="/hd/jjjb/">纪检举报</a>
+         </p>
+        </ul>
+      </li>
+      <li class="navmenu"><a href="/sj/" class="navmenua">数据</a> 
+         <ul class="subnav">
+        <div class="sjtran sjtran6"><img src="./images_index/sjbl.gif" width="20" height="20" /></div>
+         <p id="p6">
+        <a href="/sj/#tjgb">统计公报</a>
+          <a href="/sj/#jbjc">简报集萃</a></p>
+        </ul>
+      </li>
+      <li class="navmenu navtext3"><a href="/szs/" class="navmenua">水知识</a>
+        <ul class="subnav">
+        <div class="sjtran sjtran7"><img src="./images_index/sjbl.gif" width="20" height="20" /></div>
+          <p id="p7">
+          <a href="/szs/fxftzl/">水旱灾害防御</a>
+          <a href="/szs/sls/">水利史</a>
+          <a href="/szs/slgc/">水利工程</a>
+          <a href="/szs/slfjq/">水利风景</a>
+          <a href="/szs/sqjyjd/">水情教育基地</a>
+          <a href="/szs/slcs/">水利常识</a>
+          <a href="http://vod.mwr.gov.cn/jysp/">教育视频</a>
+          </p>
+        </ul>
+      </li>
+      <li class="navmenu navtext4"><a href="http://supe.mwr.gov.cn/" class="navmenua">监督举报</a></li>
+    </ul>
+</div>
+<!--导航end-->
+
+<!--滚动信息start-->
+<div class="w_1180 shadow bg_fff hp_top_news" id="area_gdxw">
+    <h3 class="fl" style="width:150px">[ 水旱灾害防御 ]：</h3>
+    <div class="fl" style="width:1024px">
+     <DIV id=demo_Two style=" WIDTH:100%; height:42px; OVERFLOW: hidden; ">
+  <table cellSpacing=0 cellPadding=0 border=0 height="42">
+    <tr>
+      <td id="demo_Two1" nowrap="nowrap"> 
+             
+        <a href="./xw/sjzs/202610/t20261003_2144078.html">长江水利委员会细化部署国庆假期秋雨防范及水库调度工作</a>
+              
+        <a href="./xw/sjzs/202609/t20260930_2143912.html">黄河水利委员会安排部署国庆假期水旱灾害防御重点工作</a>
+              
+        <a href="./xw/sjzs/202609/t20260930_2143813.html">珠江水利委员会会商部署国庆假期洪水防御和枯水期供水保障工作</a>
+              
+        <a href="./xw/sjzs/202609/t20260928_2143635.html">长江水利委员会会商部署近期水旱灾害防御重点工作</a>
+              
+        <a href="./xw/slyw/202609/t20260921_2143251.html">李国英主持召开专题会议 研究部署冰湖监测预警及风险防范工作</a>
+              
+        <a href="./xw/sjzs/202609/t20260918_2142984.html">黄河水利委员会会商部署后汛期水旱灾害防御和水资源综合利用工作</a>
+              
+        <a href="./xw/sjzs/202609/t20260914_2142487.html">南海热带低压来袭 珠江防总、珠江水利委员会启动Ⅳ级应急响应</a>
+              
+        <a href="./xw/sjzs/202609/t20260914_2142483.html">松辽水利委员会会商部署后汛期蓄水重点工作</a>
+        
+      </td>
+      <td id="demo_Two2" width=0 nowrap="nowrap"></td>  
+      </tr>
+   </table>
+ </DIV>
+
+<script>
+  var speed=30//速度数值越大速度越慢
+  demo_Two2.innerHTML=demo_Two1.innerHTML
+  function Marquee(){
+  if(demo_Two2.offsetWidth-demo_Two.scrollLeft<=0)
+  demo_Two.scrollLeft-=demo_Two1.offsetWidth
+  else{
+  demo_Two.scrollLeft++
+  }
+  }
+  var MyMar=setInterval(Marquee,speed)
+  demo_Two.onmouseover=function() {clearInterval(MyMar)}
+  demo_Two.onmouseout=function() {MyMar=setInterval(Marquee,speed)}
+</SCRIPT> 
+  
+    </div>
+      
+  </div>
+<!--滚动信息end-->
+
+<!--中间start-->
+<div class="container w_1200">
+<!--图片新闻及要闻start-->
+
+
+
+
+  <div class="hp_news clearfix">
+      <div class="hp_news_left fl" id="area_tpxw">
+          <ul class="clearfix">
+      
+      
+      
+        
+        <li class="fl act">
+               
+                    <a href="http://www.mwr.gov.cn/xw/szyw/202105/t20210516_1518506.html"><img src="./syxg/tpxw/202511/W020251127748470753788.jpg" width='592' height='380' border='0'/></a>
+                    <h4><a href="http://www.mwr.gov.cn/xw/szyw/202105/t20210516_1518506.html">习近平主持召开推进南水北调后续工程高质量发展座谈会并...</a></h4>
+                
+                
+                </li>
+        
+        
+        <li class="fl">
+               
+                    <a href="http://www.mwr.gov.cn/ztpd/2026ztbd/slhjxzqzjgxxjy/"><img src="./syxg/tpxw/202603/W020260313601417416920.jpg" width='592' height='380' border='0'/></a>
+                    <h4><a href="http://www.mwr.gov.cn/ztpd/2026ztbd/slhjxzqzjgxxjy/">树立和践行正确政绩观学习教育</a></h4>
+                
+                
+                </li>
+        
+        <li class="fl">
+               
+                    <a href="http://www.mwr.gov.cn/ztpd/2026ztbd/qgslgzhy2026/index.html"><img src="./syxg/tpxw/202601/W020260119618515029141.jpg" width='592' height='380' border='0'/></a>
+                    <h4><a href="http://www.mwr.gov.cn/ztpd/2026ztbd/qgslgzhy2026/index.html">全国水利工作会议</a></h4>
+                
+                
+                </li>
+        
+        
+        
+      
+      
+      
+        
+            </ul>
+            <div class="hp_news_nav">
+      
+      
+        
+                <a class="png_bg act"></a>
+        
+        
+                <a class="png_bg"></a>
+        
+                <a class="png_bg"></a>
+        
+        
+      
+      
+        
+            
+            </div>           
+        </div>
+      <div class="js_qh_parent hp_news_right shadow bg_fff fl">
+          <div class="hp_qh_title js_qh_title">
+              <a href="./xw/szyw/">时政要闻</a><a class="act first" href="./xw/slyw/">水利要闻</a>
+            </div>
+      
+      <div class="js_con hp_qh_con hide" id="area_szyw">
+              <ul>
+                  
+          
+          
+          
+          <li>
+                        <a href="./xw/szyw/202610/t20261014_2144765.html">习近平向第140届中国进出口商品交易会致贺信</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+          
+          
+          
+          <li>
+                        <a href="./xw/szyw/202610/t20261014_2144771.html">习近平会见多哥部长会议主席福雷</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+          
+          
+          
+          <li>
+                        <a href="./xw/szyw/202610/t20261014_2144769.html">李强出席“广交世界70年”座谈会</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+                </ul>
+        
+        
+      <div class="hp_qh_title margin-top-15" style="margin-top:14px">
+              <a class="act first" href="./zw/zgzygwywj/">中共中央国务院文件</a>
+            </div>
+            <div class="hp_qh_con" style="margin-top:10px">
+              <ul>
+                  
+          <li>
+                        <a href="./zw/zgzygwywj/202610/t20261009_2144434.html">中共中央 国务院关于发展新质生产力的意见</a>
+                        <span>[10-09]</span>
+                    </li>
+          
+          <li>
+                        <a href="./zw/zgzygwywj/202610/t20261008_2144241.html">国务院关于《国家残疾预防行动计划（2026—2030年）》的批复</a>
+                        <span>[10-08]</span>
+                    </li>
+          
+          <li>
+                        <a href="./zw/zgzygwywj/202609/t20260930_2143949.html">国务院办公厅关于发展体育赛事激发消费活力的意见</a>
+                        <span>[09-30]</span>
+                    </li>
+          
+          <li>
+                        <a href="./zw/zgzygwywj/202609/t20260929_2143787.html">国务院关于《医疗康复护理扩容提升工程实施方案》的批复</a>
+                        <span>[09-29]</span>
+                    </li>
+          
+          <li>
+                        <a href="./zw/zgzygwywj/202609/t20260929_2143786.html">中共中央办公厅 国务院办公厅印发《文化遗产保护传承“十五五”规划》</a>
+                        <span>[09-29]</span>
+                    </li>
+          
+          <li>
+                        <a href="./zw/zgzygwywj/202609/t20260924_2143522.html">中华人民共和国审计法实施条例</a>
+                        <span>[09-24]</span>
+                    </li>
+          
+                </ul>
+            </div>
+        
+            </div>
+      
+            <div class="js_con hp_qh_con" id="area_slyw">
+              <ul>
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202601/t20260113_2098780.html">李国英在2026年全国水利工作会议上的讲话</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202610/t20261013_2144641.html">李国英赴中国水利水电出版传媒集团开展全面从严治党专题调研</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202610/t20261014_2144782.html">水利部与巴西地区一体化发展部签署水利领域合作谅解备忘录</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202610/t20261010_2144484.html">水利部召开老旧水库改造提升专项行动推进会议</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202610/t20261001_2144069.html">李国英检查国庆假期水利值班值守和安全风险防控工作</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202609/t20260930_2143936.html">李国英出席国新办新闻发布会 介绍加快建设现代化水网有关情况</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202609/t20260929_2143789.html">李国英主持召开水利部部务会议</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202609/t20260930_2143891.html">第七届全国水利科普讲解大赛总决赛暨2026年全国科普月水利主场活动成功举办</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202609/t20260929_2143788.html">水利部举行迎国庆升国旗仪式</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202609/t20260923_2143406.html">李国英主持召开水利部部务会议</a>
+            
+          </li>
+          
+                         
+          
+          
+          
+          <li>
+            
+            
+            <a href="./xw/slyw/202609/t20260924_2143513.html">水利部印发水利系统“九五”普法工作方案</a>
+            
+          </li>
+          
+          
+                </ul>
+            </div>
+            
+            
+        </div>    
+    </div>
+<!--图片新闻及要闻end-->
+
+<!--中间新闻切换和领导之窗start-->    
+  <div class="hp_news_bottom margin-top-15 clearfix">
+      <div class="hp_news_bottom_left bg_fff shadow js_qh_parent fl jh_236" id="area_qhxw">
+          <div class="hp_qh_title js_qh_title">
+              <a href="./xw/sjzs/" class="act first">司局直属</a><a href="./xw/dfss/">地方水事</a><a href="./xw/mtzs/">媒体之声</a><a href="./xw/ztbd/">专题报道</a><a href="./zw/tzgg/">通知公告</a>
+          </div>
+            
+            <div class="js_con hp_qh_con hp_qh_ll">
+              <ul class="clearfix">
+          
+          
+          <li class="fl first">
+                        <a href="./xw/sjzs/202610/t20261014_2144775.html">长江水利委员会研究部署长江流域老旧水库改造提...</a>
+                        <span>[10-14]</span>
+
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/sjzs/202610/t20261013_2144635.html">黄河水利委员会着力强化单位内部控制建设工作</a>
+
+                        <span>[10-13]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/sjzs/202610/t20261013_2144633.html">强化流域统筹 珠江水利委员会全力保障平陆运河建...</a>
+                        <span>[10-13]</span>
+
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/sjzs/202610/t20261013_2144595.html">水规总院召开2026年四季度工作会议</a>
+
+                        <span>[10-13]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/sjzs/202610/t20261013_2144594.html">水规总院全面落实老旧水库改造提升专项行动各项工作</a>
+                        <span>[10-13]</span>
+
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/sjzs/202610/t20261013_2144592.html">海河水利委员会党组理论学习中心组开展专题学习研讨</a>
+
+                        <span>[10-13]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/sjzs/202610/t20261013_2144591.html">珠江水利委员会党组专题传达学习水利部老旧水库...</a>
+                        <span>[10-13]</span>
+
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/sjzs/202610/t20261013_2144586.html">松辽水利委员会全力推进流域老旧水库改造提升工作</a>
+
+                        <span>[10-13]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/sjzs/202610/t20261013_2144585.html">松辽水利委员会举办2026年度纪检干部专题培训班</a>
+                        <span>[10-13]</span>
+
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/sjzs/202610/t20261012_2144544.html">长江水利委员会协同深化重大工程水土保持监管服务</a>
+
+                        <span>[10-12]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/sjzs/202610/t20261012_2144491.html">黄河水利委员会部署推进黄河流域（片）老旧水库...</a>
+                        <span>[10-12]</span>
+
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/sjzs/202610/t20261011_2144488.html">南京水利科学研究院专题研究部署老旧水库改造提...</a>
+
+                        <span>[10-11]</span>
+                    </li>
+          
+                  
+                </ul>
+            </div>
+            
+            <div class="js_con hp_qh_con hp_qh_ll hide">
+              <ul class="clearfix">
+          
+          
+          <li class="fl first">
+                        <a href="./xw/dfss/202609/t20260930_2143803.html">北京市水务局组织开展2026年北京市水利行业质量...</a>
+                        <span>[09-30]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/dfss/202609/t20260922_2143268.html">湖北省水利厅部署第三季度安全生产工作</a>
+
+                        <span>[09-22]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/dfss/202609/t20260920_2143018.html">湖北水权交易活跃度不断攀升</a>
+                        <span>[09-20]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/dfss/202609/t20260918_2142974.html">山西省水利厅召开水利重点工程专项调度会</a>
+
+                        <span>[09-18]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/dfss/202609/t20260918_2142973.html">山西省水利厅召开深化水利“一张图”应用工作专题会</a>
+                        <span>[09-18]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/dfss/202609/t20260918_2142967.html">江西省水利厅召开全省水库安全管理暨老旧水库改...</a>
+
+                        <span>[09-18]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/dfss/202609/t20260916_2142627.html">上海创新推出生产建设项目水土保持方案AI辅助审...</a>
+                        <span>[09-16]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/dfss/202609/t20260915_2142546.html">北京市《永定河植被生态保护修复技术规范》团体...</a>
+
+                        <span>[09-15]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/dfss/202609/t20260910_2142134.html">甘肃省水利厅召开全省农村供水问题隐患排查整治...</a>
+                        <span>[09-10]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/dfss/202609/t20260907_2141658.html">陕西省水利厅召开全省重大水利项目开工推进视频...</a>
+
+                        <span>[09-07]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/dfss/202608/t20260828_2140786.html">山西省河湖长制十周年全省联动系列活动启动</a>
+                        <span>[08-28]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/dfss/202608/t20260828_2140628.html">山西部署强降雨防范工作</a>
+
+                        <span>[08-28]</span>
+                    </li>
+          
+                  
+                </ul>
+            </div>
+            
+            <div class="js_con hp_qh_con hp_qh_ll hide">
+                <ul class="clearfix">
+          
+          
+          <li class="fl first">
+                        <a href="./xw/mtzs/rmrb/202610/t20261014_2144708.html">人民日报：倾心守护“黄河第一弯”（我家门前有...</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/mtzs/rmrb/202610/t20261014_2144706.html">人民日报：研究黄河，我有使不完的劲儿（我家门...</a>
+
+                        <span>[10-14]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/mtzs/rmrb/202610/t20261014_2144704.html">人民日报：“火焰山”变成了“花果山”（身边的...</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/mtzs/rmrb/202610/t20261014_2144702.html">人民日报：坚守的力量，令人感动（记者手记）</a>
+
+                        <span>[10-14]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/mtzs/rmrb/202610/t20261014_2144700.html">人民日报：千年灵渠的治水兴邦智慧（跟着历史学...</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./xw/mtzs/rmrb/202610/t20261014_2144698.html">人民日报：新疆车尔臣河输水工程加快建设保障民...</a>
+
+                        <span>[10-14]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./xw/mtzs/xhsxhw/202610/t20261014_2144695.html">新华社：水净景美满目新——多地水生态保护一线观察</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://vod.mwr.gov.cn/ssxw/202610/t20261014_2144752.html">总台央视：[新闻联播]我国全面系统推进老旧水库...</a>
+
+                        <span>[10-14]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="http://vod.mwr.gov.cn/ssxw/202610/t20261014_2144751.html">总台央视：[新闻联播]前三季度新开工重大水利工...</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://vod.mwr.gov.cn/ssxw/202610/t20261014_2144750.html">总台央视：[朝闻天下]“十五五”时期国家水网建...</a>
+
+                        <span>[10-14]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="http://vod.mwr.gov.cn/ssxw/202610/t20261014_2144749.html">总台央视：[朝闻天下]37座引黄涵闸通水 千万亩良...</a>
+                        <span>[10-14]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://vod.mwr.gov.cn/fxkh/202610/t20261014_2144748.html">总台央视：[朝闻天下]厄尔尼诺持续增强 秋冬旱涝...</a>
+
+                        <span>[10-14]</span>
+                    </li>
+          
+                  
+                </ul>
+
+              
+            </div>
+            
+            <div class="js_con hp_qh_con hp_qh_ll hide">
+              <ul class="clearfix">
+          
+          
+          <li class="fl first">
+                        <a href="http://www.mwr.gov.cn/ztpd/2026ztbd/slhjxzqzjgxxjy/">树立和践行正确政绩观学习教育</a>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://www.mwr.gov.cn/ztpd/2026ztbd/qgslgzhy2026/index.html">全国水利工作会议</a>
+
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="http://www.mwr.gov.cn/ztpd/2025ztbd/bqchzxzzgdds/">把青春华章写在祖国大地上</a>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://www.mwr.gov.cn/ztpd/2025ztbd/wlaqxcz2025/">2025年国家网络安全宣传周专题</a>
+
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="http://www.mwr.gov.cn/ztpd/2025ztbd/mqhfs/">母亲河复苏典型案例专题</a>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://www.mwr.gov.cn/ztpd/2025ztbd/srgczybxgdjs/">深入贯彻中央八项规定精神学习教育</a>
+
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="http://www.mwr.gov.cn/ztpd/2025ztbd/xfhhyxal/">幸福河湖优秀案例</a>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://www.mwr.gov.cn/ztpd/2025ztbd/2025nqgslgzhy/">全国水利工作会议</a>
+
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="http://www.mwr.gov.cn/ztpd/2024ztbd/qgslxtxjjt/">全国水利系统先进集体、先进工作者和劳动模范评选表彰</a>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://www.mwr.gov.cn/ztpd/2024ztbd/gjwlaqxcz2024/">2024年国家网络安全宣传周专题</a>
+
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="http://www.mwr.gov.cn/ztpd/2024ztbd/2024nslaqscyhd/">2024年水利安全生产月活动专题</a>
+                    </li>
+          
+          
+                  <li class="fl"><a href="http://www.mwr.gov.cn/ztpd/2024ztbd/djxxjy/">党纪学习教育</a>
+
+                    </li>
+          
+                  
+                </ul>
+            </div>
+            
+            <div class="js_con hp_qh_con hp_qh_ll hide">
+              <ul class="clearfix">
+          
+          
+          <li class="fl first">
+                        <a href="./zw/tzgg/tzgs/202610/t20261013_2144575.html">2026年度节水先进成熟适用技术设备资格审核通过...</a>
+                        <span>[10-13]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./zw/tzgg/tzgs/202610/t20261012_2144527.html">水利行业招标投标领域违法违规典型案例通报（第...</a>
+
+                        <span>[10-12]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./zw/tzgg/tzgs/202610/t20261009_2144428.html">关于拟入围首届“河湖守护者”人选名单的公示</a>
+                        <span>[10-09]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./zw/tzgg/tzgs/202609/t20260929_2143773.html">采访通知</a>
+
+                        <span>[09-29]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./zw/tzgg/tzgs/202609/t20260928_2143677.html">水利部办公厅关于开展2026年—2027年中国水利水...</a>
+                        <span>[09-28]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./zw/tzgg/tzgs/202609/t20260923_2143377.html">水利部办公厅关于进一步加强水利工程建设监理单...</a>
+
+                        <span>[09-23]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./zw/tzgg/tzgs/202609/t20260923_2143364.html">2026年第三季度水利部政府网站和政务新媒体抽查情况</a>
+                        <span>[09-23]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./zw/tzgg/tzgs/202609/t20260922_2143302.html">水利部所属在京单位2026年度拟接收落户高校毕业...</a>
+
+                        <span>[09-23]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./zw/tzgg/tzgs/202609/t20260921_2143154.html">关于注册证书状态异常的一级造价工程师（水利工...</a>
+                        <span>[09-21]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./zw/tzgg/tzgs/202609/t20260915_2142606.html">水利部关于2026年8月18日—2026年9月15日生产建...</a>
+
+                        <span>[09-15]</span>
+                    </li>
+          
+                  
+          
+          <li class="fl first">
+                        <a href="./zw/tzgg/tzgs/202609/t20260909_2142045.html">关于2026年水利工程建设监理单位资质申报信息的公示</a>
+                        <span>[09-09]</span>
+                    </li>
+          
+          
+                  <li class="fl"><a href="./zw/tzgg/tzgs/202609/t20260901_2141049.html">2026年第二季度水利部流域管理机构河道管理范围...</a>
+
+                        <span>[09-01]</span>
+                    </li>
+          
+                  
+                </ul>
+            </div>
+            
+        </div>
+      <div class="hp_news_bottom_right bg_fff shadow fl" id="area_bzzc" style="height:235px">
+          <h6><a href="./jg/bzzc/">水利部领导</a></h6>
+            <ul class="clearfix hp_bzzc">
+        <li class="fl"><a href="/jg/bzzc/liguoying/">李国英</a></li>
+        <li class="fl"><a href="/jg/bzzc/zlm/">祖雷鸣</a></li>
+        <li class="fl"><a href="/jg/bzzc/cm/">陈　敏</a></li>
+        <li class="fl"><a href="/jg/bzzc/lds/">刘冬顺</a></li>
+        <li class="fl"><a href="/jg/bzzc/wbe/">王宝恩</a></li>
+		<li class="fl"><a href="/jg/bzzc/szy/">孙志禹</a></li>
+
+            </ul>
+        </div>
+    </div>
+<!--中间新闻切换和领导之窗end-->    
+
+<!--中间图标start-->
+<div class="hp_tubiao margin-top-15 clearfix" id="area_qhtb">
+      <div class="shadow bg_fff fl bd">
+            <ul>
+                <li class="fl"><a href="http://dflz.mwr.gov.cn/" class="dflzjs png_bg">党风廉政</a></li>
+                <li class="fl"><a href="/xw/xwfbh/" class="xwfbh png_bg">新闻发布会</a></li>
+                <li class="fl"><a href="http://nssd.mwr.gov.cn/hhb/" class="ncyshhb png_bg">农村饮水红黑榜</a></li>
+                <li class="fl"><a href="http://nssd.mwr.gov.cn/ncys/" class="ncysjdjb png_bg">农村饮水监督举报</a></li>
+                <li class="fl"><a href="/zw/tzgg/tzgs/202601/t20260121_2099496.html" class="wzndbg png_bg">网站年度报表</a></li> <li class="fl"><a href="/zw/zcjd/" class="zcjd png_bg">政策解读</a></li>
+                <li class="fl"><a  href="/szs/fxftzl/" class="pcgb png_bg">水旱灾害防御</a></li>
+            </ul>
+        </div>
+        <a class="hp_tb_img_perv js_hide_tb png_bg prev"></a>
+        <a class="hp_tb_img_next js_hide_tb png_bg next"></a>
+    </div>
+    
+<!--中间图标end--> 
+
+  
+<!--中间专题start-->
+    <div class="margin-top-15 hp_zt_img" id="area_qhhf">
+        <ul>
+      
+      
+            <li  class="img_act"><a href="https://www.gov.cn/zhengce/zczhjd/"><img src="./syxg/mbanner/202510/W020251001663228419413.jpg" width='1200' height='110' border='0'/></a></li>
+       
+      
+            <li><a href="http://www.mwr.gov.cn/dati/2026hzz/index.html"><img src="./syxg/mbanner/202610/W020261014386676255208.jpg" width='1200' height='110' border='0'/></a></li>
+       
+       
+            <li><a href="http://www.mwr.gov.cn/dati/2026wlaq/index.html"><img src="./syxg/mbanner/202609/W020260914557915717222_ORIGIN.jpg" width='1200' height='110' border='0'/></a></li>
+      
+            <li><a href="http://www.mwr.gov.cn/wszt/rssbzwz/"><img src="./syxg/mbanner/202602/W020260205359832532904.jpg" width='1200' height='110' border='0'/></a></li>
+      
+            <li><a href="http://www.mwr.gov.cn/ztpd/2025ztbd/xfhhyxal/"><img src="./syxg/mbanner/202510/W020251001663195180662.jpg" width='1200' height='110' border='0'/></a></li>
+      
+            <li><a href="http://www.mwr.gov.cn/ztpd/2025ztbd/bqchzxzzgdds/"><img src="./syxg/mbanner/202511/W020251127748487527225.jpg" width='1200' height='110' border='0'/></a></li>
+      
+            <li><a href="http://www.mwr.gov.cn/ztpd/2025ztbd/mqhfs/"><img src="./syxg/mbanner/202510/W020251001663205653616.jpg" width='1200' height='110' border='0'/></a></li>
+           
+      
+        </ul>
+        <div class="hp_zt_img_nav">
+      
+        
+          <a class="act">&nbsp;</a>
+      
+      
+          <a>&nbsp;</a>
+      
+       
+          <a>&nbsp;</a>
+      
+          <a>&nbsp;</a>
+      
+          <a>&nbsp;</a>
+      
+          <a>&nbsp;</a>
+      
+          <a>&nbsp;</a>
+      
+      
+        </div>
+        <a class="hp_zt_img_perv js_hide png_bg"></a>
+        <a class="hp_zt_img_next js_hide png_bg"></a>
+    </div>
+<!--中间专题end-->
+
+<!--中间下部start-->
+  <div class="hp_bottom margin-top-15 clearfix">
+      <div class="hp_bottom_left fl">
+            <div class="hp_zw_con shadow bg_fff fl" id="area_zw">
+                <h5>政务</h5>
+              <div class="hp_zw_con_left">
+                  <ul>
+                      <li><a href="./zw/zwxxgkzl/"><img src="./images_index/2016web_20161222_zfxxgk.jpg" width="159" height="83" alt="政府信息公开专栏" /></a></li>
+                        <li><a href="./zw/tzgg/zbgg/"><img src="./images_index/2016web_20161222_zbgg.jpg" width="159" height="83" alt="招标公告" /></a></li>
+                        <li><a href="./zw/zdhyxx/"><img src="./images_index/zdhyxx-20200813.jpeg" width="159" height="83" alt="重大会议信息" /></a></li>
+                    </ul>
+                </div>
+              <div class="hp_zw_con_right js_qh_parent">
+          <h6><a href="/zw/slbgb/" class="first js_btn_zw">水利部公报</a><a href="/zw/ghjh/" class="js_btn_zw act">规划计划</a><a href="/zw/zcfg/fl/" class="js_btn_zw">政策法规</a><a href="/zw/zcjd/" class="js_btn_zw">政策解读</a><a href="/zw/rsxx/gbrm/" class="js_btn_zw">人事信息</a><a href="/zw/cwxx/" class="js_btn_zw">财务信息</a><a href="http://gjkj.mwr.gov.cn/jsjd1/bzcx/">技术标准</a><a href="/zw/qzqd/" class="js_btn_zw">权责清单</a></h6>
+                    <div class="js_con hp_qh_con hide">
+                        <ul>
+                           
+                            <li>
+                                <a href="./zw/slbgb/202609/P020260921508572526368.pdf">2026年第2期（总第76期）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/slbgb/202606/P020260615537089683776.pdf">2026年第1期（总第75期）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/slbgb/202603/P020260302604563729952.pdf">2025年第4期（总第74期）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/slbgb/202511/P020251109686932462258.pdf">2025年第3期（总第73期）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/slbgb/202510/P020251001624034371695.pdf">2025年第2期（总第72期）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/slbgb/202510/P020251001624023091352.pdf">2025年第1期（总第71期）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/slbgb/202510/P020251001624012958230.pdf">2024年第4期（总第70期）</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+                    <div class="js_con hp_qh_con">
+                        <ul>
+                             
+                            <li>
+                                <a href="./zw/ghjh/202608/t20260805_2137711.html">水利部落实常规统计督察反馈意见整改情况</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/ghjh/202608/t20260805_2137710.html">2026年水利部主要统计信息发布日程表</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/ghjh/202608/t20260805_2137709.html">国家统计局2025年常规统计督察第8统计督察组向水利部反馈统计督察意见</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/ghjh/202601/t20260128_2100228.html">关于第一届全国优秀国土空间规划奖水利部拟推荐规划项目的公示</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/ghjh/202601/t20260128_2100229.html">国家统计局2025年常规统计督察第8统计督察组公布受理反映水利部统计违纪违...</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/ghjh/202601/t20260128_2100227.html">国家统计局2025年常规统计督察第8统计督察组进驻水利部开展统计督察</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/ghjh/202510/t20251001_2065824.html">水利部召开贯彻落实《中共中央办公厅 国务院办公厅关于全面推进江河保护治...</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+                    <div class="js_con hp_qh_con hide">
+                        <ul>
+                            
+                            <li>
+                                <a href="./zw/zcfg/fl/202609/t20260922_2143303.html">中华人民共和国生态环境法典（2026年）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/zcfg/bmgz/202607/t20260731_2137024.html">招标投标领域信用管理暂行办法（2026年）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/zcfg/bmgz/202607/t20260731_2137021.html">公共资源交易中心招标投标现场管理暂行办法（2026年）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/zcfg/xzfghfgxwj/202603/t20260318_2104976.html">供水条例（2026年）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/zcfg/xzfghfgxwj/202603/t20260318_2104977.html">水库大坝安全管理条例（1991年发布，2011年修订，2018年修订，2026年修订）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/zcfg/xzfghfgxwj/202603/t20260318_2104974.html">中华人民共和国河道管理条例（1988年发布，2011年修订，2017年两次修订，2...</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/zcfg/bmgz/202601/t20260107_2098116.html">水利工程建设监理规定（2025年）</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+          
+          <div class="js_con hp_qh_con hide">
+                        <ul>
+                            
+                            <li>
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260930/index.html">国新办举行“开局起步‘十五五’”系列主题新闻发布会 介绍加快建设现代化...</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260724/index.html">2026年上半年水利基础设施建设进展和成效新闻发布会</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260716/">“七下八上”防汛关键期有关情况新闻发布会</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260702/index.html">“十五载护水土 亿万人共行动”媒体见面会</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260512/index.html">农村供水保障成效新闻发布会</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260429/">水利科技创新成效新闻发布会</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260410/index.html">2026年第一季度水利基础设施建设进展和成效新闻发布会</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+                   
+                    <div class="js_con hp_qh_con hide">
+                        <ul>
+                            
+                            <li>
+                                <a href="./zw/rsxx/jypx/202608/t20260809_2138071.html">水利部卓越水利工程师培养工程（第三期数字孪生水利班）正式开班</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/tzgg/tzgs/202605/t20260512_2110303.html">水利部所属流域管理机构2026年度拟录用机关工作人员公示公告（第二批）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/tzgg/tzgs/202604/t20260422_2108540.html">水利部所属流域管理机构2026年度拟录用机关工作人员公示公告（第一批）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/rsxx/rszl/202603/t20260331_2106455.html">水利部2026年度公开遴选拟任职人员公示公告</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/rsxx/rszl/202603/t20260331_2106454.html">水利部2026年度拟录用公务员公示公告</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/rsxx/rszl/202603/t20260309_2103889.html">水利部所属流域管理机构2026年度考试录用公务员面试递补公告（第四批）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/rsxx/rszl/202603/t20260306_2103614.html">水利部所属流域管理机构2026年度考试录用公务员面试递补公告（第三批）</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+                    <div class="js_con hp_qh_con hide">
+                        <ul>
+                            
+                            <li>
+                                <a href="http://yss.mof.gov.cn/zhengceguizhang/202608/t20260826_3996140.htm">关于实施《2027年政府收支分类科目》的通知</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://finance.mwr.gov.cn/cwyw/202609/t20260924_2143442.html">【新思想引领新征程】大河安澜映初心</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://finance.mwr.gov.cn/cwyw/202609/t20260923_2143350.html">2026年水利财会监督财务负责人培训班顺利举办</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://finance.mwr.gov.cn/cwyw/202608/t20260804_2137476.html">财务司党支部开展集体学习和廉政谈话</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://finance.mwr.gov.cn/cwyw/202607/t20260720_2135455.html">中国水利学会会计专委会在中国水利学会2025年度考核中荣获优秀</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://finance.mwr.gov.cn/cwyw/202606/t20260618_2115311.html">中国水利学会会计专委会召开第三届委员会会议暨工作经验交流会</a>
+                            </li>
+              
+                            <li>
+                                <a href="http://finance.mwr.gov.cn/cwyw/202605/t20260515_2110742.html">国家发展改革委关于核定南水北调中线干线工程供水价格的通知</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+           <div class="js_con hp_qh_con hide">
+                        <ul>
+                            
+                            <li>
+                                <a href="./zw/qzqd/202510/t20251001_2067645.html">水利部涉企行政检查事项表</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/qzqd/202510/t20251001_2067644.html">水利部关于公布《法律、行政法规、国务院决定设定的水利行政许可事项清单...</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/qzqd/202510/t20251001_2067643.html">水利部本级行政许可事项清单（2022年版）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/qzqd/202510/t20251001_2067642.html">流域管理机构行政许可事项清单（2022年版）</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/qzqd/202510/t20251001_2067641.html">水利部本级随机抽查事项清单</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/qzqd/202510/t20251001_2067640.html">水利部管辖的行政处罚职权清单</a>
+                            </li>
+              
+                            <li>
+                                <a href="./zw/qzqd/202510/t20251001_2067639.html">水利部公开行政审批中介服务事项清单</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hp_zw_con shadow bg_fff fl margin-top-15 jh_415" id="area_fw">
+                <h5>服务</h5>
+              <div class="hp_zw_con_left">
+                  <ul>
+                      <li><a href="./fw/spgg/"><img src="./images_index/2016web_20221230_spgg.jpg" width="159" height="96" alt="审批公告" /></a></li>
+                        <li><a href="./fw/slgs/"><img src="./images_index/2016web_20221230_slgs.jpg" width="159" height="96" alt="受理公示" /></a></li>
+                        <li><a href="./fw/slxf/"><img src="./images_index/2016web_20221230_slxf.jpg" width="159" height="96" alt="水利信访" /></a></li>
+                    </ul>
+                </div>
+              <div class="hp_zw_con_right js_qh_parent">
+              
+<table class="table_hp_fw iscroll">
+  <thead>
+    <tr>
+      <th class="first">行政审批事项</th>
+      <th>办事指南</th>
+      <th width="72">下载中心</th>
+      <th>在线申请</th>
+      <th>承办单位</th>
+    </tr>
+  </thead>
+  <tbody id="zxfw_con" class="scroll">
+      <tr>
+      <td class="first">水利基建项目初步设计文件审批</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16003"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/000119101001.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ug9s42teV0B8yUcDdBMdwin9zwDSwDHJoIFpkxFTZ8HtXq5R47ecoBOSqvyoYJ7o0A=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>规划计划司</td>
+      </tr>
+      <tr>
+      <td class="first">生产建设项目水土保持方案审批</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16017"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/00011910600.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/upAdGtrdK6JgZAtYyk%2B4lAtZQEA2XrWVDmsKm1zuzdijXq5R47ecoBOSqvyoYJ7o0A=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水土保持司</td>
+      </tr>
+      <tr>
+      <td class="first">外国组织或个人在华从事水文活动的审批</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16020"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/000119107000.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ug9s42teV0B8yUcDdBMdwilYz8CvLecuuJgibC9Guj3gXq5R47ecoBOSqvyoYJ7o0A=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水文司</td>
+      </tr>
+      <tr>
+      <td class="first">水利工程建设监理单位资质认定</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16025"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/00011911000.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/uub6dwUuN1LV6E%2BSr2X17h2jKXxBM4X%2Bx0qYrYbwZHdb2CLHCPlsmFrrhdcuE0xxsw=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水利工程建设司</td>
+      </tr>
+      <tr>
+      <td class="first">水利工程质量检测单位资质认定（甲级）审批</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16026"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/00011911100.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/uub6dwUuN1LV6E%2BSr2X17h3mC0PJLTtJQXc3s8XN4cQyPWO2ny6oBgFDdKs1qIDsmI/4TLtN5vzWWW0WEZ7Qce0=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水利工程建设司</td>
+      </tr>
+      <tr>
+      <td class="first">国家基本水文测站设立和调整审批</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16021"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/000119108001.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ug9s42teV0B8yUcDdBMdwilugrd1wtQR9K1nxgTo48PxfS2TVykKAHp%2BS6qkfV6zxg=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水文司</td>
+      </tr>
+      <tr>
+      <td class="first">一级造价工程师（水利工程）注册</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16027"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/000119112001.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ulxCh0i2PJFQTabKynLGsXH/QX6t5aSguaTDRL27YKxO3mLwEskfaNWJ2d2xbDWDFw=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水利工程建设司</td>
+      </tr>
+      <tr>
+      <td class="first">监理工程师（水利工程）注册</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16028"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/00011911300.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ulxCh0i2PJFQTabKynLGsXEvGTQDVPUddFYm1EtfgVOYAc%2BfVozMHyCo%2BY9O85eJFkc0FHB6FywVoRYn4TvxaeI="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水利工程建设司</td>
+      </tr>
+      <tr>
+      <td class="first" style="line-height:20px">水利水电工程施工企业主要负责人、项目负责人和专职安全生产管理人员安全生产考核</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16029"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/00011911400.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ulxCh0i2PJFQTabKynLGsXGy%2Bn3Esg5BEB3kbXGSlNwDyGOFX6doFi%2BDxcD5htLcsAHvJWLSNLxjTHyS4Sh02CU="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>监督司</td>
+      </tr>
+      <tr>
+      <td class="first">大坝管理和保护范围内修建码头、渔塘许可</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16030"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/000119122001.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="http://spjc.mwr.gov.cn/spjc/userlogin!ZwfwvisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ulxCh0i2PJFQTabKynLGsXEiF5DIGosxYGigQppsIx56kB9ceSUXETDNKES/1ire5w=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>运行管理司</td>
+      </tr>
+      <tr>
+      <td class="first" style="line-height:20px">地名命名、更名审批【具有重要地理方位意义的水利设施的命名、更名审批】</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16031"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hall/files/bszn/000111108001.zip"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="http://spjc.mwr.gov.cn/spjc/userlogin!ZwfwvisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ulxCh0i2PJFQTabKynLGsXH3nVBf06/5K%2BZWdBACXy7oS1xRgPx%2BA9ViPO34T0jEIQ=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>运行管理司</td>
+      </tr>
+
+	  <tr>
+      <td class="first" style="line-height:20px">洪水影响评价类审批</td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/hallg/shixiang_new.jsp?stype=3&deptcode=001&imsid=16000#"><img width="18" height="14" class="png_bg" src="./images_index/2016web_20161202_bszn.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/spjc/base/bszn!downLoadSpjgFile.do?rowguid=45bff2b9-316b-42c6-a182-72afbf83a5741"><img width="15" height="13" class="png_bg" src="./images_index/2016web_20161202_xzzx.png" /></a></td>
+      <td><a class="png_bg" href="https://spjc.mwr.gov.cn/spjc/userlogin!hallVisitUrl.do?visitUrl=TXvALj%2BLtR7KvyaPZpK/ulxCh0i2PJFQTabKynLGsXH1nMsCE72xyMlKMLcQS9m4oqP3wOynt6Vc5dYBf1nOBw=="><img width="13" height="13" class="png_bg" src="./images_index/2016web_20161202_ysp.png" /></a></td>
+      <td>水旱灾害防御司</td>
+      </tr>
+
+    
+      </tbody>
+    </table>
+                </div>
+            </div>
+            
+            <div class="hp_hd_con shadow bg_fff fl margin-top-15" id="area_hd">
+                <h5>互动</h5>
+        <div class="hp_hd_con_left" style="width:456px">
+                    <div class="hp_hd_con_title">
+                        <a href="./hd/zqyj/" class="first"><img src="./images_index/zqyj2018.png" width="75" height="94" alt="征求意见" /></a>
+                        <img style="margin:0 8px" src="./images_index/blue-line20181024.png" width="1" height="94" />
+                        <a href="./hd/jjjb/" class="first"><img src="./images_index/jbts2018.png" width="75" height="94" alt="纪检举报" /></a>
+                        <img style="margin:0 8px" src="./images_index/blue-line20181024.png" width="1" height="94" />
+                        <a href="./hd/wsdt/"  class="first"><img src="./images_index/wsdt2018.png" width="75" height="94" alt="网上答题" /></a>
+                        <img style="margin:0 8px" src="./images_index/blue-line20181024.png" width="1" height="94" />
+                        <a href="http://www.mwr.gov.cn/hd/gzzx/"  class="first"><img src="./images_index/gzzx2018.png" width="75" height="94" alt="公众咨询" /></a>
+                        <img style="margin:0 8px" src="./images_index/blue-line20181024.png" width="1" height="94" />
+                        <a href="/hd/znwd/"  class="first"><img src="./images_index/20210128_index_znwd.png" width="75" height="94" alt="智能问答" /></a>
+                        <h4 style="height: 12px;"></h4>
+                    </div>
+                    <h6 style="height: 48px; line-height: 56px">咨询问题<span style="right:4px">回复日期</span></h6>
+                    <div class="hp_qh_con" style="width:450px">
+                        <ul id="gzzx">
+         
+                        </ul>
+                    </div>
+        </div>
+              <div class="hp_hd_con_right" style="width:308px">
+                  <h4><a style="color:#3582c4; position:static" href="/hd/zxft/">在线访谈</a></h4>
+          
+                    <div class="hp_hd_pic"><a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260930/index.html"><img src="./hd/zxft/202609/W020260930646105598385_ORIGIN.png" width='307' height='207' border='0'/></a></div>
+          
+                    <div class="hp_qh_con">
+                        <ul>
+                            
+              <li class="mg_t_10">
+                                <a href="http://www.mwr.gov.cn/hd/zxft/2026/fbh20260930/index.html">国新办举行“开局起步‘十五五’”系...</a>
+                            </li>
+              
+                        </ul>
+                    </div>
+              </div>
+            </div>
+            <div class=" clear_w"></div>
+        </div>
+      <div class="hp_bottom_right fl">
+      <a name="yjxx"></a>
+         <div class="pd_lr_10 bg_fff shadow fl fw_yjxx" id="area_yjxx">
+                <div class=" hp_con_yjxx clear_w mg_b_10">
+                    <ul class="clearfix">
+                      <li class="fl act js_btn_yj"><a href="http://hfc.mwr.cn/">预警信息</a></li>
+                      <li class="fl js_btn_yj"><a>预警常识</a></li>
+                      <li class="fl"><a href="http://hfc.mwr.cn/">订阅</a></li>
+                    </ul>
+                </div>
+                <ul class="tabs_li mg_b_10 js_yj_con" id="yjxx_tabs_li"><iframe id="ifr_yujing" style="display:none" scrolling="no"  frameborder="0" height="134" width="367" ></iframe><a id="img_yujing" style="display:block" href="http://hfc.mwr.cn"><img src="./images_index/index_yujing.jpg" height="134" width="367" alt="全国水情预警发布平台" /></a></ul>     
+                 <ul class="tabs_item yjcs adc ahc mg_b_10 clearfix js_yj_con" id="hp_yj">
+                  <a href="/szs/fxftzl/" class="a_1"><img src="./images_index/ico_1.png" width="30" /><div>基础知识</div></a>
+                    <a href="/szs/fxftzl/shzhfykp/" class="a_2"><img src="./images_index/ico_2.png" width="30" /><div>防范措施</div></a>
+                    <a href="/szs/fxftzl/zjzs/shzhzj/" class="a_3"><img src="./images_index/ico_3.png" width="30" /><div>应急自救</div></a>
+                    <a href='./szs/fxftzl/shzhfykp/202510/t20251001_2036169.html' class="a_4"><img src="./images_index/ico_4.png" width="30" /><div>预警标识</div></a>
+                </ul>
+            </div>
+
+    
+      
+            <div class="pd_lr_10 bg_fff shadow fl fw_sssq margin-top-15" id="area_sssq">
+                <div class=" hp_con_yjxx clear_w mg_b_10">
+                  <h4 class="act"><a href="http://xxfb.mwr.cn/">实时水情</a></h4>
+                </div>
+                <ul class="clear_w adc ahc">
+                  <li><a href="http://xxfb.mwr.cn/sq_djdh.html"><span class="sq_jh"></span>大江大河水情</a></li>
+                    <li><a href="http://xxfb.mwr.cn/sq_dxsk.html"><span class="sq_sk"></span>大型水库水情</a></li>
+                    <li><a href="http://xxfb.mwr.cn/sq_zdysq.html"><span class="sq_yq"></span>重点站雨情</a></li>
+                    <li><a href="http://xxfb.mwr.cn/sq_dtcx.html"><span class="sq_ss"></span>图形搜索</a></li>
+                    <li><a href="http://xxfb.mwr.cn/sq_qgryl.html"><span class="sq_yl"></span>全国日雨量</a></li>
+                    <li><a href="http://xxfb.mwr.cn/hh_tf.html"><span class="sq_qx"></span>热带气旋</a></li>
+                    <li><a href="http://xxfb.mwr.cn/hh_gh.html"><span class="sq_zs"></span>降水距平指数</a></li>
+                    <li><a href="http://xxfb.mwr.cn/hh_wxyt.html"><span class="sq_wx"></span>卫星云图</a></li>
+                </ul>
+            </div>
+      
+      
+       <div class="pd_lr_10 bg_fff shadow fl fw_yjxx margin-top-15 hp_mzyt" id="area_tszl">
+                <div class=" hp_con_yjxx clear_w mg_b_10">
+                    <h4 class="act"><a>特色专栏</a></h4>
+                    <a href="./tszl/mzyt/" class="more">更多&gt;</a>
+                </div>
+                <div class="nav_tszl">
+                  <a class="act" href="./tszl/mzyt/">每周一图</a>
+                  <a style="color:#000000" href="http://slfjq.mwr.gov.cn/">水利风景区</a>
+                </div>
+                <ul class="act"><a href="./tszl/mzyt/"><img src="./tszl/mzyt/202610/202511/W020251128614484014028.jpg" width='367' height='190' border='0'/></a><h6><a href="./tszl/mzyt/">邕江（郁江南宁市段）</a></h6></ul>
+        
+            </div>
+      
+       <div class="bg_fff shadow fl margin-top-15 hp_xzttp" id="area_gdzl">
+                 <div id="vertical-ticker" class="bd">
+                    <ul>
+                        <li><a href="http://zzxszy.people.cn/GB/458759/index.html"><img src="./images_index/20241224-jfaltb.jpg" width="367" height="70" alt="整治形式主义为基层减负案例通报" /></a></li>
+                        
+                        <li><a href="https://liuyan.www.gov.cn/2025wwzfgzbgtjy/bmdf.html?q=slb%E5%95%8A"><img src="./images_index/20250312-jy.jpg" width="367" height="70" alt="@国务院我为政府工作报告提建议" /></a></li>
+
+                        <li><a href="https://tousu.www.gov.cn/dc/index.htm"><img src="./images_index/t1_gwyhlwdc20190723.jpg" width="367" height="70" border="0" alt="国务院互联网+督查" /></a></li>
+
+                        <li><a href="https://scjg.mwr.gov.cn/"><img src="./images_index/jgpt_20210105.jpg" width="367" height="70" alt="水利建设市场监管平台" /></a></li>
+
+                        <li><a href="http://supe.mwr.gov.cn/"><img src="./images_index/2020106-12314.jpg" width="367" height="70" alt="水利部一二三一四监督举报" /></a></li>
+
+                        <li><a href="/hd/zqyj_23147/"><img src="./images_index/xiangfgzq.jpg" width="367" height="70" border="0" alt="法规草案征求意见" /></a></li>
+                    
+                        <li><img src="./images_index/2016web_20161222_xzt1.jpg" width="367" height="70" border="0" usemap="#Map" alt="鼓励和引导社会资本参与重大水利工程建设运营" /></li>
+                   
+                        <li><a href="http://csln.net/slbtsg/"><img src="./images_index/2016web_20161222_xzt2.jpg" width="367" height="70" alt="水利部图书馆" /></a></li>
+
+                    
+                    </ul>
+          
+               </div>     
+                <div class="nav_xzttp">
+                  <a class="prev"><img src="./images_index/xiangshang.jpg" /></a>
+                  <a class="next"><img src="./images_index/xiangxia.jpg" /></a>
+                </div>
+            </div>
+ 
+<map name="Map">
+
+</map> 
+            
+            
+        </div>
+       
+    </div>
+<!--中间下部end-->
+    
+</div>
+<!--中间end-->
+
+
+ 
+<!--底部start-->
+<div class="foot hp_foot clearfix" >
+   
+   <div class="foot_header fl" id="area_yqlj">
+    <div class="foot_nav clearfix">
+      <h3 class="js_btn_foot">驻水利部纪检监察组</h3>
+      <h3 class="act js_btn_foot">机关司局栏目</h3>
+      <h3 class="js_btn_foot">直属单位网站</h3>
+      <h3 class="js_btn_foot">地方水利网站</h3>
+      <h3 class="bg_none"><a href="http://www.gov.cn/">中国政府网</a></h3>
+      <h3 class="js_btn_foot">国务院部门网站</h3>
+    </div>
+	<div class="foot_con hide">
+      <ul class="clearfix" style="height:240px">     
+        <li class="fl"><a href="http://jjjc.mwr.gov.cn/">水利纪检监察信息网</a></li>  
+	  </ul>
+    </div>
+    <div class="foot_con">
+      <ul class="clearfix">     
+        <li class="fl"><a href="/zw/zwxxgkzl/">政务信息</a></li>      
+        <li class="fl"><a href="/zw/ghjh/">规划计划</a></li>      
+        <li class="fl"><a href="http://zfs.mwr.gov.cn/">水政在线</a></li>
+        <li class="fl"><a href="http://finance.mwr.gov.cn/">财务管理</a></li>              
+        <li class="fl"><a href="http://ple.mwr.gov.cn/">人事管理</a></li>  
+        <li class="fl"><a href="http://szy.mwr.gov.cn/">水资源管理</a></li>
+        <li class="fl"><a href="http://qgjsb.mwr.gov.cn/">节约用水</a></li>
+        <li class="fl"><a href="http://slgcjs.mwr.gov.cn/">水利工程建设</a></li>  
+        <li class="fl"><a href="http://yxgl.mwr.gov.cn/">水利工程运行管理</a></li>  
+        <li class="fl"><a href="http://hhs.mwr.gov.cn/">河湖管理</a></li>      
+        <li class="fl"><a href="http://swcc.mwr.gov.cn/">水土保持</a></li>      
+        <li class="fl"><a href="http://nssd.mwr.gov.cn/">农水水电</a></li>
+        <li class="fl"><a href="http://skym.mwr.gov.cn/">水库移民与乡村振兴</a></li>       
+        <li class="fl"><a href="http://sljd.mwr.gov.cn/">水利监督</a></li>      
+        <li class="fl"><a href="http://shzhfy.mwr.gov.cn/">水旱灾害防御</a></li>  
+        <li class="fl"><a href="http://swgl.mwr.gov.cn/">水文管理</a></li>  
+        <li class="fl"><a href="http://sxs.mwr.gov.cn/">三峡工程管理</a></li>   
+        <li class="fl"><a href="http://nsbd.mwr.gov.cn/">南水北调工程管理</a></li>   
+        <li class="fl"><a href="http://dsgl.mwr.gov.cn/">调水管理</a></li>     
+        <li class="fl"><a href="http://gjkj.mwr.gov.cn/">科技国际合作</a></li>     
+        <li class="fl"><a href="http://jgdj.mwr.gov.cn/">机关党建</a></li>    
+        <li class="fl"><a href="http://lgbzc.mwr.gov.cn/">老干部之窗</a></li>
+        <li class="fl"><a href="http://jjjc.mwr.gov.cn/">纪检监察</a></li>      
+      </ul>
+    </div>
+    
+    <div class="foot_con ftzsdw hide">
+      <ul class="clearfix" style="height:240px; overflow:hidden; overflow-y:scroll;">
+        <li class="fl"><a href="http://www.cjw.gov.cn/">长江水利委员会</a></li>
+        <li class="fl"><a href="http://www.yrcc.gov.cn/">黄河水利委员会</a></li>
+        <li class="fl"><a href="http://www.hrc.gov.cn/">淮河水利委员会</a></li>
+        <li class="fl"><a href="http://www.hwcc.gov.cn/">海河水利委员会</a></li>
+        <li class="fl"><a href="http://www.pearlwater.gov.cn/">珠江水利委员会</a></li>
+        <li class="fl"><a href="http://www.slwr.gov.cn/">松辽水利委员会</a></li>
+        <li class="fl"><a href="https://www.tba.gov.cn/">太湖流域管理局</a></li>
+        <li class="fl"><a href="http://www.zhsyj.org.cn/">水利部综合事业局</a></li>
+        <li class="fl"><a href="http://xxzx.mwr.gov.cn/">水利部信息中心（水利部水文水资源监测预报中心）</a></li>
+        <li class="fl"><a href="http://nsbd.mwr.cn/">水利部南水北调规划设计管理局</a></li>
+        <li class="fl"><a href="http://fwj.mwr.cn/">水利部机关服务局</a></li>
+        <li class="fl"><a href="https://www.giwp.org.cn">水利部水利水电规划设计总院</a></li>
+        <li class="fl"><a href="http://www.iwhr.com/">中国水利水电科学研究院</a></li>
+        <li class="fl"><a href="http://xwxc.mwr.cn/">水利部宣传教育中心</a></li>
+        <li class="fl"><a href="http://www.chinawater.com.cn/">中国水利报社</a></li>
+        <li class="fl"><a href="http://www.waterpub.com.cn/">中国水利水电出版传媒集团有限公司</a></li>
+        <li class="fl"><a href="https://www.waterinfo.com.cn/">水利部发展研究中心</a></li>
+        <li class="fl"><a href="http://gpzx.mwr.cn/">中国灌溉排水发展中心（水利部农村饮水安全中心）</a></li>
+        <li class="fl"><a href="http://jazx.mwr.cn/">水利部建设管理与质量安全中心</a></li>
+        <li class="fl"><a href="http://bec.mwr.cn/">水利部预算执行中心</a></li>
+        <li class="fl"><a href="http://szyzx.mwr.cn/">水利部水资源管理中心</a></li>
+        <li class="fl"><a href="http://jszx.mwr.cn/">水利部节约用水促进中心</a></li>
+        <li class="fl"><a href="http://hhzx.mwr.cn/">水利部河湖保护中心</a></li>
+        <li class="fl"><a href="http://ches.mwr.cn/">中国水利学会</a></li>
+        <li class="fl"><a href="http://www.nhri.cn/">南京水利科学研究院</a></li>
+        <li class="fl"><a href="http://gjxsd.mwr.cn/">国际小水电中心</a></li>
+        <li class="fl"><a href="http://www.xiaolangdi.com.cn/">水利部小浪底水利枢纽管理中心</a></li>
+        <li class="fl"><a style="cursor:text">中国水利博物馆</a></li>
+      </ul>
+    </div>
+    <div class="foot_con hide">
+      <ul class="clearfix" style="height:240px; overflow:hidden; overflow-y:scroll;">
+            <li class="fl"><a href="http://swj.beijing.gov.cn/">北京</a></li>
+            <li class="fl"><a href="http://swj.tj.gov.cn/">天津</a></li>
+            <li class="fl"><a href="http://slt.hebei.gov.cn/">河北</a></li>
+            <li class="fl"><a href="http://slt.shanxi.gov.cn">山西</a></li>
+            <li class="fl"><a href="http://slt.nmg.gov.cn/">内蒙古</a></li>
+            <li class="fl"><a href="http://slt.ln.gov.cn/">辽宁</a></li>
+            <li class="fl"><a href="http://slt.jl.gov.cn/">吉林</a></li>
+            <li class="fl"><a href="http://slt.hlj.gov.cn/">黑龙江</a></li>
+            <li class="fl"><a href="http://swj.sh.gov.cn">上海</a></li>
+            <li class="fl"><a href="http://jswater.jiangsu.gov.cn/">江苏</a></li>
+            <li class="fl"><a href="http://slt.zj.gov.cn/">浙江</a></li>
+            <li class="fl"><a href="http://slt.ah.gov.cn/">安徽</a></li>
+            <li class="fl"><a href="http://slt.fujian.gov.cn/">福建</a></li>
+            <li class="fl"><a href="http://slt.jiangxi.gov.cn/">江西</a></li>
+            <li class="fl"><a href="http://wr.shandong.gov.cn/">山东</a></li>
+            <li class="fl"><a href="http://slt.henan.gov.cn">河南</a></li>
+            <li class="fl"><a href="http://slt.hubei.gov.cn/">湖北</a></li>
+            <li class="fl"><a href="http://slt.hunan.gov.cn/">湖南</a></li>
+            <li class="fl"><a href="http://slt.gd.gov.cn/">广东</a></li>
+            <li class="fl"><a href="http://slt.gxzf.gov.cn">广西</a></li>
+            <li class="fl"><a href="http://swt.hainan.gov.cn/">海南</a></li>
+            <li class="fl"><a href="http://slj.cq.gov.cn">重庆</a></li>
+            <li class="fl"><a href="http://slt.sc.gov.cn/">四川</a></li>
+            <li class="fl"><a href="http://mwr.guizhou.gov.cn/">贵州</a></li>
+            <li class="fl"><a href="http://wcb.yn.gov.cn/">云南</a></li>
+            <li class="fl"><a href="http://slt.xizang.gov.cn/">西藏</a></li>
+            <li class="fl"><a href="http://slt.shaanxi.gov.cn/">陕西</a></li>
+            <li class="fl"><a href="http://slt.gansu.gov.cn/">甘肃</a></li>
+            <li class="fl"><a href="http://slt.qinghai.gov.cn">青海</a></li>
+            <li class="fl"><a href="http://slt.nx.gov.cn/">宁夏</a></li>
+            <li class="fl"><a href="http://slt.xinjiang.gov.cn/">新疆</a></li>
+            <li class="fl"><a href="http://swj.dl.gov.cn/">大连</a></li>
+            <li class="fl"><a href="http://slj.ningbo.gov.cn/">宁波</a></li>
+            <li class="fl"><a style="cursor:text">厦门</a></li>
+            <li class="fl"><a href="http://swglj.qingdao.gov.cn">青岛</a></li>
+            <li class="fl"><a href="http://swj.sz.gov.cn/">深圳</a></li>
+            <li class="fl"><a href="http://btslj.xjbt.gov.cn/">新疆生产建设兵团</a></li>
+      </ul>
+    </div>
+    <div class="foot_con hide">
+      <ul class="clearfix" style="height:240px; overflow:hidden; overflow-y:scroll;">
+            <li class="fl"><a href="https://www.fmprc.gov.cn/web/">外交部</a></li>
+      <li class="fl"><a href="http://www.mod.gov.cn/">国防部</a></li>
+      <li class="fl"><a href="https://www.ndrc.gov.cn/">国家发展和改革委员会</a></li>    
+      <li class="fl"><a href="http://www.moe.gov.cn/">教育部</a></li>
+      <li class="fl"><a href="https://www.most.gov.cn/index.html">科学技术部</a></li>
+      <li class="fl"><a href="https://www.miit.gov.cn/">工业和信息化部</a></li>    
+      <li class="fl"><a href="https://www.neac.gov.cn/">国家民族事务委员会</a></li>
+      <li class="fl"><a href="https://www.mps.gov.cn/">公安部</a></li>
+      <li class="fl"><a style="cursor:text">国家安全部</a></li>   
+      <li class="fl"><a href="https://www.mca.gov.cn/">民政部</a></li>
+      <li class="fl"><a href="http://www.moj.gov.cn/">司法部</a></li>
+      <li class="fl"><a href="http://www.mof.gov.cn/index.htm">财政部</a></li>    
+      <li class="fl"><a href="http://www.mohrss.gov.cn/">人力资源和社会保障部</a></li>
+      <li class="fl"><a href="https://www.mnr.gov.cn/">自然资源部</a></li>
+      <li class="fl"><a href="https://www.mee.gov.cn/">生态环境部</a></li>    
+      <li class="fl"><a href="https://www.mohurd.gov.cn/">住房和城乡建设部</a></li>
+      <li class="fl"><a href="https://www.mot.gov.cn/">交通运输部</a></li>
+      <li class="fl"><a href="http://www.mwr.gov.cn/">水利部</a></li>    
+      <li class="fl"><a href="http://www.moa.gov.cn/">农业农村部</a></li>
+      <li class="fl"><a href="http://www.mofcom.gov.cn/">商务部</a></li>
+      <li class="fl"><a href="https://www.mct.gov.cn/">文化和旅游部</a></li>    
+      <li class="fl"><a href="http://www.nhc.gov.cn/">国家卫生健康委员会</a></li>
+      <li class="fl"><a href="http://www.mva.gov.cn/">退役军人事务部</a></li>
+      <li class="fl"><a href="https://www.mem.gov.cn/">应急管理部</a></li>    
+      <li class="fl"><a href="http://www.pbc.gov.cn/">中国人民银行</a></li>
+      <li class="fl"><a href="https://www.audit.gov.cn/">审计署</a></li>
+      <li class="fl"><a href="http://www.moe.gov.cn/jyb_sy/China_Language/">国家语言文字工作委员会</a></li>    
+      <li class="fl"><a href="http://www.cnsa.gov.cn/">国家航天局</a></li>
+      <li class="fl"><a href="http://www.caea.gov.cn/">国家原子能机构</a></li>
+      <li class="fl"><a style="cursor:text">国家外国专家局</a></li>   
+      <li class="fl"><a style="cursor:text">国家海洋局</a></li> 
+      <li class="fl"><a href="https://nnsa.mee.gov.cn/">国家核安全局</a></li>
+      <li class="fl"><a style="cursor:text">国家乡村振兴局</a></li>    
+      <li class="fl"><a href="http://www.sasac.gov.cn/">国务院国有资产监督管理委员会</a></li>
+      <li class="fl"><a href="http://www.customs.gov.cn/">海关总署</a></li>
+      <li class="fl"><a href="http://www.chinatax.gov.cn/">国家税务总局</a></li>    
+      <li class="fl"><a href="https://www.samr.gov.cn/">国家市场监督管理总局</a></li>
+      <li class="fl"><a href="https://www.nfra.gov.cn/">国家金融监督管理总局</a></li> 
+      <li class="fl"><a href="http://www.csrc.gov.cn/">中国证券监督管理委员会</a></li>    
+      <li class="fl"><a href="http://www.nrta.gov.cn/">国家广播电视总局</a></li>
+      <li class="fl"><a href="https://www.sport.gov.cn/">国家体育总局</a></li>
+      <li class="fl"><a href="https://www.gjxfj.gov.cn/gjxfj/index.htm">国家信访局</a></li>    
+      <li class="fl"><a href="http://www.stats.gov.cn/">国家统计局</a></li>
+      <li class="fl"><a href="https://www.cnipa.gov.cn/">国家知识产权局</a></li>
+      <li class="fl"><a href="http://www.cidca.gov.cn/">国家国际发展合作署</a></li>    
+      <li class="fl"><a href="http://www.nhsa.gov.cn/">国家医疗保障局</a></li>
+      <li class="fl"><a href="http://www.counsellor.gov.cn/">国务院参事室</a></li>
+      <li class="fl"><a href="http://www.ggj.gov.cn/">国家机关事务管理局</a></li>    
+      <li class="fl"><a style="cursor:text">国家反垄断局</a></li> 
+      <li class="fl"><a href="http://www.cnca.gov.cn/">国家认证认可监督管理委员会</a></li>
+      <li class="fl"><a href="http://www.sac.gov.cn/">国家标准化管理委员会</a></li>    
+      <li class="fl"><a href="https://www.nppa.gov.cn/">国家新闻出版署</a><a href="https://www.ncac.gov.cn/">（国家版权局）</a></li>
+      <li class="fl"><a href="https://www.sara.gov.cn/">国家宗教事务局</a></li>
+      <li class="fl"><a href="https://www.gov.cn/guoqing/2018-06/22/content_5300522.htm">国务院研究室</a></li>    
+      <li class="fl"><a href="https://www.gqb.gov.cn/">国务院侨务办公室</a></li>
+      <li class="fl"><a href="https://www.hmo.gov.cn/">国务院港澳事务办公室</a></li>
+      <li class="fl"><a href="http://www.gwytb.gov.cn/">国务院台湾事务办公室</a></li>    
+      <li class="fl"><a href="http://www.cac.gov.cn/">国家互联网信息办公室</a></li>
+      <li class="fl"><a href="http://www.scio.gov.cn/index.htm">国务院新闻办公室</a></li>
+      <li class="fl"><a href="http://www.news.cn/xinhuashe/">新华通讯社</a></li>    
+      <li class="fl"><a href="https://www.cas.cn/">中国科学院</a></li>
+      <li class="fl"><a href="http://www.cass.cn/">中国社会科学院</a></li>
+      <li class="fl"><a href="https://www.cae.cn/">中国工程院</a></li>    
+      <li class="fl"><a href="https://www.drc.gov.cn/default.aspx">国务院发展研究中心</a></li>
+      <li class="fl"><a style="cursor:text">中央广播电视总台</a></li> 
+      <li class="fl"><a href="https://www.cma.gov.cn/">中国气象局</a></li>    
+      <li class="fl"><a href="https://www.ccps.gov.cn/">国家行政学院</a></li>
+      <li class="fl"><a href="http://www.lswz.gov.cn/">国家粮食和物资储备局</a></li>
+      <li class="fl"><a href="http://www.nea.gov.cn/">国家能源局</a></li>    
+      <li class="fl"><a href="https://www.nda.gov.cn/">国家数据局</a></li> 
+      <li class="fl"><a href="http://www.sastind.gov.cn/">国家国防科技工业局</a></li>
+      <li class="fl"><a href="http://www.tobacco.gov.cn/gjyc/index.shtml">国家烟草专卖局</a></li>    
+      <li class="fl"><a href="https://www.nia.gov.cn/">国家移民管理局</a></li>
+      <li class="fl"><a href="http://www.forestry.gov.cn/">国家林业和草原局</a></li>
+      <li class="fl"><a href="http://www.nra.gov.cn/">国家铁路局</a></li>    
+      <li class="fl"><a href="http://www.caac.gov.cn/index.html">中国民用航空局</a></li>
+      <li class="fl"><a href="https://www.spb.gov.cn/">国家邮政局</a></li>
+      <li class="fl"><a href="http://www.ncha.gov.cn/">国家文物局</a></li>    
+      <li class="fl"><a href="http://www.natcm.gov.cn/">国家中医药管理局</a></li>
+      <li class="fl"><a href="https://www.ndcpa.gov.cn/">国家疾病预防控制局</a></li> 
+      <li class="fl"><a href="https://www.chinamine-safety.gov.cn/">国家矿山安全监察局</a></li>    
+      <li class="fl"><a href="https://www.119.gov.cn/">国家消防救援局</a></li>
+      <li class="fl"><a href="http://www.safe.gov.cn/">国家外汇管理局</a></li>
+      <li class="fl"><a href="https://www.nmpa.gov.cn/">国家药品监督管理局</a></li>
+      </ul>
+    </div>
+   </div>
+   
+   
+    <div class="footl" id="area_bq" style="width:900px;">
+    <p class="footlp"><span><a target="_blank" href="./qt/fwltj/">访问量统计</a> | </span><span><a target="_blank" href="./qt/phb/">排行榜</a> | </span><span><a target="_blank" href="./qt/wzsm/"> 网站声明</a> | </span><span><a href="./qt/wzdt/"> 网站地图</a></span></p>
+
+    <div class="footcontact">
+    <div class="footcontact1 fl">
+    <p><a style="padding:0;" href="https://beian.miit.gov.cn">京ICP备14010557号</a> &copy;中华人民共和国水利部版权所有&nbsp;&nbsp;主办：水利部办公厅&nbsp;&nbsp;承办：水利部信息中心</p>
+    <p>水利部总机：010-63202114&nbsp;&nbsp;网站联系电话：010-63202558&nbsp;&nbsp;地址：北京市西城区白广路二条2号 </p>
+    <p>政府网站标识码：bm20000001&nbsp;&nbsp;<a style="padding: 0;" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700040"><img src="./images_index/2018guohui03.png" style="vertical-align:text-top" />&nbsp;京公网安备11040102700040号</a>&nbsp;&nbsp;投稿信箱：webmaster@mwr.gov.cn</p>
+    </div>
+    <div class="footcontact2 fl"><a href="http://bszs.conac.cn/sitename?method=show&id=0726B189C5F03282E053012819ACDB52"><img src="./images_index/dzjg.jpg" width="44" height="56" alt="党政机关" /></a>　<a href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=bm20000001&url=http%3A%2F%2Fwww.mwr.gov.cn%2F" target="_blank"><img src="./images_index/jiucuo.png" width="119" height="56" alt="政府网站找错" /></a></div>
+    </div>
+  
+  
+    </div>
+  <div class="footr">
+<div class="fl  margin_top_10"> <img src="./images_index/weixin_20180710.jpg" width="90" height="90" alt="水利部官方微信" /><p class="margin_top_10" style="float: none; width:auto">水利部官方微信</p></div>
+      
+    
+    <div class="fl" style="margin-right:10px; width:10px; height:10px;"></div>
+    <div class="fl  margin_top_10"> <img src="./images_index/news_37.jpg" width="90" height="90" alt="水利部网站" /><p class="margin_top_10" style="float: none; width:auto">水利部网站</p></div>
+      
+    </div>
+</div>
+
+<div class="foot_bottom"></div>
+<!--底部end-->
+
+<div class="winrig" style=" position:fixed; right:0; top:21%; z-index:999;">
+<a href="http://supe.mwr.gov.cn/"><img src="./images_index/12314-20190122.jpg" width="120" height="120" style="margin-bottom:20px" alt="水利部一二三一四监督举报服务平台正式运行" /></a>
+
+    <div class="weixin" style="width:120px;position:relative;">
+        <img src="./images_index/weixin.png" width="120" height="120" alt="欢迎关注水利部官方微信" />
+        <p style="text-align:center;margin-bottom: 5px;">欢迎关注水利部<br />官方微信</p>
+        <div class="close_wx" style="width:120px; height:120px; background: rgba(255,255,255,0.8); position:absolute; bottom:43px; left:0;">
+         <p style="text-align:center; line-height:120px; font-weight:bolder; ">单击关闭二维码</p></div>
+        </div>
+        <div>
+    <a href="https://spjc.mwr.gov.cn/"><img src="./images_index/zwfwpt-20230223.jpg" width="120" height="120" style="margin-bottom:20px" alt="水利部政务服务平台" /></a>
+    <div><img src="./images_index/zwfwxcx-20230223.jpg" width="120" height="120" alt="水利办微信小程序" /><p style="text-align:center;margin-top: 5px;">水利办微信小程序</p></div>
+    </div>
+    </div>
+    
+
+</div>
+
+
+
+<script src="./images_index/jquery.min.js" type="text/javascript"></script> 
+<script src="./images_index/jquery.superslide.2.1.1.js" type="text/javascript"></script>
+<script src="./images_index/index20260116.js?v=1" type="text/javascript"></script>
+<script src="./images_index/crypto-js.min.js" type="text/javascript"></script>
+<script src="./images_index/jquery.mCustomScrollbar.concat.min.js" type="text/javascript"></script> 
+
+<script type="text/javascript" src="./wza/esdToolsInit.js" charset="utf-8"></script>
+
+<script type="text/javascript">
+//滚动插件
+            (function($) {
+                $(window).load(function() {
+                    $(".scroll").mCustomScrollbar({
+                        //axis:"yx",  //垂直和水平滚动
+                        //theme: "dark", //主题
+                    });
+
+                });
+            })(jQuery);
+</script>
+
+<script type="text/javascript">
+function esou(){
+		var searchWord = document.querySelector('#searchword').value;
+		window.open('http://jsearch.mwr.gov.cn/irs-c-web/search.shtml?code=18703928938&dataTypeId=26264&searchWord='+searchWord);
+}
+</script>
+
+<script src="./qrqw_js/base64.js" type="text/javascript"></script>
+<script src="./qrqw_js/config.js" type="text/javascript"></script>
+
+<script>
+  
+	//index and channel page count
+	//-
+	
+	
+	var __$nodeid="";
+	var _yfx_nodeid="";
+	
+  
+  
+</script>
+
+<script charset="utf-8" src="http://pv.mwr.gov.cn/count/10000001/10000001.js"></script>
+<script>
+	(function() {
+	    var yfxjs = document.createElement("script");
+	    yfxjs.charset = "utf-8";
+	    yfxjs.src = "http://fwtj.mwr.gov.cn/count/yeefxcount.js";
+	    var yfxjs_t = document.getElementsByTagName("script")[0];
+	    yfxjs_t.parentNode.insertBefore(yfxjs, yfxjs_t);
+	})();
+</script>
+
+
+</body>
+</html>
